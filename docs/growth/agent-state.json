@@ -559,6 +559,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "/tools/remove-duplicates-csv: 'What happens to your file' line under the cleaner (browser only, not uploaded; cleaned/original/removed views before download); copy only"
+      ],
+      "metrics": {
+        "visitors_7d": 39,
+        "tool_users_7d": 3,
+        "pricing_views_7d": 7,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

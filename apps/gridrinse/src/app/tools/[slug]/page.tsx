@@ -98,6 +98,12 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
         <Cleaner freeLimits={freeProcessingLimits()} offers={offers} pass={passOffer()} sample={{ files: sample.files, steps: sample.steps }} />
       </div>
 
+      {t.slug === "remove-duplicates-csv" && (
+        <p className="mx-auto mt-4 max-w-5xl px-4 text-[15px] text-ink-2 sm:px-6">
+          What happens to your file: it is opened in your browser and not uploaded. You see the cleaned rows, the original and the removed rows before you download a new file; your original is not changed.
+        </p>
+      )}
+
       <div className="mx-auto max-w-5xl px-4 pb-16 sm:px-6">
         <section aria-labelledby="howto" className="mt-14">
           <h2 id="howto" className="display text-[1.9rem] sm:text-[2.3rem]">
