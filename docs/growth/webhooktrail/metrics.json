@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T22:09:39.658Z",
+  "generated_at": "2026-11-28T21:06:42.148Z",
   "product": "webhooktrail",
   "sources_tracked_since": "2026-11-23T08:26:02.921Z",
   "accounts_total": 0,
@@ -39,69 +39,164 @@
   },
   "last_1d": {
     "days": 1,
-    "visitors": 0,
-    "pageviews": 0,
-    "tool_users": 0,
-    "tool_runs": 0,
+    "visitors": 4,
+    "pageviews": 9,
+    "tool_users": 1,
+    "tool_runs": 1,
     "pricing_views": 0,
     "signup_starts": 0,
-    "checkout_starts": 0,
-    "new_accounts": 0,
-    "events": {},
-    "top_pages": [],
-    "sources_available": true,
-    "visits": 0,
-    "bot_pageviews": 3,
-    "bot_share": 1,
-    "mobile_share": null,
-    "top_referrers": [],
-    "top_countries": [],
-    "top_landing_pages": [],
-    "utm_campaigns": []
-  },
-  "last_7d": {
-    "days": 7,
-    "visitors": 14,
-    "pageviews": 19,
-    "tool_users": 0,
-    "tool_runs": 0,
-    "pricing_views": 0,
-    "signup_starts": 0,
-    "checkout_starts": 0,
+    "checkout_starts": 1,
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 19,
-        "visitors": 14
+        "count": 9,
+        "visitors": 4
+      },
+      "pass_checkout_started": {
+        "count": 1,
+        "visitors": 1
+      },
+      "tool_used": {
+        "count": 1,
+        "visitors": 1
       }
     },
     "top_pages": [
       {
         "path": "/",
-        "views": 19,
-        "visitors": 14
+        "views": 4,
+        "visitors": 4
+      },
+      {
+        "path": "/tools/replay-webhook",
+        "views": 3,
+        "visitors": 1
+      },
+      {
+        "path": "/e/89095032-d8a2-41e6-aa45-ea9f9e488c35",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools",
+        "views": 1,
+        "visitors": 1
       }
     ],
     "sources_available": true,
-    "visits": 15,
-    "bot_pageviews": 13,
-    "bot_share": 0.406,
-    "mobile_share": 0.455,
+    "visits": 7,
+    "bot_pageviews": 0,
+    "bot_share": 0,
+    "mobile_share": 0,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 15,
-        "visitors": 11
+        "visits": 7,
+        "visitors": 4
+      }
+    ],
+    "top_countries": [
+      {
+        "country": "IE",
+        "visitors": 2
+      },
+      {
+        "country": "US",
+        "visitors": 2
+      }
+    ],
+    "top_landing_pages": [
+      {
+        "path": "/",
+        "visits": 4,
+        "visitors": 4,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/replay-webhook",
+        "visits": 2,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      }
+    ],
+    "utm_campaigns": []
+  },
+  "last_7d": {
+    "days": 7,
+    "visitors": 18,
+    "pageviews": 28,
+    "tool_users": 1,
+    "tool_runs": 1,
+    "pricing_views": 0,
+    "signup_starts": 0,
+    "checkout_starts": 1,
+    "new_accounts": 0,
+    "events": {
+      "pageview": {
+        "count": 28,
+        "visitors": 18
+      },
+      "pass_checkout_started": {
+        "count": 1,
+        "visitors": 1
+      },
+      "tool_used": {
+        "count": 1,
+        "visitors": 1
+      }
+    },
+    "top_pages": [
+      {
+        "path": "/",
+        "views": 23,
+        "visitors": 18
+      },
+      {
+        "path": "/tools/replay-webhook",
+        "views": 3,
+        "visitors": 1
+      },
+      {
+        "path": "/e/89095032-d8a2-41e6-aa45-ea9f9e488c35",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools",
+        "views": 1,
+        "visitors": 1
+      }
+    ],
+    "sources_available": true,
+    "visits": 22,
+    "bot_pageviews": 13,
+    "bot_share": 0.317,
+    "mobile_share": 0.333,
+    "top_referrers": [
+      {
+        "host": "(direct or hidden)",
+        "visits": 22,
+        "visitors": 15
       }
     ],
     "top_countries": [
       {
         "country": "US",
-        "visitors": 9
+        "visitors": 11
       },
       {
         "country": "(unknown)",
         "visitors": 4
+      },
+      {
+        "country": "IE",
+        "visitors": 2
       },
       {
         "country": "FI",
@@ -115,8 +210,20 @@
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 15,
-        "visitors": 11,
+        "visits": 19,
+        "visitors": 15,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/replay-webhook",
+        "visits": 2,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools",
+        "visits": 1,
+        "visitors": 1,
         "top_referrer": null
       }
     ],
@@ -124,25 +231,38 @@
   },
   "last_30d": {
     "days": 30,
-    "visitors": 16,
-    "pageviews": 33,
-    "tool_users": 0,
-    "tool_runs": 0,
+    "visitors": 20,
+    "pageviews": 42,
+    "tool_users": 1,
+    "tool_runs": 1,
     "pricing_views": 2,
     "signup_starts": 0,
-    "checkout_starts": 0,
+    "checkout_starts": 1,
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 33,
-        "visitors": 16
+        "count": 42,
+        "visitors": 20
+      },
+      "pass_checkout_started": {
+        "count": 1,
+        "visitors": 1
+      },
+      "tool_used": {
+        "count": 1,
+        "visitors": 1
       }
     },
     "top_pages": [
       {
         "path": "/",
-        "views": 21,
-        "visitors": 16
+        "views": 25,
+        "visitors": 20
+      },
+      {
+        "path": "/tools/replay-webhook",
+        "views": 3,
+        "visitors": 1
       },
       {
         "path": "/help",
@@ -173,28 +293,42 @@
         "path": "/terms",
         "views": 2,
         "visitors": 2
+      },
+      {
+        "path": "/tools",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/e/89095032-d8a2-41e6-aa45-ea9f9e488c35",
+        "views": 1,
+        "visitors": 1
       }
     ],
     "sources_available": true,
-    "visits": 15,
+    "visits": 22,
     "bot_pageviews": 13,
-    "bot_share": 0.283,
-    "mobile_share": 0.455,
+    "bot_share": 0.236,
+    "mobile_share": 0.333,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 15,
-        "visitors": 11
+        "visits": 22,
+        "visitors": 15
       }
     ],
     "top_countries": [
       {
         "country": "US",
-        "visitors": 9
+        "visitors": 11
       },
       {
         "country": "(unknown)",
         "visitors": 6
+      },
+      {
+        "country": "IE",
+        "visitors": 2
       },
       {
         "country": "FI",
@@ -208,8 +342,20 @@
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 15,
-        "visitors": 11,
+        "visits": 19,
+        "visitors": 15,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/replay-webhook",
+        "visits": 2,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools",
+        "visits": 1,
+        "visitors": 1,
         "top_referrer": null
       }
     ],
