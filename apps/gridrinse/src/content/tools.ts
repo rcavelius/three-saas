@@ -171,7 +171,7 @@ export const TOOLS: ToolPage[] = [
       "Twelve monthly exports, one report. Choose several files at once and GridRinse stacks them into one table, matching columns by name, then runs the same cleanup on the result.",
     stepName: "Merge (choose more than one file)",
     howTo: [
-      "Choose two or more files above (up to 3 on the free plan, 20 on Pro).",
+      "Choose two or more files above (up to 3 on the free plan, or 20 with the $5 day pass or Pro).",
       "Keep \"Merge into one table\" selected and check how the columns were matched.",
       "Review and download one combined file.",
     ],
@@ -182,7 +182,7 @@ export const TOOLS: ToolPage[] = [
     },
     faq: [
       { q: "What if the columns are in a different order?", a: "Columns are matched by name, so order doesn't matter. You can map differently named columns by hand." },
-      { q: "How many files can I combine?", a: "3 at once on the free plan, 20 on Pro and 100 on Business." },
+      { q: "How many files can I combine?", a: "3 files at once are free. The $5 day pass covers 20 files for 24 hours. Pro covers 20 files and Business covers 100." },
     ],
     guide: { href: "/guides/merge-csv-files", label: "Guide: merging CSV files" },
   },
@@ -203,7 +203,7 @@ export const TOOLS: ToolPage[] = [
     example: { input: { columns: [], rows: [] }, steps: [], note: "" },
     faq: [
       { q: "Is my file uploaded to convert it?", a: "No. The conversion happens in your browser; the file never reaches our servers." },
-      { q: "Can I convert several CSV files at once?", a: "Yes: choose several files and either merge them into one workbook or clean each separately and download them together (3 files on the free plan, 20 on Pro)." },
+      { q: "Can I convert several CSV files at once?", a: "Yes: choose several files and either merge them into one workbook or clean each separately and download them together (3 files on the free plan, 20 with the $5 day pass or Pro)." },
       { q: "What about semicolon-separated files?", a: "The separator is detected when the file is read, so semicolon and tab files work too." },
     ],
     guide: { href: "/guides/csv-encoding-excel", label: "Guide: CSV files and Excel encoding problems" },

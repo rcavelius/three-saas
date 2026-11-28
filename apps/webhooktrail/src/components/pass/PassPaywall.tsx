@@ -128,8 +128,8 @@ export function PassPaywall({
   );
 }
 
-/** The pass checkout button on its own (pricing page). */
-export function PassBuyButton({ className = "" }: { className?: string }) {
+/** A standalone pass checkout button for pricing and replay pages. */
+export function PassBuyButton({ className = "", reason = "pricing" }: { className?: string; reason?: CheckoutSource }) {
   const offer = usePassOffer();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -143,7 +143,7 @@ export function PassBuyButton({ className = "" }: { className?: string }) {
         onClick={async () => {
           setBusy(true);
           setError(null);
-          const err = await startPassCheckout(offer, "pricing");
+          const err = await startPassCheckout(offer, reason);
           if (err) {
             setError(err);
             setBusy(false);

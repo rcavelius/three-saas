@@ -14,7 +14,10 @@ import { TOOLS } from "@/content/tools";
 import { Explainer } from "@/components/home/Explainer";
 import { LoopVideo } from "@/components/home/LoopVideo";
 
-export const metadata: Metadata = { alternates: { canonical: "/" } };
+export const metadata: Metadata = {
+  title: { absolute: "Website Health Checker for Broken Links and SEO Issues · ChangeKite" },
+  alternates: { canonical: "/" },
+};
 
 // The kite is the phone's largest paint: a small file for phones, preloaded with the page.
 const KITE_SRCSET = "/art/kite-sm.webp 259w, /art/kite.webp 406w";
@@ -65,6 +68,9 @@ export default function HomePage() {
             Find what&rsquo;s broken on your site.
           </h1>
           <Scanner layout="tile" offer={offer} resultsId="scan-results" />
+          <Link href="/sample-report" className="mt-4 inline-block text-sm font-bold underline underline-offset-4">
+            See a sample website audit report
+          </Link>
         </section>
 
         {/* The mascot: the kite that reads your pages. */}

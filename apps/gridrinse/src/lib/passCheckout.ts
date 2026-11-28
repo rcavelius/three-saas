@@ -2,7 +2,7 @@
 
 import { track } from "./analytics";
 
-export type PassFrom = "download" | "limit" | "files" | "pricing";
+export type PassFrom = "download" | "limit" | "files" | "file_picker" | "pricing";
 
 /** The page to come back to after checkout: this path (the claim route adds ?pass=<status>). */
 export function currentReturnPath(): string {

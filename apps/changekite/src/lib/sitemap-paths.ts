@@ -9,6 +9,7 @@ export function sitemapPaths(legal: Pick<LegalInfo, "published">, helpSlugs: str
   return [
     { path: "/", priority: 1, changeFrequency: "weekly" },
     { path: "/pricing", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/sample-report", priority: 0.7, changeFrequency: "monthly" },
     { path: "/docs", priority: 0.7, changeFrequency: "monthly" },
     { path: "/tools", priority: 0.8, changeFrequency: "monthly" },
     ...TOOLS.map((t) => ({ path: `/tools/${t.slug}`, priority: 0.8, changeFrequency: "monthly" as const })),

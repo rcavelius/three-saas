@@ -9,11 +9,20 @@ export function ToolSampleBox({ files, xlsxName }: { files: string[]; xlsxName?:
   return (
     <div className="relative mx-auto -mt-7 flex max-w-[1400px] flex-col gap-3 px-4 sm:px-8">
       <div className="card-pop flex flex-col gap-3 bg-pink px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
-        <p className="text-[17px] font-extrabold">No file handy? Use our messy sample{files.length > 1 ? " files" : ""}.</p>
+        <button
+          type="button"
+          className="btn-pop !min-h-11 !px-4 !text-[16px]"
+          onClick={() => {
+            window.dispatchEvent(new Event(CLEANER_EVENTS.choose));
+            document.getElementById("start")?.scrollIntoView({ block: "start" });
+          }}
+        >
+          Choose CSV or Excel files
+        </button>
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
           <button
             type="button"
-            className="btn-pop !min-h-10 !px-4 !text-[15px]"
+            className={link}
             onClick={() => {
               window.dispatchEvent(new Event(CLEANER_EVENTS.sample));
               document.getElementById("start")?.scrollIntoView({ behavior: "smooth", block: "start" });

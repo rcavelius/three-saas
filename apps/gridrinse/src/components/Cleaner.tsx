@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { DataGrid } from "@/components/DataGrid";
-import { DownloadPaywall, PassActiveNote } from "@/components/PassPaywall";
+import { DownloadPaywall, PassActiveNote, PassButton } from "@/components/PassPaywall";
 import { RinseMeter } from "@/components/RinseMeter";
 import { StepCard } from "@/components/StepEditor";
 import { UpgradeNotice } from "@/components/UpgradeNotice";
@@ -716,6 +716,14 @@ export function Cleaner({ freeLimits, loadEntitlements = fetchEntitlements, offe
                 </svg>
               </button>
             </div>
+            {entitlementsLoaded && entitlements && pass && passBeats && !activePass && (
+              <div className="mt-4 flex flex-wrap items-center gap-3 border-t-2 border-rule pt-4">
+                <p className="text-[15px] font-medium">
+                  Larger batch? Clean up to {pass.maxFiles} files at once, up to {formatBytes(pass.maxFileBytes)} each, for {pass.durationHours} hours.
+                </p>
+                <PassButton pass={pass} from="file_picker" className="min-h-11 text-left text-[15px] font-bold underline underline-offset-4" />
+              </div>
+            )}
             {fileInputEl}
           </div>
 

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CreateEndpointButton } from "@/components/CreateEndpointButton";
+import { PassBuyButton } from "@/components/pass/PassPaywall";
 import { JsonLd } from "@/components/JsonLd";
 import { TOOLS, getTool, replayFromPrice, replayPassNote, replayPlanNames } from "@/content/tools";
 import { CATALOG } from "@/lib/plans";
@@ -50,9 +51,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
         <div className="mt-4 flex flex-wrap items-start gap-3">
             {paidOnly ? (
               <>
-                <Link className="btn-cut" href="/signup">
-                  Sign up <span aria-hidden className="arr">→</span>
-                </Link>
+                <PassBuyButton reason="replay" />
                 <Link className="btn-cut btn-cut-ghost" href="/pricing">
                   See pricing
                 </Link>
@@ -68,7 +67,9 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
           </div>
           {paidOnly && (
             <div className="mt-4 grid gap-2">
-              <p className="text-[13px] text-fg-muted">Capturing requests is free. Start with an endpoint, upgrade when you need replay:</p>
+              <p className="text-[13px] text-fg-muted">
+                Capture a request for free. To replay it, <Link href="/signup" className="underline">create a free account</Link>, claim the endpoint and verify your destination.
+              </p>
               <CreateEndpointButton size="sm" />
             </div>
           )}
