@@ -317,6 +317,45 @@ export const GUIDES: Guide[] = [
       </>
     ),
   },
+  {
+    slug: "meta-description-warnings",
+    title: "Meta description warnings: missing, too short, too long or duplicate",
+    description: "What each meta description warning means, whether it matters, and how to fix it so every page has its own useful summary.",
+    updated: "2026-11-28",
+    steps: [
+      { name: "Find the affected pages", text: "Scan the site with a meta description checker such as ChangeKite, or view the source of a page and look for <meta name=\"description\">." },
+      { name: "Add or fix the description", text: "Write one or two sentences that summarise the page, roughly 50 to 160 characters, with the key message first." },
+      { name: "Make each one different", text: "Give every page its own description, or remove it on pages where you cannot write a distinct one." },
+      { name: "Keep a single tag", text: "If a theme and an SEO plugin both add a description, turn one off so each page has exactly one." },
+    ],
+    body: (
+      <>
+        <p>
+          The meta description is the short summary a search engine may show under your page title. It is not a ranking switch, but a clear one gives
+          searchers a reason to click. Scans report five kinds of problem with it.
+        </p>
+        <h2>What each warning means</h2>
+        <ul>
+          <li><strong>No meta description / empty:</strong> the tag is missing or its content is blank, so search engines pick text from the page themselves. Reported as a warning.</li>
+          <li><strong>Too short:</strong> under 50 characters, usually too little to say anything useful. Reported as a notice.</li>
+          <li><strong>Too long:</strong> over 160 characters, so it will likely be cut off in results. Put the key message first. Reported as a notice.</li>
+          <li><strong>More than one description:</strong> usually a theme plus an SEO plugin both adding one. Keep a single tag. Reported as a notice.</li>
+          <li><strong>Duplicate:</strong> several pages share the same description. Write a distinct one for each, or remove it where you cannot. Reported as a warning.</li>
+        </ul>
+        <h2>How to fix it</h2>
+        <p>
+          Describe what is on the page in one or two sentences, lead with the most useful part, and keep it between about 50 and 160 characters. If one
+          template writes the same text everywhere, fix the template rather than single pages, then scan again. Pages marked noindex are left out of the
+          duplicate comparison.
+        </p>
+        <p>
+          Check your site with the <Link href="/tools/title-and-meta-description-checker">title and meta description checker</Link> or the{" "}
+          <Link href="/tools/duplicate-meta-descriptions-checker">duplicate meta descriptions checker</Link>. Titles have their own warnings; see{" "}
+          <Link href="/guides/duplicate-page-titles">duplicate page titles</Link>. Then scan your own site below.
+        </p>
+      </>
+    ),
+  },
 ];
 
 export function getGuide(slug: string): Guide | undefined {
