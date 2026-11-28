@@ -541,6 +541,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New guide /guides/split-full-name-column (split a Name column at a comma or space, extra/missing parts, keep original, join back) with top call linking split-column-csv and combine-columns-csv; cross-linked from duplicates-not-removed"
+      ],
+      "metrics": {
+        "visitors_7d": 39,
+        "tool_users_7d": 3,
+        "pricing_views_7d": 7,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

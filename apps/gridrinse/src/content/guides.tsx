@@ -185,7 +185,54 @@ export const GUIDES: Guide[] = [
           Every removed row is listed in the review with its original row number, so you can see whether the check did what you meant before you download. Spelling variants such
           as &ldquo;Jon&rdquo; and &ldquo;John&rdquo; are not treated as duplicates. For the full set of options, read{" "}
           <Link href="/guides/dedupe-strategies">removing duplicates without losing the rows you need</Link>, and for contact lists see the{" "}
-          <Link href="/guides/clean-contacts-export-for-import">contacts export guide</Link>.
+          <Link href="/guides/clean-contacts-export-for-import">contacts export guide</Link>. If a Name column needs splitting first, see{" "}
+          <Link href="/guides/split-full-name-column">splitting a full name column</Link>.
+        </p>
+        <p>
+          <Link href="/">Open the cleaner</Link>
+        </p>
+      </>
+    ),
+  },
+  {
+    slug: "split-full-name-column",
+    category: "cleaning",
+    title: "Splitting a full name column into first and last name",
+    summary: "How to split one Name column at a comma or space, what happens to values with extra parts, and how to join the pieces back together.",
+    body: (
+      <>
+        <p>
+          <strong>Try it on your file:</strong> <Link href="/tools/split-column-csv">split a column in a CSV</Link> or{" "}
+          <Link href="/tools/combine-columns-csv">combine columns into one</Link>. Both run in your browser and show every change before you download.
+        </p>
+        <p>
+          An import template wants First and Last in separate columns, but your export has one Name column. The Split a column step cuts each value at a separator you type and
+          puts the pieces into new columns that you name.
+        </p>
+        <h2>1. Pick the separator the data really uses</h2>
+        <p>
+          &ldquo;Lee, Ann&rdquo; is split with a comma and a space (<code>, </code>) and named <em>Last</em>, <em>First</em> in that order. &ldquo;Ann Lee&rdquo; is split with a
+          single space and named <em>First</em>, <em>Last</em>. The separator can be up to 20 characters, and pieces are trimmed of spaces at the start and end.
+        </p>
+        <h2>2. Names with extra parts</h2>
+        <p>
+          &ldquo;Mary Ann Lee&rdquo; split on a space gives three pieces. If you named only two columns, the extra pieces are kept together in the last one
+          (<em>Ann Lee</em>) and the review warns you how many values had more pieces than columns. Name as many columns as the longest value needs, or check those rows by hand.
+        </p>
+        <h2>3. Values with fewer parts</h2>
+        <p>
+          A value with no separator, such as a single word, fills the first new column and leaves the others empty. GridRinse does not guess which part is a first or last name,
+          so look over the rows where a new column is empty.
+        </p>
+        <h2>4. Keep the original or not</h2>
+        <p>
+          By default the original column is replaced by the new ones, in the same position. Turn on the option to keep the original next to them if you want to compare.
+        </p>
+        <h2>Joining them back</h2>
+        <p>
+          To go the other way, the merge step joins columns in the order you pick with the separator you choose, and can skip empty parts so there is no trailing space. After
+          splitting, a quick pass to <Link href="/tools/trim-spaces-csv">trim spaces</Link> and a check for look-alike rows (see{" "}
+          <Link href="/guides/duplicates-not-removed">why remove duplicates misses rows that look identical</Link>) makes the list ready for import.
         </p>
         <p>
           <Link href="/">Open the cleaner</Link>
