@@ -9,6 +9,7 @@ import { reportOffer } from "@/lib/offer";
 import { JsonLd } from "@/components/JsonLd";
 import { price, softwareApplicationJsonLd } from "@/lib/marketing";
 import { env } from "@/lib/env";
+import { CHECK_DOCS } from "@/lib/check-docs";
 import { EXAMPLE_HOST, exampleScore } from "@/lib/example-report";
 import { TOOLS } from "@/content/tools";
 import { Explainer } from "@/components/home/Explainer";
@@ -68,6 +69,9 @@ export default function HomePage() {
             Find what&rsquo;s broken on your site.
           </h1>
           <Scanner layout="tile" offer={offer} resultsId="scan-results" />
+          <p className="mt-4 text-sm font-semibold">
+            We check: {CHECK_DOCS.map((d) => d.title).join(", ")}. You get a score and a list of issues, each with how to fix it.
+          </p>
           <Link href="/sample-report" className="mt-4 inline-block text-sm font-bold underline underline-offset-4">
             See a sample website audit report
           </Link>
