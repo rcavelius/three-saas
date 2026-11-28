@@ -206,4 +206,18 @@ describe("tool landing pages", () => {
     const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
     expect(urls).toContain("/guides/verify-mailgun-webhook-signatures");
   });
+
+  it("links the Shopify tool page and the Shopify guide to each other and lists the guide in the sitemap", async () => {
+    const shop = TOOLS.find((t) => t.slug === "shopify-webhook-tester")!;
+    expect(shop.links.map((l) => l.href)).toContain("/guides/verify-shopify-webhook-signatures");
+    expect(GUIDES.map((g) => g.slug)).toContain("verify-shopify-webhook-signatures");
+    const page = src("../app/guides/verify-shopify-webhook-signatures/page.tsx");
+    expect(page).toContain("/tools/shopify-webhook-tester");
+    expect(page).toContain("/tools/send-test-webhook");
+    expect(page).toContain("X-Shopify-Hmac-Sha256");
+    expect(page).toContain("/guides/verify-mailgun-webhook-signatures");
+    const { default: sitemap } = await import("@/app/sitemap");
+    const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
+    expect(urls).toContain("/guides/verify-shopify-webhook-signatures");
+  });
 });

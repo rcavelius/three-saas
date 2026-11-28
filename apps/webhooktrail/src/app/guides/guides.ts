@@ -48,4 +48,10 @@ export const GUIDES: Guide[] = [
     description: "How Mailgun signs webhooks with an HMAC-SHA256 of the timestamp and token from the JSON body, and how to debug mismatches by capturing a real request.",
     updated: "2026-11-27",
   },
+  {
+    slug: "verify-shopify-webhook-signatures",
+    title: "Verify Shopify webhook signatures (X-Shopify-Hmac-Sha256)",
+    description: "How Shopify signs webhooks with a base64 HMAC-SHA256 of the raw body, and how to debug mismatches by capturing a real request.",
+    updated: "2026-11-28",
+  },
 ];

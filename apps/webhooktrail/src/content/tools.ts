@@ -70,6 +70,7 @@ const GUIDE_SLACK = { href: "/guides/verify-slack-request-signatures", label: "G
 const GUIDE_TWILIO = { href: "/guides/verify-twilio-request-signatures", label: "Guide: verify Twilio request signatures" };
 const GUIDE_SENDGRID = { href: "/guides/verify-sendgrid-event-webhook-signatures", label: "Guide: verify SendGrid Event Webhook signatures" };
 const GUIDE_MAILGUN = { href: "/guides/verify-mailgun-webhook-signatures", label: "Guide: verify Mailgun webhook signatures" };
+const GUIDE_SHOPIFY = { href: "/guides/verify-shopify-webhook-signatures", label: "Guide: verify Shopify webhook signatures" };
 const GUIDE_REPLAY = { href: "/guides/test-webhook-retries-with-replay", label: "Guide: test retries and idempotency with replay" };
 const HELP_START = { href: "/help/getting-started", label: "Help: getting started" };
 const HELP_REPLAY = { href: "/help/replay-and-destinations", label: "Help: replay requests to verified destinations" };
@@ -260,7 +261,7 @@ export const TOOLS: ToolPage[] = [
       },
       { q: "What are the limits?", a: freePlanFacts },
     ],
-    links: [HELP_START, DOCS_CUSTOM, HELP_MASKING],
+    links: [GUIDE_SHOPIFY, HELP_START, DOCS_CUSTOM, HELP_MASKING],
   },
   {
     slug: "twilio-webhook-tester",
