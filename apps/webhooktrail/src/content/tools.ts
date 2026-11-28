@@ -451,6 +451,38 @@ export const TOOLS: ToolPage[] = [
     links: [HELP_START, HELP_MASKING, DOCS_CUSTOM],
   },
   {
+    slug: "typeform-webhook-tester",
+    title: "Typeform webhook tester: inspect form response webhooks",
+    h1: "Typeform webhook tester",
+    description:
+      "Use a WebhookTrail URL as a Typeform webhook destination and inspect each form response: the JSON body and the request headers, before you build your handler.",
+    intro:
+      "Typeform can send each form response to a webhook URL you configure, as an HTTPS POST with a JSON body (per Typeform's public documentation). Use a WebhookTrail URL as the destination to see exactly what arrives before you write your handler.",
+    feature: "inspector",
+    featureName: "Capture URL and live inspector",
+    howTo: [
+      "Click Create endpoint and copy the capture URL.",
+      "In your Typeform's Connect > Webhooks settings, add the capture URL as the destination and turn it on.",
+      "Submit a response to the form, then open the request in the inspector to read the headers and the JSON body.",
+    ],
+    faq: [
+      {
+        q: "Does WebhookTrail verify the Typeform signature?",
+        a: FAQ_NO_SIGNATURE_CHECK,
+      },
+      {
+        q: "Can I see the exact JSON Typeform sent?",
+        a: "Yes. The JSON body is shown formatted, and the Raw tab shows the exact bytes as received.",
+      },
+      {
+        q: "Is there a Typeform integration?",
+        a: "No. WebhookTrail treats Typeform like any webhook sender: it records the request as received and does not connect to your Typeform account.",
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [HELP_START, HELP_MASKING, DOCS_CUSTOM],
+  },
+  {
     slug: "replay-webhook",
     title: "Replay a webhook to your server, once or with retries",
     h1: "Replay a captured webhook",

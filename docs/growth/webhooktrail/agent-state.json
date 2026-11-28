@@ -241,6 +241,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added /tools/typeform-webhook-tester (new long-tail provider page), listed under Provider testing on /tools, tests pinned (tool cap raised to 23). /tools cards already show a one-line description and the page has the create-endpoint button."
+      ],
+      "metrics": {
+        "visitors_7d": 14,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }
