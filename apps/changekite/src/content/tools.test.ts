@@ -172,6 +172,16 @@ describe("tool landing pages", () => {
     expect(copy(t)).toContain("noindex");
   });
 
+  it("the canonical redirect/404 page matches the canonical check", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/canonical.ts"), "utf8");
+    for (const id of ["canonical-redirects", "canonical-unreachable", "canonical-cross-host", "canonical-http", "canonical-in-body", "canonical-multiple", "canonical-invalid", "canonical-missing"]) expect(c).toContain(`id: "${id}"`);
+    expect(c).toMatch(/id: "canonical-broken",\s+check: "canonical",\s+severity: "critical"/);
+    expect(c).toMatch(/id: "canonical-cross-host",\s+check: "canonical",\s+severity: "warning"/);
+    const t = TOOLS.find((x) => x.slug === "canonical-points-to-redirect-or-404-checker")!;
+    expect(t.checks).toEqual(["canonical"]);
+    expect(copy(t)).toContain("reported as critical");
+  });
+
   it("every tool page and the index are in the sitemap", () => {
     const paths = sitemapPaths({ published: false }).map((p) => p.path);
     expect(paths).toContain("/tools");

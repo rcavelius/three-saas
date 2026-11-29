@@ -178,7 +178,7 @@
       "units": 1,
       "focus_followed": true,
       "did": [
-        "Homepage hero chip now reads 'Free website health scan \u00b7 no signup' so the no-account promise sits above the scan form at phone width; copy only (Scanner already offers no-account scans)"
+        "Homepage hero chip now reads 'Free website health scan · no signup' so the no-account promise sits above the scan form at phone width; copy only (Scanner already offers no-account scans)"
       ],
       "metrics": {
         "visitors_7d": 16,
@@ -287,6 +287,24 @@
       "focus_followed": true,
       "did": [
         "Homepage: one-line 'We check: <12 check titles from CHECK_DOCS>. You get a score and a list of issues, each with how to fix it.' under the scan form; copy only"
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 2,
+        "pricing_views_7d": 1,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added /tools/canonical-points-to-redirect-or-404-checker (claims pinned in tools.test.ts against checks/canonical.ts); every tool page now links 'See a finished report' (/sample-report) under the scan form"
       ],
       "metrics": {
         "visitors_7d": 20,

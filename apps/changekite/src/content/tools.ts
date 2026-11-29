@@ -477,6 +477,29 @@ export const TOOLS: ToolPage[] = [
     ],
   },
   {
+    slug: "canonical-points-to-redirect-or-404-checker",
+    title: "Canonical points to a redirect or 404? Free canonical checker",
+    h1: "Canonical redirect and 404 checker",
+    description:
+      "Find pages whose canonical tag points to a URL that redirects, returns an error or points to another domain. Free scan, no account needed; each finding names the page.",
+    intro:
+      "A canonical tag tells search engines which URL is the real one. If that URL redirects, returns a 4xx or 5xx error, or sits on another host, the signal is wasted or can drop the page from results. ChangeKite reads the canonical of every page it crawls and checks where it points.",
+    checks: ["canonical"],
+    rules: ["canonical-redirects", "canonical-broken", "canonical-unreachable", "canonical-cross-host", "canonical-http"],
+    howTo: [
+      "Enter your homepage above and run the scan.",
+      "Open Canonical tags in the report: each finding names the page and shows the canonical URL it points to.",
+      "Point the canonical straight at the final, live https:// URL of the page (usually the page itself) and remove it where it points at another site by mistake.",
+      "Scan again to confirm the findings are gone.",
+    ],
+    faq: [
+      { q: "Which canonical problems does it report?", a: "A canonical that redirects, returns an error status (reported as critical), cannot be fetched, points to a different host or to the insecure http:// version of an https:// page." },
+      { q: "Is a canonical to another domain always wrong?", a: "No. It is right when the page is a deliberate copy of that other page. ChangeKite reports it as a warning so you can confirm it is intended." },
+      { q: "Does it also catch missing or duplicate canonicals?", a: "Yes. The same check flags pages without a canonical, with more than one, with an invalid one, or with the tag in the body instead of the head." },
+    ],
+    guide: { href: "/guides/wrong-canonical-tag", label: "Guide: what a wrong canonical tag does" },
+  },
+  {
     slug: "monitor-website-for-broken-links",
     title: "Monitor your website for broken links, with email alerts",
     h1: "Monitor your website for broken links",

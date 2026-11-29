@@ -116,6 +116,12 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
           {/* The form comes before the explanation, so it is on a phone's first screen. */}
           <div className="lg:col-start-1 lg:row-start-2">
             <Scanner layout="tile" cta={TOOL_CTA[t.slug]} offer={offer} resultsId="scan-results" />
+            <p className="mt-3 text-sm font-semibold">
+              <Link href="/sample-report" className="underline underline-offset-4">
+                See a finished report
+              </Link>{" "}
+              before you scan.
+            </p>
             {docs.length > 0 && (
               <p className="mt-3 text-sm font-semibold">
                 This scan checks: {docs.map((d) => d.title).join(", ")}.
