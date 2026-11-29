@@ -231,8 +231,55 @@ export const GUIDES: Guide[] = [
         <h2>Joining them back</h2>
         <p>
           To go the other way, the merge step joins columns in the order you pick with the separator you choose, and can skip empty parts so there is no trailing space. After
-          splitting, a quick pass to <Link href="/tools/trim-spaces-csv">trim spaces</Link> and a check for look-alike rows (see{" "}
+          splitting, a quick pass to <Link href="/tools/trim-spaces-csv">trim spaces</Link>, <Link href="/guides/blank-rows-in-exports">drop blank spacer rows</Link> and a check for look-alike rows (see{" "}
           <Link href="/guides/duplicates-not-removed">why remove duplicates misses rows that look identical</Link>) makes the list ready for import.
+        </p>
+        <p>
+          <Link href="/">Open the cleaner</Link>
+        </p>
+      </>
+    ),
+  },
+  {
+    slug: "blank-rows-in-exports",
+    category: "cleaning",
+    title: "Blank rows in a CSV export: why they appear and how to remove them",
+    summary: "What counts as a blank row, why some look empty but are not, and how to drop spacer rows and unwanted columns before an import.",
+    body: (
+      <>
+        <p>
+          <strong>Try it on your file:</strong> <Link href="/tools/remove-blank-rows-csv">remove blank rows from a CSV</Link> or{" "}
+          <Link href="/tools/remove-columns-csv">remove columns you do not need</Link>. Both run in your browser and show every change before you download.
+        </p>
+        <p>
+          Reports and exports often leave empty rows between sections, at the end of the sheet, or where a filtered row used to be. Importers then stop early, count rows that are
+          not there, or complain about a missing required field.
+        </p>
+        <h2>1. What counts as a blank row</h2>
+        <p>
+          A row is removed only when every cell in it is empty or contains only spaces. A row with a single value, even just a lone &ldquo;0&rdquo;, is kept, so a row that is only
+          partly filled in is never deleted.
+        </p>
+        <h2>2. Rows that look empty but are not</h2>
+        <p>
+          Some exports fill empty cells with non-breaking spaces or zero-width characters that you cannot see. These are treated as blank too, so the row is still removed. A row
+          that holds a visible dash or &ldquo;N/A&rdquo; is real data to the cleaner and stays; use <Link href="/tools/find-replace-csv">find and replace</Link> to turn those
+          placeholders into empty cells first if you want such rows to go.
+        </p>
+        <h2>3. Check the removed rows</h2>
+        <p>
+          The review lists which rows were removed, so you can confirm that only spacers went. Your original file is never changed; you download a new copy.
+        </p>
+        <h2>4. Columns you do not need</h2>
+        <p>
+          The same exports often carry columns such as internal IDs or notes. The Drop columns step removes the ones you tick. There is no automatic &ldquo;remove all empty
+          columns&rdquo; step, so pick them by name.
+        </p>
+        <h2>Then finish the job</h2>
+        <p>
+          After the spacers are gone, <Link href="/tools/trim-spaces-csv">trim stray spaces</Link> and look for repeated rows (see{" "}
+          <Link href="/guides/duplicates-not-removed">why remove duplicates misses rows that look identical</Link>). For a contact list, the guide to{" "}
+          <Link href="/guides/split-full-name-column">splitting a full name column</Link> covers the next common fix.
         </p>
         <p>
           <Link href="/">Open the cleaner</Link>
