@@ -577,6 +577,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Every /tools/* page now shows the 'What happens to your file' trust line (browser only, not uploaded, review before download); /tools/merge-csv-files also links to /tools/remove-duplicates-csv after merging. Copy and links only."
+      ],
+      "metrics": {
+        "visitors_7d": 38,
+        "tool_users_7d": 4,
+        "pricing_views_7d": 7,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }
