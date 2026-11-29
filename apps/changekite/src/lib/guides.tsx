@@ -356,6 +356,43 @@ export const GUIDES: Guide[] = [
       </>
     ),
   },
+  {
+    slug: "redirect-chains",
+    title: "Redirect chains: what they are and how to fix them",
+    description: "A page that takes two or more redirects to load is slower and harder to maintain. How to spot a redirect chain and collapse it into one hop.",
+    updated: "2026-11-29",
+    steps: [
+      { name: "Find the chains", text: "Scan the site with a redirect chain checker such as ChangeKite, which lists every hop with its HTTP status for pages that need two or more redirects." },
+      { name: "Find the final URL", text: "Follow the chain to the last address, the one that returns the page." },
+      { name: "Redirect in one hop", text: "Change the first redirect so it points straight at the final URL." },
+      { name: "Update internal links", text: "Link to the final URL directly, so visitors and crawlers no longer pass through a redirect at all." },
+    ],
+    body: (
+      <>
+        <p>
+          A redirect chain is a URL that sends the browser to a second URL, which sends it on to a third, before the page finally loads. Typical
+          causes are stacked rules: <code>http://</code> to <code>https://</code>, then to <code>www</code>, then to a renamed page. One redirect is
+          normal; each extra hop adds a round-trip before the visitor sees anything.
+        </p>
+        <h2>What a scan reports</h2>
+        <ul>
+          <li><strong>Redirect chain:</strong> a page that needs two or more redirects. The report lists each hop with its status code and the final URL. Reported as a notice.</li>
+          <li><strong>Internal link targets redirect:</strong> links on your own pages that point at a URL which redirects, often a missing trailing slash or an <code>http://</code> link. Reported as a notice.</li>
+        </ul>
+        <h2>How to fix it</h2>
+        <p>
+          Work out the final URL, then make every old address redirect straight to it in a single hop. After that, update your menus, templates and
+          content so internal links use the final URL directly. Both findings are notices: the pages still load, they are just slower and easy to
+          tidy up.
+        </p>
+        <p>
+          Run the <Link href="/tools/redirect-chain-checker">redirect chain checker</Link> on your homepage, or look at the{" "}
+          <Link href="/sample-report">sample report</Link> to see what a finished report looks like. Related: the{" "}
+          <Link href="/tools/http-to-https-redirect-checker">HTTP to HTTPS redirect checker</Link>. Then scan your own site below.
+        </p>
+      </>
+    ),
+  },
 ];
 
 export function getGuide(slug: string): Guide | undefined {
