@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:06:42.148Z",
+  "generated_at": "2026-11-29T21:23:22.681Z",
   "product": "webhooktrail",
   "sources_tracked_since": "2026-11-23T08:26:02.921Z",
   "accounts_total": 0,
@@ -39,92 +39,29 @@
   },
   "last_1d": {
     "days": 1,
-    "visitors": 4,
-    "pageviews": 9,
-    "tool_users": 1,
-    "tool_runs": 1,
+    "visitors": 0,
+    "pageviews": 0,
+    "tool_users": 0,
+    "tool_runs": 0,
     "pricing_views": 0,
     "signup_starts": 0,
-    "checkout_starts": 1,
+    "checkout_starts": 0,
     "new_accounts": 0,
     "events": {
-      "pageview": {
-        "count": 9,
-        "visitors": 4
-      },
-      "pass_checkout_started": {
-        "count": 1,
-        "visitors": 1
-      },
-      "tool_used": {
+      "paywall_shown": {
         "count": 1,
         "visitors": 1
       }
     },
-    "top_pages": [
-      {
-        "path": "/",
-        "views": 4,
-        "visitors": 4
-      },
-      {
-        "path": "/tools/replay-webhook",
-        "views": 3,
-        "visitors": 1
-      },
-      {
-        "path": "/e/89095032-d8a2-41e6-aa45-ea9f9e488c35",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/tools",
-        "views": 1,
-        "visitors": 1
-      }
-    ],
+    "top_pages": [],
     "sources_available": true,
-    "visits": 7,
+    "visits": 0,
     "bot_pageviews": 0,
-    "bot_share": 0,
-    "mobile_share": 0,
-    "top_referrers": [
-      {
-        "host": "(direct or hidden)",
-        "visits": 7,
-        "visitors": 4
-      }
-    ],
-    "top_countries": [
-      {
-        "country": "IE",
-        "visitors": 2
-      },
-      {
-        "country": "US",
-        "visitors": 2
-      }
-    ],
-    "top_landing_pages": [
-      {
-        "path": "/",
-        "visits": 4,
-        "visitors": 4,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools/replay-webhook",
-        "visits": 2,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      }
-    ],
+    "bot_share": null,
+    "mobile_share": null,
+    "top_referrers": [],
+    "top_countries": [],
+    "top_landing_pages": [],
     "utm_campaigns": []
   },
   "last_7d": {
@@ -143,6 +80,10 @@
         "visitors": 18
       },
       "pass_checkout_started": {
+        "count": 1,
+        "visitors": 1
+      },
+      "paywall_shown": {
         "count": 1,
         "visitors": 1
       },
@@ -245,6 +186,10 @@
         "visitors": 20
       },
       "pass_checkout_started": {
+        "count": 1,
+        "visitors": 1
+      },
+      "paywall_shown": {
         "count": 1,
         "visitors": 1
       },

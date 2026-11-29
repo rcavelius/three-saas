@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:06:38.331Z",
+  "generated_at": "2026-11-29T21:23:19.165Z",
   "product": "gridrinse",
   "sources_tracked_since": "2026-11-23T08:26:00.448Z",
   "accounts_total": 0,
@@ -39,83 +39,48 @@
   },
   "last_1d": {
     "days": 1,
-    "visitors": 4,
-    "pageviews": 7,
-    "tool_users": 1,
-    "tool_runs": 2,
-    "pricing_views": 1,
+    "visitors": 1,
+    "pageviews": 1,
+    "tool_users": 0,
+    "tool_runs": 0,
+    "pricing_views": 0,
     "signup_starts": 0,
     "checkout_starts": 0,
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 7,
-        "visitors": 4
-      },
-      "tool_used": {
-        "count": 2,
+        "count": 1,
         "visitors": 1
       }
     },
     "top_pages": [
       {
         "path": "/",
-        "views": 3,
-        "visitors": 3
-      },
-      {
-        "path": "/tools/merge-csv-files",
-        "views": 2,
-        "visitors": 1
-      },
-      {
-        "path": "/pricing",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/tools/remove-duplicates-csv",
         "views": 1,
         "visitors": 1
       }
     ],
     "sources_available": true,
-    "visits": 6,
+    "visits": 1,
     "bot_pageviews": 0,
     "bot_share": 0,
     "mobile_share": 0,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 6,
-        "visitors": 4
+        "visits": 1,
+        "visitors": 1
       }
     ],
     "top_countries": [
       {
-        "country": "IE",
-        "visitors": 2
-      },
-      {
         "country": "US",
-        "visitors": 2
+        "visitors": 1
       }
     ],
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 3,
-        "visitors": 3,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools/merge-csv-files",
-        "visits": 2,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools/remove-duplicates-csv",
         "visits": 1,
         "visitors": 1,
         "top_referrer": null
@@ -125,18 +90,18 @@
   },
   "last_7d": {
     "days": 7,
-    "visitors": 38,
-    "pageviews": 52,
+    "visitors": 36,
+    "pageviews": 50,
     "tool_users": 4,
     "tool_runs": 5,
-    "pricing_views": 7,
+    "pricing_views": 6,
     "signup_starts": 0,
     "checkout_starts": 0,
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 52,
-        "visitors": 38
+        "count": 50,
+        "visitors": 36
       },
       "tool_used": {
         "count": 5,
@@ -146,13 +111,13 @@
     "top_pages": [
       {
         "path": "/",
-        "views": 33,
-        "visitors": 27
+        "views": 32,
+        "visitors": 26
       },
       {
         "path": "/pricing",
-        "views": 7,
-        "visitors": 5
+        "views": 6,
+        "visitors": 4
       },
       {
         "path": "/tools/remove-duplicates-csv",
@@ -186,15 +151,15 @@
       }
     ],
     "sources_available": true,
-    "visits": 44,
+    "visits": 45,
     "bot_pageviews": 29,
-    "bot_share": 0.358,
-    "mobile_share": 0.656,
+    "bot_share": 0.367,
+    "mobile_share": 0.636,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 43,
-        "visitors": 31
+        "visits": 44,
+        "visitors": 32
       },
       {
         "host": "google.com",
@@ -205,11 +170,11 @@
     "top_countries": [
       {
         "country": "US",
-        "visitors": 28
+        "visitors": 29
       },
       {
         "country": "(unknown)",
-        "visitors": 7
+        "visitors": 4
       },
       {
         "country": "IE",
@@ -227,8 +192,8 @@
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 28,
-        "visitors": 23,
+        "visits": 29,
+        "visitors": 24,
         "top_referrer": null
       },
       {
@@ -272,8 +237,8 @@
   },
   "last_30d": {
     "days": 30,
-    "visitors": 108,
-    "pageviews": 210,
+    "visitors": 109,
+    "pageviews": 211,
     "tool_users": 8,
     "tool_runs": 14,
     "pricing_views": 20,
@@ -282,8 +247,8 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 210,
-        "visitors": 108
+        "count": 211,
+        "visitors": 109
       },
       "signup_started": {
         "count": 7,
@@ -297,8 +262,8 @@
     "top_pages": [
       {
         "path": "/",
-        "views": 122,
-        "visitors": 92
+        "views": 123,
+        "visitors": 93
       },
       {
         "path": "/pricing",
@@ -382,15 +347,15 @@
       }
     ],
     "sources_available": true,
-    "visits": 44,
+    "visits": 45,
     "bot_pageviews": 29,
     "bot_share": 0.121,
-    "mobile_share": 0.656,
+    "mobile_share": 0.636,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 43,
-        "visitors": 31
+        "visits": 44,
+        "visitors": 32
       },
       {
         "host": "google.com",
@@ -405,7 +370,7 @@
       },
       {
         "country": "US",
-        "visitors": 28
+        "visitors": 29
       },
       {
         "country": "IE",
@@ -423,8 +388,8 @@
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 28,
-        "visitors": 23,
+        "visits": 29,
+        "visitors": 24,
         "top_referrer": null
       },
       {

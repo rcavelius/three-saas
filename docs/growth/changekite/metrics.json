@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:06:40.242Z",
+  "generated_at": "2026-11-29T21:23:20.959Z",
   "product": "changekite",
   "sources_tracked_since": "2026-11-23T08:41:02.669Z",
   "accounts_total": 0,
@@ -39,76 +39,24 @@
   },
   "last_1d": {
     "days": 1,
-    "visitors": 2,
-    "pageviews": 6,
-    "tool_users": 1,
-    "tool_runs": 1,
+    "visitors": 0,
+    "pageviews": 0,
+    "tool_users": 0,
+    "tool_runs": 0,
     "pricing_views": 0,
     "signup_starts": 0,
     "checkout_starts": 0,
     "new_accounts": 0,
-    "events": {
-      "pageview": {
-        "count": 6,
-        "visitors": 2
-      },
-      "paywall_shown": {
-        "count": 1,
-        "visitors": 1
-      },
-      "tool_used": {
-        "count": 1,
-        "visitors": 1
-      }
-    },
-    "top_pages": [
-      {
-        "path": "/",
-        "views": 4,
-        "visitors": 2
-      },
-      {
-        "path": "/sample-report",
-        "views": 2,
-        "visitors": 1
-      }
-    ],
+    "events": {},
+    "top_pages": [],
     "sources_available": true,
-    "visits": 4,
+    "visits": 0,
     "bot_pageviews": 0,
-    "bot_share": 0,
-    "mobile_share": 0,
-    "top_referrers": [
-      {
-        "host": "(direct or hidden)",
-        "visits": 4,
-        "visitors": 2
-      }
-    ],
-    "top_countries": [
-      {
-        "country": "NL",
-        "visitors": 1
-      },
-      {
-        "country": "US",
-        "visitors": 1
-      }
-    ],
-    "top_landing_pages": [
-      {
-        "path": "/",
-        "visits": 3,
-        "visitors": 2,
-        "top_referrer": null
-      },
-      {
-        "path": "/sample-report",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      }
-    ],
+    "bot_share": null,
+    "mobile_share": null,
+    "top_referrers": [],
+    "top_countries": [],
+    "top_landing_pages": [],
     "utm_campaigns": []
   },
   "last_7d": {
