@@ -4,7 +4,7 @@ import { track } from "@/lib/analytics";
 import { CLEANER_EVENTS } from "@/lib/cleaner-events";
 
 /** "No file handy?" on a /tools page: load the page's messy sample into the cleaner, or download it to look at first. */
-export function ToolSampleBox({ files, xlsxName }: { files: string[]; xlsxName?: string }) {
+export function ToolSampleBox({ files, xlsxName, chooseLabel = "Choose CSV or Excel files", sampleLabel = "Clean the sample now" }: { files: string[]; xlsxName?: string; chooseLabel?: string; sampleLabel?: string }) {
   const link = "text-[16px] font-extrabold underline decoration-2 underline-offset-4";
   return (
     <div className="relative mx-auto -mt-7 flex max-w-[1400px] flex-col gap-3 px-4 sm:px-8">
@@ -17,7 +17,7 @@ export function ToolSampleBox({ files, xlsxName }: { files: string[]; xlsxName?:
             document.getElementById("start")?.scrollIntoView({ block: "start" });
           }}
         >
-          Choose CSV or Excel files
+          {chooseLabel}
         </button>
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
           <button
@@ -28,7 +28,7 @@ export function ToolSampleBox({ files, xlsxName }: { files: string[]; xlsxName?:
               document.getElementById("start")?.scrollIntoView({ behavior: "smooth", block: "start" });
             }}
           >
-            Clean the sample now
+            {sampleLabel}
           </button>
           {files.map((f) => (
             <a key={f} href={`/samples/${f}`} download className={link} onClick={() => track("sample_downloaded")}>

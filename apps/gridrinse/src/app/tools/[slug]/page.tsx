@@ -80,7 +80,9 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
         <p className="mt-4 max-w-2xl text-[17px] leading-relaxed text-ink-2">{introFirst}</p>
       </PageHero>
 
-      <ToolSampleBox files={sample.files.map((f) => f.name)} xlsxName={sample.xlsx ? sample.files[0]!.name.replace(/\.csv$/, ".xlsx") : undefined} />
+      <ToolSampleBox files={sample.files.map((f) => f.name)} xlsxName={sample.xlsx ? sample.files[0]!.name.replace(/\.csv$/, ".xlsx") : undefined}
+        {...(t.slug === "merge-csv-files" ? { chooseLabel: "Choose two or more files", sampleLabel: "Combine the 2 sample files now" } : {})}
+      />
 
       {t.slug === "remove-duplicates-csv" && ex.before.columns.length > 0 && (
         <section aria-label="Example before and after" className="mx-auto max-w-5xl px-4 pt-6 sm:px-6">

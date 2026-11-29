@@ -613,6 +613,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "/tools/merge-csv-files: first-screen buttons now say 'Choose two or more files' and 'Combine the 2 sample files now' (labels only; other tool pages unchanged)"
+      ],
+      "metrics": {
+        "visitors_7d": 36,
+        "tool_users_7d": 4,
+        "pricing_views_7d": 6,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }
