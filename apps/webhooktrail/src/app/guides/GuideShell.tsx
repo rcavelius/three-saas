@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 import type { Guide } from "./guides";
+import { CreateEndpointButton } from "@/components/CreateEndpointButton";
 import { PageHead } from "@/components/grid/PageHead";
 
 export function GuideShell({ guide, steps, children }: { guide: Guide; steps?: string[]; children: React.ReactNode }) {
@@ -35,7 +36,21 @@ export function GuideShell({ guide, steps, children }: { guide: Guide; steps?: s
             ← All guides
           </Link>
         </div>
-        <article className="prose-doc g-x px-4 pb-12 md:px-8">{children}</article>
+        <div className="g-x px-4 pb-12 md:px-8">
+          <article className="prose-doc">{children}</article>
+          <aside className="mt-10 border-t border-line pt-6">
+            <h2 className="text-[18px] font-semibold">Try it on a real request</h2>
+            <p className="mt-2 max-w-xl text-[15px] text-fg-dim">
+              Create a capture URL with no account, point the sender at it, and read the exact method, headers and raw body it sent.
+            </p>
+            <div className="mt-4">
+              <CreateEndpointButton full />
+            </div>
+            <p className="mt-4 text-[13px] text-fg-dim">
+              Or <Link href="/tools/send-test-webhook" className="underline hover:text-signal">send a test webhook</Link> first, or browse <Link href="/tools" className="underline hover:text-signal">all tools</Link>.
+            </p>
+          </aside>
+        </div>
       </div>
     </div>
   );
