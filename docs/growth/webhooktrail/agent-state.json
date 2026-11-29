@@ -295,6 +295,24 @@
         "checkout_starts_7d": 1,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added /tools/gitlab-webhook-tester (new long-tail provider page), listed under Provider testing on /tools, tests pinned (tool cap 24). Example-capture block skipped: it would need new UI on tester pages and no verified sample payload; left for convert."
+      ],
+      "metrics": {
+        "visitors_7d": 18,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 1,
+        "active_paid": 0
+      }
     }
   ]
 }

@@ -484,6 +484,38 @@ export const TOOLS: ToolPage[] = [
     links: [HELP_START, HELP_MASKING, DOCS_CUSTOM],
   },
   {
+    slug: "gitlab-webhook-tester",
+    title: "GitLab webhook tester: inspect push and merge request hooks",
+    h1: "GitLab webhook tester",
+    description:
+      "Use a WebhookTrail URL as a GitLab project webhook and inspect each event: the JSON body and the request headers, before you build your handler.",
+    intro:
+      "GitLab can send project events such as pushes, merge requests and pipelines to a webhook URL you configure, as an HTTP POST with a JSON body (per GitLab's public documentation). Use a WebhookTrail URL as the destination to see exactly what arrives before you write your handler.",
+    feature: "inspector",
+    featureName: "Capture URL and live inspector",
+    howTo: [
+      "Click Create endpoint and copy the capture URL.",
+      "In your GitLab project, open Settings > Webhooks, paste the capture URL as the URL and tick the events you want.",
+      "Use GitLab's test button or trigger a real event, then open the request in the inspector to read the headers and the JSON body.",
+    ],
+    faq: [
+      {
+        q: "Does WebhookTrail verify the GitLab secret token?",
+        a: FAQ_NO_SIGNATURE_CHECK,
+      },
+      {
+        q: "Can I see the exact JSON GitLab sent?",
+        a: "Yes. The JSON body is shown formatted, and the Raw tab shows the exact bytes as received.",
+      },
+      {
+        q: "Is there a GitLab integration?",
+        a: "No. WebhookTrail treats GitLab like any webhook sender: it records the request as received and does not connect to your GitLab account.",
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [HELP_START, HELP_MASKING, DOCS_CUSTOM],
+  },
+  {
     slug: "replay-webhook",
     title: "Replay a webhook to your server, once or with retries",
     h1: "Replay a captured webhook",
