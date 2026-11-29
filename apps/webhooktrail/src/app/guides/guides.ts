@@ -54,4 +54,10 @@ export const GUIDES: Guide[] = [
     description: "How Shopify signs webhooks with a base64 HMAC-SHA256 of the raw body, and how to debug mismatches by capturing a real request.",
     updated: "2026-11-28",
   },
+  {
+    slug: "verify-gitlab-webhook-secret-token",
+    title: "Verify the GitLab webhook secret token (X-Gitlab-Token)",
+    description: "How GitLab sends your secret token back in the X-Gitlab-Token header, how to check it safely, and why the check fails, using a captured real request.",
+    updated: "2026-11-29",
+  },
 ];

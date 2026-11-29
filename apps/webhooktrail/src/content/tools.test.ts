@@ -220,4 +220,17 @@ describe("tool landing pages", () => {
     const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
     expect(urls).toContain("/guides/verify-shopify-webhook-signatures");
   });
+
+  it("links the GitLab tool page and the GitLab guide to each other and lists the guide in the sitemap", async () => {
+    const gl = TOOLS.find((t) => t.slug === "gitlab-webhook-tester")!;
+    expect(gl.links.map((l) => l.href)).toContain("/guides/verify-gitlab-webhook-secret-token");
+    expect(GUIDES.map((g) => g.slug)).toContain("verify-gitlab-webhook-secret-token");
+    const page = src("../app/guides/verify-gitlab-webhook-secret-token/page.tsx");
+    expect(page).toContain("/tools/gitlab-webhook-tester");
+    expect(page).toContain("/tools/send-test-webhook");
+    expect(page).toContain("X-Gitlab-Token");
+    const { default: sitemap } = await import("@/app/sitemap");
+    const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
+    expect(urls).toContain("/guides/verify-gitlab-webhook-secret-token");
+  });
 });
