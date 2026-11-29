@@ -2,7 +2,7 @@
   "name": "Traffic boss",
   "born": "2026-11-23",
   "rulebook": "docs/growth/BOSS.md",
-  "last_run": "2026-11-28T14:10:00Z",
+  "last_run": "2026-11-29T14:10:00Z",
   "log": [
     {
       "date": "2026-11-23",
@@ -243,6 +243,36 @@
         "changekite": "accepted (HTTP 200, 47 URLs)",
         "webhooktrail": "accepted (HTTP 200, 46 URLs)"
       }
+    },
+    {
+      "date": "2026-11-29",
+      "run": "14:10 UTC",
+      "visitors_24h": {
+        "gridrinse": 4,
+        "changekite": 2,
+        "webhooktrail": 4
+      },
+      "visits_7d": {
+        "gridrinse": 44,
+        "changekite": 24,
+        "webhooktrail": 22
+      },
+      "paid": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "focus": {
+        "gridrinse": "Trust line and next-tool links on other landing tool pages; /tools leads to first tool",
+        "changekite": "Sample report visible and linked from homepage first screen and tool pages",
+        "webhooktrail": "Labelled example capture on homepage and tester pages"
+      },
+      "fixed": [],
+      "indexnow": {
+        "gridrinse": "accepted (HTTP 200, 67 URLs)",
+        "changekite": "accepted (HTTP 200, 50 URLs)",
+        "webhooktrail": "accepted (HTTP 200, 48 URLs)"
+      }
     }
   ],
   "money_log": [
@@ -364,6 +394,30 @@
         "gridrinse": "non-homepage landers to tool, file-handling line (prev: route landers to tool page, sharper titles)",
         "changekite": "what-we-check line at scan input (prev: per-problem entry points)",
         "webhooktrail": "guides and tools index to tester with create-endpoint (prev: create-endpoint button on provider pages)"
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "making_money": {
+        "gridrinse": false,
+        "changekite": false,
+        "webhooktrail": false
+      },
+      "sales_24h": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "revenue_7d": 0,
+      "leak": {
+        "gridrinse": "visitors do not try the tool",
+        "changekite": "visitors do not scan",
+        "webhooktrail": "visitors do not create an endpoint"
+      },
+      "tactic": {
+        "gridrinse": "trust line and next-tool links on other landing tool pages (prev: non-homepage landers to tool, file-handling line)",
+        "changekite": "sample report visible from homepage first screen (prev: what-we-check line)",
+        "webhooktrail": "labelled example capture before Create endpoint (prev: guides and tools index to tester with create-endpoint)"
       }
     }
   ]

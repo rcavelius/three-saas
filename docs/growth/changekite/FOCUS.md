@@ -1,17 +1,18 @@
-# ChangeKite focus — 2026-11-28
-Data: metrics generated 2026-11-27T22:09Z; visitors 7 d 18; visits 7 d 20 (tracking began 2026-11-23, partial window); paid 0.
+# ChangeKite focus — 2026-11-29
+Data: metrics generated 2026-11-28T21:06Z; visitors 7 d 20; visits 7 d 24 (tracking began 2026-11-23, partial window); paid 0.
 
 ## Diagnosis
-All 20 visits in 7 d are (direct or hidden), all landing on /. 7 d: 1 tool user, 1 pricing view, 0 checkout starts. 24 h: 2 visitors, both on /. Bots 38.5%, mobile 21.4%. Biggest leak: visitors do not scan. "Pick your problem" shipped yesterday; today make the scan input itself self-explanatory. Sample far too small to conclude. Site-check is clean.
+All 24 visits in 7 d are (direct or hidden); 23 landed on /, 1 on /sample-report. 7 d: 2 tool users, 1 pricing view, 1 paywall shown, 0 checkout starts. 24 h: 2 visitors, 1 tool user and 1 paywall shown after viewing /sample-report. Bots 34.5%, mobile 18.8%. Biggest leak: visitors do not scan. The "We check" line shipped yesterday; the sample report is the one page where a visitor went on to scan. Sample is tiny. Site-check is clean.
 
 ## pages
-- On each tool page put one line next to the scan form saying what the scan checks for that problem (must match checks in code).
-- Add one more tool page for a narrow check not yet covered (claims must match the checks in code); link it from /tools.
+- Add one long-tail tool page for a narrow check not yet covered (check checks/ first; claims pinned to code), linking /sample-report and the scan form.
+- Link /sample-report from every tool page's first screen ("See a finished report").
 ## guides
-- Add one guide answering a concrete "what does this SEO warning mean" question; link two tool pages near the top; cross-link /guides/duplicate-page-titles.
+- Add one short guide on a narrow site-check question with a top call linking a tool page and /sample-report.
 ## convert
-- Homepage: under the scan form, a one-line "what we check" sentence listing the real checks and what the result looks like (copy and links only; check the code first).
+- Homepage: put a visible "See a sample report" link next to the scan form, above the fold at phone width. Copy and links only; no pricing or paywall code.
 
 ## Don't
-- No pricing, billing or paywall changes.
-- Do not repeat scan CTA, "what you get", free chip or "Pick your problem" changes.
+- No work on pricing pages, billing or paywall code.
+- Do not repeat the "We check" line or per-problem entry points; shipped.
+- Do not read "no search visits" as "no demand": tracking is under a week old.

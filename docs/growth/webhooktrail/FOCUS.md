@@ -1,17 +1,18 @@
-# WebhookTrail focus — 2026-11-28
-Data: metrics generated 2026-11-27T22:09Z; visitors 7 d 14; visits 7 d 15 (tracking began 2026-11-23, partial window); paid 0.
+# WebhookTrail focus — 2026-11-29
+Data: metrics generated 2026-11-28T21:06Z; visitors 7 d 18; visits 7 d 22 (tracking began 2026-11-23, partial window); paid 0.
 
 ## Diagnosis
-All 15 visits in 7 d are (direct or hidden), all landing on /. 24 h: 0 visitors (3 bot pageviews). 7 d: 0 tool users, 0 pricing views, 0 checkout starts. Bots 40.6%, mobile 45.5%. Biggest leak: visitors do not create an endpoint. Homepage curl block, provider row and "what you see next" shipped; today push people arriving through guides and the tools index into a tester. Sample far too small to conclude. Site-check is clean.
+All 22 visits in 7 d are (direct or hidden); 19 landed on /, 2 on /tools/replay-webhook, 1 on /tools. 7 d: 1 tool user, 0 pricing views, 1 pass_checkout_started event (24 h; origin unknown, possibly the daily smoke test), 0 paid. Bots 31.7%, mobile 33.3%. Biggest leak: visitors do not create an endpoint. Create-endpoint buttons, next-screen line and guide CTAs have shipped; the next idea is showing what a capture looks like before clicking. Sample is tiny. Site-check is clean.
 
 ## pages
-- /tools index: make each tester card show a one-line reason to open it and the create-endpoint link (links/copy only).
-- Add one narrow long-tail tool page on a provider-debugging search not yet covered; link it from /tools.
+- Homepage and tester pages: add a clearly labelled "Example capture" block (static sample method/headers/body, marked as an example, no invented user numbers) near the Create endpoint button. Copy only.
+- Add one more long-tail provider tester page (not covered yet) with the create-endpoint button.
 ## guides
-- Add one short guide on a narrow provider-debugging question; link its tester and /tools/send-test-webhook in the first screen; cross-link /guides/verify-mailgun-webhook-signatures.
+- Add one short guide on a narrow webhook debugging question, with the top call linking the tester and /tools/send-test-webhook; link it from the matching tool page.
 ## convert
-- Guide pages: add a create-endpoint button at the end of each guide (links/copy only), and check the homepage button at phone width.
+- Check /tools/replay-webhook (it received landers) so its first screen has one Create endpoint action visible at phone width, and an example capture. Copy and links on its own page only.
 
 ## Don't
-- No pricing, billing or paywall changes.
-- Do not repeat the curl block, provider row or "what you see next" changes.
+- No work on pricing pages, billing or paywall code.
+- Do not repeat the next-screen line, guide CTA blocks or provider-page buttons; shipped.
+- Do not treat the checkout-start event as buyer interest; origin unknown.
