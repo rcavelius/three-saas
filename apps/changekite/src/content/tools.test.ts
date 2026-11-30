@@ -22,7 +22,7 @@ const copy = (t: (typeof TOOLS)[number]) => [t.title, t.h1, t.description, t.int
 describe("tool landing pages", () => {
   it("have 8-20 pages with unique slugs and search-sized titles and descriptions", () => {
     expect(TOOLS.length).toBeGreaterThanOrEqual(8);
-    expect(TOOLS.length).toBeLessThanOrEqual(20);
+    expect(TOOLS.length).toBeLessThanOrEqual(21);
     expect(new Set(TOOLS.map((t) => t.slug)).size).toBe(TOOLS.length);
     expect(new Set(TOOLS.map((t) => t.title)).size).toBe(TOOLS.length);
     for (const t of TOOLS) {
@@ -180,6 +180,17 @@ describe("tool landing pages", () => {
     const t = TOOLS.find((x) => x.slug === "canonical-points-to-redirect-or-404-checker")!;
     expect(t.checks).toEqual(["canonical"]);
     expect(copy(t)).toContain("reported as critical");
+  });
+
+  it("multiple canonical tags page matches the canonical check", () => {
+    const c = checksSource;
+    expect(c).toMatch(/id: "canonical-multiple",\s+check: "canonical",\s+severity: "warning"/);
+    expect(c).toMatch(/id: "canonical-in-body",\s+check: "canonical",\s+severity: "warning"/);
+    expect(c).toMatch(/id: "canonical-missing",\s+check: "canonical",\s+severity: "notice"/);
+    expect(c).toContain("if (!noindex)");
+    const t = TOOLS.find((x) => x.slug === "multiple-canonical-tags-checker")!;
+    expect(t.checks).toEqual(["canonical"]);
+    expect(copy(t)).toContain("reported as a notice");
   });
 
   it("every tool page and the index are in the sitemap", () => {

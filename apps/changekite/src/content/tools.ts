@@ -500,6 +500,29 @@ export const TOOLS: ToolPage[] = [
     guide: { href: "/guides/wrong-canonical-tag", label: "Guide: what a wrong canonical tag does" },
   },
   {
+    slug: "multiple-canonical-tags-checker",
+    title: "Multiple or missing canonical tags? Free canonical tag checker",
+    h1: "Multiple and misplaced canonical tag checker",
+    description:
+      "Find pages with two different canonical tags, a canonical outside the head, an empty or invalid href, or none at all. Free scan, no account needed.",
+    intro:
+      "Search engines ignore a canonical they cannot trust. If a page declares two different canonical URLs, puts the tag in the body instead of the head, or leaves the href empty, the signal is lost. ChangeKite reads the canonical of every page it crawls and names each page where the tag is conflicting, misplaced, invalid or missing.",
+    checks: ["canonical"],
+    rules: ["canonical-multiple", "canonical-in-body", "canonical-invalid", "canonical-missing"],
+    howTo: [
+      "Enter your homepage above and run the scan.",
+      "Open Canonical tags in the report: each finding names the page and says what is wrong with its canonical tag.",
+      "Keep exactly one canonical per page, inside the head, with an absolute https:// URL as its href. Remove duplicates added by themes or plugins.",
+      "Scan again to confirm the findings are gone.",
+    ],
+    faq: [
+      { q: "What counts as multiple canonicals?", a: "A page that declares more than one different canonical URL. It is reported as a warning and the finding lists the URLs, because with conflicting values search engines ignore all of them." },
+      { q: "Why is a canonical in the body a problem?", a: "A canonical link outside the head will be ignored. ChangeKite reports it as a warning; a stray tag in the body often means an unclosed element pushed it there." },
+      { q: "Is a missing canonical an error?", a: "It is reported as a notice, not a warning. Pages marked noindex are not reported for it. Adding a canonical helps consolidate tracking parameters and duplicate paths." },
+    ],
+    guide: { href: "/guides/wrong-canonical-tag", label: "Guide: what a wrong canonical tag does" },
+  },
+  {
     slug: "monitor-website-for-broken-links",
     title: "Monitor your website for broken links, with email alerts",
     h1: "Monitor your website for broken links",

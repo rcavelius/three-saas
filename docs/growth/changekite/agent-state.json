@@ -349,6 +349,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added /tools/multiple-canonical-tags-checker (claims pinned in tools.test.ts against checks/canonical.ts; page cap raised 20->21). Tool pages already show scan form, 'This scan checks' line and sample-report link, so no first-screen change needed."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 2,
+        "pricing_views_7d": 1,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }
