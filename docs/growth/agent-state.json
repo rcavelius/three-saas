@@ -649,6 +649,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New guide /guides/vlookup-not-matching-spaces (hidden/non-breaking/zero-width spaces break lookups) linking trim-spaces-csv, remove-duplicates-csv and /templates; cross-linked from blank-rows-in-exports"
+      ],
+      "metrics": {
+        "visitors_7d": 36,
+        "tool_users_7d": 4,
+        "pricing_views_7d": 6,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

@@ -19,6 +19,55 @@ export interface Guide {
 
 export const GUIDES: Guide[] = [
   {
+    slug: "vlookup-not-matching-spaces",
+    category: "cleaning",
+    title: "VLOOKUP or MATCH not finding a value that is there? Check for hidden spaces",
+    summary: "Why two cells that look identical do not match in a lookup or a join, and how to remove leading, trailing, doubled and invisible spaces from a CSV or Excel export.",
+    body: (
+      <>
+        <p>
+          <strong>Try it on your file:</strong> <Link href="/tools/trim-spaces-csv">remove extra spaces from CSV and Excel cells</Link>, then{" "}
+          <Link href="/tools/remove-duplicates-csv">remove duplicate rows</Link>. Both run in your browser and show every changed cell before you download.
+        </p>
+        <p>
+          You search for &ldquo;Ann Lee&rdquo; and the lookup says it is not found, although you can see it right there. Almost always the two cells differ by a character you
+          cannot see.
+        </p>
+        <h2>1. The usual culprits</h2>
+        <ul>
+          <li>A space at the start or end of the value (&ldquo;Ann Lee &rdquo;).</li>
+          <li>Two spaces in a row inside the value.</li>
+          <li>A non-breaking space, common when text is copied from a web page or a PDF. It looks like a space but is a different character.</li>
+          <li>A zero-width space or byte order mark, which takes up no room at all.</li>
+        </ul>
+        <h2>2. What the Trim whitespace step does</h2>
+        <p>
+          It removes leading and trailing spaces, turns two or more spaces in a row into one, converts non-breaking and other unusual space characters into a normal space, and
+          deletes zero-width characters. Single spaces between words stay. You can limit it to the columns you use as lookup keys.
+        </p>
+        <h2>3. Clean both sides of the lookup</h2>
+        <p>
+          Trim the list you search in <em>and</em> the list you search with. If only one side is cleaned, the values can still disagree. The same goes for IDs, email addresses
+          and SKUs used to match two exports.
+        </p>
+        <h2>4. Things trimming does not fix</h2>
+        <p>
+          Different capitalisation, different spellings, or a number stored as text on one side and a real number on the other are separate problems. For numbers see{" "}
+          <Link href="/guides/currency-and-number-formats">currency and number formats</Link>, and for rows that still look repeated see{" "}
+          <Link href="/guides/duplicates-not-removed">why remove duplicates misses rows that look identical</Link>.
+        </p>
+        <h2>Then finish the job</h2>
+        <p>
+          Your original file is never changed; you download a new copy. If you build reports from the cleaned data, the{" "}
+          <Link href="/templates">spreadsheet templates</Link> give you a ready layout to paste it into.
+        </p>
+        <p>
+          <Link href="/">Open the cleaner</Link>
+        </p>
+      </>
+    ),
+  },
+  {
     slug: "fix-excel-dates",
     category: "dates-numbers",
     title: "Fixing dates that Excel mangled",
@@ -280,6 +329,8 @@ export const GUIDES: Guide[] = [
           After the spacers are gone, <Link href="/tools/trim-spaces-csv">trim stray spaces</Link> and look for repeated rows (see{" "}
           <Link href="/guides/duplicates-not-removed">why remove duplicates misses rows that look identical</Link>). For a contact list, the guide to{" "}
           <Link href="/guides/split-full-name-column">splitting a full name column</Link> covers the next common fix.
+   For a lookup that still fails, see{" "}
+          <Link href="/guides/vlookup-not-matching-spaces">hidden spaces that break VLOOKUP</Link>.
         </p>
         <p>
           <Link href="/">Open the cleaner</Link>
