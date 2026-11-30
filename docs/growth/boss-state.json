@@ -2,7 +2,7 @@
   "name": "Traffic boss",
   "born": "2026-11-23",
   "rulebook": "docs/growth/BOSS.md",
-  "last_run": "2026-11-29T14:10:00Z",
+  "last_run": "2026-11-30T14:10:00Z",
   "log": [
     {
       "date": "2026-11-23",
@@ -273,6 +273,37 @@
         "changekite": "accepted (HTTP 200, 50 URLs)",
         "webhooktrail": "accepted (HTTP 200, 48 URLs)"
       }
+    },
+    {
+      "date": "2026-11-30",
+      "run": "14:10 UTC",
+      "visitors_24h": {
+        "gridrinse": 1,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "visits_7d": {
+        "gridrinse": 45,
+        "changekite": 24,
+        "webhooktrail": 22
+      },
+      "paid": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "focus": {
+        "gridrinse": "/templates (google landing) and /for/* get tool links and trust line; homepage phone first screen",
+        "changekite": "Scan input plus sample link on tool pages and guides",
+        "webhooktrail": "Free/no-account/data line next to Create endpoint on homepage and /tools"
+      },
+      "fixed": [],
+      "indexnow": {
+        "gridrinse": "accepted (HTTP 200, 68 URLs)",
+        "changekite": "accepted (HTTP 200, 52 URLs)",
+        "webhooktrail": "accepted (HTTP 200, 50 URLs)"
+      },
+      "note": "metrics generated 2026-11-29T21:23Z; site-check clean"
     }
   ],
   "money_log": [
@@ -418,6 +449,30 @@
         "gridrinse": "trust line and next-tool links on other landing tool pages (prev: non-homepage landers to tool, file-handling line)",
         "changekite": "sample report visible from homepage first screen (prev: what-we-check line)",
         "webhooktrail": "labelled example capture before Create endpoint (prev: guides and tools index to tester with create-endpoint)"
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "making_money": {
+        "gridrinse": false,
+        "changekite": false,
+        "webhooktrail": false
+      },
+      "sales_24h": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "revenue_7d": 0,
+      "leak": {
+        "gridrinse": "visitors do not try the tool",
+        "changekite": "visitors do not scan",
+        "webhooktrail": "visitors do not create an endpoint"
+      },
+      "tactic": {
+        "gridrinse": "/templates and /for/* tool links plus trust line (prev: trust line and next-tool links on tool pages)",
+        "changekite": "scan input and example on tool pages and guides (prev: sample report from homepage)",
+        "webhooktrail": "free/no-account/data line by Create endpoint (prev: labelled example capture)"
       }
     }
   ]
