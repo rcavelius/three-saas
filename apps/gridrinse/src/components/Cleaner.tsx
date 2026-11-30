@@ -69,6 +69,8 @@ function fileMemory(f: LoadedFile): number {
 const MODE_OF = (files: number, mode: Mode) => (files <= 1 ? "single" : mode);
 
 export interface CleanerProps {
+  /** Other free tools linked under the result after a download. */
+  nextTools?: { slug: string; label: string }[];
   /** Free plan limits from the catalog (server-rendered), used until /api/me/entitlements answers. */
   freeLimits: ProcessingLimits;
   /** Injected in tests; defaults to GET /api/me/entitlements. */
@@ -97,7 +99,7 @@ type AddItem = File | { name: string; bytes: Uint8Array; parseOpts?: { sheet?: s
 type PassStatus = "active" | "unpaid" | "canceled" | "expired" | "revoked" | "invalid" | "error";
 const PASS_STATUSES: readonly string[] = ["active", "unpaid", "canceled", "expired", "revoked", "invalid", "error"];
 
-export function Cleaner({ freeLimits, loadEntitlements = fetchEntitlements, offers = [], pass = null, sample, emptyState = "full" }: CleanerProps) {
+export function Cleaner({ nextTools = [], freeLimits, loadEntitlements = fetchEntitlements, offers = [], pass = null, sample, emptyState = "full" }: CleanerProps) {
   const clientRef = useRef<EngineClient | null>(null);
   const client = useCallback(() => (clientRef.current ??= createEngineClient()), []);
   useEffect(() => () => clientRef.current?.dispose(), []);
@@ -1431,6 +1433,19 @@ export function Cleaner({ freeLimits, loadEntitlements = fetchEntitlements, offe
                         : undefined
                     }
                   />
+                )}
+                {downloaded && nextTools.length > 0 && (
+                  <p className="text-[15px] font-semibold text-ink-2">
+                    Another free job:{" "}
+                    {nextTools.map((t, i) => (
+                      <span key={t.slug}>
+                        {i > 0 && " · "}
+                        <Link href={`/tools/${t.slug}`} className="font-bold text-ink underline decoration-2 underline-offset-4">
+                          {t.label}
+                        </Link>
+                      </span>
+                    ))}
+                  </p>
                 )}
                 {source === "sample" && downloaded && (
                   <p className="rounded-lg border-2 border-ink bg-mint-soft px-4 py-3 text-[16px] font-bold">

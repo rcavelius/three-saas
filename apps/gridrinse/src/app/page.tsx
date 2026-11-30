@@ -143,7 +143,7 @@ export default function Home() {
       )}
 
       <div className="pt-10 sm:pt-14">
-        <Cleaner freeLimits={free} offers={upgradeOffers()} pass={pass} emptyState="hidden" />
+        <Cleaner nextTools={QUICK_JOBS.flatMap((slug) => { const t = TOOLS.find((x) => x.slug === slug); return t ? [{ slug, label: t.h1 }] : []; }).slice(0, 4)} freeLimits={free} offers={upgradeOffers()} pass={pass} emptyState="hidden" />
       </div>
 
       <section id="how-it-works" aria-labelledby="cycle-heading" className="mx-auto max-w-[1400px] scroll-mt-4 px-4 pb-16 pt-6 sm:px-8 sm:pb-24 sm:pt-10">

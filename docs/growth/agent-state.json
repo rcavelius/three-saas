@@ -667,6 +667,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "After a download, the result now shows 'Another free job:' links to other free tools (homepage: quick jobs; /tools/*: next three tools). Homepage first-screen action already visible (h1 plus 'Remove duplicates from a CSV' button above the drop zone); no layout change. No pricing or paywall code touched."
+      ],
+      "metrics": {
+        "visitors_7d": 36,
+        "tool_users_7d": 4,
+        "pricing_views_7d": 6,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

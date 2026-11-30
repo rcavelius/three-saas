@@ -65,6 +65,8 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
   const t = getTool(slug);
   if (!t) notFound();
   const ex = toolExample(t);
+  const at = TOOLS.findIndex((x) => x.slug === t.slug);
+  const nextTools = [1, 2, 3].flatMap((n) => { const x = TOOLS[(at + n) % TOOLS.length]; return x ? [{ slug: x.slug, label: x.h1 }] : []; });
   const others = TOOLS.filter((o) => o.slug !== t.slug);
   const base = appUrl();
   const sample = toolSample(t);
@@ -97,7 +99,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
       )}
 
       <div className="pt-6 sm:pt-8">
-        <Cleaner freeLimits={freeProcessingLimits()} offers={offers} pass={passOffer()} sample={{ files: sample.files, steps: sample.steps }} />
+        <Cleaner nextTools={nextTools} freeLimits={freeProcessingLimits()} offers={offers} pass={passOffer()} sample={{ files: sample.files, steps: sample.steps }} />
       </div>
 
       <p className="mx-auto mt-4 max-w-5xl px-4 text-[15px] text-ink-2 sm:px-6">
