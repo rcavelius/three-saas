@@ -386,6 +386,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 0,
+      "focus_followed": true,
+      "did": [
+        "Checked homepage at 390x844 phone width (local render): scan input bottom 356px, Scan button 424px, sample-report link 540px, all above the fold; no change needed, nothing shipped"
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 2,
+        "pricing_views_7d": 1,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }
