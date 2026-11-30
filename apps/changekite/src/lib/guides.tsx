@@ -393,6 +393,45 @@ export const GUIDES: Guide[] = [
       </>
     ),
   },
+  {
+    slug: "images-missing-alt-text",
+    title: "Images missing alt text: what it means and how to fix it",
+    description: "An <img> with no alt attribute is read out by file name in many screen readers. How to find images without alt text and when to use alt=\"\" instead.",
+    updated: "2026-11-30",
+    steps: [
+      { name: "Find the images", text: "Scan the site with an image alt text checker such as ChangeKite, which lists the images without an alt attribute page by page." },
+      { name: "Decide what each image is", text: "If the image carries information or acts as a link or button, it needs a short description. If it is purely decoration, it needs an empty alt." },
+      { name: "Add the attribute", text: "Write alt=\"a short description\" for meaningful images, or alt=\"\" for decorative ones." },
+      { name: "Scan again", text: "Run the scan again to confirm the warnings are gone." },
+    ],
+    body: (
+      <>
+        <p>
+          Screen-reader users hear an image’s alt text instead of seeing it. When an <code>&lt;img&gt;</code> has no <code>alt</code> attribute at
+          all, many screen readers read out the file name instead, which is rarely helpful.
+        </p>
+        <h2>What a scan reports</h2>
+        <ul>
+          <li>
+            <strong>Images without an alt attribute:</strong> one finding per page, listing the images concerned. Reported as a warning.
+          </li>
+          <li>
+            <strong>Not flagged:</strong> images with <code>alt=""</code> (the correct markup for decoration) and images marked{" "}
+            <code>aria-hidden="true"</code>.
+          </li>
+        </ul>
+        <h2>How to fix it</h2>
+        <p>
+          For an image that shows something or works as a link, describe what it shows or does in a few words. For a purely decorative image, set an
+          empty <code>alt=""</code> so screen readers skip it. The check only looks at the HTML your server sends, and it is not a full accessibility audit.
+        </p>
+        <p>
+          Run the <Link href="/tools/image-alt-text-checker">image alt text checker</Link> on your homepage, or look at the{" "}
+          <Link href="/sample-report">sample report</Link> to see what a finished report looks like.
+        </p>
+      </>
+    ),
+  },
 ];
 
 export function getGuide(slug: string): Guide | undefined {

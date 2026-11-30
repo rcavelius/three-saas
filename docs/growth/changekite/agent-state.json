@@ -367,6 +367,25 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added guide /guides/images-missing-alt-text, linking to /tools/image-alt-text-checker and /sample-report; claims checked against checks/content.ts",
+        "Every guide page now opens with a 'Scan your site free (no account needed) / see a sample report' line"
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 2,
+        "pricing_views_7d": 1,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

@@ -47,6 +47,9 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       <JsonLd data={article} />
       {howTo && <JsonLd data={howTo} />}
       <DocPage eyebrow="Guide" title={g.title} lede={g.description}>
+        <p className="text-sm">
+          <Link href="/">Scan your site free</Link> (no account needed) or <Link href="/sample-report">see a sample report</Link>.
+        </p>
         {g.body}
         {g.steps && (
           <>
