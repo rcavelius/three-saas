@@ -517,6 +517,38 @@ export const TOOLS: ToolPage[] = [
     links: [GUIDE_GITLAB, HELP_START, HELP_MASKING, DOCS_CUSTOM],
   },
   {
+    slug: "bitbucket-webhook-tester",
+    title: "Bitbucket webhook tester: inspect push and pull request hooks",
+    h1: "Bitbucket webhook tester",
+    description:
+      "Use a WebhookTrail URL as a Bitbucket repository webhook and inspect each event: the JSON body and the request headers, before you build your handler.",
+    intro:
+      "Bitbucket can send repository events such as pushes and pull request activity to a webhook URL you configure, as an HTTP POST with a JSON body (per Bitbucket's public documentation). Use a WebhookTrail URL as the destination to see exactly what arrives before you write your handler.",
+    feature: "inspector",
+    featureName: "Capture URL and live inspector",
+    howTo: [
+      "Click Create endpoint and copy the capture URL.",
+      "In your Bitbucket repository, open Repository settings > Webhooks, add a webhook with the capture URL and choose the triggers you want.",
+      "Push a commit or open a pull request, then open the request in the inspector to read the headers and the JSON body.",
+    ],
+    faq: [
+      {
+        q: "Does WebhookTrail verify the Bitbucket secret?",
+        a: FAQ_NO_SIGNATURE_CHECK,
+      },
+      {
+        q: "Can I see the exact JSON Bitbucket sent?",
+        a: "Yes. The JSON body is shown formatted, and the Raw tab shows the exact bytes as received.",
+      },
+      {
+        q: "Is there a Bitbucket integration?",
+        a: "No. WebhookTrail treats Bitbucket like any webhook sender: it records the request as received and does not connect to your Bitbucket account.",
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [HELP_START, HELP_MASKING, DOCS_CUSTOM],
+  },
+  {
     slug: "replay-webhook",
     title: "Replay a webhook to your server, once or with retries",
     h1: "Replay a captured webhook",

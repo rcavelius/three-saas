@@ -10,7 +10,7 @@ import { TraceCell } from "@/components/grid/TraceCell";
 import { FlowDiagram } from "@/components/grid/FlowDiagram";
 import { LoopVideo } from "@/components/home/LoopVideo";
 import { CATALOG, FREE_LIMITS, formatCount, limitsFromPlan, priceLabel } from "@/lib/plans";
-import { TOOLS } from "@/content/tools";
+import { TOOLS, freePlanFacts } from "@/content/tools";
 import { GUIDES } from "./guides/guides";
 
 /**
@@ -100,7 +100,7 @@ export default function Home() {
                 </div>
                 <div className="order-1 lg:order-2">
                   <CreateEndpointButton full />
-                  <p className="mt-2.5 font-mono text-[12px] leading-[18px] text-fg-dim">No signup. curl command ready to paste.</p>
+                  <p className="mt-2.5 font-mono text-[12px] leading-[18px] text-fg-dim">No signup. curl command ready to paste. {freePlanFacts}</p>
                   <div className="mt-4 border border-line bg-bg p-3">
                     <p className="g-cap text-fg-dim">Then send your first test</p>
                     <pre className="mt-2 overflow-x-auto font-mono text-[12px] leading-[18px]">

@@ -349,6 +349,24 @@
         "checkout_starts_7d": 1,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added /tools/bitbucket-webhook-tester (listed under Provider testing, tests pinned, tool cap 25); homepage line under Create endpoint now states free-plan facts from the catalog (no account, limits, retention, endpoint expiry)"
+      ],
+      "metrics": {
+        "visitors_7d": 18,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 1,
+        "active_paid": 0
+      }
     }
   ]
 }
