@@ -221,6 +221,17 @@ describe("tool landing pages", () => {
     expect(urls).toContain("/guides/verify-shopify-webhook-signatures");
   });
 
+  it("links the Bitbucket tool page and the Bitbucket guide to each other and lists the guide in the sitemap", async () => {
+    const bb = TOOLS.find((t) => t.slug === "bitbucket-webhook-tester")!;
+    expect(bb.links.map((l) => l.href)).toContain("/guides/verify-bitbucket-webhook-signatures");
+    expect(GUIDES.map((g) => g.slug)).toContain("verify-bitbucket-webhook-signatures");
+    const page = src("../app/guides/verify-bitbucket-webhook-signatures/page.tsx");
+    expect(page).toContain("/tools/bitbucket-webhook-tester");
+    expect(page).toContain("/tools/send-test-webhook");
+    expect(page).toContain("X-Hub-Signature");
+    expect(page).toContain("public");
+  });
+
   it("links the GitLab tool page and the GitLab guide to each other and lists the guide in the sitemap", async () => {
     const gl = TOOLS.find((t) => t.slug === "gitlab-webhook-tester")!;
     expect(gl.links.map((l) => l.href)).toContain("/guides/verify-gitlab-webhook-secret-token");

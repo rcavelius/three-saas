@@ -60,4 +60,10 @@ export const GUIDES: Guide[] = [
     description: "How GitLab sends your secret token back in the X-Gitlab-Token header, how to check it safely, and why the check fails, using a captured real request.",
     updated: "2026-11-29",
   },
+  {
+    slug: "verify-bitbucket-webhook-signatures",
+    title: "Verify Bitbucket webhook signatures (X-Hub-Signature and the raw body)",
+    description: "How Bitbucket Cloud can sign webhook requests with an HMAC of the raw body using your secret, and how to debug mismatches by capturing a real request.",
+    updated: "2026-11-30",
+  },
 ];
