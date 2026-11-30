@@ -1,11 +1,11 @@
 {
   "about": "Checkout health. test_mode = weekly real-browser purchase of every pass and one monthly plan per app with Stripe TEST cards (free limit → paywall → Stripe Checkout → webhook → unlock cookie/link → paid limits). live_smoke = daily live Checkout sessions opened through the live sites and expired unpaid. Written by .github/workflows/checkout-e2e.yml.",
-  "updated_at": "2026-11-30T19:56:56.529Z",
-  "ok": true,
-  "last_run": "https://github.com/rcavelius/three-saas/actions/runs/46500495657",
+  "updated_at": "2026-11-30T20:30:34.596Z",
+  "ok": false,
+  "last_run": "https://github.com/rcavelius/three-saas/actions/runs/46506299610",
   "test_mode": {
-    "run_at": "2026-11-23T21:27:32.152Z",
-    "ok": true,
+    "run_at": "2026-11-30T20:30:34.595Z",
+    "ok": false,
     "flows": [
       {
         "app": "gridrinse",
@@ -16,6 +16,12 @@
       {
         "app": "gridrinse",
         "flow": "gridrinse Pro monthly $9",
+        "ok": true,
+        "failed_steps": []
+      },
+      {
+        "app": "gridrinse",
+        "flow": "gridrinse template $5.99",
         "ok": true,
         "failed_steps": []
       },
@@ -33,15 +39,11 @@
       },
       {
         "app": "webhooktrail",
-        "flow": "webhooktrail 7-day pass $5",
-        "ok": true,
-        "failed_steps": []
-      },
-      {
-        "app": "webhooktrail",
-        "flow": "webhooktrail Developer monthly $9",
-        "ok": true,
-        "failed_steps": []
+        "flow": "whole run",
+        "ok": false,
+        "failed_steps": [
+          "no result (build, server start or test crashed; see the workflow run)"
+        ]
       }
     ]
   },
