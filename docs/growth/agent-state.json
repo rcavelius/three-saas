@@ -631,6 +631,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "/templates: new 'Clean your export first, free' section linking each template to its matching free /tools pages, with the 'What happens to your file' trust line and links to remove-duplicate-emails-csv and rename-columns-csv (links and copy only). Long-tail neighbour skipped to stay within one unit."
+      ],
+      "metrics": {
+        "visitors_7d": 36,
+        "tool_users_7d": 4,
+        "pricing_views_7d": 6,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

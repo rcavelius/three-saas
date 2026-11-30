@@ -4,6 +4,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { BuyTemplateButton } from "@/components/templates/BuyTemplateButton";
 import { ACCESS_DAYS, BUNDLE, bundleSavingsCents, priceLabel, TEMPLATES, templateImages } from "@/content/templates";
+import { getTool } from "@/content/tools";
 import { breadcrumbLd, pageMeta } from "@/lib/seo";
 import { appUrl } from "@/lib/site";
 
@@ -88,6 +89,51 @@ export default function TemplatesIndex() {
             </section>
           );
         })}
+
+        <section aria-labelledby="clean-first" className="mt-16">
+          <h2 id="clean-first" className="display text-[2.2rem] sm:text-[2.6rem]">
+            Clean your export first, free
+          </h2>
+          <p className="mt-3 max-w-3xl text-[16px] leading-relaxed">
+            Bank, shop and booking exports rarely paste in cleanly. Each template below pairs with free GridRinse tools that fix the file in your
+            browser first. What happens to your file: it is opened in your browser and not uploaded, and you review the result before you
+            download a new file.
+          </p>
+          <ul className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {TEMPLATES.map((t) => (
+              <li key={t.slug} className="card-pop px-5 py-4">
+                <h3 className="text-[17px] font-extrabold">
+                  <Link href={`/templates/${t.slug}`} className="underline decoration-2 underline-offset-4">
+                    {t.h1}
+                  </Link>
+                </h3>
+                <ul className="mt-2 space-y-1 text-[15px]">
+                  {t.tools.map((s) => {
+                    const tool = getTool(s);
+                    return tool ? (
+                      <li key={s}>
+                        <Link href={`/tools/${s}`} className="font-semibold underline underline-offset-2">
+                          {tool.h1}
+                        </Link>
+                      </li>
+                    ) : null;
+                  })}
+                </ul>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-4 text-[15px]">
+            Mailing list or customer export? Try{" "}
+            <Link href="/tools/remove-duplicate-emails-csv" className="font-semibold underline underline-offset-2">
+              removing duplicate email addresses
+            </Link>{" "}
+            or{" "}
+            <Link href="/tools/rename-columns-csv" className="font-semibold underline underline-offset-2">
+              renaming columns to match an import template
+            </Link>
+            .
+          </p>
+        </section>
 
         <section aria-labelledby="how" className="mt-16 grid gap-6 lg:grid-cols-3">
           <h2 id="how" className="sr-only">
