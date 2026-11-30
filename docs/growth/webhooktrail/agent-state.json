@@ -331,6 +331,24 @@
         "checkout_starts_7d": 1,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "/tools/replay-webhook first screen: Create endpoint now first button (was the paid pass button), duplicate small button removed, labelled static example capture + replay attempts block added. Page-only change."
+      ],
+      "metrics": {
+        "visitors_7d": 18,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 1,
+        "active_paid": 0
+      }
     }
   ]
 }

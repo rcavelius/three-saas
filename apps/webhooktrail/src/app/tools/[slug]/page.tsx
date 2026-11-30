@@ -51,6 +51,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
         <div className="mt-4 flex flex-wrap items-start gap-3">
             {paidOnly ? (
               <>
+                <CreateEndpointButton />
                 <PassBuyButton reason="replay" />
                 <Link className="btn-cut btn-cut-ghost" href="/pricing">
                   See pricing
@@ -66,11 +67,21 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
             )}
           </div>
           {paidOnly && (
-            <div className="mt-4 grid gap-2">
+            <div className="mt-4 grid gap-3">
               <p className="text-[13px] text-fg-muted">
-                Capture a request for free. To replay it, <Link href="/signup" className="underline">create a free account</Link>, claim the endpoint and verify your destination.
+                Step 1 is free: create an endpoint above and capture a request, no account needed. To replay it, <Link href="/signup" className="underline">create a free account</Link>, claim the endpoint and verify your destination.
               </p>
-              <CreateEndpointButton size="sm" />
+              <div className="border border-line p-3 text-[12px] leading-[18px]">
+                <p className="text-fg-dim">Example only, not a real request</p>
+                <pre className="mt-2 overflow-x-auto whitespace-pre-wrap break-words">{`POST /h/your-slug
+content-type: application/json
+
+{"event":"order.paid","id":"evt_123"}
+
+Replay to https://staging.example.com/hooks
+attempt 1 → 500
+attempt 2 → 200`}</pre>
+              </div>
             </div>
           )}
           </div>
