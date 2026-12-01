@@ -19,6 +19,55 @@ export interface Guide {
 
 export const GUIDES: Guide[] = [
   {
+    slug: "leading-zeros-disappear-csv",
+    category: "cleaning",
+    title: "Leading zeros disappearing from zip codes and IDs in a CSV? How to keep them",
+    summary: "Why 02134 turns into 2134 when a CSV is opened in Excel, what to check before you save, and how to clean a file without changing ID-like values.",
+    body: (
+      <>
+        <p>
+          <strong>Try it on your file:</strong> <Link href="/tools/trim-spaces-csv">remove extra spaces from CSV and Excel cells</Link> and{" "}
+          <Link href="/tools/csv-to-excel">convert a CSV to Excel</Link>. Both run in your browser and show every change before you download. Need a ready layout for the
+          cleaned data? See the <Link href="/templates">spreadsheet templates</Link>.
+        </p>
+        <p>
+          A zip code like 02134, a phone number, or an order ID such as 000417 arrives in your export correctly, and then shows up as 2134 or 417 after you open and save it.
+          The zeros were lost on the way, not in the export.
+        </p>
+        <h2>1. Where the zeros go</h2>
+        <p>
+          A CSV file is plain text, so the zeros are in the file. When Excel opens a CSV by double-clicking it, it guesses that a column of digits is a number, and numbers have
+          no leading zeros. Save the file again and the shortened value is what gets written. Long numbers can suffer too, because Excel shows only 15 significant digits.
+        </p>
+        <h2>2. Check the file before you save it from Excel</h2>
+        <p>
+          Open the CSV in a plain text editor. If the zeros are there, the export is fine and the damage would come from opening and re-saving it in Excel. If you have to use
+          Excel, import the file through the text import option and mark those columns as Text instead of double-clicking it.
+        </p>
+        <h2>3. How GridRinse treats these values</h2>
+        <p>
+          GridRinse reads every cell of a CSV as text, so 02134 stays 02134 while you trim spaces, remove duplicates or rename columns. When it writes an Excel file, values with
+          leading zeros are stored as text, and the &ldquo;Clean numbers&rdquo; suggestion skips a column when any of its values starts with a zero followed by a digit, because
+          that looks like an ID. A CSV you download is written back as the same text. Your original file is never changed; you download a new copy.
+        </p>
+        <h2>4. Cells that merely look different</h2>
+        <p>
+          If the zeros are present but a lookup still fails, one side often has a stray space. See{" "}
+          <Link href="/guides/vlookup-not-matching-spaces">hidden spaces that break VLOOKUP</Link>. For numbers that really are numbers, such as prices, see{" "}
+          <Link href="/guides/currency-and-number-formats">currency and number formats</Link>.
+        </p>
+        <h2>5. Zeros that are already gone</h2>
+        <p>
+          There is no step that pads values back to a fixed length, and GridRinse cannot know whether 417 used to be 000417. Re-export the file from the source system, or
+          use Excel&rsquo;s own TEXT function in a helper column if you know the length.
+        </p>
+        <p>
+          <Link href="/">Open the cleaner</Link>
+        </p>
+      </>
+    ),
+  },
+  {
     slug: "vlookup-not-matching-spaces",
     category: "cleaning",
     title: "VLOOKUP or MATCH not finding a value that is there? Check for hidden spaces",
