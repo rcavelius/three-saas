@@ -29,6 +29,9 @@ const PROVIDER_LABELS: Record<string, string> = {
   "sendgrid-webhook-tester": "SendGrid",
   "mailgun-webhook-tester": "Mailgun",
   "zapier-webhook-tester": "Zapier",
+  "typeform-webhook-tester": "Typeform",
+  "gitlab-webhook-tester": "GitLab",
+  "bitbucket-webhook-tester": "Bitbucket",
 };
 const PROVIDER_SLUGS = Object.keys(PROVIDER_LABELS);
 
