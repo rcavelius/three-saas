@@ -74,6 +74,7 @@ const GUIDE_SHOPIFY = { href: "/guides/verify-shopify-webhook-signatures", label
 const GUIDE_GITLAB = { href: "/guides/verify-gitlab-webhook-secret-token", label: "Guide: verify the GitLab webhook secret token" };
 const GUIDE_BITBUCKET = { href: "/guides/verify-bitbucket-webhook-signatures", label: "Guide: verify Bitbucket webhook signatures" };
 const GUIDE_REPLAY = { href: "/guides/test-webhook-retries-with-replay", label: "Guide: test retries and idempotency with replay" };
+const GUIDE_RETRYING = { href: "/guides/why-webhook-sender-keeps-retrying", label: "Guide: why a webhook sender keeps retrying" };
 const HELP_START = { href: "/help/getting-started", label: "Help: getting started" };
 const HELP_REPLAY = { href: "/help/replay-and-destinations", label: "Help: replay requests to verified destinations" };
 const HELP_MASKING = { href: "/help/inspecting-requests-and-masking", label: "Help: inspecting requests and masked secrets" };
@@ -674,7 +675,7 @@ export const TOOLS: ToolPage[] = [
         a: `For your plan's history period: ${plans.map((p) => `${days(p.lim.historyDays)} on ${p.def.name}`).join(", ")}.`,
       },
     ],
-    links: [GUIDE_REPLAY, DOCS_CUSTOM, HELP_REPLAY],
+    links: [GUIDE_RETRYING, GUIDE_REPLAY, DOCS_CUSTOM, HELP_REPLAY],
   },
   {
     slug: "verify-webhook-signature",

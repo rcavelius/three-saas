@@ -66,4 +66,10 @@ export const GUIDES: Guide[] = [
     description: "How Bitbucket Cloud can sign webhook requests with an HMAC of the raw body using your secret, and how to debug mismatches by capturing a real request.",
     updated: "2026-11-30",
   },
+  {
+    slug: "why-webhook-sender-keeps-retrying",
+    title: "Why does a webhook sender keep retrying? Status codes, timeouts and duplicates",
+    description: "The usual reasons a sender resends a webhook (non-2xx, slow answers, redirects), and how to reproduce the retries on purpose with a capture URL that answers 500.",
+    updated: "2026-12-01",
+  },
 ];

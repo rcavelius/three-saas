@@ -221,6 +221,19 @@ describe("tool landing pages", () => {
     expect(urls).toContain("/guides/verify-shopify-webhook-signatures");
   });
 
+  it("links the retries tool page and the why-sender-retries guide to each other and lists the guide in the sitemap", async () => {
+    const t = TOOLS.find((x) => x.slug === "test-webhook-retries")!;
+    expect(t.links.map((l) => l.href)).toContain("/guides/why-webhook-sender-keeps-retrying");
+    expect(GUIDES.map((g) => g.slug)).toContain("why-webhook-sender-keeps-retrying");
+    const page = src("../app/guides/why-webhook-sender-keeps-retrying/page.tsx");
+    expect(page).toContain("/tools/test-webhook-retries");
+    expect(page).toContain("/tools/send-test-webhook");
+    expect(page).toContain("/tools/mock-webhook-response");
+    const { default: sitemap } = await import("@/app/sitemap");
+    const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
+    expect(urls).toContain("/guides/why-webhook-sender-keeps-retrying");
+  });
+
   it("links the Bitbucket tool page and the Bitbucket guide to each other and lists the guide in the sitemap", async () => {
     const bb = TOOLS.find((t) => t.slug === "bitbucket-webhook-tester")!;
     expect(bb.links.map((l) => l.href)).toContain("/guides/verify-bitbucket-webhook-signatures");
