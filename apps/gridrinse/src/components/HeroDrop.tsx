@@ -15,7 +15,7 @@ export function HeroDrop({ limitText }: { limitText: string }) {
   };
   return (
     <div
-      className={`card-pop relative p-3 transition-colors duration-150 sm:p-4 ${over ? "!bg-mint" : ""}`}
+      className={`card-pop relative flex flex-col p-3 transition-colors duration-150 sm:p-4 ${over ? "!bg-mint" : ""}`}
       onDragOver={(e) => {
         e.preventDefault();
         setOver(true);
@@ -27,7 +27,7 @@ export function HeroDrop({ limitText }: { limitText: string }) {
         send(Array.from(e.dataTransfer.files));
       }}
     >
-      <div className={`flex flex-col gap-3 rounded-[10px] border-[3px] border-dashed border-ink px-4 py-4 sm:flex-row sm:items-center sm:gap-5 sm:px-5 sm:py-5 ${over ? "bg-mint" : "bg-surface"}`}>
+      <div className={`order-2 flex flex-col gap-3 rounded-[10px] border-[3px] border-dashed border-ink px-4 py-4 sm:flex-row sm:items-center sm:gap-5 sm:px-5 sm:py-5 ${over ? "bg-mint" : "bg-surface"}`}>
         <picture className="hidden shrink-0 sm:block">
           <source srcSet="/art/sheet.avif" type="image/avif" />
           <img src="/art/sheet.webp" alt="" width={62} height={80} decoding="async" className="h-auto w-[62px]" />
@@ -36,7 +36,7 @@ export function HeroDrop({ limitText }: { limitText: string }) {
           <p className="text-[21px] font-extrabold leading-tight tracking-[-0.015em] sm:text-[24px]">Drop a CSV or Excel file</p>
           <p className="mt-1 text-[14px] font-medium text-ink-2">{limitText}</p>
         </div>
-        <button type="button" className="btn-pop w-full shrink-0 sm:w-auto" onClick={() => input.current?.click()}>
+        <button type="button" className="btn-pop btn-pop-ghost w-full shrink-0 sm:w-auto sm:!bg-pink" onClick={() => input.current?.click()}>
           Choose a file
         </button>
         <input
@@ -54,10 +54,17 @@ export function HeroDrop({ limitText }: { limitText: string }) {
           }}
         />
       </div>
-      <div className="mt-3 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 px-1">
+      <button
+        type="button"
+        className="btn-pop order-1 mb-3 w-full sm:hidden"
+        onClick={() => window.dispatchEvent(new Event(CLEANER_EVENTS.sample))}
+      >
+        Clean a messy sample file
+      </button>
+      <div className="order-3 mt-3 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 px-1">
         <button
           type="button"
-          className="group inline-flex items-center gap-2 text-[17px] font-extrabold underline decoration-[3px] underline-offset-[5px] hover:decoration-pink"
+          className="group hidden items-center gap-2 text-[17px] sm:inline-flex font-extrabold underline decoration-[3px] underline-offset-[5px] hover:decoration-pink"
           onClick={() => window.dispatchEvent(new Event(CLEANER_EVENTS.sample))}
         >
           Clean a messy sample file
@@ -73,7 +80,7 @@ export function HeroDrop({ limitText }: { limitText: string }) {
           Never uploaded
         </p>
       </div>
-      <p className="mt-2 px-1 text-[14px] font-medium text-ink-2">
+      <p className="order-4 mt-2 px-1 text-[14px] font-medium text-ink-2">
         No sign-up. The file is read and cleaned on your device, and you review every change before you download the result. No file? Use the sample.
       </p>
     </div>
