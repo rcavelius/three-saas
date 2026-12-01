@@ -432,6 +432,50 @@ export const GUIDES: Guide[] = [
       </>
     ),
   },
+  {
+    slug: "internal-links-403-forbidden",
+    title: "Internal links that return 403 Forbidden or 401: what to do",
+    description: "A link on your own site that answers 403 Forbidden or 401 Unauthorized is either a private page or a server rule that blocks the wrong thing. How to tell which and how to fix it.",
+    updated: "2026-12-01",
+    steps: [
+      { name: "Find the links", text: "Scan the site with a link checker such as ChangeKite, which lists internal links answering 401 or 403 together with the page that links to them." },
+      { name: "Open the link yourself", text: "If it loads for you while logged out, a firewall or bot rule is blocking automated requests. If it asks you to log in or is denied, the page is restricted." },
+      { name: "Decide who the page is for", text: "If it should be private, remove the public link to it. If it should be public, fix the server, firewall or plugin rule that blocks it." },
+      { name: "Scan again", text: "Run the scan again to confirm the finding is gone." },
+    ],
+    body: (
+      <>
+        <p>
+          A link that leads visitors to a <strong>403 Forbidden</strong> or <strong>401 Unauthorized</strong> page is not the same as a 404. The
+          page exists, but the server refuses to show it. That is correct for an admin area and a bug for a public product page.
+        </p>
+        <h2>What a scan reports</h2>
+        <ul>
+          <li>
+            <strong>Internal link answering 401 or 403:</strong> reported as a notice, not as broken, because the page may be private on purpose.
+            The finding names the target and the page that links to it.
+          </li>
+          <li>
+            <strong>Other 4xx and 5xx answers:</strong> reported as broken internal links, which are critical.
+          </li>
+          <li>
+            <strong>Links on a non-standard port or non-public address:</strong> listed as a notice without being checked, because ChangeKite only
+            fetches ports 80 and 443 on public addresses.
+          </li>
+        </ul>
+        <h2>How to tell the cause</h2>
+        <p>
+          Open the link in a private browser window. If it is denied there too, the page is restricted: remove the public link, or make the page
+          public. If it works for you but the scan sees 403, a firewall, security plugin or bot-protection rule may answer automated requests
+          differently from browsers; check those rules.
+        </p>
+        <p>
+          Run the <Link href="/tools/internal-links-403-forbidden-checker">401/403 internal link checker</Link> on your homepage, or look at the{" "}
+          <Link href="/sample-report">sample report</Link> to see what a finished report looks like.
+        </p>
+      </>
+    ),
+  },
 ];
 
 export function getGuide(slug: string): Guide | undefined {

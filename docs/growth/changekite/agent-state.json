@@ -422,6 +422,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-01",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added guide /guides/internal-links-403-forbidden, linking to /tools/internal-links-403-forbidden-checker and /sample-report; claims checked against checks/links.ts"
+      ],
+      "metrics": {
+        "visitors_7d": 11,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }
