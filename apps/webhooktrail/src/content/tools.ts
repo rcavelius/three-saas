@@ -550,6 +550,38 @@ export const TOOLS: ToolPage[] = [
     links: [GUIDE_BITBUCKET, HELP_START, HELP_MASKING, DOCS_CUSTOM],
   },
   {
+    slug: "jira-webhook-tester",
+    title: "Jira webhook tester: inspect issue and comment events",
+    h1: "Jira webhook tester",
+    description:
+      "Use a WebhookTrail URL as a Jira webhook and inspect each event: the JSON body and the request headers, before you build your handler.",
+    intro:
+      "Jira can send events such as issue created, issue updated and comments to a webhook URL you register, as an HTTP POST with a JSON body (per Atlassian's public documentation). Use a WebhookTrail URL as the destination to see exactly what arrives before you write your handler.",
+    feature: "inspector",
+    featureName: "Capture URL and live inspector",
+    howTo: [
+      "Click Create endpoint and copy the capture URL.",
+      "In Jira, open the system webhooks settings, create a webhook with the capture URL as the URL and choose the events you want.",
+      "Create or update an issue, then open the request in the inspector to read the headers and the JSON body.",
+    ],
+    faq: [
+      {
+        q: "Does WebhookTrail verify Jira signatures or secrets?",
+        a: FAQ_NO_SIGNATURE_CHECK,
+      },
+      {
+        q: "Can I see the exact JSON Jira sent?",
+        a: "Yes. The JSON body is shown formatted, and the Raw tab shows the exact bytes as received.",
+      },
+      {
+        q: "Is there a Jira integration?",
+        a: "No. WebhookTrail treats Jira like any webhook sender: it records the request as received and does not connect to your Jira account.",
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [HELP_START, HELP_MASKING, DOCS_CUSTOM],
+  },
+  {
     slug: "replay-webhook",
     title: "Replay a webhook to your server, once or with retries",
     h1: "Replay a captured webhook",

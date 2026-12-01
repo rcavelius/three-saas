@@ -32,6 +32,7 @@ const PROVIDER_LABELS: Record<string, string> = {
   "typeform-webhook-tester": "Typeform",
   "gitlab-webhook-tester": "GitLab",
   "bitbucket-webhook-tester": "Bitbucket",
+  "jira-webhook-tester": "Jira",
 };
 const PROVIDER_SLUGS = Object.keys(PROVIDER_LABELS);
 
