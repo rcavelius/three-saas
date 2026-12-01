@@ -10,7 +10,8 @@ import { JsonLd } from "@/components/JsonLd";
 import { price, softwareApplicationJsonLd } from "@/lib/marketing";
 import { env } from "@/lib/env";
 import { CHECK_DOCS } from "@/lib/check-docs";
-import { EXAMPLE_HOST, exampleScore } from "@/lib/example-report";
+import { EXAMPLE_HOST, EXAMPLE_ISSUES, exampleScore } from "@/lib/example-report";
+import { SevGlyph } from "@/components/home/ExampleReport";
 import { TOOLS } from "@/content/tools";
 import { Explainer } from "@/components/home/Explainer";
 import { LoopVideo } from "@/components/home/LoopVideo";
@@ -116,6 +117,34 @@ export default function HomePage() {
           <a href="#scan" className="btn-primary mt-6 inline-flex">
             Scan my site <span aria-hidden="true">→</span>
           </a>
+        </section>
+
+        {/* Concrete example findings, taken from the sample report (illustrative data). */}
+        <section aria-labelledby="example-findings-title" className="tile ck-reveal col-span-2 bg-white p-7 sm:p-9 lg:col-span-12">
+          <h2 id="example-findings-title" className="display text-[2rem] leading-none sm:text-[2.75rem]">
+            What a finding looks like
+          </h2>
+          <p className="mt-3 text-sm font-semibold text-muted">Three findings from our sample report for {EXAMPLE_HOST} (illustrative data).</p>
+          <ul className="mt-5 grid gap-3 lg:grid-cols-3">
+            {EXAMPLE_ISSUES.map((issue) => (
+              <li key={issue.id} className="rounded-[20px] bg-paper-deep p-4">
+                <p className="flex items-start gap-2 font-extrabold">
+                  <SevGlyph s={issue.severity} />
+                  <span>{issue.message}</span>
+                </p>
+                <p className="mt-2 text-sm">{issue.detail}</p>
+                <p className="mt-2 text-sm"><strong>How to fix: </strong>{issue.howToFix}</p>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <a href="#scan" className="btn-primary inline-flex">
+              Scan my site <span aria-hidden="true">→</span>
+            </a>
+            <Link href="/sample-report" className="inline-flex items-center text-sm font-bold underline underline-offset-4">
+              See the full sample report
+            </Link>
+          </div>
         </section>
 
         {/* What it does, as a short silent loop: the kite scans a site, pins what is broken, scores it. */}

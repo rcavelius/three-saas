@@ -440,6 +440,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-01",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Homepage: added 'What a finding looks like' section showing the three example findings from /sample-report (from EXAMPLE_ISSUES, labelled illustrative) with #scan CTA and sample-report link; copy/layout only"
+      ],
+      "metrics": {
+        "visitors_7d": 11,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }
