@@ -1,4 +1,5 @@
 import { runPipeline } from "@/lib/engine/pipeline";
+import { mergeTables } from "@/lib/engine/merge";
 import { makeStep } from "@/lib/engine/schema";
 
 /**
@@ -551,4 +552,14 @@ export function getTool(slug: string): ToolPage | undefined {
 export function toolExample(t: ToolPage): { before: Table; after: Table } {
   const res = runPipeline(t.example.input, t.example.steps);
   return { before: t.example.input, after: res.table };
+}
+
+/** Two small made-up monthly files (different column order) merged by the real engine, with a source column. */
+export function mergeToolExample(): { files: Array<{ name: string; table: Table }>; after: Table } {
+  const files = [
+    { name: "january.csv", table: { columns: ["Month", "Customer", "Amount"], rows: [["Jan", "Maria Lopez", "1234.50"], ["Jan", "Ethan Clark", "45.00"]] } },
+    { name: "february.csv", table: { columns: ["Customer", "Amount", "Month"], rows: [["Ava Chen", "310.00", "Feb"]] } },
+  ];
+  const { table } = mergeTables(files, { looseMatch: true, sourceColumn: "source_file" });
+  return { files, after: table };
 }

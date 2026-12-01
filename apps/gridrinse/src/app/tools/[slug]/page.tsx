@@ -7,7 +7,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { ToolSampleBox } from "@/components/ToolSampleBox";
 import { toolSample } from "@/content/tool-samples";
-import { TOOLS, getTool, toolExample } from "@/content/tools";
+import { TOOLS, getTool, mergeToolExample, toolExample } from "@/content/tools";
 import { templatesForTool } from "@/content/templates";
 import { TemplateStrip } from "@/components/templates/TemplateStrip";
 import { formatBytes } from "@/lib/limits";
@@ -28,10 +28,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return pageMeta({ title: `${t.title} · GridRinse`, absoluteTitle: true, description: t.description, path: `/tools/${t.slug}`, toolSlug: t.slug });
 }
 
-function Table({ table, label }: { table: { columns: string[]; rows: string[][] }; label: "Before" | "After" }) {
+function Table({ table, label }: { table: { columns: string[]; rows: string[][] }; label: string }) {
   return (
     <div className="card-pop overflow-hidden">
-      <p className={`border-b-[3px] border-ink px-4 py-2 text-[17px] font-extrabold ${label === "After" ? "bg-mint" : "bg-pink"}`}>{label}</p>
+      <p className={`border-b-[3px] border-ink px-4 py-2 text-[17px] font-extrabold ${label.startsWith("After") ? "bg-mint" : "bg-pink"}`}>{label}</p>
       <div className="overflow-x-auto p-2.5">
         <table className="w-full border-collapse bg-surface font-mono text-[12.5px]">
           <thead>
@@ -97,6 +97,25 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
           </div>
         </section>
       )}
+
+      {t.slug === "merge-csv-files" && (() => {
+        const m = mergeToolExample();
+        return (
+          <section aria-label="Example before and after" className="mx-auto max-w-5xl px-4 pt-6 sm:px-6">
+            <p className="mb-3 text-[15px] text-ink-2">
+              <strong>Example</strong> (made-up rows): two files with the columns in a different order become one table. Columns are matched by name, and a source_file column records where each row came from.
+            </p>
+            <div className="grid gap-4 md:grid-cols-2">
+              <div className="space-y-4">
+                {m.files.map((f) => (
+                  <Table key={f.name} table={f.table} label={`Before: ${f.name}`} />
+                ))}
+              </div>
+              <Table table={m.after} label="After: one file" />
+            </div>
+          </section>
+        );
+      })()}
 
       <div className="pt-6 sm:pt-8">
         <Cleaner nextTools={nextTools} freeLimits={freeProcessingLimits()} offers={offers} pass={passOffer()} sample={{ files: sample.files, steps: sample.steps }} />

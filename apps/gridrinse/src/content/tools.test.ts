@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { TOOLS, toolExample } from "./tools";
+import { TOOLS, mergeToolExample, toolExample } from "./tools";
 
 describe("tool landing pages", () => {
   it("have unique slugs and search-sized titles and descriptions", () => {
@@ -112,6 +112,18 @@ describe("tool landing pages", () => {
     expect(ex("remove-duplicates-multiple-columns-csv").after.rows).toEqual([
       ["Ann Lee", "2026-03-01", "6"],
       ["Ann Lee", "2026-03-02", "5"],
+    ]);
+  });
+});
+
+describe("merge example", () => {
+  it("matches columns by name across files and records the source file", () => {
+    const m = mergeToolExample();
+    expect(m.after.columns).toEqual(["Month", "Customer", "Amount", "source_file"]);
+    expect(m.after.rows).toEqual([
+      ["Jan", "Maria Lopez", "1234.50", "january.csv"],
+      ["Jan", "Ethan Clark", "45.00", "january.csv"],
+      ["Feb", "Ava Chen", "310.00", "february.csv"],
     ]);
   });
 });
