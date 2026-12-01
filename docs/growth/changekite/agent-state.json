@@ -404,6 +404,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-01",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added /tools/internal-links-403-forbidden-checker (claims pinned in tools.test.ts against checks/links.ts; page cap raised 21->22). /sample-report already ends with a scan CTA ('Scan my site for free' to /#scan), so no change there."
+      ],
+      "metrics": {
+        "visitors_7d": 11,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

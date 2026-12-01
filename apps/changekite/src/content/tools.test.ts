@@ -22,7 +22,7 @@ const copy = (t: (typeof TOOLS)[number]) => [t.title, t.h1, t.description, t.int
 describe("tool landing pages", () => {
   it("have 8-20 pages with unique slugs and search-sized titles and descriptions", () => {
     expect(TOOLS.length).toBeGreaterThanOrEqual(8);
-    expect(TOOLS.length).toBeLessThanOrEqual(21);
+    expect(TOOLS.length).toBeLessThanOrEqual(22);
     expect(new Set(TOOLS.map((t) => t.slug)).size).toBe(TOOLS.length);
     expect(new Set(TOOLS.map((t) => t.title)).size).toBe(TOOLS.length);
     for (const t of TOOLS) {
@@ -190,6 +190,18 @@ describe("tool landing pages", () => {
     expect(c).toContain("if (!noindex)");
     const t = TOOLS.find((x) => x.slug === "multiple-canonical-tags-checker")!;
     expect(t.checks).toEqual(["canonical"]);
+    expect(copy(t)).toContain("reported as a notice");
+  });
+
+  it("internal links 403 page matches the internal links check", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/links.ts"), "utf8");
+    expect(c).toContain("st.status === 401 || st.status === 403");
+    expect(c).toMatch(/id: "internal-link-restricted",\s+check: "internal-links",\s+severity: "notice"/);
+    expect(c).toMatch(/id: "internal-link-nonstandard",\s+check: "internal-links",\s+severity: "notice"/);
+    expect(c).toMatch(/id: "internal-link-broken",\s+check: "internal-links",\s+severity: "critical"/);
+    expect(c).toContain("ports 80 and 443");
+    const t = TOOLS.find((x) => x.slug === "internal-links-403-forbidden-checker")!;
+    expect(t.checks).toEqual(["internal-links"]);
     expect(copy(t)).toContain("reported as a notice");
   });
 

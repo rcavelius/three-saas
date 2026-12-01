@@ -523,6 +523,28 @@ export const TOOLS: ToolPage[] = [
     guide: { href: "/guides/wrong-canonical-tag", label: "Guide: what a wrong canonical tag does" },
   },
   {
+    slug: "internal-links-403-forbidden-checker",
+    title: "Internal links returning 401 or 403? Free link access checker",
+    h1: "Internal links that return 401 or 403",
+    description:
+      "Find internal links that lead to pages answering 401 Unauthorized or 403 Forbidden, plus links on non-standard ports. Free scan, no account needed.",
+    intro:
+      "A link that sends visitors to a 403 Forbidden or 401 Unauthorized page is either a deliberately private page or a server rule that blocks the wrong thing. ChangeKite follows the internal links it finds while crawling and lists each target that answers 401 or 403, with the page that links to it, so you can tell the two cases apart.",
+    checks: ["internal-links"],
+    rules: ["internal-link-restricted", "internal-link-nonstandard", "internal-link-broken"],
+    howTo: [
+      "Enter your homepage above and run the scan.",
+      "Open Internal links in the report: restricted targets are listed with their status (401 or 403) and the page that links to them.",
+      "If the page is meant to be private, remove the public link to it. If it should be public, fix the server, firewall or plugin rule that blocks it.",
+      "Scan again to confirm the finding is gone.",
+    ],
+    faq: [
+      { q: "Is a 403 reported as broken?", a: "No. A link answering 401 or 403 is reported as a notice, because the page may be private on purpose. Other 4xx and 5xx answers are reported as broken links, which are critical." },
+      { q: "What are non-standard port links?", a: "Internal links pointing at a port other than 80 or 443, or a non-public address. ChangeKite only fetches ports 80 and 443 on public addresses, so it lists them as a notice without checking them." },
+      { q: "Can a firewall cause a 403 only for scanners?", a: "Yes, some firewalls answer automated requests differently from browsers. Open the link yourself; if it works for you, check your firewall or bot-protection rules." },
+    ],
+  },
+  {
     slug: "monitor-website-for-broken-links",
     title: "Monitor your website for broken links, with email alerts",
     h1: "Monitor your website for broken links",
