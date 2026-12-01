@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:23:19.165Z",
+  "generated_at": "2026-12-01T03:59:20.342Z",
   "product": "gridrinse",
   "sources_tracked_since": "2026-11-23T08:26:00.448Z",
   "accounts_total": 0,
@@ -74,7 +74,7 @@
     ],
     "top_countries": [
       {
-        "country": "US",
+        "country": "CN",
         "visitors": 1
       }
     ],
@@ -90,39 +90,29 @@
   },
   "last_7d": {
     "days": 7,
-    "visitors": 36,
-    "pageviews": 50,
-    "tool_users": 4,
-    "tool_runs": 5,
-    "pricing_views": 6,
+    "visitors": 10,
+    "pageviews": 13,
+    "tool_users": 1,
+    "tool_runs": 2,
+    "pricing_views": 1,
     "signup_starts": 0,
     "checkout_starts": 0,
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 50,
-        "visitors": 36
+        "count": 13,
+        "visitors": 10
       },
       "tool_used": {
-        "count": 5,
-        "visitors": 4
+        "count": 2,
+        "visitors": 1
       }
     },
     "top_pages": [
       {
         "path": "/",
-        "views": 32,
-        "visitors": 26
-      },
-      {
-        "path": "/pricing",
-        "views": 6,
-        "visitors": 4
-      },
-      {
-        "path": "/tools/remove-duplicates-csv",
-        "views": 6,
-        "visitors": 4
+        "views": 8,
+        "visitors": 8
       },
       {
         "path": "/tools/merge-csv-files",
@@ -130,17 +120,7 @@
         "visitors": 1
       },
       {
-        "path": "/tools/split-column-csv",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/for/ecommerce-exports",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/guides/dedupe-strategies",
+        "path": "/pricing",
         "views": 1,
         "visitors": 1
       },
@@ -148,18 +128,23 @@
         "path": "/templates",
         "views": 1,
         "visitors": 1
+      },
+      {
+        "path": "/tools/remove-duplicates-csv",
+        "views": 1,
+        "visitors": 1
       }
     ],
     "sources_available": true,
-    "visits": 45,
-    "bot_pageviews": 29,
-    "bot_share": 0.367,
-    "mobile_share": 0.636,
+    "visits": 12,
+    "bot_pageviews": 0,
+    "bot_share": 0,
+    "mobile_share": 0,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 44,
-        "visitors": 32
+        "visits": 11,
+        "visitors": 9
       },
       {
         "host": "google.com",
@@ -170,15 +155,15 @@
     "top_countries": [
       {
         "country": "US",
-        "visitors": 29
-      },
-      {
-        "country": "(unknown)",
-        "visitors": 4
+        "visitors": 5
       },
       {
         "country": "IE",
         "visitors": 2
+      },
+      {
+        "country": "CN",
+        "visitors": 1
       },
       {
         "country": "DE",
@@ -192,31 +177,13 @@
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 29,
-        "visitors": 24,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools/remove-duplicates-csv",
-        "visits": 6,
-        "visitors": 4,
-        "top_referrer": null
-      },
-      {
-        "path": "/pricing",
-        "visits": 5,
-        "visitors": 3,
+        "visits": 8,
+        "visitors": 8,
         "top_referrer": null
       },
       {
         "path": "/tools/merge-csv-files",
         "visits": 2,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/guides/dedupe-strategies",
-        "visits": 1,
         "visitors": 1,
         "top_referrer": null
       },
@@ -227,7 +194,7 @@
         "top_referrer": "google.com"
       },
       {
-        "path": "/for/ecommerce-exports",
+        "path": "/tools/remove-duplicates-csv",
         "visits": 1,
         "visitors": 1,
         "top_referrer": null
@@ -237,8 +204,8 @@
   },
   "last_30d": {
     "days": 30,
-    "visitors": 109,
-    "pageviews": 211,
+    "visitors": 110,
+    "pageviews": 212,
     "tool_users": 8,
     "tool_runs": 14,
     "pricing_views": 20,
@@ -247,8 +214,8 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 211,
-        "visitors": 109
+        "count": 212,
+        "visitors": 110
       },
       "signup_started": {
         "count": 7,
@@ -262,8 +229,8 @@
     "top_pages": [
       {
         "path": "/",
-        "views": 123,
-        "visitors": 93
+        "views": 124,
+        "visitors": 94
       },
       {
         "path": "/pricing",
@@ -347,15 +314,15 @@
       }
     ],
     "sources_available": true,
-    "visits": 45,
+    "visits": 46,
     "bot_pageviews": 29,
-    "bot_share": 0.121,
-    "mobile_share": 0.636,
+    "bot_share": 0.12,
+    "mobile_share": 0.618,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 44,
-        "visitors": 32
+        "visits": 45,
+        "visitors": 33
       },
       {
         "host": "google.com",
@@ -377,6 +344,10 @@
         "visitors": 2
       },
       {
+        "country": "CN",
+        "visitors": 1
+      },
+      {
         "country": "DE",
         "visitors": 1
       },
@@ -388,8 +359,8 @@
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 29,
-        "visitors": 24,
+        "visits": 30,
+        "visitors": 25,
         "top_referrer": null
       },
       {

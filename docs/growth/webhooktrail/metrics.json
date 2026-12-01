@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:23:22.681Z",
+  "generated_at": "2026-12-01T03:59:22.849Z",
   "product": "webhooktrail",
   "sources_tracked_since": "2026-11-23T08:26:02.921Z",
   "accounts_total": 0,
@@ -47,12 +47,7 @@
     "signup_starts": 0,
     "checkout_starts": 0,
     "new_accounts": 0,
-    "events": {
-      "paywall_shown": {
-        "count": 1,
-        "visitors": 1
-      }
-    },
+    "events": {},
     "top_pages": [],
     "sources_available": true,
     "visits": 0,
@@ -66,8 +61,8 @@
   },
   "last_7d": {
     "days": 7,
-    "visitors": 18,
-    "pageviews": 28,
+    "visitors": 7,
+    "pageviews": 12,
     "tool_users": 1,
     "tool_runs": 1,
     "pricing_views": 0,
@@ -76,8 +71,8 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 28,
-        "visitors": 18
+        "count": 12,
+        "visitors": 7
       },
       "pass_checkout_started": {
         "count": 1,
@@ -95,8 +90,8 @@
     "top_pages": [
       {
         "path": "/",
-        "views": 23,
-        "visitors": 18
+        "views": 7,
+        "visitors": 7
       },
       {
         "path": "/tools/replay-webhook",
@@ -115,44 +110,32 @@
       }
     ],
     "sources_available": true,
-    "visits": 22,
-    "bot_pageviews": 13,
-    "bot_share": 0.317,
-    "mobile_share": 0.333,
+    "visits": 10,
+    "bot_pageviews": 3,
+    "bot_share": 0.2,
+    "mobile_share": 0,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 22,
-        "visitors": 15
+        "visits": 10,
+        "visitors": 7
       }
     ],
     "top_countries": [
       {
         "country": "US",
-        "visitors": 11
-      },
-      {
-        "country": "(unknown)",
-        "visitors": 4
+        "visitors": 5
       },
       {
         "country": "IE",
         "visitors": 2
-      },
-      {
-        "country": "FI",
-        "visitors": 1
-      },
-      {
-        "country": "FR",
-        "visitors": 1
       }
     ],
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 19,
-        "visitors": 15,
+        "visits": 7,
+        "visitors": 7,
         "top_referrer": null
       },
       {

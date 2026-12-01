@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:23:20.959Z",
+  "generated_at": "2026-12-01T03:59:21.436Z",
   "product": "changekite",
   "sources_tracked_since": "2026-11-23T08:41:02.669Z",
   "accounts_total": 0,
@@ -39,46 +39,16 @@
   },
   "last_1d": {
     "days": 1,
-    "visitors": 0,
-    "pageviews": 0,
+    "visitors": 2,
+    "pageviews": 2,
     "tool_users": 0,
     "tool_runs": 0,
     "pricing_views": 0,
     "signup_starts": 0,
     "checkout_starts": 0,
     "new_accounts": 0,
-    "events": {},
-    "top_pages": [],
-    "sources_available": true,
-    "visits": 0,
-    "bot_pageviews": 0,
-    "bot_share": null,
-    "mobile_share": null,
-    "top_referrers": [],
-    "top_countries": [],
-    "top_landing_pages": [],
-    "utm_campaigns": []
-  },
-  "last_7d": {
-    "days": 7,
-    "visitors": 20,
-    "pageviews": 38,
-    "tool_users": 2,
-    "tool_runs": 2,
-    "pricing_views": 1,
-    "signup_starts": 0,
-    "checkout_starts": 0,
-    "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 38,
-        "visitors": 20
-      },
-      "paywall_shown": {
-        "count": 1,
-        "visitors": 1
-      },
-      "tool_used": {
         "count": 2,
         "visitors": 2
       }
@@ -86,60 +56,94 @@
     "top_pages": [
       {
         "path": "/",
-        "views": 30,
-        "visitors": 20
-      },
-      {
-        "path": "/docs",
         "views": 2,
+        "visitors": 2
+      }
+    ],
+    "sources_available": true,
+    "visits": 2,
+    "bot_pageviews": 0,
+    "bot_share": 0,
+    "mobile_share": 0,
+    "top_referrers": [
+      {
+        "host": "(direct or hidden)",
+        "visits": 2,
+        "visitors": 2
+      }
+    ],
+    "top_countries": [
+      {
+        "country": "CN",
+        "visitors": 2
+      }
+    ],
+    "top_landing_pages": [
+      {
+        "path": "/",
+        "visits": 2,
+        "visitors": 2,
+        "top_referrer": null
+      }
+    ],
+    "utm_campaigns": []
+  },
+  "last_7d": {
+    "days": 7,
+    "visitors": 11,
+    "pageviews": 15,
+    "tool_users": 1,
+    "tool_runs": 1,
+    "pricing_views": 0,
+    "signup_starts": 0,
+    "checkout_starts": 0,
+    "new_accounts": 0,
+    "events": {
+      "pageview": {
+        "count": 15,
+        "visitors": 11
+      },
+      "paywall_shown": {
+        "count": 1,
         "visitors": 1
+      },
+      "tool_used": {
+        "count": 1,
+        "visitors": 1
+      }
+    },
+    "top_pages": [
+      {
+        "path": "/",
+        "views": 13,
+        "visitors": 11
       },
       {
         "path": "/sample-report",
         "views": 2,
         "visitors": 1
-      },
-      {
-        "path": "/tools",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/help",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/guides",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/pricing",
-        "views": 1,
-        "visitors": 1
       }
     ],
     "sources_available": true,
-    "visits": 24,
-    "bot_pageviews": 20,
-    "bot_share": 0.345,
-    "mobile_share": 0.188,
+    "visits": 13,
+    "bot_pageviews": 1,
+    "bot_share": 0.063,
+    "mobile_share": 0,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 24,
-        "visitors": 16
+        "visits": 13,
+        "visitors": 11
       }
     ],
     "top_countries": [
       {
         "country": "US",
-        "visitors": 12
+        "visitors": 5
       },
       {
-        "country": "(unknown)",
-        "visitors": 5
+        "country": "CN",
+        "visitors": 2
       },
       {
         "country": "IE",
@@ -157,8 +161,8 @@
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 23,
-        "visitors": 16,
+        "visits": 12,
+        "visitors": 11,
         "top_referrer": null
       },
       {
@@ -172,8 +176,8 @@
   },
   "last_30d": {
     "days": 30,
-    "visitors": 22,
-    "pageviews": 52,
+    "visitors": 24,
+    "pageviews": 54,
     "tool_users": 2,
     "tool_runs": 2,
     "pricing_views": 3,
@@ -182,8 +186,8 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 52,
-        "visitors": 22
+        "count": 54,
+        "visitors": 24
       },
       "paywall_shown": {
         "count": 1,
@@ -201,8 +205,8 @@
     "top_pages": [
       {
         "path": "/",
-        "views": 32,
-        "visitors": 22
+        "views": 34,
+        "visitors": 24
       },
       {
         "path": "/pricing",
@@ -256,15 +260,15 @@
       }
     ],
     "sources_available": true,
-    "visits": 24,
+    "visits": 26,
     "bot_pageviews": 20,
-    "bot_share": 0.278,
-    "mobile_share": 0.188,
+    "bot_share": 0.27,
+    "mobile_share": 0.167,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 24,
-        "visitors": 16
+        "visits": 26,
+        "visitors": 18
       }
     ],
     "top_countries": [
@@ -275,6 +279,10 @@
       {
         "country": "(unknown)",
         "visitors": 7
+      },
+      {
+        "country": "CN",
+        "visitors": 2
       },
       {
         "country": "IE",
@@ -292,8 +300,8 @@
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 23,
-        "visitors": 16,
+        "visits": 25,
+        "visitors": 18,
         "top_referrer": null
       },
       {
