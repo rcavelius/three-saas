@@ -48,6 +48,11 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
               uses · <span className="text-signal">{t.featureName}</span>
               {paidOnly ? ` · ${replayPlanNames} plans, from ${replayFromPrice}${replayPassNote ? `, or ${replayPassNote}` : ""}` : " · free, no account needed"}
             </p>
+        {paidOnly && (
+            <p className="mt-4 text-[13px] text-fg-muted">
+              Replay needs a captured request to send. Capturing one takes a single click on Create endpoint, then send anything to the URL it gives you.
+            </p>
+          )}
         <div className="mt-4 flex flex-wrap items-start gap-3">
             {paidOnly ? (
               <>

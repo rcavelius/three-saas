@@ -69,6 +69,8 @@ describe("tool landing pages", () => {
     // The replay UI and the per-plan gate exist.
     expect(src("../components/inspector/ReplayPanel.tsx")).toContain("Replay once");
     expect(src("../lib/plans.ts")).toContain("replay: Boolean(features.replay)");
+    // The tool page tells visitors replay needs a captured request, placed before the buttons.
+    expect(src("../app/tools/[slug]/page.tsx")).toContain("Replay needs a captured request to send");
   });
 
   it("custom responses exist on every plan with the promised options", () => {
