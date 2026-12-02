@@ -1,18 +1,18 @@
-# ChangeKite focus — 2026-12-01
-Data: metrics generated 2026-12-01T03:59Z; visitors 7 d 11; visits 7 d 13; paid 0.
+# ChangeKite focus — 2026-12-02
+Data: metrics generated 2026-12-02T11:54Z; visitors 7 d 10; visits 7 d 12; paid 0.
 
 ## Diagnosis
-All 13 visits in 7 d are (direct or hidden); 12 landed on /, 1 on /sample-report. 7 d: 1 tool user, 1 paywall shown, 0 pricing views, 0 checkout starts. 24 h: 2 visitors, both on /. Biggest leak: visitors do not scan. Homepage lines, sample link, phone-width check and tool-page scan inputs have shipped; the next idea is closing the loop after the sample report. Sample is tiny. Site-check is clean.
+Money: NO. 7 d: 10 visitors, 1 tool user, 0 pricing views, 0 checkout starts, 0 sales. All 12 visits are (direct or hidden); 11 landed on /, 1 on /sample-report. 24 h: 1 visitor on /, on mobile. No search referrals yet. Biggest leak: visitors do not scan (9 of 10 in 7 d never did). Sample is tiny. Site-check clean.
 
 ## pages
-- /sample-report: at the end of the report, add a scan input or a clear link to the homepage scan with a line on what a scan of their own site gives. Copy and links only.
-- Add one long-tail tool page for a check not yet covered (claims pinned to code in checks/).
+- Money move: nobody lands on tool pages or guides yet, so target narrower long-tail searches: add one tool page on a specific, common site fault not yet covered (claims pinned against the checks code), with the scan form first.
+- Link the new page from /tools and the homepage.
 ## guides
-- Add one short guide on a narrow site-check question; top call scans, links the tool page and /sample-report.
+- Add one guide that pairs with that new tool page; top call links the tool page and /sample-report.
 ## convert
-- Homepage: below the scan form, show two or three concrete example findings that appear in /sample-report (copy them from it, nothing invented). Copy and layout of its own page only; no pricing or paywall code.
+- Homepage: shorten the path to the first scan: wording of the line above the scan input (what you get, no account, how long it takes), at phone width (mobile share 7 d: 10%, 24 h: 100%). Own pages only; no pricing code.
 
 ## Don't
 - No work on pricing pages, billing or paywall code.
-- Do not repeat the "We check" line, homepage sample-report link or tool-page scan inputs; shipped.
+- Do not repeat the sample-report scan call or the 'What a finding looks like' homepage section; shipped.
 - Do not read "no search visits" as "no demand": tracking is under two weeks old.
