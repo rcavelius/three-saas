@@ -259,4 +259,18 @@ describe("tool landing pages", () => {
     const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
     expect(urls).toContain("/guides/verify-gitlab-webhook-secret-token");
   });
+
+  it("links the Calendly tool page and the Calendly guide to each other and lists the guide in the sitemap", async () => {
+    const c = TOOLS.find((t) => t.slug === "calendly-webhook-tester")!;
+    expect(c.links.map((l) => l.href)).toContain("/guides/verify-calendly-webhook-signatures");
+    expect(GUIDES.map((g) => g.slug)).toContain("verify-calendly-webhook-signatures");
+    const page = src("../app/guides/verify-calendly-webhook-signatures/page.tsx");
+    expect(page).toContain("/tools/calendly-webhook-tester");
+    expect(page).toContain("/tools/send-test-webhook");
+    expect(page).toContain("Calendly-Webhook-Signature");
+    expect(page).toContain("public");
+    const { default: sitemap } = await import("@/app/sitemap");
+    const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
+    expect(urls).toContain("/guides/verify-calendly-webhook-signatures");
+  });
 });

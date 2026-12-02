@@ -72,4 +72,10 @@ export const GUIDES: Guide[] = [
     description: "The usual reasons a sender resends a webhook (non-2xx, slow answers, redirects), and how to reproduce the retries on purpose with a capture URL that answers 500.",
     updated: "2026-12-01",
   },
+  {
+    slug: "verify-calendly-webhook-signatures",
+    title: "Verify Calendly webhook signatures (Calendly-Webhook-Signature)",
+    description: "How Calendly signs webhook requests with an HMAC-SHA256 of the timestamp and raw body using your signing key, and how to debug mismatches by capturing a real request.",
+    updated: "2026-12-02",
+  },
 ];

@@ -73,6 +73,7 @@ const GUIDE_MAILGUN = { href: "/guides/verify-mailgun-webhook-signatures", label
 const GUIDE_SHOPIFY = { href: "/guides/verify-shopify-webhook-signatures", label: "Guide: verify Shopify webhook signatures" };
 const GUIDE_GITLAB = { href: "/guides/verify-gitlab-webhook-secret-token", label: "Guide: verify the GitLab webhook secret token" };
 const GUIDE_BITBUCKET = { href: "/guides/verify-bitbucket-webhook-signatures", label: "Guide: verify Bitbucket webhook signatures" };
+const GUIDE_CALENDLY = { href: "/guides/verify-calendly-webhook-signatures", label: "Guide: verify Calendly webhook signatures" };
 const GUIDE_REPLAY = { href: "/guides/test-webhook-retries-with-replay", label: "Guide: test retries and idempotency with replay" };
 const GUIDE_RETRYING = { href: "/guides/why-webhook-sender-keeps-retrying", label: "Guide: why a webhook sender keeps retrying" };
 const HELP_START = { href: "/help/getting-started", label: "Help: getting started" };
@@ -612,7 +613,7 @@ export const TOOLS: ToolPage[] = [
       },
       { q: "What are the limits?", a: freePlanFacts },
     ],
-    links: [HELP_START, HELP_MASKING, DOCS_CUSTOM],
+    links: [GUIDE_CALENDLY, HELP_START, HELP_MASKING, DOCS_CUSTOM],
   },
   {
     slug: "replay-webhook",
