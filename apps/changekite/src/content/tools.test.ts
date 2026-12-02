@@ -22,7 +22,7 @@ const copy = (t: (typeof TOOLS)[number]) => [t.title, t.h1, t.description, t.int
 describe("tool landing pages", () => {
   it("have 8-20 pages with unique slugs and search-sized titles and descriptions", () => {
     expect(TOOLS.length).toBeGreaterThanOrEqual(8);
-    expect(TOOLS.length).toBeLessThanOrEqual(22);
+    expect(TOOLS.length).toBeLessThanOrEqual(23);
     expect(new Set(TOOLS.map((t) => t.slug)).size).toBe(TOOLS.length);
     expect(new Set(TOOLS.map((t) => t.title)).size).toBe(TOOLS.length);
     for (const t of TOOLS) {
@@ -203,6 +203,17 @@ describe("tool landing pages", () => {
     const t = TOOLS.find((x) => x.slug === "internal-links-403-forbidden-checker")!;
     expect(t.checks).toEqual(["internal-links"]);
     expect(copy(t)).toContain("reported as a notice");
+  });
+
+  it("external links dead domain page matches the external links check", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/links.ts"), "utf8");
+    expect(c).toMatch(/id: "external-link-dns",\s+check: "external-links",\s+severity: "warning"/);
+    expect(c).toMatch(/id: "external-link-tls",\s+check: "external-links",\s+severity: "warning"/);
+    expect(c).toMatch(/id: "external-link-unverified",\s+check: "external-links",\s+severity: "notice"/);
+    expect(c).toContain("const UNVERIFIABLE = new Set([401, 403, 429, 999])");
+    const t = TOOLS.find((x) => x.slug === "external-links-dead-domain-checker")!;
+    expect(t.checks).toEqual(["external-links"]);
+    expect(copy(t)).toContain("grouped into one notice");
   });
 
   it("every tool page and the index are in the sitemap", () => {

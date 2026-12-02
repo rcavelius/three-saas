@@ -545,6 +545,28 @@ export const TOOLS: ToolPage[] = [
     ],
   },
   {
+    slug: "external-links-dead-domain-checker",
+    title: "Links to dead domains or bad certificates? Free external link checker",
+    h1: "External links to dead domains and expired certificates",
+    description:
+      "Find outbound links whose domain no longer resolves, whose certificate fails, or that return 404 or a server error. Free scan, no account needed.",
+    intro:
+      "Outbound links rot quietly: a partner lets a domain expire, a blog moves, a certificate lapses and visitors get a browser warning on your link. ChangeKite checks the external links it finds while crawling and lists each one whose domain does not resolve, whose certificate has a problem, or that answers with a 4xx or 5xx error, together with the page that links to it.",
+    checks: ["external-links"],
+    rules: ["external-link-dns", "external-link-tls", "external-link-broken", "external-link-server-error", "external-link-unverified"],
+    howTo: [
+      "Enter your homepage above and run the scan.",
+      "Open External links in the report: each finding names the outbound URL and the page that links to it.",
+      "Fix a mistyped domain, link to a working https address, or replace or remove links to pages that no longer exist.",
+      "Scan again to confirm the findings are gone.",
+    ],
+    faq: [
+      { q: "What does a domain that does not resolve mean?", a: "The domain name has no address any more, often because it expired or was mistyped. ChangeKite reports it as a warning with the page that links to it." },
+      { q: "Why is a link marked could not be verified instead of broken?", a: "Some sites answer automated requests with 403 or 429, time out or reset the connection. Those are grouped into one notice rather than reported as broken; open them in a browser to confirm they work." },
+      { q: "Is a 500 error on another site reported?", a: "Yes, as a warning for a server error. It may be temporary, so re-check later before removing the link." },
+    ],
+  },
+  {
     slug: "monitor-website-for-broken-links",
     title: "Monitor your website for broken links, with email alerts",
     h1: "Monitor your website for broken links",
