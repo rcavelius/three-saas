@@ -476,6 +476,54 @@ export const GUIDES: Guide[] = [
       </>
     ),
   },
+  {
+    slug: "external-links-dead-domain",
+    title: "Outbound links to dead domains or bad certificates: how to find and fix them",
+    description: "A link to another site can break without you touching anything: the domain expires, the certificate lapses or the page disappears. How to find those links and what to do with each.",
+    updated: "2026-12-02",
+    steps: [
+      { name: "Find the outbound links", text: "Scan the site with a link checker such as ChangeKite, which lists external links whose domain does not resolve, whose certificate fails or that return an error, with the page that links to them." },
+      { name: "Check each one in a browser", text: "Open the link. A domain that no longer exists or a certificate warning means visitors see the same problem." },
+      { name: "Fix or remove it", text: "Correct a mistyped domain, link to a working https address, or replace the link with the page's new address or remove it." },
+      { name: "Scan again", text: "Run the scan again to confirm the finding is gone." },
+    ],
+    body: (
+      <>
+        <p>
+          Links to other sites rot without any change on your side. A partner lets a domain expire, a blog moves, or a certificate lapses and
+          your visitors land on a browser warning.
+        </p>
+        <h2>What a scan reports</h2>
+        <ul>
+          <li>
+            <strong>Domain does not resolve:</strong> a warning. The domain may have expired or been mistyped.
+          </li>
+          <li>
+            <strong>Certificate problem:</strong> a warning. Visitors see a security warning when they follow the link.
+          </li>
+          <li>
+            <strong>404 or other 4xx:</strong> a warning; replace the link with the new address or remove it.
+          </li>
+          <li>
+            <strong>5xx server error:</strong> a warning too, but it may be temporary, so re-check later before removing the link.
+          </li>
+          <li>
+            <strong>Could not be verified:</strong> a single notice for links that answered 401, 403 or 429, timed out or reset the connection.
+            Bot-protected sites do this often, so open them in a browser to confirm.
+          </li>
+        </ul>
+        <h2>How to fix them</h2>
+        <p>
+          For a dead domain, check the spelling first. If the site is really gone, remove the link or point to an archived copy. For a
+          certificate problem, try the https address of the site; if it still warns, remove the link.
+        </p>
+        <p>
+          Run the <Link href="/tools/external-links-dead-domain-checker">external link checker</Link> on your homepage, or look at the{" "}
+          <Link href="/sample-report">sample report</Link> to see what a finished report looks like.
+        </p>
+      </>
+    ),
+  },
 ];
 
 export function getGuide(slug: string): Guide | undefined {
