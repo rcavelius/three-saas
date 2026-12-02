@@ -583,6 +583,38 @@ export const TOOLS: ToolPage[] = [
     links: [HELP_START, HELP_MASKING, DOCS_CUSTOM],
   },
   {
+    slug: "calendly-webhook-tester",
+    title: "Calendly webhook tester: inspect booking and cancel events",
+    h1: "Calendly webhook tester",
+    description:
+      "Use a WebhookTrail URL as a Calendly webhook subscription and inspect each event: the JSON body and the request headers, before you build your handler.",
+    intro:
+      "Calendly can notify a webhook URL when an invitee books or cancels a meeting, as an HTTP POST with a JSON body (per Calendly's public developer documentation). Use a WebhookTrail URL as the destination to see exactly what arrives before you write your handler.",
+    feature: "inspector",
+    featureName: "Capture URL and live inspector",
+    howTo: [
+      "Click Create endpoint and copy the capture URL.",
+      "Create a Calendly webhook subscription through Calendly's API, using the capture URL as the callback URL and choosing the events you want.",
+      "Book or cancel a test meeting, then open the request in the inspector to read the headers and the JSON body.",
+    ],
+    faq: [
+      {
+        q: "Does WebhookTrail verify Calendly signatures or signing keys?",
+        a: FAQ_NO_SIGNATURE_CHECK,
+      },
+      {
+        q: "Can I see the exact JSON Calendly sent?",
+        a: "Yes. The JSON body is shown formatted, and the Raw tab shows the exact bytes as received.",
+      },
+      {
+        q: "Is there a Calendly integration?",
+        a: "No. WebhookTrail treats Calendly like any webhook sender: it records the request as received and does not connect to your Calendly account.",
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [HELP_START, HELP_MASKING, DOCS_CUSTOM],
+  },
+  {
     slug: "replay-webhook",
     title: "Replay a webhook to your server, once or with retries",
     h1: "Replay a captured webhook",
