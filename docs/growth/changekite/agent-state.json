@@ -494,6 +494,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-02",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Homepage: added a line above the scan input saying what you get (score and issues with how to fix), no account needed, about a minute; copy only, phone-width friendly"
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }
