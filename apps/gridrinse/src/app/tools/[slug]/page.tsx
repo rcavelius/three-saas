@@ -86,7 +86,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
         {...(t.slug === "merge-csv-files" ? { chooseLabel: "Choose two or more files", sampleLabel: "Combine the 2 sample files now" } : {})}
       />
 
-      {t.slug === "remove-duplicates-csv" && ex.before.columns.length > 0 && (
+      {t.slug !== "merge-csv-files" && ex.before.columns.length > 0 && (
         <section aria-label="Example before and after" className="mx-auto max-w-5xl px-4 pt-6 sm:px-6">
           <p className="mb-3 text-[15px] text-ink-2">
             <strong>Example</strong> (made-up rows): {t.example.note}
@@ -145,19 +145,6 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
             The step that does this is called <strong>{t.stepName}</strong>. Your file is read by your browser and never sent to our servers.
           </p>
         </section>
-
-        {ex.before.columns.length > 0 && t.example.steps.length > 0 && (
-          <section aria-labelledby="example" className="mt-12">
-            <h2 id="example" className="display text-[1.9rem] sm:text-[2.3rem]">
-              Example
-            </h2>
-            <p className="mt-2 text-[15px] text-ink-2">{t.example.note} (Produced by the same cleaner as above.)</p>
-            <div className="mt-4 grid gap-4 md:grid-cols-2">
-              <Table table={ex.before} label="Before" />
-              <Table table={ex.after} label="After" />
-            </div>
-          </section>
-        )}
 
         <section aria-labelledby="faq" className="mt-12">
           <h2 id="faq" className="display text-[1.9rem] sm:text-[2.3rem]">
