@@ -739,6 +739,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-02",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New tool page /tools/convert-dd-mm-yyyy-to-yyyy-mm-dd-csv (day-first dates to YYYY-MM-DD, neighbour of fix-dates-csv, linked from it via next-tools) with bespoke sample and pinned test. Title/description review of fix-dates-csv and /templates skipped (copy already matches searches)."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 1,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

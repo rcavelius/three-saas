@@ -15,6 +15,14 @@ describe("tool landing pages", () => {
   // The examples are computed by the engine; these pin what each page promises.
   const ex = (slug: string) => toolExample(TOOLS.find((t) => t.slug === slug)!);
 
+  it("day-first dates are read as day/month and come out as YYYY-MM-DD", () => {
+    expect(ex("convert-dd-mm-yyyy-to-yyyy-mm-dd-csv").after.rows).toEqual([
+      ["INV-1", "2024-01-17"],
+      ["INV-2", "2024-04-03"],
+      ["INV-3", "2024-12-31"],
+    ]);
+  });
+
   it("remove duplicates drops the repeated row", () => {
     expect(ex("remove-duplicates-csv").after.rows).toEqual([
       ["ann@example.com", "Ann Lee", "Pro"],

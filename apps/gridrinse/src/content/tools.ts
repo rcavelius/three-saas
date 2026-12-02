@@ -138,6 +138,32 @@ export const TOOLS: ToolPage[] = [
     guide: { href: "/guides/fix-excel-dates", label: "Guide: fix dates Excel got wrong" },
   },
   {
+    slug: "convert-dd-mm-yyyy-to-yyyy-mm-dd-csv",
+    title: "Convert DD/MM/YYYY dates to YYYY-MM-DD in a CSV (free, no upload)",
+    h1: "Convert DD/MM/YYYY dates to YYYY-MM-DD",
+    description:
+      "Turn day-first dates like 17/01/2024 into 2024-01-17 across a whole CSV or Excel column, without Excel swapping day and month. Free, in your browser.",
+    intro:
+      "Day-first dates (31/12/2024) from UK, European or Australian exports get misread when a US-set Excel opens them: 03/04/2024 becomes March 4 instead of 3 April. Tell GridRinse the order is day-first and every date in the file is rewritten as YYYY-MM-DD, the format that sorts correctly and imports cleanly.",
+    stepName: "Standardize dates",
+    howTo: [
+      "Choose your CSV or Excel file above.",
+      "Open the step \"Standardize dates\" and set the order to day first (DD/MM). Leave the output format as YYYY-MM-DD, or type another one.",
+      "Check the review of changed cells, then download the cleaned file.",
+    ],
+    example: {
+      input: { columns: ["Invoice", "Due date"], rows: [["INV-1", "17/01/2024"], ["INV-2", "03/04/2024"], ["INV-3", "31/12/2024"]] },
+      steps: [makeStep({ type: "formatDates", order: "DMY" })],
+      note: "With the order set to day first, 03/04/2024 is 3 April 2024 (2024-04-03), not March 4.",
+    },
+    faq: [
+      { q: "How do I make sure 03/04/2024 is read as 3 April?", a: "Set the order in the Standardize dates step to day first. With the order on auto, a column where no value settles it (no day above 12) is flagged and GridRinse asks instead of guessing." },
+      { q: "Can I get a different output format, like DD.MM.YYYY?", a: "Yes, the step lets you type the output format using Y, M and D with - / . , : or spaces." },
+      { q: "Does it work on Excel files too?", a: "Yes, drop in a .xlsx file and it cleans the same way. The file stays in your browser." },
+    ],
+    guide: { href: "/guides/fix-excel-dates", label: "Guide: fix dates Excel got wrong" },
+  },
+  {
     slug: "clean-numbers-csv",
     title: "Remove $ signs and commas from numbers in a CSV (free)",
     h1: "Turn \"$1,234.50\" into a real number",

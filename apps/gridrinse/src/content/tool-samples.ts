@@ -90,6 +90,21 @@ const BESPOKE: Record<string, { name: string; csv: string }[]> = {
       ),
     },
   ],
+  "convert-dd-mm-yyyy-to-yyyy-mm-dd-csv": [
+    {
+      name: "convert-dd-mm-yyyy-sample.csv",
+      csv: csv(
+        ["Invoice", "Customer", "Due date"],
+        [
+          ["INV-1", "Maria Lopez", "17/01/2024"],
+          ["INV-2", "Ethan Clark", "03/04/2024"],
+          ["INV-3", "Ava Chen", "31/12/2024"],
+          ["INV-4", "Liam O'Brien", "05/06/2024"],
+          ["INV-5", "Noah Smith", "28/02/2024"],
+        ],
+      ),
+    },
+  ],
   "fix-dates-csv": [
     {
       name: "fix-dates-csv-sample.csv",
