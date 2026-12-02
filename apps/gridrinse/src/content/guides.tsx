@@ -182,6 +182,67 @@ export const GUIDES: Guide[] = [
     ),
   },
   {
+    slug: "excel-date-shows-number-45296",
+    category: "dates-numbers",
+    title: "Excel date showing as a number like 45296? How to turn it back into a date",
+    summary: "Why a date column suddenly shows five-digit numbers after a copy, export or CSV import, how to read them as real dates, and when a number is not a date at all.",
+    body: (
+      <>
+        <p>
+          <strong>Try it on your file:</strong> <Link href="/tools/fix-dates-csv">convert dates in a CSV to one format</Link>, or, for day-first columns,{" "}
+          <Link href="/tools/convert-dd-mm-yyyy-to-yyyy-mm-dd-csv">convert DD/MM/YYYY to YYYY-MM-DD</Link>. Both run in your browser and show every changed cell before you
+          download. Need a ready layout for the result? See the <Link href="/templates">spreadsheet templates</Link>.
+        </p>
+        <p>
+          You open a file and the Date column reads <code>45296</code>, <code>45297</code>, <code>45298</code>. Nothing is corrupted. Those numbers are the dates, just
+          without their date formatting.
+        </p>
+        <h2>1. What the number means</h2>
+        <p>
+          Excel stores a date as the count of days since 30 December 1899, so <code>45296</code> is 5 January 2024 and <code>45297</code> is the next day. A fraction is the
+          time of day: <code>45296.5</code> is 5 January 2024 at 12:00. The formatting (the part that shows it as a date) is separate from the number, and it is the
+          formatting that gets lost.
+        </p>
+        <h2>2. Why it happens</h2>
+        <ul>
+          <li>You pasted values only (Paste Special → Values), which drops the cell format.</li>
+          <li>A database or reporting tool wrote the raw serial number into a CSV.</li>
+          <li>The column was formatted as General or Number before the data arrived.</li>
+        </ul>
+        <h2>3. The fix inside Excel</h2>
+        <p>
+          Select the column, open <em>Format Cells</em>, and choose a Date format. That works when the cells hold real numbers. If the numbers sit in a CSV that other
+          systems will import, a displayed date is not enough: the file still contains <code>45296</code>. Rewrite the values as text dates such as{" "}
+          <code>2024-01-05</code>.
+        </p>
+        <h2>4. The fix in GridRinse</h2>
+        <ol>
+          <li>Load the CSV or Excel file.</li>
+          <li>Open the <em>Standardize dates</em> step and choose the date column explicitly.</li>
+          <li>
+            Tick <em>Treat plain numbers as Excel date serials (45296 = 2024-01-05)</em>. This is only offered for columns you pick yourself.
+          </li>
+          <li>Keep the output format as YYYY-MM-DD, or type another one, then check the review and download.</li>
+        </ol>
+        <p>A value with a time part, such as <code>45296.5</code>, comes out as <code>2024-01-05 12:00:00</code>.</p>
+        <h2>5. When a number is not a date</h2>
+        <p>
+          Order numbers, quantities and IDs are numbers too, and <code>45296</code> could just as well be an order number. That is why the option is off by default and
+          never applied to automatically detected columns. Turn it on only for a column you know holds dates, such as one titled Date, Created or Due.
+        </p>
+        <h2>6. A quick sanity check</h2>
+        <p>
+          Dates from 2020 to 2030 are roughly 43800 to 47800. If your column shows numbers in that range and the header says Date, it is almost certainly serial dates.
+          Mixed columns are handled value by value: text dates in the same column are still read as dates, and values that cannot be read are listed as warnings and left
+          unchanged. For text dates that could be day-first or month-first, see <Link href="/guides/fix-excel-dates">fixing dates Excel got wrong</Link>.
+        </p>
+        <p>
+          <Link href="/tools/fix-dates-csv">Open the date tool</Link>
+        </p>
+      </>
+    ),
+  },
+  {
     slug: "dedupe-strategies",
     category: "cleaning",
     title: "Removing duplicates without losing the rows you need",

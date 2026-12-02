@@ -76,3 +76,14 @@ describe("tool page samples", () => {
     expect(wb.table.rows.length).toBeGreaterThan(10);
   });
 });
+
+import { excelSerialToDate } from "@/lib/engine";
+import { GUIDES } from "@/content/guides";
+
+describe("guide excel-date-shows-number-45296", () => {
+  it("exists and its serial claims match the engine", () => {
+    expect(GUIDES.some((g) => g.slug === "excel-date-shows-number-45296")).toBe(true);
+    expect(excelSerialToDate(45296)).toEqual({ y: 2024, m: 1, d: 5 });
+    expect(excelSerialToDate(45296.5)).toEqual({ y: 2024, m: 1, d: 5, time: "12:00:00" });
+  });
+});

@@ -757,6 +757,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-02",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New guide /guides/excel-date-shows-number-45296 (Excel date serials like 45296 back to real dates; links /tools/fix-dates-csv, /tools/convert-dd-mm-yyyy-to-yyyy-mm-dd-csv, /templates, /guides/fix-excel-dates) with pinned test"
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 1,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }
