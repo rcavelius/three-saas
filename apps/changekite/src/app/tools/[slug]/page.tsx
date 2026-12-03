@@ -9,6 +9,7 @@ import { ExampleLinkCheck } from "@/components/home/ExampleLinkCheck";
 import { FROM_PRICE, PLAN_SUMMARY, TOOLS, getTool } from "@/content/tools";
 import { CHECK_DOCS } from "@/lib/check-docs";
 import { env } from "@/lib/env";
+import { EXAMPLE_HOST, EXAMPLE_ISSUES } from "@/lib/example-report";
 import type { ChangeKind } from "@/lib/monitoring/diff";
 
 export function generateStaticParams() {
@@ -116,6 +117,9 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
           {/* The form comes before the explanation, so it is on a phone's first screen. */}
           <div className="lg:col-start-1 lg:row-start-2">
             <Scanner layout="tile" cta={TOOL_CTA[t.slug]} offer={offer} resultsId="scan-results" />
+            <p className="mt-3 text-sm font-semibold" data-testid="scan-preview">
+              What a scan returns (illustrative example, {EXAMPLE_HOST}): {EXAMPLE_ISSUES.length} fixes, such as “{EXAMPLE_ISSUES[0]!.message}” ({EXAMPLE_ISSUES[0]!.severity}), each with how to fix it.
+            </p>
             <p className="mt-3 text-sm font-semibold">
               <Link href="/sample-report" className="underline underline-offset-4">
                 See a finished report
