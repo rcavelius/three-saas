@@ -38,6 +38,14 @@ export default function TemplatesIndex() {
           </Link>
           .
         </p>
+        <p className="mt-4">
+          <Link href="/tools/clean-numbers-csv" className="btn-pop inline-block px-5 py-3 text-[16px] font-extrabold">
+            Try the cleaner on a sample file, free
+          </Link>
+          <span className="mt-2 block text-[14.5px] font-medium">
+            Opens a free tool with a built-in sample, so you see the before and after without uploading anything.
+          </span>
+        </p>
       </PageHero>
 
       <div className="mx-auto max-w-[1400px] px-4 py-12 sm:px-8 sm:py-16">
