@@ -524,6 +524,44 @@ export const GUIDES: Guide[] = [
       </>
     ),
   },
+  {
+    slug: "sitemap-wrong-host",
+    title: "Sitemap lists www or http URLs: how to fix a sitemap on the wrong host",
+    description: "After a move to www, a new domain or HTTPS, a sitemap generator often keeps writing the old host. How to spot it and fix the generator setting.",
+    updated: "2026-12-03",
+    steps: [
+      { name: "Open your sitemap", text: "Load /sitemap.xml and read the host in the <loc> entries: www or not, http or https, old or new domain." },
+      { name: "Compare with your real host", text: "The host in the entries should be the one your site finally serves, the one visitors end up on after redirects." },
+      { name: "Change the generator's site URL", text: "Set the base or site URL option of your sitemap plugin, framework config or build script to that host and regenerate the file." },
+      { name: "Scan again", text: "Run the scan again and confirm the warning is gone." },
+    ],
+    body: (
+      <>
+        <p>
+          www.example.com and example.com are different hosts, and so are http:// and https:// addresses. A sitemap should list URLs on the same
+          host it is served from. After a migration the generator often still writes the old one, so every entry points somewhere your site now
+          redirects.
+        </p>
+        <h2>What ChangeKite reports</h2>
+        <p>
+          ChangeKite reads your sitemap, samples a few of the URLs it lists and compares their host with your site's host. If they differ it
+          shows a warning, &ldquo;The sitemap lists URLs on a different host&rdquo;, with up to three example URLs. Because it is a sample, one
+          example usually means the generator uses the wrong host for the whole file. Sampled URLs that redirect or error are reported
+          separately as URLs that do not return 200.
+        </p>
+        <h2>How to fix it</h2>
+        <p>
+          Pick the one host your site really uses, redirect the others to it, and set that host in the generator's base URL setting. Regenerate
+          the sitemap, reload it and check that every entry uses the final host. Then scan again.
+        </p>
+        <p>
+          Try the <Link href="/tools/sitemap-wrong-host-checker">sitemap wrong host checker</Link>, read the guide on{" "}
+          <Link href="/guides/sitemap-urls-redirect-or-404">sitemap URLs that redirect or return 404</Link>, or look at the{" "}
+          <Link href="/sample-report">sample report</Link> to see what a finished report looks like.
+        </p>
+      </>
+    ),
+  },
 ];
 
 export function getGuide(slug: string): Guide | undefined {
