@@ -512,6 +512,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-03",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added /tools/sitemap-wrong-host-checker (claims pinned in tools.test.ts against checks/site.ts; page cap raised 23->24). metrics.json was ~26h old."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

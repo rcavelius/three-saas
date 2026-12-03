@@ -22,7 +22,7 @@ const copy = (t: (typeof TOOLS)[number]) => [t.title, t.h1, t.description, t.int
 describe("tool landing pages", () => {
   it("have 8-20 pages with unique slugs and search-sized titles and descriptions", () => {
     expect(TOOLS.length).toBeGreaterThanOrEqual(8);
-    expect(TOOLS.length).toBeLessThanOrEqual(23);
+    expect(TOOLS.length).toBeLessThanOrEqual(24);
     expect(new Set(TOOLS.map((t) => t.slug)).size).toBe(TOOLS.length);
     expect(new Set(TOOLS.map((t) => t.title)).size).toBe(TOOLS.length);
     for (const t of TOOLS) {
@@ -214,6 +214,16 @@ describe("tool landing pages", () => {
     const t = TOOLS.find((x) => x.slug === "external-links-dead-domain-checker")!;
     expect(t.checks).toEqual(["external-links"]);
     expect(copy(t)).toContain("grouped into one notice");
+  });
+
+  it("sitemap wrong host page matches the sitemap check", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/site.ts"), "utf8");
+    expect(c).toMatch(/id: "sitemap-off-host",\s+check: "sitemap",\s+severity: "warning"/);
+    expect(c).toContain("offHost.slice(0, 3)");
+    expect(c).toContain("!siteHosts.includes(new URL(s.url).hostname.toLowerCase())");
+    const t = TOOLS.find((x) => x.slug === "sitemap-wrong-host-checker")!;
+    expect(t.checks).toEqual(["sitemap"]);
+    expect(copy(t)).toContain("up to three example URLs");
   });
 
   it("every tool page and the index are in the sitemap", () => {

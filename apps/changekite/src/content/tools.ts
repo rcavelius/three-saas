@@ -54,6 +54,29 @@ const freeScope = `A free scan reads up to ${L.maxPages} pages, ${L.maxDepth} cl
 
 export const TOOLS: ToolPage[] = [
   {
+    slug: "sitemap-wrong-host-checker",
+    title: "Sitemap lists www or http URLs? Free sitemap host checker",
+    h1: "Sitemap URLs on the wrong host (www, non-www or http)",
+    description:
+      "Find sitemap entries that point to a different host than your site, such as www vs non-www or an old domain. Free scan, no account needed.",
+    intro:
+      "A sitemap should list URLs on the same host it is served from. After a move to www, a new domain or HTTPS, a generator often keeps writing the old host. ChangeKite reads your sitemap, compares the hosts of the URLs it samples with your site's host, and warns when they differ, showing example URLs.",
+    checks: ["sitemap"],
+    rules: ["sitemap-off-host", "sitemap-bad-urls", "sitemap-invalid"],
+    howTo: [
+      "Enter your homepage above (not the sitemap URL) and run the scan.",
+      "Open XML sitemap in the report: a warning about URLs on a different host shows up to three example URLs.",
+      "Change the base or site URL setting of your sitemap generator to the host your site really uses, then regenerate the sitemap.",
+      "Scan again to confirm the warning is gone.",
+    ],
+    faq: [
+      { q: "Does it check every URL in the sitemap?", a: "No. It samples a few listed URLs, so one example in the report usually means the generator uses the wrong host for the whole file." },
+      { q: "Is www versus non-www a different host?", a: "Yes. www.example.com and example.com are different hosts. If your site redirects one to the other, list only the final one." },
+      { q: "How serious is it?", a: "It is reported as a warning. Listed URLs that redirect or error are reported separately as sitemap URLs that do not return 200." },
+    ],
+    guide: { href: "/guides/sitemap-urls-redirect-or-404", label: "Guide: sitemap URLs that redirect or return 404" },
+  },
+  {
     slug: "broken-link-checker",
     title: "Free broken link checker: find dead links on your website",
     h1: "Broken link checker",
