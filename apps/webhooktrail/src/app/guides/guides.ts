@@ -78,4 +78,10 @@ export const GUIDES: Guide[] = [
     description: "How Calendly signs webhook requests with an HMAC-SHA256 of the timestamp and raw body using your signing key, and how to debug mismatches by capturing a real request.",
     updated: "2026-12-02",
   },
+  {
+    slug: "verify-hubspot-webhook-signatures",
+    title: "Verify HubSpot webhook signatures (X-HubSpot-Signature-v3)",
+    description: "How HubSpot signs webhook requests with an HMAC-SHA256 of the method, URI, raw body and timestamp using your app's client secret, and how to debug mismatches by capturing a real request.",
+    updated: "2026-12-03",
+  },
 ];
