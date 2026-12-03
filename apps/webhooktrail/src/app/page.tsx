@@ -34,6 +34,7 @@ const PROVIDER_LABELS: Record<string, string> = {
   "bitbucket-webhook-tester": "Bitbucket",
   "jira-webhook-tester": "Jira",
   "calendly-webhook-tester": "Calendly",
+  "hubspot-webhook-tester": "HubSpot",
 };
 const PROVIDER_SLUGS = Object.keys(PROVIDER_LABELS);
 

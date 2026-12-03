@@ -511,6 +511,24 @@
         "checkout_starts_7d": 1,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-03",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added /tools/hubspot-webhook-tester (long-tail provider page, create-endpoint button, listed under Provider testing on /tools and in homepage provider row, tests pinned, tool cap 28)"
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 1,
+        "active_paid": 0
+      }
     }
   ]
 }

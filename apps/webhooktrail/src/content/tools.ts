@@ -616,6 +616,38 @@ export const TOOLS: ToolPage[] = [
     links: [GUIDE_CALENDLY, HELP_START, HELP_MASKING, DOCS_CUSTOM],
   },
   {
+    slug: "hubspot-webhook-tester",
+    title: "HubSpot webhook tester: inspect webhook subscription events",
+    h1: "HubSpot webhook tester",
+    description:
+      "Use a WebhookTrail URL as a HubSpot webhook target and inspect each notification: the JSON body and the request headers, before you build your handler.",
+    intro:
+      "HubSpot can send webhook notifications to a target URL as an HTTP POST with a JSON body when records you subscribed to change (per HubSpot's public developer documentation). Use a WebhookTrail URL as the target to see exactly what arrives before you write your handler.",
+    feature: "inspector",
+    featureName: "Capture URL and live inspector",
+    howTo: [
+      "Click Create endpoint and copy the capture URL.",
+      "In your HubSpot app's webhook settings, set the capture URL as the target URL and subscribe to the events you want.",
+      "Trigger a change in a test account, then open the request in the inspector to read the headers and the JSON body.",
+    ],
+    faq: [
+      {
+        q: "Does WebhookTrail verify HubSpot signatures?",
+        a: FAQ_NO_SIGNATURE_CHECK,
+      },
+      {
+        q: "Can I see the exact JSON HubSpot sent?",
+        a: "Yes. The JSON body is shown formatted, and the Raw tab shows the exact bytes as received.",
+      },
+      {
+        q: "Is there a HubSpot integration?",
+        a: "No. WebhookTrail treats HubSpot like any webhook sender: it records the request as received and does not connect to your HubSpot account.",
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [HELP_START, HELP_MASKING, DOCS_CUSTOM],
+  },
+  {
     slug: "replay-webhook",
     title: "Replay a webhook to your server, once or with retries",
     h1: "Replay a captured webhook",
