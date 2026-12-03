@@ -793,6 +793,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-03",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New tool page /tools/convert-mm-dd-yyyy-to-dd-mm-yyyy-csv (US month-first dates to DD/MM/YYYY, date neighbour of fix-dates-csv, shown in its next-tools links) with bespoke sample and pinned test. Templates first-screen idea left to the convert agent."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "tool_users_7d": 2,
+        "pricing_views_7d": 1,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

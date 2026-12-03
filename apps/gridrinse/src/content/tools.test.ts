@@ -23,6 +23,14 @@ describe("tool landing pages", () => {
     ]);
   });
 
+  it("month-first dates are read as month/day and come out as DD/MM/YYYY", () => {
+    expect(ex("convert-mm-dd-yyyy-to-dd-mm-yyyy-csv").after.rows).toEqual([
+      ["INV-1", "17/01/2024"],
+      ["INV-2", "04/03/2024"],
+      ["INV-3", "31/12/2024"],
+    ]);
+  });
+
   it("remove duplicates drops the repeated row", () => {
     expect(ex("remove-duplicates-csv").after.rows).toEqual([
       ["ann@example.com", "Ann Lee", "Pro"],
