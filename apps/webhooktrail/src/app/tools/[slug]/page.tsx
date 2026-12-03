@@ -50,7 +50,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
             </p>
         {paidOnly && (
             <p className="mt-4 text-[13px] text-fg-muted">
-              Replay needs a captured request to send. Capturing one takes a single click on Create endpoint, then send anything to the URL it gives you.
+              Replay needs a captured request to send. Capturing one takes a single click on Create endpoint, then send anything to the URL it gives you. The request appears live in the inspector with its method, headers and body, ready to replay once you have an account.
             </p>
           )}
         <div className="mt-4 flex flex-wrap items-start gap-3">
