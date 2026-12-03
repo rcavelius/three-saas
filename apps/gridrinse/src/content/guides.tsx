@@ -19,6 +19,50 @@ export interface Guide {
 
 export const GUIDES: Guide[] = [
   {
+    slug: "bank-export-wont-sum-in-budget-spreadsheet",
+    category: "dates-numbers",
+    title: "Bank export won\u2019t add up in your budget spreadsheet? Fix amounts that are really text",
+    summary: "Why pasted bank transactions show a total of 0 or sort in the wrong order, how to turn $1,234.50 and (45.00) into real numbers first, and where to paste them.",
+    body: (
+      <>
+        <p>
+          <strong>Try it on your file:</strong> <Link href="/tools/clean-numbers-csv">clean currency and number formats in a CSV</Link>, then paste the result into a
+          ready-made layout from the <Link href="/templates">budget spreadsheet templates</Link>. The cleaner runs in your browser and shows every change before you download.
+        </p>
+        <p>
+          You paste a month of bank or card transactions into a budget spreadsheet and the total says 0, or the biggest expense sorts below the smallest. The sheet is not
+          broken: the amounts arrived as text.
+        </p>
+        <h2>1. How to spot it</h2>
+        <p>
+          Text amounts usually sit on the left of the cell, can show a small green warning triangle in Excel, and are skipped by SUM. Common causes are a currency symbol
+          (<code>$45.00</code>), a thousands separator (<code>1,234.50</code>), a negative written as <code>(45.00)</code> or <code>45.00-</code>, or a space that came along
+          with the export.
+        </p>
+        <h2>2. Clean the amounts before you paste</h2>
+        <p>
+          The number step removes currency symbols and codes, thousands separators and accounting negatives, and turns <code>(45.00)</code> into <code>-45.00</code>. Values
+          it cannot read are left unchanged and counted in a warning, so nothing becomes a wrong number silently. If your bank uses a decimal comma, tick{" "}
+          <em>Input uses a decimal comma</em>. More detail: <Link href="/guides/currency-and-number-formats">currency and number formats</Link>.
+        </p>
+        <h2>3. Dates the same way</h2>
+        <p>
+          Transaction dates often come as text too, and a budget that groups by month needs real dates. See{" "}
+          <Link href="/tools/fix-dates-csv">fix dates in a CSV</Link> and <Link href="/guides/fix-excel-dates">fixing Excel dates</Link>.
+        </p>
+        <h2>4. Where to paste them</h2>
+        <p>
+          The <Link href="/templates/annual-budget-planner">2027 budget planner</Link> has a Transactions sheet with date, description, category and amount. It expects amounts
+          entered as positive numbers, because the category decides whether money is coming in or going out; so check which sign your bank uses for spending before you paste.
+          Templates are made with AI assistance and are a one-time purchase.
+        </p>
+        <p>
+          <Link href="/">Open the cleaner</Link>
+        </p>
+      </>
+    ),
+  },
+  {
     slug: "leading-zeros-disappear-csv",
     category: "cleaning",
     title: "Leading zeros disappearing from zip codes and IDs in a CSV? How to keep them",

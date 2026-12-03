@@ -811,6 +811,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-03",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New guide /guides/bank-export-wont-sum-in-budget-spreadsheet (bank amounts that are text, clean numbers/dates first, paste into the budget planner) with top call linking /tools/clean-numbers-csv and /templates; pinned existence test"
+      ],
+      "metrics": {
+        "visitors_7d": 9,
+        "tool_users_7d": 2,
+        "pricing_views_7d": 1,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

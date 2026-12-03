@@ -87,3 +87,9 @@ describe("guide excel-date-shows-number-45296", () => {
     expect(excelSerialToDate(45296.5)).toEqual({ y: 2024, m: 1, d: 5, time: "12:00:00" });
   });
 });
+
+describe("guide bank-export-wont-sum-in-budget-spreadsheet", () => {
+  it("exists", () => {
+    expect(GUIDES.some((g) => g.slug === "bank-export-wont-sum-in-budget-spreadsheet")).toBe(true);
+  });
+});
