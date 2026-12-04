@@ -590,6 +590,29 @@ export const TOOLS: ToolPage[] = [
     ],
   },
   {
+    slug: "pages-blocked-by-robots-txt-checker",
+    title: "Which linked pages does robots.txt block? Free crawl checker",
+    h1: "Linked pages that robots.txt disallows",
+    description:
+      "Find out how many pages your site links to that robots.txt disallows, with example URLs, so a stray rule does not hide pages you want indexed. Free scan.",
+    intro:
+      "A robots.txt rule meant for one folder can quietly cover pages you want in search. ChangeKite reads your robots.txt, skips every linked URL it disallows, and reports how many it skipped with up to five example URLs, so you can check each one is blocked on purpose.",
+    checks: ["crawl", "robots"],
+    rules: ["crawl-robots-skipped", "robots-blocks-all"],
+    howTo: [
+      "Enter your homepage above and run the scan.",
+      "Open Crawl in the report: the notice gives the number of linked URLs not crawled because robots.txt disallows them, with example URLs.",
+      "If a listed URL should be in search results, narrow or remove the Disallow rule that matches it.",
+      "Scan again to confirm the notice lists only pages you meant to block.",
+    ],
+    faq: [
+      { q: "Is a blocked page an error?", a: "No. It is reported as a notice, because blocking pages such as admin or cart areas is often intentional. Pages you want in search results should not be disallowed." },
+      { q: "Does ChangeKite crawl pages my robots.txt disallows?", a: "No. It follows the rules for ChangeKiteBot, or the * group when there is none, and never requests disallowed URLs, so those pages are not checked for other problems." },
+      { q: "What if robots.txt blocks the whole site?", a: "Then the robots.txt check reports a critical finding, because User-agent: * with Disallow: / removes every page from crawling." },
+    ],
+    guide: { href: "/guides/robots-txt-blocking-search-engines", label: "Guide: robots.txt blocking search engines" },
+  },
+  {
     slug: "monitor-website-for-broken-links",
     title: "Monitor your website for broken links, with email alerts",
     h1: "Monitor your website for broken links",
