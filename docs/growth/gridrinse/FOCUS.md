@@ -1,18 +1,15 @@
-# GridRinse focus — 2026-12-03
-Data: metrics generated 2026-12-02T11:53Z (stale, ~26 h; last known); visitors 7 d 10; visits 7 d 12; paid 0.
+# GridRinse focus — 2026-12-04
+Data: metrics generated 2026-12-03T15:58Z; visitors 7 d 9; visits 7 d 11; paid 0.
 
 ## Diagnosis
-Money: NO (last known). 10 visitors, 2 tool users in 7 d; 2 visits from google.com (/templates, /tools/fix-dates-csv); 8 of 10 never try the tool. Metrics are stale, so no new conclusions; tiny sample. Yesterday's tactic (date neighbour + visible sample on fix-dates-csv) shipped, so today rotates to the templates entry point.
+Money: NO. 9 visitors, 2 tool users in 7 d; 6 of 9 land on / direct, 2 visits came from google.com (/templates, /tools/fix-dates-csv). 7 of 9 never try the tool. Sample is tiny. Yesterday's templates-sample tactic shipped; today rotates to the homepage entry.
 
 ## pages
-- Money move: /templates got a google.com visit. Make the first screen show what one template gives and link each to the matching tool page. Own pages only.
-- Add one more narrow date-cleaning neighbour of fix-dates-csv not yet covered, linked from fix-dates-csv and /tools.
+- Add one narrow neighbour of /tools/merge-csv-files (one visitor landed there twice) or /tools/remove-duplicates-csv, linked from both and from /tools.
 ## guides
-- Add one short guide on a spreadsheet budget/template problem that leads to /templates; top call links /templates and one tool page.
+- Add one short guide for a merge-files problem; top call links /tools/merge-csv-files and one more tool page.
 ## convert
-- Money move (different from yesterday): on /templates, add a visible "try the cleaner on a sample" link for search arrivals, copy and links only; no pricing or paywall code.
+- Money move (new): homepage first screen — make a free sample action for the top tools visible without scrolling and link each to its /tools/* page. Copy and links on your own pages only; no pricing or paywall code.
 
 ## Don't
-- No work on pricing pages, billing or paywall code.
-- Do not repeat the before/after example, trust line, phone-width first button, or the fix-dates-csv sample; shipped.
-- Do not read "no search visits" as "no demand".
+- No pricing, billing or paywall work. Do not repeat the /templates sample button, before/after example or fix-dates samples; shipped. Do not read "no search visits" as "no demand".
