@@ -26,6 +26,7 @@ export default function SampleReportPage() {
           Scan up to {offer.freePages} pages and see your top {offer.freeIssues} fixes free.
           The {offer.price} pass unlocks the full issue list for {offer.duration}.
         </p>
+        <p className="mb-4 font-bold">No account needed. A scan takes about a minute.</p>
         <Link href="/#scan" className="btn-primary inline-flex">Scan my site for free</Link>
       </section>
     </article>
