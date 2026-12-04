@@ -65,6 +65,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
   const t = getTool(slug);
   if (!t) notFound();
   const ex = toolExample(t);
+  const isMerge = t.slug === "merge-csv-files" || t.slug === "merge-excel-files";
   const at = TOOLS.findIndex((x) => x.slug === t.slug);
   const nextTools = [1, 2, 3].flatMap((n) => { const x = TOOLS[(at + n) % TOOLS.length]; return x ? [{ slug: x.slug, label: x.h1 }] : []; });
   const others = TOOLS.filter((o) => o.slug !== t.slug);
@@ -83,10 +84,10 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
       </PageHero>
 
       <ToolSampleBox files={sample.files.map((f) => f.name)} xlsxName={sample.xlsx ? sample.files[0]!.name.replace(/\.csv$/, ".xlsx") : undefined}
-        {...(t.slug === "merge-csv-files" ? { chooseLabel: "Choose two or more files", sampleLabel: "Combine the 2 sample files now" } : {})}
+        {...(isMerge ? { chooseLabel: "Choose two or more files", sampleLabel: "Combine the 2 sample files now" } : {})}
       />
 
-      {t.slug !== "merge-csv-files" && ex.before.columns.length > 0 && (
+      {!isMerge && ex.before.columns.length > 0 && (
         <section aria-label="Example before and after" className="mx-auto max-w-5xl px-4 pt-6 sm:px-6">
           <p className="mb-3 text-[15px] text-ink-2">
             <strong>Example</strong> (made-up rows): {t.example.note}
@@ -98,7 +99,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
         </section>
       )}
 
-      {t.slug === "merge-csv-files" && (() => {
+      {isMerge && (() => {
         const m = mergeToolExample();
         return (
           <section aria-label="Example before and after" className="mx-auto max-w-5xl px-4 pt-6 sm:px-6">
@@ -123,9 +124,9 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
 
       <p className="mx-auto mt-4 max-w-5xl px-4 text-[15px] text-ink-2 sm:px-6">
         What happens to your file: it is opened in your browser and not uploaded. {t.slug === "remove-duplicates-csv" ? "You see the cleaned rows, the original and the removed rows before you download a new file; your original is not changed." : "You review the result before you download a new file; your original is not changed."}
-        {t.slug === "merge-csv-files" && (
+        {isMerge && (
           <>
-            {" "}After merging, <Link href="/tools/remove-duplicates-csv" className="underline">remove duplicate rows</Link> from the combined file.
+            {" "}After merging, <Link href="/tools/remove-duplicates-csv" className="underline">remove duplicate rows</Link> from the combined file. {t.slug === "merge-csv-files" ? <>Merging Excel workbooks? See <Link href="/tools/merge-excel-files" className="underline">merge Excel files</Link>.</> : <>Working with CSV exports? See <Link href="/tools/merge-csv-files" className="underline">merge CSV files</Link>.</>}
           </>
         )}
       </p>

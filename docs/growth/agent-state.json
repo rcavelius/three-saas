@@ -847,6 +847,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-04",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New tool page /tools/merge-excel-files (neighbour of merge-csv-files) with two sample files, cross-links to/from /tools/merge-csv-files, listed on /tools, pinned test"
+      ],
+      "metrics": {
+        "visitors_7d": 9,
+        "tool_users_7d": 2,
+        "pricing_views_7d": 1,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

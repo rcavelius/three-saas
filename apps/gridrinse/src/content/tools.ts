@@ -240,6 +240,32 @@ export const TOOLS: ToolPage[] = [
     guide: { href: "/guides/merge-csv-files", label: "Guide: merging CSV files" },
   },
   {
+    slug: "merge-excel-files",
+    title: "Merge multiple Excel files into one sheet (free, no upload)",
+    h1: "Merge several Excel files into one",
+    description:
+      "Combine monthly .xlsx or .xls workbooks into one table. Columns are matched by name even when the order differs; save as .xlsx or CSV. Free, in your browser.",
+    intro:
+      "Twelve monthly Excel workbooks, one report. Choose several .xlsx, .xls or .csv files at once and GridRinse stacks the rows into one table, matching columns by name instead of position, with no copy and paste between workbooks.",
+    stepName: "Merge (choose more than one file)",
+    howTo: [
+      "Choose two or more Excel files above (for a workbook with several sheets, pick the sheet to use for each file).",
+      "Keep \"Merge into one table\" selected and check how the columns were matched.",
+      "Review the result, then in \"Download your file\" choose Excel (.xlsx) or CSV.",
+    ],
+    example: {
+      input: { columns: ["Month", "Customer", "Amount"], rows: [["Jan", "Maria Lopez", "1234.50"], ["Feb", "Ethan Clark", "45.00"]] },
+      steps: [],
+      note: "Two monthly files become one table with a shared header.",
+    },
+    faq: [
+      { q: "Can I merge .xlsx and .csv files together?", a: "Yes. GridRinse opens .xlsx, .xlsm, .xls, .ods, .csv, .tsv and .txt files, and files of different types can be merged in one go." },
+      { q: "What if a workbook has several sheets?", a: "Each file uses one sheet. Pick the sheet in the file's settings after you add it; to combine several sheets of one workbook, add the file once per sheet." },
+      { q: "How many files can I combine?", a: "3 files at once are free. The $5 day pass covers 20 files for 24 hours. Pro covers 20 files and Business covers 100." },
+    ],
+    guide: { href: "/guides/merge-csv-files", label: "Guide: merging CSV files" },
+  },
+  {
     slug: "csv-to-excel",
     title: "Convert CSV to Excel (XLSX) online, free and private",
     h1: "Convert a CSV file to Excel (XLSX)",

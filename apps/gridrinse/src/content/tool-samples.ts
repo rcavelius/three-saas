@@ -182,6 +182,30 @@ const BESPOKE: Record<string, { name: string; csv: string }[]> = {
       ),
     },
   ],
+  "merge-excel-files": [
+    {
+      name: "merge-excel-files-sample-january.csv",
+      csv: csv(
+        ["Month", "Customer", "Amount"],
+        [
+          ["Jan", "Maria Lopez", "1234.50"],
+          ["Jan", "Ethan Clark", "45.00"],
+          ["Jan", "Aiko Tanaka", "2005.00"],
+        ],
+      ),
+    },
+    {
+      name: "merge-excel-files-sample-february.csv",
+      csv: csv(
+        ["customer", "AMOUNT", "month"],
+        [
+          ["Sofia Rossi", "1050.00", "Feb"],
+          ["Grace Kim ", "880.00", "Feb"],
+          ["Lucas Silva", "199.95", "Feb"],
+        ],
+      ),
+    },
+  ],
   "split-column-csv": [
     {
       name: "split-column-csv-sample.csv",

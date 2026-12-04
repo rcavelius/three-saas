@@ -143,3 +143,21 @@ describe("merge example", () => {
     ]);
   });
 });
+
+describe("merge Excel files page", () => {
+  it("is registered and its sample files match the merge example's columns by name", async () => {
+    const { mergeTables } = await import("@/lib/engine/merge");
+    const { toolSample } = await import("./tool-samples");
+    const t = TOOLS.find((x) => x.slug === "merge-excel-files")!;
+    expect(toolSample(t).files).toHaveLength(2);
+    const m = mergeTables(
+      [
+        { name: "a", table: { columns: ["Month", "Customer", "Amount"], rows: [["Jan", "A", "1"]] } },
+        { name: "b", table: { columns: ["customer", "AMOUNT", "month"], rows: [["B", "2", "Feb"]] } },
+      ],
+      { looseMatch: true, sourceColumn: null },
+    );
+    expect(m.table.columns).toEqual(["Month", "Customer", "Amount"]);
+    expect(m.table.rows).toEqual([["Jan", "A", "1"], ["Feb", "B", "2"]]);
+  });
+});
