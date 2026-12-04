@@ -117,7 +117,7 @@ describe("tool landing pages", () => {
   });
 
   it("PayPal, SendGrid and Mailgun pages stay honest about signatures and integrations", () => {
-    for (const slug of ["paypal-webhook-tester", "sendgrid-webhook-tester", "mailgun-webhook-tester", "zapier-webhook-tester", "typeform-webhook-tester", "gitlab-webhook-tester", "bitbucket-webhook-tester", "jira-webhook-tester", "calendly-webhook-tester", "hubspot-webhook-tester"]) {
+    for (const slug of ["paypal-webhook-tester", "sendgrid-webhook-tester", "mailgun-webhook-tester", "zapier-webhook-tester", "typeform-webhook-tester", "gitlab-webhook-tester", "bitbucket-webhook-tester", "jira-webhook-tester", "calendly-webhook-tester", "hubspot-webhook-tester", "linear-webhook-tester"]) {
       const t = TOOLS.find((x) => x.slug === slug)!;
       expect(t.faq.some((f) => f.a.includes("does not check signatures")), slug).toBe(true);
       expect(t.faq.some((f) => f.a.includes("No. WebhookTrail treats")), slug).toBe(true);

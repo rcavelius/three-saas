@@ -649,6 +649,38 @@ export const TOOLS: ToolPage[] = [
     links: [GUIDE_HUBSPOT, HELP_START, HELP_MASKING, DOCS_CUSTOM],
   },
   {
+    slug: "linear-webhook-tester",
+    title: "Linear webhook tester: inspect issue and comment events",
+    h1: "Linear webhook tester",
+    description:
+      "Use a WebhookTrail URL as a Linear webhook and inspect each delivery: the JSON body and the request headers, before you build your handler.",
+    intro:
+      "Linear can send a webhook to a URL as an HTTP POST with a JSON body when issues, comments and other data you chose change (per Linear's public developer documentation). Use a WebhookTrail URL as the webhook URL to see exactly what arrives before you write your handler.",
+    feature: "inspector",
+    featureName: "Capture URL and live inspector",
+    howTo: [
+      "Click Create endpoint and copy the capture URL.",
+      "In Linear's API settings, create a webhook, paste the capture URL as the URL and choose the resource types you want.",
+      "Create or update a test issue, then open the request in the inspector to read the headers and the JSON body.",
+    ],
+    faq: [
+      {
+        q: "Does WebhookTrail verify Linear signatures?",
+        a: FAQ_NO_SIGNATURE_CHECK,
+      },
+      {
+        q: "Can I see the exact JSON Linear sent?",
+        a: "Yes. The JSON body is shown formatted, and the Raw tab shows the exact bytes as received.",
+      },
+      {
+        q: "Is there a Linear integration?",
+        a: "No. WebhookTrail treats Linear like any webhook sender: it records the request as received and does not connect to your Linear workspace.",
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [HELP_START, HELP_MASKING, DOCS_CUSTOM, DOCS_CAPTURE],
+  },
+  {
     slug: "replay-webhook",
     title: "Replay a webhook to your server, once or with retries",
     h1: "Replay a captured webhook",

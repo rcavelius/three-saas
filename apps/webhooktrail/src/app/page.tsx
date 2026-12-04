@@ -35,6 +35,7 @@ const PROVIDER_LABELS: Record<string, string> = {
   "jira-webhook-tester": "Jira",
   "calendly-webhook-tester": "Calendly",
   "hubspot-webhook-tester": "HubSpot",
+  "linear-webhook-tester": "Linear",
 };
 const PROVIDER_SLUGS = Object.keys(PROVIDER_LABELS);
 
