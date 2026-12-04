@@ -37,6 +37,10 @@ export function GuideShell({ guide, steps, children }: { guide: Guide; steps?: s
           </Link>
         </div>
         <div className="g-x px-4 pb-12 md:px-8">
+          <div className="mt-6 flex flex-wrap items-center gap-3 border-b border-line pb-5" data-testid="guide-top-call">
+            <CreateEndpointButton size="sm" />
+            <p className="text-[14px] text-fg-dim">Capture a real request in one click, no account: see its exact method, headers and raw body.</p>
+          </div>
           <article className="prose-doc">{children}</article>
           <aside className="mt-10 border-t border-line pt-6">
             <h2 className="text-[18px] font-semibold">Try it on a real request</h2>

@@ -547,6 +547,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-04",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "GuideShell: short 'capture a real request in one click, no account' call with Create endpoint button above the article body on all guides (was only at the end); test pinned. Metrics 2026-12-03 (fresh)."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 1,
+        "active_paid": 0
+      }
     }
   ]
 }
