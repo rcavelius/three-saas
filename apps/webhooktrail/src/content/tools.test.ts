@@ -287,4 +287,18 @@ describe("tool landing pages", () => {
     const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
     expect(urls).toContain("/guides/verify-hubspot-webhook-signatures");
   });
+
+  it("links the Linear tool page and the Linear guide to each other and lists the guide in the sitemap", async () => {
+    const c = TOOLS.find((t) => t.slug === "linear-webhook-tester")!;
+    expect(c.links.map((l) => l.href)).toContain("/guides/verify-linear-webhook-signatures");
+    expect(GUIDES.map((g) => g.slug)).toContain("verify-linear-webhook-signatures");
+    const page = src("../app/guides/verify-linear-webhook-signatures/page.tsx");
+    expect(page).toContain("/tools/linear-webhook-tester");
+    expect(page).toContain("/tools/send-test-webhook");
+    expect(page).toContain("Linear-Signature");
+    expect(page).toContain("public");
+    const { default: sitemap } = await import("@/app/sitemap");
+    const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
+    expect(urls).toContain("/guides/verify-linear-webhook-signatures");
+  });
 });

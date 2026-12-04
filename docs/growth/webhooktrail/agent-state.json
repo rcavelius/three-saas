@@ -583,6 +583,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-04",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added guide /guides/verify-linear-webhook-signatures (from Linear public docs; top call links /tools/linear-webhook-tester and /tools/send-test-webhook), linked from the Linear tool page; test pinned"
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

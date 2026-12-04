@@ -84,4 +84,10 @@ export const GUIDES: Guide[] = [
     description: "How HubSpot signs webhook requests with an HMAC-SHA256 of the method, URI, raw body and timestamp using your app's client secret, and how to debug mismatches by capturing a real request.",
     updated: "2026-12-03",
   },
+  {
+    slug: "verify-linear-webhook-signatures",
+    title: "Verify Linear webhook signatures (Linear-Signature and the timestamp)",
+    description: "How Linear signs webhook deliveries with an HMAC-SHA256 of the raw body using your webhook's signing secret, and how to debug mismatches by capturing a real request.",
+    updated: "2026-12-04",
+  },
 ];
