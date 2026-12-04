@@ -178,7 +178,7 @@
       "units": 1,
       "focus_followed": true,
       "did": [
-        "Homepage hero chip now reads 'Free website health scan \u00b7 no signup' so the no-account promise sits above the scan form at phone width; copy only (Scanner already offers no-account scans)"
+        "Homepage hero chip now reads 'Free website health scan · no signup' so the no-account promise sits above the scan form at phone width; copy only (Scanner already offers no-account scans)"
       ],
       "metrics": {
         "visitors_7d": 16,
@@ -576,6 +576,24 @@
       "focus_followed": true,
       "did": [
         "Added /tools/pages-blocked-by-robots-txt-checker (claims pinned in tools.test.ts against checks/site.ts crawl-robots-skipped; page cap raised 24->25). metrics.json ~24h old."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added guide /guides/linked-pages-not-crawled-robots-txt, linking to /tools/pages-blocked-by-robots-txt-checker, /guides/robots-txt-blocking-search-engines and /sample-report; claims checked against checks/site.ts. metrics.json ~28h old."
       ],
       "metrics": {
         "visitors_7d": 7,

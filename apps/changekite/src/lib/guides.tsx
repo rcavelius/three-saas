@@ -149,7 +149,7 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: "not-secure-after-moving-to-https",
-    title: "Why a page says \u201cnot secure\u201d after moving to HTTPS",
+    title: "Why a page says “not secure” after moving to HTTPS",
     description: "The usual cause is mixed content: an https page that still loads images, scripts or forms over http://. How to find each one and what the browser does with it.",
     updated: "2026-11-23",
     steps: [
@@ -557,6 +557,49 @@ export const GUIDES: Guide[] = [
         <p>
           Try the <Link href="/tools/sitemap-wrong-host-checker">sitemap wrong host checker</Link>, read the guide on{" "}
           <Link href="/guides/sitemap-urls-redirect-or-404">sitemap URLs that redirect or return 404</Link>, or look at the{" "}
+          <Link href="/sample-report">sample report</Link> to see what a finished report looks like.
+        </p>
+      </>
+    ),
+  },
+  {
+    slug: "linked-pages-not-crawled-robots-txt",
+    title: "“Linked URLs were not crawled because robots.txt disallows them”: what it means",
+    description: "What the robots.txt notice in a ChangeKite report means, how to tell blocked-on-purpose pages from accidental ones, and how to narrow a Disallow rule.",
+    updated: "2026-12-04",
+    steps: [
+      { name: "Read the example URLs", text: "Open the Crawl notice in your report: it gives the number of linked URLs skipped and up to five examples." },
+      { name: "Decide if each block is intended", text: "Admin, cart, login and internal search pages are usually fine to block. Pages you want in search results are not." },
+      { name: "Find the matching rule", text: "Open /robots.txt and find the Disallow line whose path is a prefix of the example URL." },
+      { name: "Narrow or remove the rule, then scan again", text: "Make the path more specific, or add an Allow line for the pages you want, then run the scan again." },
+    ],
+    body: (
+      <>
+        <p>
+          A ChangeKite report can include a notice such as &ldquo;3 linked URLs were not crawled because robots.txt disallows them&rdquo;. It is
+          a notice, not an error: blocking some paths is often deliberate, so ChangeKite only reports it and lists up to five example URLs.
+        </p>
+        <h2>What ChangeKite does</h2>
+        <p>
+          Before it fetches a linked page, ChangeKite checks your robots.txt. It follows the group for ChangeKiteBot, or the <code>*</code> group
+          if there is no group for it, and never requests a URL that group disallows. Skipped pages are counted and listed in the notice, and
+          they are not checked for other problems such as broken links or missing titles.
+        </p>
+        <h2>Intended or accidental?</h2>
+        <ul>
+          <li>Rules match by path prefix: <code>Disallow: /p</code> also covers <code>/products</code> and <code>/pricing</code>.</li>
+          <li>A rule left over from a staging site or an old folder layout can still match pages that now matter.</li>
+          <li>If an example URL is a page you want in search results, the rule that matches it needs narrowing.</li>
+        </ul>
+        <h2>How to fix it</h2>
+        <p>
+          Make the Disallow path more specific, for example <code>/admin/</code> instead of <code>/a</code>, or remove it. If you do nothing,
+          nothing breaks: the notice just tells you which pages the scan could not look at. If robots.txt blocks everything for every crawler,
+          ChangeKite reports that separately as critical; see the guide on{" "}
+          <Link href="/guides/robots-txt-blocking-search-engines">robots.txt blocking search engines</Link>.
+        </p>
+        <p>
+          Try the <Link href="/tools/pages-blocked-by-robots-txt-checker">robots.txt blocked pages checker</Link>, or look at the{" "}
           <Link href="/sample-report">sample report</Link> to see what a finished report looks like.
         </p>
       </>
