@@ -93,3 +93,9 @@ describe("guide bank-export-wont-sum-in-budget-spreadsheet", () => {
     expect(GUIDES.some((g) => g.slug === "bank-export-wont-sum-in-budget-spreadsheet")).toBe(true);
   });
 });
+
+describe("guide merge-excel-sheets-different-columns", () => {
+  it("exists", () => {
+    expect(GUIDES.some((g) => g.slug === "merge-excel-sheets-different-columns")).toBe(true);
+  });
+});

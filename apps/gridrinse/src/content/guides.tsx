@@ -582,6 +582,48 @@ export const GUIDES: Guide[] = [
     ),
   },
   {
+    slug: "merge-excel-sheets-different-columns",
+    category: "cleaning",
+    title: "Merging Excel workbooks when the columns or sheets do not match",
+    summary: "Combining .xlsx files with several sheets or renamed columns without shifting data, and what the merge warnings mean.",
+    body: (
+      <>
+        <p>
+          Merging workbooks goes wrong in two quiet ways: the file has several sheets and you grabbed the wrong one, or a column was renamed and its data ends up in a
+          different column than you expect. Neither raises an error in Excel; both show up later as totals that do not add up.
+        </p>
+        <h2>One sheet per file</h2>
+        <p>
+          Each file you add uses one sheet. When a workbook has more than one, a sheet picker appears in that file&rsquo;s settings. To combine several sheets of the same
+          workbook, add the file once per sheet and pick a different sheet each time.
+        </p>
+        <h2>Columns are matched by name</h2>
+        <p>
+          The merged table has every column that appears in any file. Rows from a file that lacks a column get an empty cell there, and the warnings list which files
+          lacked which columns. If a column you expected to be filled is empty for one file, that file&rsquo;s header is spelled differently.
+        </p>
+        <h2>When two columns want the same place</h2>
+        <p>
+          If two columns in one file are matched to the same target (for example <code>E-mail</code> and <code>Email</code> with loose matching on), only the first is
+          kept and a warning names the one that was left out. Open <em>Column matching</em> to point each column where you want it, or choose <em>leave out</em>.
+        </p>
+        <h2>Check before you trust it</h2>
+        <ul>
+          <li>Read the warnings: they name files and columns.</li>
+          <li>Tick <em>Add a column with the source file name</em> so odd rows can be traced back.</li>
+          <li>Compare row counts per file with the totals in your originals.</li>
+        </ul>
+        <p>
+          Merging is done in your browser; the files are not uploaded. Three files at once are free; the $5 day pass and Pro cover 20 files, and Business covers 100.
+        </p>
+        <p>
+          <Link href="/tools/merge-excel-files">Merge Excel files</Link> &middot; <Link href="/tools/merge-csv-files">Merge CSV files</Link> &middot;{" "}
+          <Link href="/guides/merge-csv-files">Guide: merging monthly exports</Link>
+        </p>
+      </>
+    ),
+  },
+  {
     slug: "csv-encoding-excel",
     category: "cleaning",
     title: "Why Excel shows “Ã©” instead of “é” in your CSV",
