@@ -108,17 +108,22 @@ export default function Home() {
           </div>
           <div className="rise relative mt-[4.2rem] min-w-0 [animation-delay:160ms] sm:mt-0">
             <HeroDrop limitText={`.csv, .xlsx, .xls, .ods · free up to ${mb(free.maxFileBytes)} and ${free.maxRows.toLocaleString("en-US")} rows · no account`} />
-            <p className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2 text-[15px] font-bold">
-              <span className="font-extrabold uppercase tracking-[0.08em]">Or pick a job:</span>
-              {QUICK_JOBS.map((slug) => {
-                const t = TOOLS.find((x) => x.slug === slug);
-                return t ? (
-                  <Link key={slug} href={`/tools/${slug}`} className="underline decoration-rule-strong decoration-[3px] underline-offset-4 hover:decoration-accent">
-                    {t.h1}
-                  </Link>
-                ) : null;
-              })}
-            </p>
+            <div className="mt-4">
+              <p className="text-[15px] font-extrabold uppercase tracking-[0.08em]">No file handy? Try a free sample:</p>
+              <ul className="mt-2 grid gap-2 sm:grid-cols-2">
+                {QUICK_JOBS.map((slug) => {
+                  const t = TOOLS.find((x) => x.slug === slug);
+                  return t ? (
+                    <li key={slug}>
+                      <Link href={`/tools/${slug}`} className="card-pop flex items-center justify-between gap-3 bg-surface px-3 py-2 text-[15px] font-bold leading-snug hover:bg-mint">
+                        <span>{t.h1}</span>
+                        <span className="shrink-0 whitespace-nowrap font-extrabold underline decoration-2 underline-offset-4">Try sample <span aria-hidden="true">→</span></span>
+                      </Link>
+                    </li>
+                  ) : null;
+                })}
+              </ul>
+            </div>
             <Art name="mascot-sm" eager className="float pointer-events-none absolute -top-[5.6rem] right-2 h-auto w-[120px] sm:hidden" />
           </div>
           <div className="rise min-w-0 [animation-delay:240ms] lg:col-span-2">

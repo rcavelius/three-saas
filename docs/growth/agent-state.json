@@ -883,6 +883,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-04",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Homepage first screen: replaced the text 'Or pick a job' links with 'No file handy? Try a free sample' cards, one per top tool, each linking to its /tools/* page (copy and links only; no pricing or paywall code)."
+      ],
+      "metrics": {
+        "visitors_7d": 9,
+        "tool_users_7d": 2,
+        "pricing_views_7d": 1,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }
