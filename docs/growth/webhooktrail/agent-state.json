@@ -619,6 +619,24 @@
         "checkout_starts_7d": 1,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-05",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added /tools/intercom-webhook-tester, listed on /tools and the homepage provider row, tests pinned. Homepage first screen already has the no-account Create endpoint action with a line on what appears after one click, so no change there."
+      ],
+      "metrics": {
+        "visitors_7d": 6,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 1,
+        "active_paid": 0
+      }
     }
   ]
 }

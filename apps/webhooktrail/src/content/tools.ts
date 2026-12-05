@@ -682,6 +682,38 @@ export const TOOLS: ToolPage[] = [
     links: [GUIDE_LINEAR, HELP_START, HELP_MASKING, DOCS_CUSTOM],
   },
   {
+    slug: "intercom-webhook-tester",
+    title: "Intercom webhook tester: inspect webhook topic notifications",
+    h1: "Intercom webhook tester",
+    description:
+      "Use a WebhookTrail URL as an Intercom webhook endpoint and inspect each notification: the JSON body and the request headers, before you build your handler.",
+    intro:
+      "Intercom can send webhook notifications to an endpoint URL as an HTTP POST with a JSON body when topics you subscribed to occur, such as new conversations or contacts (per Intercom's public developer documentation). Use a WebhookTrail URL as the endpoint to see exactly what arrives before you write your handler.",
+    feature: "inspector",
+    featureName: "Capture URL and live inspector",
+    howTo: [
+      "Click Create endpoint and copy the capture URL.",
+      "In your Intercom app's webhook settings, paste the capture URL as the endpoint URL and choose the topics you want.",
+      "Trigger an event in a test workspace, then open the request in the inspector to read the headers and the JSON body.",
+    ],
+    faq: [
+      {
+        q: "Does WebhookTrail verify Intercom signatures?",
+        a: FAQ_NO_SIGNATURE_CHECK,
+      },
+      {
+        q: "Can I see the exact JSON Intercom sent?",
+        a: "Yes. The JSON body is shown formatted, and the Raw tab shows the exact bytes as received.",
+      },
+      {
+        q: "Is there an Intercom integration?",
+        a: "No. WebhookTrail treats Intercom like any webhook sender: it records the request as received and does not connect to your Intercom workspace.",
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [HELP_START, HELP_MASKING, DOCS_CUSTOM],
+  },
+  {
     slug: "replay-webhook",
     title: "Replay a webhook to your server, once or with retries",
     h1: "Replay a captured webhook",
