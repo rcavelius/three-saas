@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:31:23.753Z",
+  "generated_at": "2026-12-05T21:21:58.931Z",
   "product": "webhooktrail",
   "sources_tracked_since": "2026-11-23T08:26:02.921Z",
   "accounts_total": 0,
@@ -61,28 +61,20 @@
   },
   "last_7d": {
     "days": 7,
-    "visitors": 6,
-    "pageviews": 11,
-    "tool_users": 1,
-    "tool_runs": 1,
+    "visitors": 2,
+    "pageviews": 2,
+    "tool_users": 0,
+    "tool_runs": 0,
     "pricing_views": 0,
     "signup_starts": 0,
-    "checkout_starts": 1,
+    "checkout_starts": 0,
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 11,
-        "visitors": 6
-      },
-      "pass_checkout_started": {
-        "count": 1,
-        "visitors": 1
+        "count": 2,
+        "visitors": 2
       },
       "paywall_shown": {
-        "count": 1,
-        "visitors": 1
-      },
-      "tool_used": {
         "count": 1,
         "visitors": 1
       }
@@ -90,64 +82,33 @@
     "top_pages": [
       {
         "path": "/",
-        "views": 6,
-        "visitors": 6
-      },
-      {
-        "path": "/tools/replay-webhook",
-        "views": 3,
-        "visitors": 1
-      },
-      {
-        "path": "/e/89095032-d8a2-41e6-aa45-ea9f9e488c35",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/tools",
-        "views": 1,
-        "visitors": 1
+        "views": 2,
+        "visitors": 2
       }
     ],
     "sources_available": true,
-    "visits": 9,
+    "visits": 2,
     "bot_pageviews": 0,
     "bot_share": 0,
-    "mobile_share": 0.333,
+    "mobile_share": 1,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 9,
-        "visitors": 6
+        "visits": 2,
+        "visitors": 2
       }
     ],
     "top_countries": [
       {
         "country": "US",
-        "visitors": 4
-      },
-      {
-        "country": "IE",
         "visitors": 2
       }
     ],
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 6,
-        "visitors": 6,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools/replay-webhook",
         "visits": 2,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools",
-        "visits": 1,
-        "visitors": 1,
+        "visitors": 2,
         "top_referrer": null
       }
     ],
