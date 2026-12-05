@@ -1447,6 +1447,12 @@ export function Cleaner({ nextTools = [], freeLimits, loadEntitlements = fetchEn
                     ))}
                   </p>
                 )}
+                {downloaded && source !== "sample" && limits.downloadRows > 0 && (
+                  <p className="text-[15px] font-medium text-ink-2">
+                    The free run covers downloads of up to {limits.downloadRows.toLocaleString("en-US")} rows, one file a day. A paid plan or the 24-hour pass lifts that to unlimited downloads and bigger files.{" "}
+                    <Link href="/pricing" className="font-bold text-ink underline decoration-2 underline-offset-4">See what is included</Link>
+                  </p>
+                )}
                 {source === "sample" && downloaded && (
                   <p className="rounded-lg border-2 border-ink bg-mint-soft px-4 py-3 text-[16px] font-bold">
                     That was the sample. Now try your own file: drop it anywhere on this page, or{" "}
