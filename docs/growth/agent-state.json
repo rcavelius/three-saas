@@ -919,6 +919,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-05",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Guide /guides/fix-excel-dates now opens with a 'Try it on your file' line linking /tools/fix-dates-csv and /tools/convert-dd-mm-yyyy-to-yyyy-mm-dd-csv (FOCUS guides item 1; the other dates/duplicates guides already had two tool links near the top)."
+      ],
+      "metrics": {
+        "visitors_7d": 9,
+        "tool_users_7d": 2,
+        "pricing_views_7d": 1,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

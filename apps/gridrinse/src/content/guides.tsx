@@ -168,6 +168,11 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
+          <strong>Try it on your file:</strong> <Link href="/tools/fix-dates-csv">convert dates in a CSV to one format</Link> or, when the source writes day first,{" "}
+          <Link href="/tools/convert-dd-mm-yyyy-to-yyyy-mm-dd-csv">convert DD/MM/YYYY to YYYY-MM-DD</Link>. Both run in your browser and show every changed cell before you
+          download.
+        </p>
+        <p>
           Dates are the most common thing that goes wrong when a spreadsheet moves between people, apps and countries. Almost every broken date falls into one of four
           patterns, and each has a safe fix.
         </p>
