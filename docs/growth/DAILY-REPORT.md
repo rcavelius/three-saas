@@ -1,56 +1,64 @@
-# Daily traffic report — 2026-12-04 (generated 14:10 UTC by the traffic boss)
+# Daily traffic report — 2026-12-05 (generated 14:10 UTC by the traffic boss)
 
-**CHECKOUT BROKEN (WebhookTrail, test mode): the weekly test-mode purchase run (2026-11-30 20:30 UTC) crashed with "no result (build, server start or test crashed; see the workflow run)", so WebhookTrail's purchase path is unverified end to end (`checkout-health.json` ok = false). GridRinse and ChangeKite test-mode flows passed. Live smoke last ran 2026-12-03 08:39 UTC (over 26 h old, stale) and passed for all apps. Run: https://github.com/rcavelius/three-saas/actions/runs/47068376188.**
-
-Note: all three metrics.json files were generated 2026-12-03 ~15:58 UTC (about 22 h old, inside the 26 h limit). Today's 13:30 Growth metrics run has not committed yet, so "last 24 h" means the 24 h up to yesterday 15:58 UTC.
+**CHECKOUT BROKEN: `checkout-health.json` has `ok: false`.** The weekly test-mode run (2026-11-30 20:30 UTC, now 5 days old) shows webhooktrail "whole run" with no result ("build, server start or test crashed; see the workflow run"). GridRinse (3 flows) and ChangeKite (2 flows) passed in test mode. The daily live smoke (2026-12-04 15:39 UTC, about 22 h old) is ok. Billing and checkout code are off limits to the boss and the crews, so this needs the owner or a CI fix.
 
 ## ARE WE MAKING MONEY? NO
-- GridRinse: NO. Sales 1 d 0 / 7 d 0; pass revenue 30 d $0; MRR $0.
-- ChangeKite: NO. Sales 1 d 0 / 7 d 0; pass revenue 30 d $0; MRR $0.
-- WebhookTrail: NO. Sales 1 d 0 / 7 d 0; pass revenue 30 d $0; MRR $0.
-- Total revenue last 7 days: $0. Launched 2026-11-23 (11 days); sales ever: 0 on all three sites.
-Why not: GridRinse, visitors do not try the tool (9 visitors, 2 tool users in 7 d; 6 of 9 land on the homepage direct). ChangeKite, visitors do not scan (7 visitors, 1 tool user, 1 paywall shown). WebhookTrail, visitors do not create an endpoint (7 visitors, 1 tool user; 1 pass checkout start unpaid).
-Today's money move (rotated from yesterday): GridRinse, homepage first screen shows the free sample action for the top tools plus neighbours of merge/remove-duplicates; ChangeKite, a scan call on /sample-report and a new narrow page; WebhookTrail, a create-endpoint action on the /tools index and a new provider page. Copy/pages/links only.
+- GridRinse: NO. Sales 24 h 0 / 7 d 0, pass revenue 30 d $0, MRR $0. Live since 2026-11-23 (12 days). No sale ever.
+- ChangeKite: NO. Sales 24 h 0 / 7 d 0, pass revenue 30 d $0, MRR $0. Live since 2026-11-23 (12 days). No sale ever.
+- WebhookTrail: NO. Sales 24 h 0 / 7 d 0, pass revenue 30 d $0, MRR $0. Live since 2026-11-23 (12 days). No sale ever.
+- Total in the last 7 days: $0.
+
+Why not:
+- GridRinse: visitors do not try the tool. 9 visitors in 7 d, 2 used the tool, 1 saw pricing, 0 signup starts, 0 checkout starts.
+- ChangeKite: visitors do not scan. 5 visitors in 7 d, 1 used the tool, 0 pricing views, 0 checkout starts.
+- WebhookTrail: visitors do not create an endpoint. 6 visitors in 7 d, 1 used the tool, 1 pass checkout started and not paid. The webhooktrail test-mode checkout run also crashed (see top).
+
+Today's money move (different from yesterday's):
+- GridRinse: sample and "what you get" on the tool pages themselves (Google sent a visit to /tools/fix-dates-csv), plus a neighbour of remove-duplicates-csv.
+- ChangeKite: homepage first screen leads to a scan, plus one narrow tool page.
+- WebhookTrail: homepage first screen create-endpoint action, plus one provider page.
 
 ## Summary
-Total visitors: 24 h 1 (0 + 0 + 1), 7 d 23 (9 + 7 + 7). Revenue $0 everywhere. Biggest problem: almost nobody arrives (only GridRinse shows google.com visits, 2 in 7 d) and almost nobody tries a tool; samples are far too small to conclude anything. Secondary: WebhookTrail test-mode checkout run crashed (owner action).
+- Visitors across the three sites: 24 h 1 (GridRinse 1, ChangeKite 0, WebhookTrail 0); 7 d 20 (9 + 5 + 6). Samples are far too small to conclude anything.
+- Revenue: $0 everywhere, no sale ever. Metrics generated 2026-12-04 21:31 UTC (about 16 h old, not stale).
+- Biggest problem: almost no visitors, and nearly all arrive "(direct or hidden)". Only one Google visit in 7 d (GridRinse). Second: WebhookTrail checkout test-mode run crashed.
 
 ## GridRinse
-- Visitors: 24 h 0 (visits 0) · 7 d 9 (visits 11) · 30 d 112; bots 14.3% of pageviews (7 d); mobile 11.1% (7 d)
-- Where they came from (7 d): (direct or hidden) 9 visits, google.com 2; countries US 4, IE 2, CN 1, IN 1, NA 1; utm: none tagged
-- Where they landed (7 d): / 6 (direct), /tools/merge-csv-files 2 (direct), /templates 1 (google.com), /tools/fix-dates-csv 1 (google.com), /tools/remove-duplicates-csv 1 (direct)
-- What they did (7 d): 2 tool users / 3 runs, 1 pricing view, 0 signup starts, 0 new accounts, 0 checkout starts
-- Funnel: 9 visitors → 2 tool users → 1 pricing view → 0 signups → 0 checkouts → 0 paid. Biggest drop: 7 of 9 never try the tool.
-- Revenue (live): active paid 0, MRR $0, subscriptions ever 0, pass sales 1 d 0 / 7 d 0 / 30 d 0, pass revenue 30 d $0
-- Crew shipped since last report: pages, /tools/convert-mm-dd-yyyy-to-dd-mm-yyyy-csv; guides, /guides/bank-export-wont-sum-in-budget-spreadsheet; convert, "try the cleaner on a sample" button on /templates
-- Technical SEO: site-check (2026-12-03 15:59 UTC): 70 sitemap URLs, 0 non-200, 0 broken links, 0 faults. Nothing fixed.
+- Visitors: 24 h 1 (visits 1) · 7 d 9 · 30 d 113; bots 14.3% of pageviews (7 d), 12.6% (30 d); mobile 11.1% (7 d), 59.5% (30 d).
+- Where they came from (7 d): (direct or hidden) 10 visits, google.com 1 visit. Countries: US 4, IE 2, CN 1, HK 1, IN 1. utm campaigns: none tagged.
+- Where they landed (7 d): / 6 visits; /tools/merge-csv-files 2; /guides/csv-encoding-excel 1; /tools/fix-dates-csv 1 (google.com); /tools/remove-duplicates-csv 1.
+- What they did (7 d): tool users 2, tool runs 3, pricing views 1, signup starts 0, new accounts 0, checkout starts 0.
+- Funnel: 9 visitors → 2 tool users → 1 pricing view → 0 signup starts → 0 checkout starts → 0 paid. Biggest drop: 9 → 2, most visitors do not try the tool.
+- Revenue (live): active paid 0, MRR $0, subscriptions ever 0, pass sales 1 d 0 / 7 d 0 / 30 d 0, pass revenue 30 d $0.
+- Crew shipped since last report (2026-12-04 logs): pages: new /tools/merge-excel-files; guides: /guides/merge-excel-sheets-different-columns; convert: homepage first screen now has free-sample cards per top tool.
+- Technical SEO: site-check 2026-12-04 21:31 UTC clean (70 sitemap URLs all 200, 0 broken links, 0 page faults). Nothing to fix.
 
 ## ChangeKite
-- Visitors: 24 h 0 (visits 0) · 7 d 7 (visits 9) · 30 d 25; bots 0% (7 d); mobile 14.3% (7 d)
-- Where they came from (7 d): (direct or hidden) 9 visits; countries CN 2, IE 2, US 2, NL 1; utm: none tagged
-- Where they landed (7 d): / 8, /sample-report 1 (all direct)
-- What they did (7 d): 1 tool user / 1 run, 0 pricing views, 0 signup starts, 0 new accounts, 0 checkout starts, 1 paywall shown
-- Funnel: 7 visitors → 1 tool user → 0 pricing views → 0 signups → 0 checkouts → 0 paid. Biggest drop: 6 of 7 never scan.
-- Revenue (live): active paid 0, MRR $0, subscriptions ever 0, pass sales 1 d 0 / 7 d 0 / 30 d 0, pass revenue 30 d $0
-- Crew shipped since last report: pages, /tools/sitemap-wrong-host-checker; guides, /guides/sitemap-wrong-host; convert, example scan preview under the scan form on every tool page
-- Technical SEO: site-check (2026-12-03 15:59 UTC): 56 sitemap URLs, 0 faults. Nothing fixed.
+- Visitors: 24 h 0 (visits 0) · 7 d 5 · 30 d 25; bots unknown (24 h, no traffic), 26.7% (30 d); mobile 20% (7 d), 21.1% (30 d).
+- Where they came from (7 d): (direct or hidden) 7 visits. Countries: CN 2, US 2, NL 1. utm campaigns: none tagged.
+- Where they landed (7 d): / 6 visits; /sample-report 1.
+- What they did (7 d): tool users 1, tool runs 1, paywall shown 1, pricing views 0, signup starts 0, new accounts 0, checkout starts 0.
+- Funnel: 5 visitors → 1 tool user → 0 pricing views → 0 signup starts → 0 checkout starts → 0 paid. Biggest drop: 5 → 1, visitors do not scan.
+- Revenue (live): active paid 0, MRR $0, subscriptions ever 0, pass sales 1 d 0 / 7 d 0 / 30 d 0, pass revenue 30 d $0.
+- Crew shipped since last report: pages: /tools/pages-blocked-by-robots-txt-checker; guides: /guides/linked-pages-not-crawled-robots-txt; convert: "No account needed" line on /sample-report.
+- Technical SEO: site-check 2026-12-04 21:31 UTC clean (56 sitemap URLs all 200, 0 broken links, 0 page faults). Nothing to fix.
 
 ## WebhookTrail
-- Visitors: 24 h 1 (visits 1) · 7 d 7 (visits 10) · 30 d 22; bots 20% (7 d); mobile 28.6% (7 d)
-- Where they came from (7 d): (direct or hidden) 10 visits; countries US 5, IE 2; utm: none tagged
-- Where they landed (7 d): / 7, /tools/replay-webhook 2, /tools 1 (all direct)
-- What they did (7 d): 1 tool user / 1 run, 0 pricing views, 0 signup starts, 0 new accounts, 1 checkout start (pass), 1 paywall shown
-- Funnel: 7 visitors → 1 tool user → 0 pricing views → 0 signups → 1 pass checkout start → 0 paid. Biggest drop: 6 of 7 never create an endpoint; the one checkout start did not pay.
-- Revenue (live): active paid 0, MRR $0, subscriptions ever 0, pass sales 1 d 0 / 7 d 0 / 30 d 0, pass revenue 30 d $0
-- Crew shipped since last report: pages, /tools/hubspot-webhook-tester; guides, /guides/verify-hubspot-webhook-signatures; convert, create-endpoint call above the article on all guides
-- Technical SEO: site-check (2026-12-03 15:59 UTC): 53 sitemap URLs, 0 faults. Nothing fixed.
+- Visitors: 24 h 0 (visits 0) · 7 d 6 · 30 d 22; bots unknown (24 h), 22.8% (30 d); mobile 33.3% (7 d), 41.2% (30 d).
+- Where they came from (7 d): (direct or hidden) 9 visits. Countries: US 4, IE 2. utm campaigns: none tagged.
+- Where they landed (7 d): / 6 visits; /tools/replay-webhook 2; /tools 1.
+- What they did (7 d): tool users 1, tool runs 1, paywall shown 1, pass checkout started 1, pricing views 0, signup starts 0, new accounts 0.
+- Funnel: 6 visitors → 1 tool user → 0 pricing views → 0 signup starts → 1 checkout start → 0 paid. Biggest drop: 6 → 1, visitors do not create an endpoint. The one checkout start did not pay (sample of 1).
+- Revenue (live): active paid 0, MRR $0, subscriptions ever 0, pass sales 1 d 0 / 7 d 0 / 30 d 0, pass revenue 30 d $0.
+- Crew shipped since last report: pages: /tools/linear-webhook-tester; guides: /guides/verify-linear-webhook-signatures; convert: /guides create-endpoint call (12-04) and /tools index "what appears after one click" line (12-05).
+- Technical SEO: site-check 2026-12-04 21:32 UTC clean (53 sitemap URLs all 200, 0 broken links, 0 page faults). Nothing to fix.
 
-## IndexNow (2026-12-03 15:59 UTC file)
+## IndexNow (from docs/growth/site-check/indexnow.txt, 2026-12-04 21:31 UTC)
 - gridrinse.com: 70 URLs, HTTP 200 (accepted)
 - changekite.com: 56 URLs, HTTP 200 (accepted)
 - webhooktrail.com: 53 URLs, HTTP 200 (accepted)
 
 ## Today's focus
-- GridRinse: money focus, homepage first screen to free sample/tool entry; neighbours of merge-csv-files; a guide leading to merge-csv-files.
-- ChangeKite: money focus, scan call on /sample-report; another narrow tool page and its guide.
-- WebhookTrail: money focus, create-endpoint action on the /tools index; another provider tester page and its guide.
+- GridRinse: money focus, show the sample and what the paid pass gives on tool pages (fix-dates-csv, remove-duplicates-csv); neighbour of remove-duplicates-csv.
+- ChangeKite: money focus, homepage first screen leads straight to a scan; narrow long-tail tool page; guides link two tool pages.
+- WebhookTrail: money focus, homepage first-screen create-endpoint action; new provider page; checkout run crash flagged for owner.

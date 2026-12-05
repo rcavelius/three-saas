@@ -1,15 +1,16 @@
-# ChangeKite focus — 2026-12-04
-Data: metrics generated 2026-12-03T15:58Z; visitors 7 d 7; visits 7 d 9; paid 0.
+# ChangeKite focus — 2026-12-05
+Data: metrics generated 2026-12-04T21:31Z; visitors 7 d 5; visits 7 d 7; paid 0.
 
 ## Diagnosis
-Money: NO. 7 visitors, 1 tool user in 7 d; 8 of 9 visits land on / direct, 1 on /sample-report; no search referrals. 6 of 7 never scan. Yesterday's tool-page preview shipped; today rotates to /sample-report.
+Money focus. 5 visitors in 7 d, all direct or hidden, 6 of 7 visits landed on /, 1 used the tool, 0 pricing views, 0 sales (sample too small to conclude). Biggest drop: visitors to scanners. Yesterday's tactic was the /sample-report line, so today goes at the homepage first screen.
 
 ## pages
-- Add one more narrow long-tail tool page not yet covered, linked from /tools and a related tool page.
+1. Homepage first screen: put the scan input and one example result line directly in view with a single clear call (copy and links on your own pages only).
+2. One more narrow long-tail checker page, linked from /tools and from a related existing tool page.
 ## guides
-- Add a guide for a scan finding not yet covered; link its tool page and /sample-report.
+1. Each guide links to two tool pages and to /sample-report near the top.
 ## convert
-- Money move (new): on /sample-report, add a clear "scan your own site" call with the scan input or link, plus how long a scan takes. Copy and links only; no pricing or paywall code.
+1. Check the homepage first screen at phone width and make the scan call easy to reach without scrolling (copy and layout of your own pages only).
 
 ## Don't
-- No work on pricing or billing. Do not repeat the homepage line above the scan input or the tool-page scan preview; shipped.
+No more /sample-report one-liners today (done yesterday). Do not touch pricing, paywall or billing code.
