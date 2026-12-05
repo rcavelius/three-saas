@@ -620,6 +620,39 @@ export const TOOLS: ToolPage[] = [
     ],
     guide: { href: "/guides/dedupe-strategies", label: "Guide: ways to deduplicate a spreadsheet" },
   },
+  {
+    slug: "remove-duplicates-keep-latest-csv",
+    title: "Remove duplicates and keep the latest row in CSV or Excel (free)",
+    h1: "Remove duplicates, keeping the latest row",
+    description:
+      "Keep the newest row for each Email, ID or SKU and drop the older repeats in a CSV or Excel file. Free, in your browser, no upload, with a review before download.",
+    intro:
+      "When the same customer or product appears several times, the most recent row is usually the one you want. GridRinse can keep the last row for each key instead of the first, and lists every removed row before you download. Rows are kept in the order of the file, so put the newest rows last.",
+    stepName: "Remove duplicate rows",
+    howTo: [
+      "Choose your CSV or Excel file above (or try the sample). If the newest rows are not at the bottom, sort the file by date first.",
+      "Open the step \"Remove duplicate rows\", pick the column that identifies a record (Email, Customer ID, SKU) as the key, and set the kept row to the last one.",
+      "Check the highlighted rows in the review, then download the cleaned file.",
+    ],
+    example: {
+      input: {
+        columns: ["Email", "Plan", "Updated"],
+        rows: [
+          ["ann@example.com", "Free", "2026-01-05"],
+          ["sam@example.com", "Pro", "2026-02-10"],
+          ["ann@example.com", "Pro", "2026-03-01"],
+        ],
+      },
+      steps: [makeStep({ type: "dedupe", keys: ["Email"], keep: "last" })],
+      note: "ann@example.com appears twice; the later row (Pro, 2026-03-01) is kept and the older Free row is removed.",
+    },
+    faq: [
+      { q: "How does it decide which row is the latest?", a: "By position: the last row in the file for each key is kept. It does not read a date column, so sort your file by date first if the newest rows are not at the bottom." },
+      { q: "Can I keep the first row instead?", a: "Yes. The first row is the default; switch the step to keep the last row when later rows are more up to date." },
+      { q: "Does it work on several columns?", a: "Yes. Pick more than one key column and rows count as duplicates only when all of them match." },
+    ],
+    guide: { href: "/guides/dedupe-strategies", label: "Guide: ways to deduplicate a spreadsheet" },
+  },
 ];
 
 export function getTool(slug: string): ToolPage | undefined {

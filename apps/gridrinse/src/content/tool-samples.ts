@@ -53,6 +53,22 @@ const BESPOKE: Record<string, { name: string; csv: string }[]> = {
       ),
     },
   ],
+  "remove-duplicates-keep-latest-csv": [
+    {
+      name: "remove-duplicates-keep-latest-csv-sample.csv",
+      csv: csv(
+        ["Email", "Plan", "Updated"],
+        [
+          ["ann@example.com", "Free", "2026-01-05"],
+          ["sam@example.com", "Pro", "2026-02-10"],
+          ["li.wei@example.org", "Free", "2026-02-14"],
+          ["ann@example.com", "Pro", "2026-03-01"],
+          ["omar@example.net", "Pro", "2026-03-03"],
+          ["li.wei@example.org", "Business", "2026-03-20"],
+        ],
+      ),
+    },
+  ],
   "remove-blank-rows-csv": [
     {
       name: "remove-blank-rows-csv-sample.csv",

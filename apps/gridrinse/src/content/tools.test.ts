@@ -130,6 +130,13 @@ describe("tool landing pages", () => {
       ["Ann Lee", "2026-03-02", "5"],
     ]);
   });
+
+  it("keep-latest dedupe keeps the later row for the key", () => {
+    expect(ex("remove-duplicates-keep-latest-csv").after.rows).toEqual([
+      ["sam@example.com", "Pro", "2026-02-10"],
+      ["ann@example.com", "Pro", "2026-03-01"],
+    ]);
+  });
 });
 
 describe("merge example", () => {

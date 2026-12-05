@@ -901,6 +901,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-05",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New tool page /tools/remove-duplicates-keep-latest-csv (neighbour of remove-duplicates-csv; keep the last row per key) with bespoke sample, listed on /tools and in related-tool links, pinned test. FOCUS item 2 (sample action first under headline) not done this run."
+      ],
+      "metrics": {
+        "visitors_7d": 9,
+        "tool_users_7d": 2,
+        "pricing_views_7d": 1,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }
