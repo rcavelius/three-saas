@@ -66,6 +66,9 @@ export default function ToolsIndex() {
             <div className="mt-5">
               <CreateEndpointButton />
             </div>
+            <p className="mt-3 max-w-[60ch] text-[13px] leading-[20px] text-fg-dim">
+              After you click, the next screen shows your real capture URL (with a copy button) and a ready-to-copy curl command. It waits live for the first request, then shows its method, headers and body.
+            </p>
           </>
         }
       />

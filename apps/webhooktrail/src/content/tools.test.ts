@@ -132,6 +132,8 @@ describe("tool landing pages", () => {
     expect(t.feature).toBe("capture");
     expect(pageText(t)).toContain(freePlanFacts);
     expect(src("../app/tools/page.tsx")).toContain('"webhook-not-received"');
+    expect(src("../app/tools/page.tsx")).toContain("After you click, the next screen shows your real capture URL");
+    expect(src("../app/tools/page.tsx")).toContain('"linear-webhook-tester"');
   });
 
   it("never claim forwarding to localhost or automatic forwarding", () => {

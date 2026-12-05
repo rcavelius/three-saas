@@ -601,6 +601,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-05",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "/tools index: line under the existing no-account Create endpoint button says what appears after one click (capture URL with copy, curl command, live wait, method/headers/body); Linear tester added to the Provider testing group. Copy and links only; tests pinned. Metrics 2026-12-04 (fresh)."
+      ],
+      "metrics": {
+        "visitors_7d": 6,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 1,
+        "active_paid": 0
+      }
     }
   ]
 }
