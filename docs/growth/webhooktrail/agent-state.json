@@ -637,6 +637,24 @@
         "checkout_starts_7d": 1,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-05",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added guide /guides/verify-intercom-webhook-signatures (from Intercom public docs; top call links /tools/intercom-webhook-tester and /tools/send-test-webhook), linked from the Intercom tool page; test pinned. /guides index Create endpoint pointer skipped: one unit per run."
+      ],
+      "metrics": {
+        "visitors_7d": 6,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 1,
+        "active_paid": 0
+      }
     }
   ]
 }

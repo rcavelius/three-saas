@@ -305,4 +305,18 @@ describe("tool landing pages", () => {
     const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
     expect(urls).toContain("/guides/verify-linear-webhook-signatures");
   });
+
+  it("links the Intercom tool page and the Intercom guide to each other and lists the guide in the sitemap", async () => {
+    const c = TOOLS.find((t) => t.slug === "intercom-webhook-tester")!;
+    expect(c.links.map((l) => l.href)).toContain("/guides/verify-intercom-webhook-signatures");
+    expect(GUIDES.map((g) => g.slug)).toContain("verify-intercom-webhook-signatures");
+    const page = src("../app/guides/verify-intercom-webhook-signatures/page.tsx");
+    expect(page).toContain("/tools/intercom-webhook-tester");
+    expect(page).toContain("/tools/send-test-webhook");
+    expect(page).toContain("X-Hub-Signature");
+    expect(page).toContain("public");
+    const { default: sitemap } = await import("@/app/sitemap");
+    const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
+    expect(urls).toContain("/guides/verify-intercom-webhook-signatures");
+  });
 });

@@ -90,4 +90,10 @@ export const GUIDES: Guide[] = [
     description: "How Linear signs webhook deliveries with an HMAC-SHA256 of the raw body using your webhook's signing secret, and how to debug mismatches by capturing a real request.",
     updated: "2026-12-04",
   },
+  {
+    slug: "verify-intercom-webhook-signatures",
+    title: "Verify Intercom webhook signatures (X-Hub-Signature and the raw body)",
+    description: "How Intercom signs webhook notifications with an HMAC of the raw body using your app's client secret, and how to debug mismatches by capturing a real request.",
+    updated: "2026-12-05",
+  },
 ];
