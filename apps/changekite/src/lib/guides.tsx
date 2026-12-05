@@ -605,6 +605,48 @@ export const GUIDES: Guide[] = [
       </>
     ),
   },
+  {
+    slug: "robots-txt-no-sitemap-line",
+    title: "“robots.txt does not reference a sitemap”: how to add the Sitemap line",
+    description: "What the robots.txt Sitemap notice in a ChangeKite report means, whether it matters, and the one line to add so every crawler can find your sitemap.",
+    updated: "2026-12-05",
+    steps: [
+      { name: "Find your sitemap's full address", text: "Open /sitemap.xml (or wherever your generator publishes it) and copy the complete URL, including https:// and the right host." },
+      { name: "Open robots.txt", text: "Load /robots.txt on your site, or open the file in your project or CMS settings." },
+      { name: "Add the Sitemap line", text: "Add a line such as Sitemap: https://yoursite/sitemap.xml on its own line. It does not belong to any User-agent group." },
+      { name: "Scan again", text: "Run the scan again and confirm the notice is gone." },
+    ],
+    body: (
+      <>
+        <p>
+          Start with the <Link href="/sample-report">sample report</Link> to see how notices look. A ChangeKite report can include the notice
+          &ldquo;robots.txt does not reference a sitemap&rdquo;. It is a notice, not an error: nothing is broken, but your robots.txt could
+          tell crawlers where the sitemap is and does not.
+        </p>
+        <h2>What ChangeKite does</h2>
+        <p>
+          ChangeKite reads your robots.txt and looks for Sitemap lines. If there are none, it reports the notice and suggests adding a line like
+          &ldquo;Sitemap: https://yoursite/sitemap.xml&rdquo;. If no XML sitemap can be found at all, that is reported separately as a
+          warning.
+        </p>
+        <h2>Does it matter?</h2>
+        <p>
+          Crawlers read robots.txt before anything else, so a Sitemap line lets any of them discover the sitemap without being given its address
+          one by one. If you already submit the sitemap to the search engines you care about, the notice is low priority.
+        </p>
+        <h2>How to fix it</h2>
+        <ul>
+          <li>Use the full absolute URL of the sitemap, not a relative path.</li>
+          <li>Use the host your site finally serves (see <Link href="/guides/sitemap-wrong-host">sitemap on the wrong host</Link>).</li>
+          <li>You can list several Sitemap lines if you have more than one file.</li>
+        </ul>
+        <p>
+          Try the <Link href="/tools/robots-txt-sitemap-line-checker">robots.txt Sitemap line checker</Link> or the{" "}
+          <Link href="/tools/sitemap-checker">sitemap checker</Link>.
+        </p>
+      </>
+    ),
+  },
 ];
 
 export function getGuide(slug: string): Guide | undefined {
