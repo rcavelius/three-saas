@@ -656,6 +656,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-05",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 0,
+      "focus_followed": true,
+      "did": [
+        "No change shipped: homepage first screen already has scan form, example result and no-signup line (checked at phone width 2026-11-30); paid pitch tiles already link /pricing from the homepage. Nothing honest left to add today; metrics.json ~2h old, 3 visitors in 7d."
+      ],
+      "metrics": {
+        "visitors_7d": 5,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }
