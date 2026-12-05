@@ -613,6 +613,28 @@ export const TOOLS: ToolPage[] = [
     guide: { href: "/guides/robots-txt-blocking-search-engines", label: "Guide: robots.txt blocking search engines" },
   },
   {
+    slug: "robots-txt-sitemap-line-checker",
+    title: "Is your sitemap listed in robots.txt? Free Sitemap line checker",
+    h1: "Check that robots.txt points to your sitemap",
+    description:
+      "Find out whether your robots.txt has a Sitemap: line, so every crawler can find your sitemap without guessing its address. Free scan, no account.",
+    intro:
+      "Search engines read robots.txt first, and a Sitemap: line there tells any crawler where your sitemap lives. ChangeKite reads your robots.txt and reports a notice when it has no Sitemap: line, with the line to add.",
+    checks: ["robots", "sitemap"],
+    rules: ["robots-no-sitemap", "sitemap-missing"],
+    howTo: [
+      "Enter your homepage above and run the scan.",
+      "Open Robots.txt in the report: a notice says when robots.txt does not reference a sitemap.",
+      "Add a line such as Sitemap: https://yoursite/sitemap.xml to robots.txt, using the full address of your sitemap.",
+      "Scan again to confirm the notice is gone.",
+    ],
+    faq: [
+      { q: "Is a missing Sitemap line an error?", a: "No. It is reported as a notice, because crawlers can still find a sitemap you submit to them directly. The line simply lets every crawler find it without being told." },
+      { q: "What does ChangeKite tell me to add?", a: "A line like Sitemap: https://yoursite/sitemap.xml in robots.txt, so every crawler can find the sitemap." },
+      { q: "Does ChangeKite also check the sitemap itself?", a: "Yes. The sitemap check looks for a missing, invalid or empty sitemap, and for URLs in it that point to another host." },
+    ],
+  },
+  {
     slug: "monitor-website-for-broken-links",
     title: "Monitor your website for broken links, with email alerts",
     h1: "Monitor your website for broken links",

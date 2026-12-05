@@ -22,7 +22,7 @@ const copy = (t: (typeof TOOLS)[number]) => [t.title, t.h1, t.description, t.int
 describe("tool landing pages", () => {
   it("have 8-20 pages with unique slugs and search-sized titles and descriptions", () => {
     expect(TOOLS.length).toBeGreaterThanOrEqual(8);
-    expect(TOOLS.length).toBeLessThanOrEqual(25);
+    expect(TOOLS.length).toBeLessThanOrEqual(26);
     expect(new Set(TOOLS.map((t) => t.slug)).size).toBe(TOOLS.length);
     expect(new Set(TOOLS.map((t) => t.title)).size).toBe(TOOLS.length);
     for (const t of TOOLS) {
@@ -233,6 +233,16 @@ describe("tool landing pages", () => {
     const t = TOOLS.find((x) => x.slug === "pages-blocked-by-robots-txt-checker")!;
     expect(t.checks).toEqual(["crawl", "robots"]);
     expect(copy(t)).toContain("up to five example URLs");
+  });
+
+  it("robots sitemap line page matches the robots check", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/site.ts"), "utf8");
+    expect(c).toMatch(/id: "robots-no-sitemap",\s+check: "robots",\s+severity: "notice"/);
+    expect(c).toContain("robots.sitemaps.length === 0");
+    expect(c).toContain("Sitemap: https://yoursite/sitemap.xml");
+    const t = TOOLS.find((x) => x.slug === "robots-txt-sitemap-line-checker")!;
+    expect(t.checks).toEqual(["robots", "sitemap"]);
+    expect(copy(t)).toContain("Sitemap: https://yoursite/sitemap.xml");
   });
 
   it("every tool page and the index are in the sitemap", () => {
