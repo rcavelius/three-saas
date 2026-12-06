@@ -710,6 +710,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-06",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 0,
+      "focus_followed": true,
+      "did": [
+        "No change shipped: tool pages already put the scan form directly under the h1 (before the intro), so it is on the first phone screen (verified in the tools/[slug] page layout); FOCUS says ship nothing if already fine. metrics.json ~2h old, 3 visitors in 7d."
+      ],
+      "metrics": {
+        "visitors_7d": 3,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }
