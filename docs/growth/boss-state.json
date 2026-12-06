@@ -2,7 +2,7 @@
   "name": "Traffic boss",
   "born": "2026-11-23",
   "rulebook": "docs/growth/BOSS.md",
-  "last_run": "2026-12-05T14:10:00Z",
+  "last_run": "2026-12-06T14:10:00Z",
   "log": [
     {
       "date": "2026-11-23",
@@ -459,6 +459,37 @@
         "webhooktrail": "accepted (HTTP 200, 53 URLs; 2026-12-04 file)"
       },
       "note": "CHECKOUT BROKEN flag: webhooktrail test-mode run crashed (2026-11-30)"
+    },
+    {
+      "date": "2026-12-06",
+      "run": "14:10 UTC",
+      "visitors_24h": {
+        "gridrinse": 1,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "visits_7d": {
+        "gridrinse": 6,
+        "changekite": 3,
+        "webhooktrail": 2
+      },
+      "paid": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "focus": {
+        "gridrinse": "fix-dates-csv neighbour page; guide and template links",
+        "changekite": "Scan call inside tool pages and guides; narrow tool page",
+        "webhooktrail": "Create endpoint action on provider tester pages; provider page; phone check"
+      },
+      "fixed": [],
+      "indexnow": {
+        "gridrinse": "accepted (HTTP 200, 70 URLs; 2026-12-05 file)",
+        "changekite": "accepted (HTTP 200, 56 URLs; 2026-12-05 file)",
+        "webhooktrail": "accepted (HTTP 200, 53 URLs; 2026-12-05 file)"
+      },
+      "note": "CHECKOUT BROKEN flag: webhooktrail test-mode run crashed (2026-11-30)"
     }
   ],
   "money_log": [
@@ -749,6 +780,30 @@
         "gridrinse": "sample and paid benefit on tool pages plus remove-duplicates neighbour (prev: homepage first-screen sample)",
         "changekite": "homepage first-screen scan plus narrow tool page (prev: /sample-report line)",
         "webhooktrail": "homepage create-endpoint action plus provider page (prev: /tools index action)"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "making_money": {
+        "gridrinse": false,
+        "changekite": false,
+        "webhooktrail": false
+      },
+      "sales_24h": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "revenue_7d": 0,
+      "leak": {
+        "gridrinse": "visitors do not try the tool",
+        "changekite": "visitors do not scan",
+        "webhooktrail": "visitors do not create an endpoint; 1 pass checkout start in 30 d unpaid"
+      },
+      "tactic": {
+        "gridrinse": "fix-dates-csv neighbour plus guide/template links (prev: tool-page sample plus remove-duplicates neighbour)",
+        "changekite": "scan call on tool pages and guides plus narrow tool page (prev: homepage first-screen scan)",
+        "webhooktrail": "create-endpoint action on provider tester pages plus provider page (prev: homepage create-endpoint action)"
       }
     }
   ]
