@@ -127,6 +127,17 @@ describe("tool landing pages", () => {
     expect(src("../components/inspector/BodyViewer.tsx")).toContain("Raw");
   });
 
+  it("provider tester pages put the no-account Create endpoint action first under the headline", () => {
+    const page = src("../app/tools/[slug]/page.tsx");
+    expect(page).toContain('providerTester = t.slug.endsWith("-webhook-tester")');
+    expect(page.indexOf('data-testid="provider-cta"')).toBeLessThan(page.indexOf("<p>{t.intro}</p>"));
+    expect(page).toContain("One click, no account needed: the next screen shows your capture URL");
+    expect(src("../components/CreateEndpointButton.tsx")).toContain('"/api/endpoints"');
+    for (const slug of ["linear-webhook-tester", "intercom-webhook-tester", "hubspot-webhook-tester"]) {
+      expect(TOOLS.find((t) => t.slug === slug)!.feature, slug).toBe("inspector");
+    }
+  });
+
   it("webhook-not-received page is honest and listed", () => {
     const t = TOOLS.find((x) => x.slug === "webhook-not-received")!;
     expect(t.feature).toBe("capture");

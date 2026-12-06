@@ -34,6 +34,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
   const base = (process.env.APP_URL || "http://localhost:3003").replace(/\/$/, "");
   const url = `${base}/tools/${t.slug}`;
   const paidOnly = t.feature === "replay";
+  const providerTester = t.slug.endsWith("-webhook-tester") && t.feature === "inspector";
 
   return (
     <div className="g-frame">
@@ -41,7 +42,19 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
         word="Tools"
         wordHref="/tools"
         title={t.h1}
-        lead={<p>{t.intro}</p>}
+        lead={
+          <>
+            {providerTester && (
+              <div data-testid="provider-cta" className="mb-5 grid gap-2">
+                <CreateEndpointButton />
+                <p className="text-[13px] leading-[20px] text-fg-dim">
+                  One click, no account needed: the next screen shows your capture URL, and each request sent to it appears live in the inspector.
+                </p>
+              </div>
+            )}
+            <p>{t.intro}</p>
+          </>
+        }
         aside={
           <div className="w-full self-stretch font-mono">
             <p className="text-[12px] leading-[18px] text-fg-dim">
