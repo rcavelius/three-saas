@@ -635,6 +635,28 @@ export const TOOLS: ToolPage[] = [
     ],
   },
   {
+    slug: "missing-page-title-checker",
+    title: "Pages with no title tag? Free missing title checker",
+    h1: "Find pages with a missing, empty or doubled title tag",
+    description:
+      "Find pages with no <title>, an empty <title> or more than one, the title problems rated critical. Free scan, no account needed; each finding names the page.",
+    intro:
+      "The title is the clickable headline in search results and the label on the browser tab. ChangeKite reads the <title> of every page it crawls and lists the pages that have none, an empty one, or several, each with the page address and how to fix it.",
+    checks: ["titles"],
+    rules: ["title-missing", "title-empty", "title-multiple"],
+    howTo: [
+      "Enter your homepage above and run the scan.",
+      "Open Page titles in the report: each finding names the page that needs a title.",
+      "Add one descriptive <title> inside <head> on that page, or fix the template that leaves it out.",
+      "Scan again to confirm the findings are gone.",
+    ],
+    faq: [
+      { q: "How serious is a missing title?", a: "A page with no <title> element, or an empty one, is reported as critical." },
+      { q: "What if a page has two titles?", a: "ChangeKite reports it and tells you to keep exactly one <title> in <head>; browsers and search engines use only the first, and the rest are usually left over from a template or plugin." },
+      { q: "Does it also check title length and duplicates?", a: "Yes. The same check flags titles that are too long or too short and titles shared by several pages." },
+    ],
+  },
+  {
     slug: "monitor-website-for-broken-links",
     title: "Monitor your website for broken links, with email alerts",
     h1: "Monitor your website for broken links",

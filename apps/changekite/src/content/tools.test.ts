@@ -22,7 +22,7 @@ const copy = (t: (typeof TOOLS)[number]) => [t.title, t.h1, t.description, t.int
 describe("tool landing pages", () => {
   it("have 8-20 pages with unique slugs and search-sized titles and descriptions", () => {
     expect(TOOLS.length).toBeGreaterThanOrEqual(8);
-    expect(TOOLS.length).toBeLessThanOrEqual(26);
+    expect(TOOLS.length).toBeLessThanOrEqual(27);
     expect(new Set(TOOLS.map((t) => t.slug)).size).toBe(TOOLS.length);
     expect(new Set(TOOLS.map((t) => t.title)).size).toBe(TOOLS.length);
     for (const t of TOOLS) {
@@ -243,6 +243,16 @@ describe("tool landing pages", () => {
     const t = TOOLS.find((x) => x.slug === "robots-txt-sitemap-line-checker")!;
     expect(t.checks).toEqual(["robots", "sitemap"]);
     expect(copy(t)).toContain("Sitemap: https://yoursite/sitemap.xml");
+  });
+
+  it("missing page title page matches the titles check", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/content.ts"), "utf8");
+    expect(c).toMatch(/id: "title-missing",\s+check: "titles",\s+severity: "critical"/);
+    expect(c).toMatch(/id: "title-empty",\s+check: "titles",\s+severity: "critical"/);
+    expect(c).toContain("Keep exactly one <title> in <head>");
+    const t = TOOLS.find((x) => x.slug === "missing-page-title-checker")!;
+    expect(t.checks).toEqual(["titles"]);
+    expect(copy(t)).toContain("reported as critical");
   });
 
   it("every tool page and the index are in the sitemap", () => {
