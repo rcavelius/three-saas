@@ -647,6 +647,43 @@ export const GUIDES: Guide[] = [
       </>
     ),
   },
+  {
+    slug: "missing-page-title",
+    title: "Page has no <title> tag: how to find and fix missing, empty or doubled titles",
+    description: "What the missing, empty and multiple title findings in a ChangeKite report mean, how serious they are, and how to fix the page or template behind them.",
+    updated: "2026-12-06",
+    steps: [
+      { name: "Scan your site", text: "Enter your homepage in the free scan, no account needed, and open the Page titles section of the report." },
+      { name: "Note the page named in each finding", text: "Each finding names the page that has no title, an empty title or more than one." },
+      { name: "Fix the page or its template", text: "Keep exactly one descriptive <title> inside <head>. If many pages are affected, fix the shared template." },
+      { name: "Scan again", text: "Run the scan again and confirm the findings are gone." },
+    ],
+    body: (
+      <>
+        <p>
+          Start with the <Link href="/#scan">free scan</Link> (no account needed) or look at the <Link href="/sample-report">sample report</Link> first.
+          A ChangeKite report can say a page has no &lt;title&gt; element, an empty one, or more than one.
+        </p>
+        <h2>How serious is it?</h2>
+        <p>
+          A missing or empty title is reported as critical. Several &lt;title&gt; elements on one page are reported as a warning. The title is the
+          clickable headline in search results and the label on the browser tab, so a page without one is hard to recognise in either place.
+        </p>
+        <h2>How to fix it</h2>
+        <ul>
+          <li>Missing: add one descriptive &lt;title&gt; inside &lt;head&gt;, or fix the template that leaves it out.</li>
+          <li>Empty: write a title that says what the page is about, ideally 30&ndash;60 characters.</li>
+          <li>Multiple: keep exactly one &lt;title&gt; in &lt;head&gt; and remove the others, often left over from a theme or plugin.</li>
+        </ul>
+        <p>
+          Titles that are too long, too short or shared by several pages are flagged by the same check; see{" "}
+          <Link href="/guides/duplicate-page-titles">duplicate page titles</Link>. Try the{" "}
+          <Link href="/tools/missing-page-title-checker">missing page title checker</Link> or the{" "}
+          <Link href="/tools/title-and-meta-description-checker">title and meta description checker</Link>.
+        </p>
+      </>
+    ),
+  },
 ];
 
 export function getGuide(slug: string): Guide | undefined {
