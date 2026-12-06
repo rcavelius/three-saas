@@ -63,6 +63,7 @@ function Table({ table, label }: { table: { columns: string[]; rows: string[][] 
 export default async function ToolPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const t = getTool(slug);
+  const fitTemplates = t ? templatesForTool(t.slug) : [];
   if (!t) notFound();
   const ex = toolExample(t);
   const isMerge = t.slug === "merge-csv-files" || t.slug === "merge-excel-files";
@@ -130,6 +131,21 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
           </>
         )}
       </p>
+
+      {fitTemplates.length > 0 && (
+        <p className="mx-auto mt-2 max-w-5xl px-4 text-[15px] text-ink-2 sm:px-6">
+          Cleaned file ready? Put it to work in a ready-made workbook:{" "}
+          {fitTemplates.slice(0, 2).map((tpl, i) => (
+            <span key={tpl.slug}>
+              {i > 0 && " or "}
+              <Link href={`/templates/${tpl.slug}`} className="font-semibold underline underline-offset-2">
+                {tpl.h1}
+              </Link>
+            </span>
+          ))}{" "}
+          (Excel and Google Sheets, one-time purchase).
+        </p>
+      )}
 
       <div className="mx-auto max-w-5xl px-4 pb-16 sm:px-6">
         <section aria-labelledby="howto" className="mt-14">
