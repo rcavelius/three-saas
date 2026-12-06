@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:21:58.931Z",
+  "generated_at": "2026-12-06T21:23:56.561Z",
   "product": "webhooktrail",
   "sources_tracked_since": "2026-11-23T08:26:02.921Z",
   "accounts_total": 0,
@@ -73,10 +73,6 @@
       "pageview": {
         "count": 2,
         "visitors": 2
-      },
-      "paywall_shown": {
-        "count": 1,
-        "visitors": 1
       }
     },
     "top_pages": [
