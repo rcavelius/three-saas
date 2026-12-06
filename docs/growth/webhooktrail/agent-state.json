@@ -655,6 +655,24 @@
         "checkout_starts_7d": 1,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-06",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": false,
+      "did": [
+        "/guides index: no-account Create endpoint button and tools link above the guide list (page copy only, test pinned). FOCUS convert task (replay page) was already done 11-30, 12-02 and 12-03, so did the skipped guides-index pointer instead. Metrics 2026-12-05 (fresh)."
+      ],
+      "metrics": {
+        "visitors_7d": 2,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

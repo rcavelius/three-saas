@@ -11,3 +11,13 @@ describe("GuideShell top call", () => {
     expect(src.slice(top, src.indexOf("<article"))).toContain("<CreateEndpointButton");
   });
 });
+
+describe("guides index call", () => {
+  it("has a Create endpoint call above the guide list", () => {
+    const src = readFileSync(join(__dirname, "page.tsx"), "utf8");
+    const top = src.indexOf('data-testid="guides-top-call"');
+    expect(top).toBeGreaterThan(-1);
+    expect(top).toBeLessThan(src.indexOf("<ul"));
+    expect(src.slice(top, src.indexOf("<ul"))).toContain("<CreateEndpointButton");
+  });
+});
