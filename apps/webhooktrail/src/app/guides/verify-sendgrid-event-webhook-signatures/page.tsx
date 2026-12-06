@@ -23,7 +23,7 @@ export default function Page() {
   return (
     <GuideShell guide={guide} steps={STEPS}>
       <p>
-        <Link href="/guides/verify-twilio-request-signatures">Verify Twilio request signatures</Link> and{" "}
+        <Link href="/tools/sendgrid-webhook-tester">Test a SendGrid webhook</Link>, <Link href="/guides/verify-twilio-request-signatures">verify Twilio request signatures</Link> and{" "}
         <Link href="/tools/send-test-webhook">send a test webhook</Link> are related. This guide follows SendGrid&apos;s public documentation on the
         signed Event Webhook; check it for the current details, and prefer SendGrid&apos;s own helper libraries in production. When signature
         verification is enabled, SendGrid adds two headers to Event Webhook requests: <code>X-Twilio-Email-Event-Webhook-Signature</code> and{" "}

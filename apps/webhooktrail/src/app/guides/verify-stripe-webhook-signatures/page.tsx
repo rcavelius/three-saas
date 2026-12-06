@@ -16,6 +16,9 @@ export default function Page() {
   return (
     <GuideShell guide={guide}>
       <p>
+        <Link href="/tools/stripe-webhook-tester">Test a Stripe webhook</Link> or <Link href="/tools/send-test-webhook">send a test webhook</Link> first to see a real request.
+      </p>
+      <p>
         Stripe signs every webhook it sends to an endpoint with that endpoint&apos;s signing secret (<code>whsec_…</code>). If your handler
         accepts unsigned or wrongly signed requests, anyone who learns the URL can fake events such as <code>invoice.paid</code>.
       </p>

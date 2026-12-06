@@ -23,6 +23,9 @@ export default function Page() {
   return (
     <GuideShell guide={guide} steps={STEPS}>
       <p>
+        <Link href="/tools/github-webhook-tester">Test a GitHub webhook</Link> or <Link href="/tools/send-test-webhook">send a test webhook</Link> first to see a real request.
+      </p>
+      <p>
         When a GitHub webhook has a secret, every delivery carries an <code>X-Hub-Signature-256</code> header:{" "}
         <code>sha256=</code> followed by the hex HMAC-SHA256 of the request body, keyed with that secret. Unlike Stripe, the signature has no
         timestamp, so it does not expire.

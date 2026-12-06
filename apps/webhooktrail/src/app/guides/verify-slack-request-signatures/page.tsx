@@ -23,6 +23,9 @@ export default function Page() {
   return (
     <GuideShell guide={guide} steps={STEPS}>
       <p>
+        <Link href="/tools/slack-webhook-tester">Test a Slack webhook</Link> or <Link href="/tools/send-test-webhook">send a test webhook</Link> first to see a real request.
+      </p>
+      <p>
         This guide follows Slack&apos;s public documentation on verifying requests; check it for the current details. Slack sends two headers
         with Events API calls and slash commands: <code>X-Slack-Request-Timestamp</code> and <code>X-Slack-Signature</code>. The signature is{" "}
         <code>v0=</code> followed by the hex HMAC-SHA256 of the string <code>v0:timestamp:body</code>, keyed with your app&apos;s signing secret.

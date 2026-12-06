@@ -23,6 +23,9 @@ export default function Page() {
   return (
     <GuideShell guide={guide} steps={STEPS}>
       <p>
+        <Link href="/tools/twilio-webhook-tester">Test a Twilio webhook</Link> or <Link href="/tools/send-test-webhook">send a test webhook</Link> first to see a real request.
+      </p>
+      <p>
         This guide follows Twilio&apos;s public documentation on validating requests; check it for the current details, and prefer Twilio&apos;s own
         helper libraries in production. Twilio sends an <code>X-Twilio-Signature</code> header with its webhook requests. For a form-encoded POST it is
         the base64 HMAC-SHA1 of the request URL followed by every POST parameter (sorted by name, each name directly followed by its value), keyed with

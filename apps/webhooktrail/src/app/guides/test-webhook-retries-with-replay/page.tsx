@@ -23,6 +23,9 @@ export default function Page() {
   return (
     <GuideShell guide={guide} steps={STEPS}>
       <p>
+        <Link href="/tools/test-webhook-retries">Test webhook retries</Link> or <Link href="/tools/replay-webhook">replay a captured webhook</Link> first to see a real request.
+      </p>
+      <p>
         Webhook senders retry: a timeout or a 5xx from your receiver makes them send the same event again, sometimes minutes later. A receiver
         that is not idempotent then charges twice, emails twice or creates duplicate rows. Replay lets you reproduce this with a real payload
         instead of a hand-written fixture. Replay is part of the <Link href="/pricing">Developer and Pro plans</Link>.

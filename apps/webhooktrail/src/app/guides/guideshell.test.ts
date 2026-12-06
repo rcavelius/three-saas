@@ -1,3 +1,4 @@
+import { readdirSync } from "node:fs";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
@@ -20,4 +21,17 @@ describe("guides index call", () => {
     expect(top).toBeLessThan(src.indexOf("<ul"));
     expect(src.slice(top, src.indexOf("<ul"))).toContain("<CreateEndpointButton");
   });
+});
+
+describe("guides link two tool pages near the top", () => {
+  const dirs = readdirSync(__dirname, { withFileTypes: true }).filter((d) => d.isDirectory());
+  for (const d of dirs) {
+    it(`${d.name} links two /tools pages before its first h2`, () => {
+      const src = readFileSync(join(__dirname, d.name, "page.tsx"), "utf8");
+      const start = src.indexOf("<GuideShell");
+      const end = src.indexOf("<h2", start);
+      const links = new Set(src.slice(start, end).match(/\/tools\/[a-z-]+/g) ?? []);
+      expect(links.size).toBeGreaterThanOrEqual(2);
+    });
+  }
 });

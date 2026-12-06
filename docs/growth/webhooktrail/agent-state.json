@@ -691,6 +691,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-06",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Every guide now links two /tools pages before its first h2: added provider tester + send-test-webhook (or replay/retries) lead lines to the Stripe, GitHub, Slack, Twilio, SendGrid and retries-with-replay guides; test pinned across all guides. Metrics 2026-12-05 (fresh)."
+      ],
+      "metrics": {
+        "visitors_7d": 2,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }
