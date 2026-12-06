@@ -973,6 +973,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-06",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Guide /guides/csv-encoding-excel now opens with a 'Try it on your file' line linking /tools/csv-to-excel and /tools/excel-to-csv (first screen leads to tool pages, per FOCUS)."
+      ],
+      "metrics": {
+        "visitors_7d": 6,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

@@ -637,6 +637,10 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
+          <strong>Try it on your file:</strong> <Link href="/tools/csv-to-excel">convert a CSV to Excel (XLSX)</Link>, which has no encoding question at all, or{" "}
+          <Link href="/tools/excel-to-csv">export an Excel sheet to a clean CSV</Link>. Both run in your browser, so the file is never uploaded.
+        </p>
+        <p>
           A CSV file is just text, and text on disk is bytes. The file does not say which <em>encoding</em> turns those bytes back into letters, so every program has to
           guess. When it guesses wrong, accented letters and symbols turn into pairs of strange characters.
         </p>
