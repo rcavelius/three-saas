@@ -134,6 +134,7 @@ export const TOOLS: ToolPage[] = [
     faq: [
       { q: "What about 03/04/2024?", a: "If the column has no value that settles it (a day above 12), GridRinse flags the column and asks whether it is day-first or month-first. It never guesses." },
       { q: "Can I choose the output format?", a: "Yes, open the step to pick the format you need." },
+  { q: "My dates show as numbers like 45296. Can it fix those?", a: "Yes. Tick the column in the Standardize dates step and turn on the Excel date serials option; 45296 becomes 2024-01-05. See the page on Excel serial numbers to dates." },
     ],
     guide: { href: "/guides/fix-excel-dates", label: "Guide: fix dates Excel got wrong" },
   },
@@ -652,6 +653,32 @@ export const TOOLS: ToolPage[] = [
       { q: "Does it work on several columns?", a: "Yes. Pick more than one key column and rows count as duplicates only when all of them match." },
     ],
     guide: { href: "/guides/dedupe-strategies", label: "Guide: ways to deduplicate a spreadsheet" },
+  },
+  {
+    slug: "excel-serial-numbers-to-dates-csv",
+    title: "Convert Excel serial numbers like 45296 to dates in a CSV (free)",
+    h1: "Turn Excel date numbers like 45296 into real dates",
+    description:
+      "A date column that shows 45296 instead of 2024-01-05? Convert Excel serial date numbers to readable dates across a CSV or Excel column. Free, in your browser.",
+    intro:
+      "When a date column is exported as plain numbers (45296 instead of 5 January 2024), those are Excel serial day numbers. GridRinse can read them as dates and rewrite the column in the format you choose. You tick the column yourself, so ordinary numbers elsewhere in the file are never touched.",
+    stepName: "Standardize dates",
+    howTo: [
+      "Choose your CSV or Excel file above (or try the sample).",
+      "Open the step \"Standardize dates\", tick only the date column, and tick \"Treat plain numbers as Excel date serials\". Pick an output format if YYYY-MM-DD is not what you need.",
+      "Check the review of changed cells, then download the cleaned file.",
+    ],
+    example: {
+      input: { columns: ["Order", "Shipped"], rows: [["1001", "45296"], ["1002", "45337"], ["1003", "45473"]] },
+      steps: [makeStep({ type: "formatDates", columns: ["Shipped"], excelSerials: true })],
+      note: "The Shipped numbers are Excel serial days: 45296 is 2024-01-05, 45337 is 2024-02-15 and 45473 is 2024-06-30.",
+    },
+    faq: [
+      { q: "Why does the date show as a number like 45296?", a: "Excel stores a date as the number of days since 1900 and only displays it as a date through the cell format. When the format is lost in an export, you see the raw number." },
+      { q: "Why do I have to tick the column?", a: "A plain number could be an amount or an ID. Serial conversion only runs on the columns you pick, so other numbers stay as they are." },
+      { q: "Does a fraction like 45296.5 keep the time?", a: "Yes. The fractional part becomes the time of day (45296.5 is 12:00:00) and is kept when the keep-time option is on." },
+    ],
+    guide: { href: "/guides/fix-excel-dates", label: "Guide: fix dates Excel got wrong" },
   },
 ];
 

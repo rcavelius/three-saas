@@ -139,6 +139,16 @@ describe("tool landing pages", () => {
   });
 });
 
+describe("Excel serial dates page", () => {
+  it("converts serial numbers in the ticked column only", () => {
+    expect(toolExample(TOOLS.find((t) => t.slug === "excel-serial-numbers-to-dates-csv")!).after.rows).toEqual([
+      ["1001", "2024-01-05"],
+      ["1002", "2024-02-15"],
+      ["1003", "2024-06-30"],
+    ]);
+  });
+});
+
 describe("merge example", () => {
   it("matches columns by name across files and records the source file", () => {
     const m = mergeToolExample();

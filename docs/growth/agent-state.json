@@ -955,6 +955,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-06",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New tool page /tools/excel-serial-numbers-to-dates-csv (Excel serial numbers like 45296 to dates; neighbour of fix-dates-csv) with bespoke sample and pinned test; linked from /tools, fix-dates-csv FAQ and the fix-excel-dates guide."
+      ],
+      "metrics": {
+        "visitors_7d": 6,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

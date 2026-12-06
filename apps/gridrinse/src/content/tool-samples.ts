@@ -53,6 +53,20 @@ const BESPOKE: Record<string, { name: string; csv: string }[]> = {
       ),
     },
   ],
+  "excel-serial-numbers-to-dates-csv": [
+    {
+      name: "excel-serial-numbers-to-dates-csv-sample.csv",
+      csv: csv(
+        ["Order", "Shipped", "Amount"],
+        [
+          ["1001", "45296", "120.50"],
+          ["1002", "45337", "89.00"],
+          ["1003", "45473", "240.00"],
+          ["1004", "45658", "15.25"],
+        ],
+      ),
+    },
+  ],
   "remove-duplicates-keep-latest-csv": [
     {
       name: "remove-duplicates-keep-latest-csv-sample.csv",

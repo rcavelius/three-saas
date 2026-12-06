@@ -204,7 +204,8 @@ export const GUIDES: Guide[] = [
         </p>
         <p>
           To fix them, choose the column explicitly in <em>Standardize dates</em> and tick <em>Treat plain numbers as Excel date serials</em>. It is off by default because a
-          column of quantities or IDs would otherwise turn into dates. A fractional part is the time of day: <code>45296.5</code> is noon.
+          column of quantities or IDs would otherwise turn into dates. A fractional part is the time of day: <code>45296.5</code> is noon. There is a page just for this:{" "}
+          <Link href="/tools/excel-serial-numbers-to-dates-csv">convert Excel serial numbers to dates</Link>.
         </p>
         <h2>3. The same date written five ways</h2>
         <p>
