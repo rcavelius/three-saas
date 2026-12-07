@@ -709,6 +709,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-07",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Phone-width check per FOCUS: at 390x844 Create endpoint is visible on the homepage and on /tools/linear-webhook-tester (tester page fine, no change). On the homepage the button sat at ~y670, below the fold on 667px-high phones, so the phone mascot height went 250px->180px (desktop unchanged). Layout only. Metrics 2026-12-06 (fresh)."
+      ],
+      "metrics": {
+        "visitors_7d": 2,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

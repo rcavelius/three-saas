@@ -91,7 +91,7 @@ export default function Home() {
               <Dot at="tr" />
               <div className="relative">
                 <div className="wt-float relative z-[1]">
-                  <Art name="mascot" priority sizes="(min-width: 1024px) 300px, 160px" className="h-[250px] w-auto select-none sm:h-[340px] lg:h-[500px]" />
+                  <Art name="mascot" priority sizes="(min-width: 1024px) 300px, 160px" className="h-[180px] w-auto select-none sm:h-[340px] lg:h-[500px]" />
                 </div>
                 <span aria-hidden="true" className="wt-shadow absolute -bottom-1 left-1/2 h-4 w-[70%] -translate-x-1/2 rounded-[50%] bg-black/30 blur-[6px]" />
               </div>
