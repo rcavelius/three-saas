@@ -64,6 +64,7 @@ export const paidPlanFacts = paid
 const methods = joinAnd([...CAPTURE_METHODS]);
 const responseTypes = joinAnd(RESPONSE_CONTENT_TYPES.map((t) => `\`${t}\``)).replace(/`/g, "");
 
+const GUIDE_STRIPE_ERROR = { href: "/guides/stripe-no-signatures-found-matching-expected-signature", label: "Guide: Stripe 'No signatures found matching' error" };
 const GUIDE_STRIPE = { href: "/guides/verify-stripe-webhook-signatures", label: "Guide: verify Stripe webhook signatures" };
 const GUIDE_GITHUB = { href: "/guides/verify-github-webhook-signatures", label: "Guide: verify GitHub webhook signatures" };
 const GUIDE_SLACK = { href: "/guides/verify-slack-request-signatures", label: "Guide: verify Slack request signatures" };
@@ -212,7 +213,7 @@ export const TOOLS: ToolPage[] = [
         a: "Yes. WebhookTrail records whatever is sent to the URL; it does not talk to Stripe and needs no Stripe keys.",
       },
     ],
-    links: [GUIDE_STRIPE, HELP_MASKING, GUIDE_REPLAY],
+    links: [GUIDE_STRIPE, GUIDE_STRIPE_ERROR, HELP_MASKING, GUIDE_REPLAY],
   },
   {
     slug: "github-webhook-tester",

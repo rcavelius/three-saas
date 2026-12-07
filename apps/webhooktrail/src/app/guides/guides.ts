@@ -96,4 +96,10 @@ export const GUIDES: Guide[] = [
     description: "How Intercom signs webhook notifications with an HMAC of the raw body using your app's client secret, and how to debug mismatches by capturing a real request.",
     updated: "2026-12-05",
   },
+  {
+    slug: "stripe-no-signatures-found-matching-expected-signature",
+    title: "Stripe webhook error: No signatures found matching the expected signature",
+    description: "The three usual causes of Stripe's signature verification error (parsed body, wrong signing secret, timestamp outside tolerance) and how to tell which one with a captured real request.",
+    updated: "2026-12-07",
+  },
 ];

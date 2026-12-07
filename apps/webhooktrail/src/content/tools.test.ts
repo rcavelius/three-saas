@@ -323,6 +323,10 @@ describe("tool landing pages", () => {
     const c = TOOLS.find((t) => t.slug === "intercom-webhook-tester")!;
     expect(c.links.map((l) => l.href)).toContain("/guides/verify-intercom-webhook-signatures");
     expect(GUIDES.map((g) => g.slug)).toContain("verify-intercom-webhook-signatures");
+    expect(GUIDES.map((g) => g.slug)).toContain("stripe-no-signatures-found-matching-expected-signature");
+    expect(TOOLS.find((t) => t.slug === "stripe-webhook-tester")!.links.map((l) => l.href)).toContain(
+      "/guides/stripe-no-signatures-found-matching-expected-signature",
+    );
     const page = src("../app/guides/verify-intercom-webhook-signatures/page.tsx");
     expect(page).toContain("/tools/intercom-webhook-tester");
     expect(page).toContain("/tools/send-test-webhook");
