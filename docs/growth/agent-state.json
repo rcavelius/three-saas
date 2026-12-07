@@ -1009,6 +1009,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-07",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New tool page /tools/convert-dates-to-dd-mm-yyyy-dot-csv (dates to DD.MM.YYYY, German/European dotted format; different intent from the serial-numbers page) with bespoke sample and pinned test; linked from /tools (auto-listed) and the fix-dates-csv FAQ. FOCUS item 2 (homepage/tools first-action copy) not done this run."
+      ],
+      "metrics": {
+        "visitors_7d": 5,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

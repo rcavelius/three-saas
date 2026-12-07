@@ -135,6 +135,7 @@ export const TOOLS: ToolPage[] = [
       { q: "What about 03/04/2024?", a: "If the column has no value that settles it (a day above 12), GridRinse flags the column and asks whether it is day-first or month-first. It never guesses." },
       { q: "Can I choose the output format?", a: "Yes, open the step to pick the format you need." },
   { q: "My dates show as numbers like 45296. Can it fix those?", a: "Yes. Tick the column in the Standardize dates step and turn on the Excel date serials option; 45296 becomes 2024-01-05. See the page on Excel serial numbers to dates." },
+      { q: "Can I get dotted dates like 05.01.2024?", a: "Yes, set the output format to DD.MM.YYYY. See the page on converting dates to DD.MM.YYYY." },
     ],
     guide: { href: "/guides/fix-excel-dates", label: "Guide: fix dates Excel got wrong" },
   },
@@ -677,6 +678,32 @@ export const TOOLS: ToolPage[] = [
       { q: "Why does the date show as a number like 45296?", a: "Excel stores a date as the number of days since 1900 and only displays it as a date through the cell format. When the format is lost in an export, you see the raw number." },
       { q: "Why do I have to tick the column?", a: "A plain number could be an amount or an ID. Serial conversion only runs on the columns you pick, so other numbers stay as they are." },
       { q: "Does a fraction like 45296.5 keep the time?", a: "Yes. The fractional part becomes the time of day (45296.5 is 12:00:00) and is kept when the keep-time option is on." },
+    ],
+    guide: { href: "/guides/fix-excel-dates", label: "Guide: fix dates Excel got wrong" },
+  },
+  {
+    slug: "convert-dates-to-dd-mm-yyyy-dot-csv",
+    title: "Convert dates in a CSV to DD.MM.YYYY, the German format (free)",
+    h1: "Convert dates to DD.MM.YYYY (31.01.2024)",
+    description:
+      "Rewrite every date in a CSV or Excel column as DD.MM.YYYY, like 05.01.2024, the dotted format used in Germany and much of Europe. Free, in your browser.",
+    intro:
+      "German, Austrian, Swiss and many other European systems expect dates written with dots: 05.01.2024. If your export has ISO dates (2024-01-05) or English ones (Jan 5, 2024), GridRinse rewrites the whole column in the dotted day-first format, and still asks you instead of guessing when a column like 03/04/2024 could be read two ways.",
+    stepName: "Standardize dates",
+    howTo: [
+      "Choose your CSV or Excel file above (or try the sample).",
+      "Open the step \"Standardize dates\" and set Output format to 31.01.2024 (DD.MM.YYYY).",
+      "If a yellow banner asks \"Day first or month first?\", pick the order your source uses, then check the review and download.",
+    ],
+    example: {
+      input: { columns: ["Order", "Shipped"], rows: [["1001", "2024-01-05"], ["1002", "Feb 15, 2024"], ["1003", "2024-06-30"]] },
+      steps: [makeStep({ type: "formatDates", outputFormat: "DD.MM.YYYY" })],
+      note: "Every date comes out as DD.MM.YYYY: 05.01.2024, 15.02.2024 and 30.06.2024.",
+    },
+    faq: [
+      { q: "Can I use another separator, like DD-MM-YYYY?", a: "Yes. The output format accepts Y, M and D with - / . , : or spaces, so DD-MM-YYYY or D.M.YYYY work too." },
+      { q: "What about 03/04/2024 in the source?", a: "If nothing in the column settles whether it is day-first or month-first, GridRinse flags the column and asks. It never guesses." },
+      { q: "Will Excel keep the dots?", a: "The cleaned file holds the text 05.01.2024. Whether Excel shows it as a text or converts it to a date depends on your regional settings when you open the file." },
     ],
     guide: { href: "/guides/fix-excel-dates", label: "Guide: fix dates Excel got wrong" },
   },

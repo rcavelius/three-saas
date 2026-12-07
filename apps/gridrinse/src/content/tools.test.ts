@@ -149,6 +149,16 @@ describe("Excel serial dates page", () => {
   });
 });
 
+describe("DD.MM.YYYY dates page", () => {
+  it("rewrites ISO and English dates in the dotted day-first format", () => {
+    expect(toolExample(TOOLS.find((t) => t.slug === "convert-dates-to-dd-mm-yyyy-dot-csv")!).after.rows).toEqual([
+      ["1001", "05.01.2024"],
+      ["1002", "15.02.2024"],
+      ["1003", "30.06.2024"],
+    ]);
+  });
+});
+
 describe("merge example", () => {
   it("matches columns by name across files and records the source file", () => {
     const m = mergeToolExample();

@@ -67,6 +67,20 @@ const BESPOKE: Record<string, { name: string; csv: string }[]> = {
       ),
     },
   ],
+  "convert-dates-to-dd-mm-yyyy-dot-csv": [
+    {
+      name: "convert-dates-to-dd-mm-yyyy-dot-csv-sample.csv",
+      csv: csv(
+        ["Order", "Shipped", "Amount"],
+        [
+          ["1001", "2024-01-05", "120.50"],
+          ["1002", "Feb 15, 2024", "89.00"],
+          ["1003", "2024-06-30", "240.00"],
+          ["1004", "2024-12-24", "15.25"],
+        ],
+      ),
+    },
+  ],
   "remove-duplicates-keep-latest-csv": [
     {
       name: "remove-duplicates-keep-latest-csv-sample.csv",
