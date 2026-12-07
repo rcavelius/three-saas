@@ -684,6 +684,44 @@ export const GUIDES: Guide[] = [
       </>
     ),
   },
+  {
+    slug: "missing-meta-description",
+    title: "Page has no meta description: how to find and add missing, empty or doubled descriptions",
+    description: "What the missing, empty and multiple meta description findings in a ChangeKite report mean, how serious they are, and how to add one to the page or template behind them.",
+    updated: "2026-12-07",
+    steps: [
+      { name: "Scan your site", text: "Enter your homepage in the free scan, no account needed, and open the Meta descriptions section of the report." },
+      { name: "Note the page named in each finding", text: "Each finding names the page that has no meta description, an empty one or more than one." },
+      { name: "Add one summary per page", text: "Put a single <meta name=\"description\" content=\"...\"> tag in <head> with a one- or two-sentence summary. If many pages are affected, fix the shared template." },
+      { name: "Scan again", text: "Run the scan again and confirm the findings are gone." },
+    ],
+    body: (
+      <>
+        <p>
+          Start with the <Link href="/#scan">free scan</Link> (no account needed) or look at the <Link href="/sample-report">sample report</Link> first.
+          A ChangeKite report can say a page has no meta description, an empty one, or more than one.
+        </p>
+        <h2>How serious is it?</h2>
+        <p>
+          A missing or empty meta description is reported as a warning; more than one on a page is a notice. Search engines often show the description
+          under your title, and without one they pick text from the page themselves, which is rarely the sentence you would have chosen.
+        </p>
+        <h2>How to fix it</h2>
+        <ul>
+          <li>Missing: add <code>&lt;meta name=&quot;description&quot; content=&quot;...&quot;&gt;</code> inside &lt;head&gt;, or fix the template that leaves it out.</li>
+          <li>Empty: fill in the content attribute with a one- or two-sentence summary of about 70&ndash;160 characters, or remove the empty tag.</li>
+          <li>Multiple: keep a single tag; a theme and an SEO plugin often both add one.</li>
+        </ul>
+        <p>
+          Descriptions that are too short, too long or shared by several pages are flagged by the same check; see{" "}
+          <Link href="/guides/meta-description-warnings">meta description warnings</Link>. Try the{" "}
+          <Link href="/tools/missing-meta-description-checker">missing meta description checker</Link> or the{" "}
+          <Link href="/tools/title-and-meta-description-checker">title and meta description checker</Link>. Missing titles have their own guide:{" "}
+          <Link href="/guides/missing-page-title">page has no title tag</Link>.
+        </p>
+      </>
+    ),
+  },
 ];
 
 export function getGuide(slug: string): Guide | undefined {
