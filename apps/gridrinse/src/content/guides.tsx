@@ -506,6 +506,9 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
+          <strong>Try it on your file:</strong> <Link href="/tools/clean-numbers-csv">clean currency and number formats in a CSV</Link> or <Link href="/tools/find-replace-csv">find and replace text in a CSV</Link>. Both run in your browser and show every change before you download.
+        </p>
+        <p>
           Numbers exported from accounting tools, shops and banks are formatted for people, not for formulas. A cell that shows <code>$1,234.50</code> is text to most
           tools, so sums ignore it and sorting puts <code>$9</code> after <code>$10</code>.
         </p>
@@ -558,6 +561,9 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
+          <strong>Try it on your file:</strong> <Link href="/tools/merge-csv-files">merge CSV files into one table</Link> or <Link href="/tools/trim-spaces-csv">remove extra spaces from CSV cells</Link>. Both run in your browser and show every change before you download.
+        </p>
+        <p>
           Twelve monthly exports rarely have identical columns. Someone renamed <code>Email</code> to <code>E-mail</code> in March, a new <code>Region</code> column
           appeared in June. Copy-pasting them under each other shifts data into the wrong columns without any error.
         </p>
@@ -594,6 +600,9 @@ export const GUIDES: Guide[] = [
     summary: "Combining .xlsx files with several sheets or renamed columns without shifting data, and what the merge warnings mean.",
     body: (
       <>
+        <p>
+          <strong>Try it on your file:</strong> <Link href="/tools/merge-excel-files">merge Excel files into one sheet</Link> or <Link href="/tools/merge-csv-files">merge CSV files</Link>. Both run in your browser and show every change before you download.
+        </p>
         <p>
           Merging workbooks goes wrong in two quiet ways: the file has several sheets and you grabbed the wrong one, or a column was renamed and its data ends up in a
           different column than you expect. Neither raises an error in Excel; both show up later as totals that do not add up.
@@ -691,6 +700,9 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
+          <strong>Try it on your file:</strong> <Link href="/tools/trim-spaces-csv">remove extra spaces from CSV and Excel cells</Link> or <Link href="/tools/remove-blank-rows-csv">remove blank rows from a CSV</Link>. Both run in your browser and show every change before you download.
+        </p>
+        <p>
           Monthly exports from the same system usually have the same problems: stray spaces, a blank line at the end, dates in a local format. Fixing each file by hand is
           slow and easy to get slightly different every time. Batch cleaning applies exactly the same steps to every file.
         </p>
@@ -733,6 +745,9 @@ export const GUIDES: Guide[] = [
     summary: "Eight checks to run on any export before you import, share or analyse it: spaces, blanks, duplicates, dates, numbers, headers, encoding and a final review.",
     body: (
       <>
+        <p>
+          <strong>Try it on your file:</strong> <Link href="/tools/trim-spaces-csv">remove extra spaces from CSV cells</Link> or <Link href="/tools/remove-duplicates-csv">remove duplicate rows from a CSV</Link>. Both run in your browser and show every change before you download.
+        </p>
         <p>
           Most broken imports and wrong totals come from the same short list of problems. Run through these checks in order on any CSV or Excel export before it goes
           anywhere else. Each one takes seconds once you know what to look for.
@@ -784,6 +799,9 @@ export const GUIDES: Guide[] = [
     summary: "Shopify's orders CSV has one row per line item, stray spaces and text-formatted amounts. Here is how to tidy it for a spreadsheet, accountant or import without losing rows.",
     body: (
       <>
+        <p>
+          <strong>Try it on your file:</strong> <Link href="/tools/trim-spaces-csv">remove extra spaces from a CSV</Link> or <Link href="/tools/clean-numbers-csv">clean currency and number formats</Link>. Both run in your browser and show every change before you download.
+        </p>
         <p>
           A Shopify orders export opens fine, but it is not ready for totals or an import. The most common surprise: an order with three products appears on three rows, so
           a careless &ldquo;remove duplicates&rdquo; can delete real data. This guide walks through a safe order of steps. It all runs in your browser, so customer names and
@@ -886,6 +904,9 @@ export const GUIDES: Guide[] = [
     summary: "What it means that GridRinse cleans files in your browser, what is and is not sent to our server, and how to check it yourself.",
     body: (
       <>
+        <p>
+          <strong>Try it on your file:</strong> <Link href="/tools/csv-to-excel">convert a CSV to Excel</Link> or <Link href="/tools/trim-spaces-csv">remove extra spaces from CSV cells</Link>. Both run in your browser and show every change before you download.
+        </p>
         <p>
           Most online file tools upload your file to their server, process it there, and send a result back. GridRinse works differently: the cleaning code is downloaded to
           your browser once, and your file is read and cleaned on your own computer.

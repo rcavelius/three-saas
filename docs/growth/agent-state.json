@@ -1027,6 +1027,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-07",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added a 'Try it on your file' line with two /tools/ links before the first heading to the 7 guides that had none: currency-and-number-formats, merge-csv-files, merge-excel-sheets-different-columns, batch-clean-exports, csv-cleanup-checklist, clean-shopify-orders-export, browser-privacy. All guides now lead with tool links (FOCUS guides item 1)."
+      ],
+      "metrics": {
+        "visitors_7d": 5,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }
