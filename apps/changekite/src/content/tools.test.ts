@@ -22,7 +22,7 @@ const copy = (t: (typeof TOOLS)[number]) => [t.title, t.h1, t.description, t.int
 describe("tool landing pages", () => {
   it("have 8-20 pages with unique slugs and search-sized titles and descriptions", () => {
     expect(TOOLS.length).toBeGreaterThanOrEqual(8);
-    expect(TOOLS.length).toBeLessThanOrEqual(27);
+    expect(TOOLS.length).toBeLessThanOrEqual(28);
     expect(new Set(TOOLS.map((t) => t.slug)).size).toBe(TOOLS.length);
     expect(new Set(TOOLS.map((t) => t.title)).size).toBe(TOOLS.length);
     for (const t of TOOLS) {
@@ -253,6 +253,16 @@ describe("tool landing pages", () => {
     const t = TOOLS.find((x) => x.slug === "missing-page-title-checker")!;
     expect(t.checks).toEqual(["titles"]);
     expect(copy(t)).toContain("reported as critical");
+  });
+
+  it("missing meta description page matches the meta-description check", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/content.ts"), "utf8");
+    expect(c).toMatch(/id: "description-missing",\s+check: "meta-description",\s+severity: "warning"/);
+    expect(c).toMatch(/id: "description-empty",\s+check: "meta-description",\s+severity: "warning"/);
+    expect(c).toMatch(/id: "description-multiple",\s+check: "meta-description",\s+severity: "notice"/);
+    const t = TOOLS.find((x) => x.slug === "missing-meta-description-checker")!;
+    expect(t.checks).toEqual(["meta-description"]);
+    expect(copy(t)).toContain("reported as a warning");
   });
 
   it("every tool page and the index are in the sitemap", () => {

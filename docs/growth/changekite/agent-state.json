@@ -728,6 +728,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-07",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added /tools/missing-meta-description-checker (rules/severities pinned in tools.test.ts; test cap raised to 28). Sample-report homepage link item skipped (outside pages role unit budget)."
+      ],
+      "metrics": {
+        "visitors_7d": 3,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

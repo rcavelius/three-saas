@@ -657,6 +657,28 @@ export const TOOLS: ToolPage[] = [
     ],
   },
   {
+    slug: "missing-meta-description-checker",
+    title: "Pages with no meta description? Free missing meta description checker",
+    h1: "Find pages with a missing or empty meta description",
+    description:
+      "Find pages with no meta description, an empty one or more than one. Free scan, no account needed; each finding names the page and says what to add.",
+    intro:
+      "The meta description is the summary search engines often show under your page title. ChangeKite reads it on every page it crawls and lists the pages that have none, an empty one, or several, each with the page address and how to fix it.",
+    checks: ["meta-description"],
+    rules: ["description-missing", "description-empty", "description-multiple"],
+    howTo: [
+      "Enter your homepage above and run the scan.",
+      "Open Meta descriptions in the report: each finding names the page that needs one.",
+      "Add a one- or two-sentence summary in a <meta name=\"description\"> tag in <head>, or fix the template that leaves it out.",
+      "Scan again to confirm the findings are gone.",
+    ],
+    faq: [
+      { q: "How serious is a missing meta description?", a: "A missing or empty meta description is reported as a warning; having more than one is a notice." },
+      { q: "What does ChangeKite tell me to add?", a: "A <meta name=\"description\" content=\"…\"> tag with a one- or two-sentence summary of about 70 to 160 characters." },
+      { q: "Does it also check description length and duplicates?", a: "Yes. The same check flags descriptions that are too short or too long and descriptions shared by several pages." },
+    ],
+  },
+  {
     slug: "monitor-website-for-broken-links",
     title: "Monitor your website for broken links, with email alerts",
     h1: "Monitor your website for broken links",
