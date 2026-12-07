@@ -727,6 +727,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-07",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New /tools/postmark-webhook-tester provider page (listed on /tools and the homepage provider row; tests pin it). FOCUS item 2 (homepage captured-request explainer) already present from an earlier run, no change. Metrics 2026-12-06 (fresh)."
+      ],
+      "metrics": {
+        "visitors_7d": 2,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

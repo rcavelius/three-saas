@@ -117,7 +117,7 @@ describe("tool landing pages", () => {
   });
 
   it("PayPal, SendGrid and Mailgun pages stay honest about signatures and integrations", () => {
-    for (const slug of ["paypal-webhook-tester", "sendgrid-webhook-tester", "mailgun-webhook-tester", "zapier-webhook-tester", "typeform-webhook-tester", "gitlab-webhook-tester", "bitbucket-webhook-tester", "jira-webhook-tester", "calendly-webhook-tester", "hubspot-webhook-tester", "linear-webhook-tester", "intercom-webhook-tester"]) {
+    for (const slug of ["paypal-webhook-tester", "sendgrid-webhook-tester", "mailgun-webhook-tester", "zapier-webhook-tester", "typeform-webhook-tester", "gitlab-webhook-tester", "bitbucket-webhook-tester", "jira-webhook-tester", "calendly-webhook-tester", "hubspot-webhook-tester", "linear-webhook-tester", "intercom-webhook-tester", "postmark-webhook-tester"]) {
       const t = TOOLS.find((x) => x.slug === slug)!;
       expect(t.faq.some((f) => f.a.includes("does not check signatures")), slug).toBe(true);
       expect(t.faq.some((f) => f.a.includes("No. WebhookTrail treats")), slug).toBe(true);
@@ -133,7 +133,7 @@ describe("tool landing pages", () => {
     expect(page.indexOf('data-testid="provider-cta"')).toBeLessThan(page.indexOf("<p>{t.intro}</p>"));
     expect(page).toContain("One click, no account needed: the next screen shows your capture URL");
     expect(src("../components/CreateEndpointButton.tsx")).toContain('"/api/endpoints"');
-    for (const slug of ["linear-webhook-tester", "intercom-webhook-tester", "hubspot-webhook-tester"]) {
+    for (const slug of ["linear-webhook-tester", "intercom-webhook-tester", "hubspot-webhook-tester", "postmark-webhook-tester"]) {
       expect(TOOLS.find((t) => t.slug === slug)!.feature, slug).toBe("inspector");
     }
   });
@@ -147,6 +147,8 @@ describe("tool landing pages", () => {
     expect(src("../app/tools/page.tsx")).toContain('"linear-webhook-tester"');
     expect(src("../app/tools/page.tsx")).toContain('"intercom-webhook-tester"');
     expect(src("../app/page.tsx")).toContain('"intercom-webhook-tester"');
+    expect(src("../app/tools/page.tsx")).toContain('"postmark-webhook-tester"');
+    expect(src("../app/page.tsx")).toContain('"postmark-webhook-tester"');
   });
 
   it("never claim forwarding to localhost or automatic forwarding", () => {

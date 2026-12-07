@@ -715,6 +715,38 @@ export const TOOLS: ToolPage[] = [
     links: [GUIDE_INTERCOM, HELP_START, HELP_MASKING, DOCS_CUSTOM],
   },
   {
+    slug: "postmark-webhook-tester",
+    title: "Postmark webhook tester: inspect delivery, bounce and open events",
+    h1: "Postmark webhook tester",
+    description:
+      "Use a WebhookTrail URL as a Postmark webhook and inspect each event: the JSON body and the request headers, before you build your handler.",
+    intro:
+      "Postmark can send webhooks to a URL as an HTTP POST with a JSON body for email events such as deliveries, bounces and opens (per Postmark's public developer documentation). Use a WebhookTrail URL as the webhook URL to see exactly what arrives before you write your handler.",
+    feature: "inspector",
+    featureName: "Capture URL and live inspector",
+    howTo: [
+      "Click Create endpoint and copy the capture URL.",
+      "In your Postmark server's webhook settings, add a webhook, paste the capture URL as the URL and choose the events you want.",
+      "Send a test email or use Postmark's test option, then open the request in the inspector to read the headers and the JSON body.",
+    ],
+    faq: [
+      {
+        q: "Does WebhookTrail verify Postmark signatures?",
+        a: FAQ_NO_SIGNATURE_CHECK,
+      },
+      {
+        q: "Can I see the exact JSON Postmark sent?",
+        a: "Yes. The JSON body is shown formatted, and the Raw tab shows the exact bytes as received.",
+      },
+      {
+        q: "Is there a Postmark integration?",
+        a: "No. WebhookTrail treats Postmark like any webhook sender: it records the request as received and does not connect to your Postmark account.",
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [HELP_START, HELP_MASKING, DOCS_CUSTOM, DOCS_CAPTURE],
+  },
+  {
     slug: "replay-webhook",
     title: "Replay a webhook to your server, once or with retries",
     h1: "Replay a captured webhook",

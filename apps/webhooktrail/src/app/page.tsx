@@ -37,6 +37,7 @@ const PROVIDER_LABELS: Record<string, string> = {
   "hubspot-webhook-tester": "HubSpot",
   "linear-webhook-tester": "Linear",
   "intercom-webhook-tester": "Intercom",
+  "postmark-webhook-tester": "Postmark",
 };
 const PROVIDER_SLUGS = Object.keys(PROVIDER_LABELS);
 
