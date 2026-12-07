@@ -1045,6 +1045,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-07",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Tool pages with no matching template (18 of them) had no next step under the free sample; added a line linking /templates (one-time purchase, Excel + Google Sheets) and /tools. Tool pages with a matching template were already fine. Copy and links only; no pricing/paywall code touched."
+      ],
+      "metrics": {
+        "visitors_7d": 5,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }
