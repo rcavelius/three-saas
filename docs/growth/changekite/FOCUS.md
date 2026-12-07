@@ -1,19 +1,18 @@
-# ChangeKite focus — 2026-12-06
-Data: metrics generated 2026-12-05T21:21Z; visitors 7 d 3; visits 7 d 3; paid 0.
+# ChangeKite focus — 2026-12-07
+Data: metrics generated 2026-12-06T21:23Z; visitors 7 d 3; visits 7 d 3; paid 0.
 
 ## Diagnosis
-Money focus. 3 visitors in 7 d, all direct or hidden, all landed on /, 0 tool users, 0 pricing views, 0 sales (sample too small to conclude). Biggest drop: visitors to scanners. Yesterday's tactic was the homepage first screen, so today goes at the tool pages and guides.
+Money focus. 3 visitors in 7 d, all direct or hidden, all landed on /, 0 tool users, 0 pricing views, 0 sales (sample too small to conclude). Biggest drop: visitors to scanners. Yesterday's tactic was the scan call on tool pages, which the convert crew found already in place, so today shows visitors what a scan finds and adds one more search-intent page.
 
 ## pages
-1. One more narrow long-tail checker page, linked from /tools and from a related tool page, with the scan call near the top.
-2. On existing tool pages, make the scan call the first action under the headline (copy and links on your own pages only).
+1. One more narrow long-tail checker page near the new missing-page-title checker, linked from /tools and a related tool page.
+2. On the homepage and tool pages, show a concrete example of what a scan finds, linking /sample-report (copy and links only; no invented numbers or customers).
 
 ## guides
-1. Each guide has a scan call to /sample-report or the homepage scan near the top, plus two tool-page links.
+1. Each guide links /sample-report and two tool pages near the top; add one short guide on a neighbouring search of /guides/missing-page-title if the cap allows.
 
 ## convert
-1. Check tool pages at phone width and make the scan call reachable without scrolling (copy and layout of your own pages only). If already fine, say so and ship nothing.
-
+1. Check that /sample-report leads to the scan call at phone width (copy and layout of your own pages only). If already fine, say so and ship nothing.
 
 ## Don't
-No more homepage first-screen edits today (done yesterday). Do not touch pricing, paywall or billing code.
+No more "scan form under the headline" edits (already done). Do not touch pricing, paywall or billing code.
