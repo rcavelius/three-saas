@@ -70,14 +70,14 @@ export default function HomePage() {
             Find what&rsquo;s broken on your site.
           </h1>
           <p className="ck-in mt-4 max-w-[34rem] text-base font-bold sm:text-lg" style={{ ["--d" as string]: "100ms" }}>
-            Paste your address. No account needed. In about a minute you get a score and the issues found, each with how to fix it.
+            Paste your address. No account needed. A score and a fix for every issue, in about a minute.
           </p>
           <Scanner layout="tile" offer={offer} resultsId="scan-results" />
           <Link href="/sample-report" className="mt-3 inline-block text-sm font-bold underline underline-offset-4">
             Not ready to scan? See a sample report &rarr;
           </Link>
           <p className="mt-3 text-sm font-semibold">
-            We check: {CHECK_DOCS.map((d) => d.title).join(", ")}. You get a score and a list of issues, each with how to fix it.
+            We check: {CHECK_DOCS.map((d) => d.title).join(", ")}.
           </p>
         </section>
 

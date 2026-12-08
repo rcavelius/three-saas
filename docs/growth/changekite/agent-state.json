@@ -818,6 +818,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-08",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Homepage hero: shortened the intro paragraph and removed the duplicated 'score and issues' sentence under the check list so the scan form sits higher at 390px. Could not load live site from the sandbox to measure; layout unchanged. metrics.json ~20h old."
+      ],
+      "metrics": {
+        "visitors_7d": 5,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }
