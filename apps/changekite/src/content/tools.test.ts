@@ -22,7 +22,7 @@ const copy = (t: (typeof TOOLS)[number]) => [t.title, t.h1, t.description, t.int
 describe("tool landing pages", () => {
   it("have 8-20 pages with unique slugs and search-sized titles and descriptions", () => {
     expect(TOOLS.length).toBeGreaterThanOrEqual(8);
-    expect(TOOLS.length).toBeLessThanOrEqual(28);
+    expect(TOOLS.length).toBeLessThanOrEqual(32);
     expect(new Set(TOOLS.map((t) => t.slug)).size).toBe(TOOLS.length);
     expect(new Set(TOOLS.map((t) => t.title)).size).toBe(TOOLS.length);
     for (const t of TOOLS) {
@@ -263,6 +263,18 @@ describe("tool landing pages", () => {
     const t = TOOLS.find((x) => x.slug === "missing-meta-description-checker")!;
     expect(t.checks).toEqual(["meta-description"]);
     expect(copy(t)).toContain("reported as a warning");
+  });
+
+  it("title length page matches the titles check", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/content.ts"), "utf8");
+    expect(c).toContain("export const TITLE_MAX = 60;");
+    expect(c).toContain("export const TITLE_MIN = 10;");
+    expect(c).toMatch(/id: "title-too-long",\s+check: "titles",\s+severity: "notice"/);
+    expect(c).toMatch(/id: "title-too-short",\s+check: "titles",\s+severity: "notice"/);
+    const t = TOOLS.find((x) => x.slug === "title-tag-length-checker")!;
+    expect(t.checks).toEqual(["titles"]);
+    expect(t.rules).toEqual(["title-too-long", "title-too-short"]);
+    expect(copy(t)).toContain("over 60 or under 10 characters");
   });
 
   it("every tool page and the index are in the sitemap", () => {

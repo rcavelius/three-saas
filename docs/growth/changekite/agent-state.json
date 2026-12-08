@@ -782,6 +782,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-08",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added /tools/title-tag-length-checker (title-too-long/title-too-short, 60/10 char limits pinned in tools.test.ts); raised tool-count cap in test 28->32. Not yet checked at phone width live (deploys after push). metrics.json ~12h old."
+      ],
+      "metrics": {
+        "visitors_7d": 3,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

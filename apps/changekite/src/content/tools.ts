@@ -679,6 +679,29 @@ export const TOOLS: ToolPage[] = [
     ],
   },
   {
+    slug: "title-tag-length-checker",
+    title: "Title tag too long or too short? Free title length checker",
+    h1: "Title tag length checker for every page",
+    description:
+      "Find pages whose title tag is over 60 or under 10 characters, with the exact length and the page. Free scan, no account needed; the full report names each page.",
+    intro:
+      "Search results cut long titles off, and a one-word title tells nobody what the page is about. ChangeKite counts the characters of the <title> on every page it crawls and lists the pages over 60 or under 10 characters, with the length, the title text and the page address.",
+    checks: ["titles"],
+    rules: ["title-too-long", "title-too-short"],
+    howTo: [
+      "Enter your homepage above and run the scan.",
+      "Open Page titles in the report: each length finding names the page and shows the current title.",
+      "Put the most important words first and trim the rest, for example a repeated site name or slogan; expand titles that are too short so they describe the page.",
+      "Scan again to confirm the findings are gone.",
+    ],
+    faq: [
+      { q: "What title length does ChangeKite flag?", a: "Titles longer than 60 characters, and titles shorter than 10 characters. Both are reported as notices, not errors." },
+      { q: "Does a long title hurt my page?", a: "ChangeKite reports that search results usually cut off around 60 characters, so words after that point may not be seen. It is a notice: the page still works." },
+      { q: "Does it also find missing or duplicate titles?", a: "Yes. The same Page titles check also reports missing, empty, multiple and duplicate titles; a missing or empty title is critical." },
+    ],
+    guide: { href: "/tools/missing-page-title-checker", label: "Also check for pages with no title at all" },
+  },
+  {
     slug: "monitor-website-for-broken-links",
     title: "Monitor your website for broken links, with email alerts",
     h1: "Monitor your website for broken links",
