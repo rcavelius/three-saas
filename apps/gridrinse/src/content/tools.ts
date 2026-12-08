@@ -136,6 +136,7 @@ export const TOOLS: ToolPage[] = [
       { q: "Can I choose the output format?", a: "Yes, open the step to pick the format you need." },
   { q: "My dates show as numbers like 45296. Can it fix those?", a: "Yes. Tick the column in the Standardize dates step and turn on the Excel date serials option; 45296 becomes 2024-01-05. See the page on Excel serial numbers to dates." },
       { q: "Can I get dotted dates like 05.01.2024?", a: "Yes, set the output format to DD.MM.YYYY. See the page on converting dates to DD.MM.YYYY." },
+      { q: "Can I get US-style dates like 01/05/2024?", a: "Yes, set the output format to MM/DD/YYYY. See the page on converting dates to MM/DD/YYYY." },
     ],
     guide: { href: "/guides/fix-excel-dates", label: "Guide: fix dates Excel got wrong" },
   },
@@ -704,6 +705,32 @@ export const TOOLS: ToolPage[] = [
       { q: "Can I use another separator, like DD-MM-YYYY?", a: "Yes. The output format accepts Y, M and D with - / . , : or spaces, so DD-MM-YYYY or D.M.YYYY work too." },
       { q: "What about 03/04/2024 in the source?", a: "If nothing in the column settles whether it is day-first or month-first, GridRinse flags the column and asks. It never guesses." },
       { q: "Will Excel keep the dots?", a: "The cleaned file holds the text 05.01.2024. Whether Excel shows it as a text or converts it to a date depends on your regional settings when you open the file." },
+    ],
+    guide: { href: "/guides/fix-excel-dates", label: "Guide: fix dates Excel got wrong" },
+  },
+  {
+    slug: "convert-dates-to-mm-dd-yyyy-csv",
+    title: "Convert dates in a CSV to MM/DD/YYYY, the US format (free)",
+    h1: "Convert dates to MM/DD/YYYY (01/31/2024)",
+    description:
+      "Rewrite every date in a CSV or Excel column as MM/DD/YYYY, like 01/05/2024, the month-first format US systems expect. Free, in your browser, no upload.",
+    intro:
+      "US tools, banks and import screens usually want month-first dates: 01/05/2024. If your export has ISO dates (2024-01-05) or English ones (Feb 15, 2024), GridRinse rewrites the whole column as MM/DD/YYYY, and still asks you instead of guessing when a column like 03/04/2024 could be read two ways.",
+    stepName: "Standardize dates",
+    howTo: [
+      "Choose your CSV or Excel file above (or try the sample).",
+      "Open the step \"Standardize dates\" and type MM/DD/YYYY as the output format.",
+      "If a yellow banner asks \"Day first or month first?\", pick the order your source uses, then check the review and download.",
+    ],
+    example: {
+      input: { columns: ["Order", "Shipped"], rows: [["1001", "2024-01-05"], ["1002", "Feb 15, 2024"], ["1003", "2024-06-30"]] },
+      steps: [makeStep({ type: "formatDates", outputFormat: "MM/DD/YYYY" })],
+      note: "Every date comes out as MM/DD/YYYY: 01/05/2024, 02/15/2024 and 06/30/2024.",
+    },
+    faq: [
+      { q: "Can I get M/D/YYYY without leading zeros?", a: "Yes. The output format accepts Y, M and D with - / . , : or spaces, so M/D/YYYY works too." },
+      { q: "What about 03/04/2024 in the source?", a: "If nothing in the column settles whether it is day-first or month-first, GridRinse flags the column and asks. It never guesses." },
+      { q: "I need the opposite, day first.", a: "See the page on converting MM/DD/YYYY dates to DD/MM/YYYY." },
     ],
     guide: { href: "/guides/fix-excel-dates", label: "Guide: fix dates Excel got wrong" },
   },

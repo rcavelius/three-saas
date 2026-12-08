@@ -188,3 +188,13 @@ describe("merge Excel files page", () => {
     expect(m.table.rows).toEqual([["Jan", "A", "1"], ["Feb", "B", "2"]]);
   });
 });
+
+describe("MM/DD/YYYY dates page", () => {
+  it("rewrites ISO and English dates in the US month-first format", () => {
+    expect(toolExample(TOOLS.find((t) => t.slug === "convert-dates-to-mm-dd-yyyy-csv")!).after.rows).toEqual([
+      ["1001", "01/05/2024"],
+      ["1002", "02/15/2024"],
+      ["1003", "06/30/2024"],
+    ]);
+  });
+});
