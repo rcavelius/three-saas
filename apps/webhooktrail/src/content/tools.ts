@@ -464,7 +464,7 @@ export const TOOLS: ToolPage[] = [
     title: "Typeform webhook tester: inspect form response webhooks",
     h1: "Typeform webhook tester",
     description:
-      "Use a WebhookTrail URL as a Typeform webhook destination and inspect each form response: the JSON body and the request headers, before you build your handler.",
+      "Typeform webhook not firing or payload unclear? Point it at a WebhookTrail URL and read each form response's JSON body and headers. Free, no account.",
     intro:
       "Typeform can send each form response to a webhook URL you configure, as an HTTPS POST with a JSON body (per Typeform's public documentation). Use a WebhookTrail URL as the destination to see exactly what arrives before you write your handler.",
     feature: "inspector",
@@ -496,7 +496,7 @@ export const TOOLS: ToolPage[] = [
     title: "GitLab webhook tester: inspect push and merge request hooks",
     h1: "GitLab webhook tester",
     description:
-      "Use a WebhookTrail URL as a GitLab project webhook and inspect each event: the JSON body and the request headers, before you build your handler.",
+      "Test a GitLab webhook without a server: add a WebhookTrail URL to your project and read each push or merge request event's JSON body and headers.",
     intro:
       "GitLab can send project events such as pushes, merge requests and pipelines to a webhook URL you configure, as an HTTP POST with a JSON body (per GitLab's public documentation). Use a WebhookTrail URL as the destination to see exactly what arrives before you write your handler.",
     feature: "inspector",
@@ -528,7 +528,7 @@ export const TOOLS: ToolPage[] = [
     title: "Bitbucket webhook tester: inspect push and pull request hooks",
     h1: "Bitbucket webhook tester",
     description:
-      "Use a WebhookTrail URL as a Bitbucket repository webhook and inspect each event: the JSON body and the request headers, before you build your handler.",
+      "Test a Bitbucket webhook without a server: add a WebhookTrail URL to your repository and read each push or pull request event's JSON body and headers.",
     intro:
       "Bitbucket can send repository events such as pushes and pull request activity to a webhook URL you configure, as an HTTP POST with a JSON body (per Bitbucket's public documentation). Use a WebhookTrail URL as the destination to see exactly what arrives before you write your handler.",
     feature: "inspector",
@@ -560,7 +560,7 @@ export const TOOLS: ToolPage[] = [
     title: "Jira webhook tester: inspect issue and comment events",
     h1: "Jira webhook tester",
     description:
-      "Use a WebhookTrail URL as a Jira webhook and inspect each event: the JSON body and the request headers, before you build your handler.",
+      "See what Jira sends: register a WebhookTrail URL as a Jira webhook and read each issue or comment event's JSON body and headers in your browser.",
     intro:
       "Jira can send events such as issue created, issue updated and comments to a webhook URL you register, as an HTTP POST with a JSON body (per Atlassian's public documentation). Use a WebhookTrail URL as the destination to see exactly what arrives before you write your handler.",
     feature: "inspector",
@@ -592,7 +592,7 @@ export const TOOLS: ToolPage[] = [
     title: "Calendly webhook tester: inspect booking and cancel events",
     h1: "Calendly webhook tester",
     description:
-      "Use a WebhookTrail URL as a Calendly webhook subscription and inspect each event: the JSON body and the request headers, before you build your handler.",
+      "See what Calendly sends when someone books or cancels: subscribe a WebhookTrail URL and read each event's JSON body and headers. Free, no account.",
     intro:
       "Calendly can notify a webhook URL when an invitee books or cancels a meeting, as an HTTP POST with a JSON body (per Calendly's public developer documentation). Use a WebhookTrail URL as the destination to see exactly what arrives before you write your handler.",
     feature: "inspector",
@@ -624,7 +624,7 @@ export const TOOLS: ToolPage[] = [
     title: "HubSpot webhook tester: inspect webhook subscription events",
     h1: "HubSpot webhook tester",
     description:
-      "Use a WebhookTrail URL as a HubSpot webhook target and inspect each notification: the JSON body and the request headers, before you build your handler.",
+      "See what HubSpot sends to a webhook target: use a WebhookTrail URL as the target URL and read each notification's JSON body and headers live.",
     intro:
       "HubSpot can send webhook notifications to a target URL as an HTTP POST with a JSON body when records you subscribed to change (per HubSpot's public developer documentation). Use a WebhookTrail URL as the target to see exactly what arrives before you write your handler.",
     feature: "inspector",
@@ -656,7 +656,7 @@ export const TOOLS: ToolPage[] = [
     title: "Linear webhook tester: inspect issue and comment events",
     h1: "Linear webhook tester",
     description:
-      "Use a WebhookTrail URL as a Linear webhook and inspect each delivery: the JSON body and the request headers, before you build your handler.",
+      "See what Linear sends: add a WebhookTrail URL as a Linear webhook and read each issue or comment delivery's JSON body and headers in your browser.",
     intro:
       "Linear can send a webhook to a URL as an HTTP POST with a JSON body when issues, comments and other data you chose change (per Linear's public developer documentation). Use a WebhookTrail URL as the webhook URL to see exactly what arrives before you write your handler.",
     feature: "inspector",
@@ -688,7 +688,7 @@ export const TOOLS: ToolPage[] = [
     title: "Intercom webhook tester: inspect webhook topic notifications",
     h1: "Intercom webhook tester",
     description:
-      "Use a WebhookTrail URL as an Intercom webhook endpoint and inspect each notification: the JSON body and the request headers, before you build your handler.",
+      "See what Intercom sends: set a WebhookTrail URL as your Intercom webhook endpoint and read each topic notification's JSON body and headers live.",
     intro:
       "Intercom can send webhook notifications to an endpoint URL as an HTTP POST with a JSON body when topics you subscribed to occur, such as new conversations or contacts (per Intercom's public developer documentation). Use a WebhookTrail URL as the endpoint to see exactly what arrives before you write your handler.",
     feature: "inspector",
@@ -720,7 +720,7 @@ export const TOOLS: ToolPage[] = [
     title: "Postmark webhook tester: inspect delivery, bounce and open events",
     h1: "Postmark webhook tester",
     description:
-      "Use a WebhookTrail URL as a Postmark webhook and inspect each event: the JSON body and the request headers, before you build your handler.",
+      "See what Postmark sends: set a WebhookTrail URL as a Postmark webhook and read each delivery, bounce or open event's JSON body and headers.",
     intro:
       "Postmark can send webhooks to a URL as an HTTP POST with a JSON body for email events such as deliveries, bounces and opens (per Postmark's public developer documentation). Use a WebhookTrail URL as the webhook URL to see exactly what arrives before you write your handler.",
     feature: "inspector",
