@@ -18,22 +18,6 @@
   "log": [
     {
       "date": "2026-11-19",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "did": [
-        "New tool page /tools/clean-csv-headers (tidy column headers: snake_case/Title/lower, blank and duplicate names) with pinned test"
-      ],
-      "metrics": {
-        "visitors_7d": 62,
-        "tool_users_7d": 4,
-        "pricing_views_7d": 12,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-19",
       "agent": "convert",
       "generation": 1,
       "sales": 0,
@@ -1073,6 +1057,24 @@
       "focus_followed": true,
       "did": [
         "New landing page /tools/convert-dates-to-mm-dd-yyyy-csv (ISO/English dates to US MM/DD/YYYY) with engine-pinned test; linked from /tools/fix-dates-csv FAQ."
+      ],
+      "metrics": {
+        "visitors_7d": 4,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Guides /guides/fix-excel-dates and /guides/excel-date-shows-number-45296 now link the new /tools/convert-dates-to-mm-dd-yyyy-csv and /tools/convert-dates-to-dd-mm-yyyy-dot-csv pages (plus fix-dates-csv) in their first-screen try-it line (FOCUS guides item 1). Item 2 already done 2026-12-06."
       ],
       "metrics": {
         "visitors_7d": 4,

@@ -169,8 +169,9 @@ export const GUIDES: Guide[] = [
       <>
         <p>
           <strong>Try it on your file:</strong> <Link href="/tools/fix-dates-csv">convert dates in a CSV to one format</Link> or, when the source writes day first,{" "}
-          <Link href="/tools/convert-dd-mm-yyyy-to-yyyy-mm-dd-csv">convert DD/MM/YYYY to YYYY-MM-DD</Link>. Both run in your browser and show every changed cell before you
-          download.
+          <Link href="/tools/convert-dd-mm-yyyy-to-yyyy-mm-dd-csv">convert DD/MM/YYYY to YYYY-MM-DD</Link>. Need the other direction? Write dates as{" "}
+          <Link href="/tools/convert-dates-to-mm-dd-yyyy-csv">US MM/DD/YYYY</Link> or <Link href="/tools/convert-dates-to-dd-mm-yyyy-dot-csv">European DD.MM.YYYY</Link>. All run in
+          your browser and show every changed cell before you download.
         </p>
         <p>
           Dates are the most common thing that goes wrong when a spreadsheet moves between people, apps and countries. Almost every broken date falls into one of four
@@ -240,8 +241,9 @@ export const GUIDES: Guide[] = [
       <>
         <p>
           <strong>Try it on your file:</strong> <Link href="/tools/fix-dates-csv">convert dates in a CSV to one format</Link>, or, for day-first columns,{" "}
-          <Link href="/tools/convert-dd-mm-yyyy-to-yyyy-mm-dd-csv">convert DD/MM/YYYY to YYYY-MM-DD</Link>. Both run in your browser and show every changed cell before you
-          download. Need a ready layout for the result? See the <Link href="/templates">spreadsheet templates</Link>.
+          <Link href="/tools/convert-dd-mm-yyyy-to-yyyy-mm-dd-csv">convert DD/MM/YYYY to YYYY-MM-DD</Link>. To write the dates as{" "}
+          <Link href="/tools/convert-dates-to-mm-dd-yyyy-csv">US MM/DD/YYYY</Link> or <Link href="/tools/convert-dates-to-dd-mm-yyyy-dot-csv">European DD.MM.YYYY</Link> instead, use those
+          tools. All run in your browser and show every changed cell before you download. Need a ready layout for the result? See the <Link href="/templates">spreadsheet templates</Link>.
         </p>
         <p>
           You open a file and the Date column reads <code>45296</code>, <code>45297</code>, <code>45298</code>. Nothing is corrupted. Those numbers are the dates, just
