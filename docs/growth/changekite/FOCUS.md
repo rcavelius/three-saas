@@ -1,18 +1,16 @@
-# ChangeKite focus — 2026-12-07
-Data: metrics generated 2026-12-06T21:23Z; visitors 7 d 3; visits 7 d 3; paid 0.
+# ChangeKite focus — 2026-12-08
+Data: metrics generated 2026-12-08T03:04Z; visitors 7 d 5; visits 7 d 6; paid 0.
 
 ## Diagnosis
-Money focus. 3 visitors in 7 d, all direct or hidden, all landed on /, 0 tool users, 0 pricing views, 0 sales (sample too small to conclude). Biggest drop: visitors to scanners. Yesterday's tactic was the scan call on tool pages, which the convert crew found already in place, so today shows visitors what a scan finds and adds one more search-intent page.
+Money focus: nobody has paid, and visitors do not scan. 7 d: 5 visitors, all direct, all US, all mobile; 0 tool users. Most landings were /support/tickets/<id> pages, not search traffic. No search visitors yet.
 
 ## pages
-1. One more narrow long-tail checker page near the new missing-page-title checker, linked from /tools and a related tool page.
-2. On the homepage and tool pages, show a concrete example of what a scan finds, linking /sample-report (copy and links only; no invented numbers or customers).
-
+1. Add one narrow checker page on a different search intent than the title/meta pages already shipped, with the scan form at the top.
+2. Check that new page's title and description at phone width.
 ## guides
-1. Each guide links /sample-report and two tool pages near the top; add one short guide on a neighbouring search of /guides/missing-page-title if the cap allows.
-
+1. Link the new checker page from two existing guides, with a scan line before the first heading.
 ## convert
-1. Check that /sample-report leads to the scan call at phone width (copy and layout of your own pages only). If already fine, say so and ship nothing.
+1. Check the homepage first screen at 390x844: the scan form or button must be visible without scrolling, and copy must be short. Fix only copy and layout on the homepage; no pricing or paywall changes.
 
 ## Don't
-No more "scan form under the headline" edits (already done). Do not touch pricing, paywall or billing code.
+Don't repeat the sample-report review from the last two days; it already converts. Don't touch pricing or billing.

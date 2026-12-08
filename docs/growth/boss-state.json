@@ -2,7 +2,7 @@
   "name": "Traffic boss",
   "born": "2026-11-23",
   "rulebook": "docs/growth/BOSS.md",
-  "last_run": "2026-12-07T14:10:00Z",
+  "last_run": "2026-12-08T14:05:00Z",
   "log": [
     {
       "date": "2026-11-23",
@@ -521,6 +521,36 @@
         "webhooktrail": "accepted (HTTP 200, 53 URLs; 2026-12-06 file)"
       },
       "note": "CHECKOUT NOT OK flag: webhooktrail test-mode run crashed (2026-11-30); live smoke ok 2026-12-06"
+    },
+    {
+      "date": "2026-12-08",
+      "visitors_24h": {
+        "gridrinse": 0,
+        "changekite": 4,
+        "webhooktrail": 0
+      },
+      "visits_7d": {
+        "gridrinse": 4,
+        "changekite": 6,
+        "webhooktrail": 2
+      },
+      "paid": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "focus": {
+        "gridrinse": "neighbour of google.com landing /tools/fix-dates-csv plus titles/descriptions",
+        "changekite": "phone-width homepage first screen plus narrow checker page",
+        "webhooktrail": "provider page titles/descriptions plus common-error guide"
+      },
+      "fixed": [],
+      "indexnow": {
+        "gridrinse": "accepted",
+        "changekite": "accepted",
+        "webhooktrail": "accepted"
+      },
+      "checkout": "test_mode ok=false: webhooktrail Developer monthly (hCaptcha); live smoke ok"
     }
   ],
   "money_log": [
@@ -859,6 +889,30 @@
         "gridrinse": "narrow dates/encoding tool page plus try-it links on / and /tools (prev: fix-dates neighbour plus guide/template links)",
         "changekite": "show what a scan finds plus narrow checker page (prev: scan call on tool pages and guides)",
         "webhooktrail": "show a captured webhook plus provider page (prev: create-endpoint action on provider pages plus phone fix)"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "making_money": {
+        "gridrinse": false,
+        "changekite": false,
+        "webhooktrail": false
+      },
+      "sales_24h": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "revenue_7d": 0,
+      "leak": {
+        "gridrinse": "visitors do not try the tool",
+        "changekite": "visitors do not scan",
+        "webhooktrail": "visitors do not create an endpoint; 1 pass checkout start in 30 d unpaid"
+      },
+      "tactic": {
+        "gridrinse": "google-landing neighbour page plus titles/descriptions (prev: narrow dates/encoding page plus try-it links)",
+        "changekite": "phone-width homepage first screen plus narrow checker page (prev: show what a scan finds)",
+        "webhooktrail": "provider page titles/descriptions plus common-error guide (prev: show a captured webhook)"
       }
     }
   ]
