@@ -800,6 +800,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-08",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Linked /tools/title-tag-length-checker from guides duplicate-page-titles and missing-page-title; added a free-scan/sample-report line before the first heading of duplicate-page-titles. Tests 153 pass, tsc ok. metrics.json ~16h old."
+      ],
+      "metrics": {
+        "visitors_7d": 5,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

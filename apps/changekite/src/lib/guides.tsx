@@ -291,6 +291,9 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
+          Start with the <Link href="/#scan">free scan</Link> (no account needed) or look at the <Link href="/sample-report">sample report</Link> first.
+        </p>
+        <p>
           The <code>&lt;title&gt;</code> of a page is the clickable headline in search results and the label on the browser tab. When two or more
           pages share the same title, search engines and visitors cannot tell them apart, and the pages compete with each other.
         </p>
@@ -312,7 +315,8 @@ export const GUIDES: Guide[] = [
           is also a warning. Try the{" "}
           <Link href="/tools/duplicate-page-titles-checker">duplicate page titles checker</Link>, and see the{" "}
           <Link href="/tools/title-and-meta-description-checker">title and meta description checker</Link> for missing, empty, too long or too short
-          titles. Then scan your own site below.
+          titles, or the <Link href="/tools/title-tag-length-checker">title tag length checker</Link> for titles over 60 or under 10 characters.
+          Then scan your own site below.
         </p>
       </>
     ),
@@ -677,7 +681,8 @@ export const GUIDES: Guide[] = [
         </ul>
         <p>
           Titles that are too long, too short or shared by several pages are flagged by the same check; see{" "}
-          <Link href="/guides/duplicate-page-titles">duplicate page titles</Link>. Try the{" "}
+          <Link href="/guides/duplicate-page-titles">duplicate page titles</Link>, or check lengths with the{" "}
+          <Link href="/tools/title-tag-length-checker">title tag length checker</Link>. Try the{" "}
           <Link href="/tools/missing-page-title-checker">missing page title checker</Link> or the{" "}
           <Link href="/tools/title-and-meta-description-checker">title and meta description checker</Link>.
         </p>
