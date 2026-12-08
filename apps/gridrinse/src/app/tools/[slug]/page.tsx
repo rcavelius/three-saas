@@ -123,6 +123,25 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
         <Cleaner nextTools={nextTools} freeLimits={freeProcessingLimits()} offers={offers} pass={passOffer()} sample={{ files: sample.files, steps: sample.steps }} />
       </div>
 
+      {(() => {
+        const fl = freeProcessingLimits();
+        const pass = passOffer();
+        const rowsTxt = fl.downloadRows > 0 ? `up to ${fl.downloadRows.toLocaleString("en-US")} rows` : "";
+        const dayTxt = fl.downloadsPerDay > 0 ? `${fl.downloadsPerDay} cleaned download${fl.downloadsPerDay === 1 ? "" : "s"} a day` : "";
+        const freeTxt = [rowsTxt, dayTxt].filter(Boolean).join(", ");
+        return (
+          <p className="mx-auto mt-4 max-w-5xl px-4 text-[15px] text-ink-2 sm:px-6" data-testid="tool-next-step">
+            <strong>What you get:</strong> the preview and the sample run are free{freeTxt ? `, and so are cleaned downloads of ${freeTxt}` : ""}. A bigger file?{" "}
+            {pass && (
+              <>
+                The ${pass.price} day pass lifts the limits for {pass.durationHours} hours with no subscription, or{" "}
+              </>
+            )}
+            <Link href="/pricing" className="font-semibold underline underline-offset-2">compare plans</Link>.
+          </p>
+        );
+      })()}
+
       <p className="mx-auto mt-4 max-w-5xl px-4 text-[15px] text-ink-2 sm:px-6">
         What happens to your file: it is opened in your browser and not uploaded. {t.slug === "remove-duplicates-csv" ? "You see the cleaned rows, the original and the removed rows before you download a new file; your original is not changed." : "You review the result before you download a new file; your original is not changed."}
         {isMerge && (

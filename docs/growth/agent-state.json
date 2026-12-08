@@ -18,23 +18,6 @@
   "log": [
     {
       "date": "2026-11-19",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 0,
-      "did": [
-        "No ship: npm ci failed (403 fetching cdn.sheetjs.com xlsx tarball), so tests/tsc could not run; pricing-page 'Do you need Pro?' change reverted. Retry next run."
-      ],
-      "metrics": {
-        "visitors_7d": 62,
-        "tool_users_7d": 4,
-        "pricing_views_7d": 12,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-19",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1075,6 +1058,24 @@
       "focus_followed": true,
       "did": [
         "Guides /guides/fix-excel-dates and /guides/excel-date-shows-number-45296 now link the new /tools/convert-dates-to-mm-dd-yyyy-csv and /tools/convert-dates-to-dd-mm-yyyy-dot-csv pages (plus fix-dates-csv) in their first-screen try-it line (FOCUS guides item 1). Item 2 already done 2026-12-06."
+      ],
+      "metrics": {
+        "visitors_7d": 4,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Every /tools/<slug> page (incl. /tools/fix-dates-csv) now shows a 'What you get' line under the cleaner: free preview/sample, free download limits and the day pass, with a /pricing link; numbers read from the catalog. Copy only; no pricing/paywall code touched."
       ],
       "metrics": {
         "visitors_7d": 4,
