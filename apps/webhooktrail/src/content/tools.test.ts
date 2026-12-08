@@ -336,4 +336,18 @@ describe("tool landing pages", () => {
     const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
     expect(urls).toContain("/guides/verify-intercom-webhook-signatures");
   });
+
+  it("lists the generic signature-mismatch guide, links it from the verify tool page and the sitemap", async () => {
+    expect(GUIDES.map((g) => g.slug)).toContain("webhook-signature-mismatch-raw-body");
+    expect(TOOLS.find((t) => t.slug === "verify-webhook-signature")!.links.map((l) => l.href)).toContain(
+      "/guides/webhook-signature-mismatch-raw-body",
+    );
+    const page = src("../app/guides/webhook-signature-mismatch-raw-body/page.tsx");
+    expect(page).toContain("/tools/verify-webhook-signature");
+    expect(page).toContain("/tools/send-test-webhook");
+    expect(page).toContain("constant time");
+    const { default: sitemap } = await import("@/app/sitemap");
+    const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
+    expect(urls).toContain("/guides/webhook-signature-mismatch-raw-body");
+  });
 });

@@ -102,4 +102,10 @@ export const GUIDES: Guide[] = [
     description: "The three usual causes of Stripe's signature verification error (parsed body, wrong signing secret, timestamp outside tolerance) and how to tell which one with a captured real request.",
     updated: "2026-12-07",
   },
+  {
+    slug: "webhook-signature-mismatch-raw-body",
+    title: "Webhook signature does not match? Check the raw body, encoding and secret",
+    description: "The usual reasons an HMAC webhook signature check fails (parsed body, wrong secret, wrong encoding, proxies changing bytes) and how to tell which with a captured real request.",
+    updated: "2026-12-08",
+  },
 ];

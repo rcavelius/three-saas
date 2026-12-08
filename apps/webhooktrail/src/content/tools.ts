@@ -78,6 +78,7 @@ const GUIDE_CALENDLY = { href: "/guides/verify-calendly-webhook-signatures", lab
 const GUIDE_HUBSPOT = { href: "/guides/verify-hubspot-webhook-signatures", label: "Guide: verify HubSpot webhook signatures" };
 const GUIDE_INTERCOM = { href: "/guides/verify-intercom-webhook-signatures", label: "Guide: verify Intercom webhook signatures" };
 const GUIDE_LINEAR = { href: "/guides/verify-linear-webhook-signatures", label: "Guide: verify Linear webhook signatures" };
+const GUIDE_SIG_MISMATCH = { href: "/guides/webhook-signature-mismatch-raw-body", label: "Guide: webhook signature does not match" };
 const GUIDE_REPLAY = { href: "/guides/test-webhook-retries-with-replay", label: "Guide: test retries and idempotency with replay" };
 const GUIDE_RETRYING = { href: "/guides/why-webhook-sender-keeps-retrying", label: "Guide: why a webhook sender keeps retrying" };
 const HELP_START = { href: "/help/getting-started", label: "Help: getting started" };
@@ -868,7 +869,7 @@ export const TOOLS: ToolPage[] = [
         a: "The Hex view shows raw bytes, so it is hidden while secrets are masked. Reveal the request to see it.",
       },
     ],
-    links: [GUIDE_STRIPE, GUIDE_GITHUB, HELP_MASKING],
+    links: [GUIDE_SIG_MISMATCH, GUIDE_STRIPE, GUIDE_GITHUB, HELP_MASKING],
   },
   {
     slug: "send-test-webhook",
