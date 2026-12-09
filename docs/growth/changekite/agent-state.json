@@ -854,6 +854,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-09",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added a 'scan your own site free' line with example finding wording (Broken internal link (404)) and links to /sample-report and /tools/broken-link-checker before the first heading of /guides/find-and-fix-broken-links. Tests 154 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 9,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

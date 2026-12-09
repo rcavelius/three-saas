@@ -28,6 +28,12 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
+          Scan your own site free, no account needed: the <Link href="/#scan">free scan</Link> reports each one as a critical finding such as{" "}
+          <em>Broken internal link (404): https://example.com/old-page</em>, with the pages that link to it. See the{" "}
+          <Link href="/sample-report">sample report</Link> first, or read about the{" "}
+          <Link href="/tools/broken-link-checker">broken link checker</Link>.
+        </p>
+        <p>
           A broken internal link is a link from one of your pages to another page on the same site that answers with an error, usually 404 Not
           Found. Visitors hit a dead end, and search engine crawlers waste visits on addresses that do not exist.
         </p>
