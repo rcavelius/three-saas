@@ -702,6 +702,29 @@ export const TOOLS: ToolPage[] = [
     guide: { href: "/tools/missing-page-title-checker", label: "Also check for pages with no title at all" },
   },
   {
+    slug: "meta-description-length-checker",
+    title: "Meta description too long or too short? Free length checker",
+    h1: "Meta description length checker for every page",
+    description:
+      "Find pages whose meta description is over 160 or under 50 characters, with the exact length and the page. Free scan, no account needed; the full report names each page.",
+    intro:
+      "Search results cut long descriptions off, and a few words give searchers no reason to click. ChangeKite counts the characters of the meta description on every page it crawls and lists the pages over 160 or under 50 characters. A finding reads, for example, \u201cMeta description is only 22 characters\u201d, followed by the description text and the page address.",
+    checks: ["meta-description"],
+    rules: ["description-too-long", "description-too-short"],
+    howTo: [
+      "Enter your homepage above and run the scan.",
+      "Open Meta descriptions in the report: each length finding names the page and shows the current description.",
+      "Lead with the key message and keep it under about 160 characters; expand short ones into a useful summary that gives searchers a reason to click.",
+      "Scan again to confirm the findings are gone.",
+    ],
+    faq: [
+      { q: "What description length does ChangeKite flag?", a: "Descriptions longer than 160 characters, and descriptions shorter than 50 characters. Both are reported as notices, not errors." },
+      { q: "Does a long description hurt my page?", a: "ChangeKite reports that it will likely be cut off around 160 characters, so the end may not be seen. It is a notice: the page still works." },
+      { q: "Does it also find missing or duplicate descriptions?", a: "Yes. The same Meta descriptions check also reports missing, empty, multiple and duplicate descriptions." },
+    ],
+    guide: { href: "/tools/missing-meta-description-checker", label: "Also check for pages with no meta description at all" },
+  },
+  {
     slug: "monitor-website-for-broken-links",
     title: "Monitor your website for broken links, with email alerts",
     h1: "Monitor your website for broken links",

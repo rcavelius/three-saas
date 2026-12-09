@@ -277,6 +277,19 @@ describe("tool landing pages", () => {
     expect(copy(t)).toContain("over 60 or under 10 characters");
   });
 
+  it("meta description length page matches the meta-description check", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/content.ts"), "utf8");
+    expect(c).toContain("export const DESC_MIN = 50;");
+    expect(c).toContain("export const DESC_MAX = 160;");
+    expect(c).toMatch(/id: "description-too-long",\s+check: "meta-description",\s+severity: "notice"/);
+    expect(c).toMatch(/id: "description-too-short",\s+check: "meta-description",\s+severity: "notice"/);
+    expect(c).toContain("Meta description is only ${d.length} characters");
+    const t = TOOLS.find((x) => x.slug === "meta-description-length-checker")!;
+    expect(t.checks).toEqual(["meta-description"]);
+    expect(t.rules).toEqual(["description-too-long", "description-too-short"]);
+    expect(copy(t)).toContain("over 160 or under 50 characters");
+  });
+
   it("every tool page and the index are in the sitemap", () => {
     const paths = sitemapPaths({ published: false }).map((p) => p.path);
     expect(paths).toContain("/tools");
