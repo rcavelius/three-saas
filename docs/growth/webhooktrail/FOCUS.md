@@ -1,16 +1,16 @@
-# WebhookTrail focus — 2026-12-08
-Data: metrics generated 2026-12-08T03:04Z; visitors 7 d 2; visits 7 d 2; paid 0.
+# WebhookTrail focus — 2026-12-09
+Data: metrics generated 2026-12-09T00:12Z; visitors 7 d 5; visits 7 d 5; paid 0.
 
 ## Diagnosis
-Money focus: nobody has paid, and visitors do not create an endpoint. 7 d: 2 visitors, both direct to /, US, mobile; 0 tool users. 30 d: 22 visitors, 1 tool user, 1 pass checkout started and unpaid. Sample too small to conclude. A weekly test-mode checkout run failed for Developer monthly (hCaptcha in Stripe test; live smoke is fine); billing is off limits to crews, so no task on it.
+Money focus: nobody has paid and visitors do not create an endpoint. 7 d: 5 visitors, all direct, all landing on /, mobile share 80%; 0 tool users. 30 d: 1 tool user, 2 pricing views, 1 pass checkout start unpaid. Sample too small to conclude. Tactic changes (prev: provider titles/descriptions).
 
 ## pages
-1. Rewrite titles and meta descriptions of the provider tester pages so each names the exact search (e.g. "<Provider> webhook tester: see the payload and headers"); keep them unique.
-2. Add a provider page only if one is clearly missing.
+1. On provider tester pages, state in plain words what the pass adds beyond the free endpoint (from the catalog numbers) and link to /pricing. Copy and links only.
+2. Add one narrow provider or error page for a search not yet covered.
 ## guides
-1. Add one guide on a common webhook error not yet covered, with two /tools links before the first h2.
+1. Add a try-it line linking the endpoint creator and one provider page in the first screen of the newest guides, including /guides/webhook-signature-mismatch-raw-body.
 ## convert
-1. On provider tester pages, make sure the one-click Create endpoint (no account) is the first action at 390x844; copy and links on those pages only.
+1. Check the homepage at 390px: the single Create endpoint action must be the first thing under the headline. Change only if it is not.
 
 ## Don't
-Don't repeat the captured-webhook explainer; it is already on the homepage. Don't touch pricing, billing or paywall code.
+Don't touch pricing, paywall or billing code (the failing test-mode Developer monthly flow is for the owner); don't repeat title/description rewrites.

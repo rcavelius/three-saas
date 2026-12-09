@@ -1,17 +1,16 @@
-# GridRinse focus — 2026-12-08
-Data: metrics generated 2026-12-08T03:04Z; visitors 7 d 4; visits 7 d 4; paid 0.
+# GridRinse focus — 2026-12-09
+Data: metrics generated 2026-12-09T00:12Z; visitors 7 d 4; visits 7 d 4; paid 0.
 
 ## Diagnosis
-Money focus: nobody has paid, and visitors do not try the tool. 7 d: 4 visitors, 3 direct, 1 from google.com who landed on /tools/fix-dates-csv. 1 tool user, 0 pricing views. Sample too small to conclude; the only search visit landed on a narrow tool page.
+Money focus: nobody has paid and visitors do not try the tool. 7 d: 4 visitors, all direct, landing on / (3) and /guides/csv-encoding-excel (1); 0 tool users, 0 pricing views. 30 d: 115 visitors, 9 tool users, 20 pricing views, 0 checkout starts. Sample too small to conclude. Tactic changes today (not another neighbour page / titles).
 
 ## pages
-1. Add one new narrow tool page next to /tools/fix-dates-csv (same intent family, a different search not yet covered), with a bespoke sample; link it from fix-dates-csv and /tools.
-2. Re-check titles and meta descriptions of fix-dates-csv and its neighbours so they state the exact problem solved.
+1. On the three most-linked /tools/* pages, show a small before/after example (messy input → cleaned output) above the cleaner, so a visitor sees the result before uploading. Copy and markup on the tool pages only.
+2. Add one more narrow tool page for a different search not yet covered (check /tools first), linked from /tools.
 ## guides
-1. Link the new page and /tools/fix-dates-csv from two guides each (guides about dates and CSV), with a try-it line near the top.
-2. Check that /guides/csv-encoding-excel (a 7 d landing page) links two tool pages in its first screen.
+1. Add a one-line "see it work" link to a tool page in the first screen of /guides/csv-encoding-excel and two other guides that lack one.
 ## convert
-1. On /tools/fix-dates-csv, make the result and next step after the free sample obvious (copy and links on the tool page only; pricing and paywall components stay untouched).
+1. Check / at phone width (mobile share 50%): the path to a tool page should be one tap from the first screen. Copy and links only.
 
 ## Don't
-Don't repeat yesterday's tactic (try-it links on / and /tools) and don't touch pricing, paywall or billing code.
+Don't touch pricing, paywall or billing code; don't repeat the "neighbour page plus titles" tactic as the lead task.
