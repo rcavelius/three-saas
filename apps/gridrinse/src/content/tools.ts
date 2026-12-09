@@ -212,7 +212,7 @@ export const TOOLS: ToolPage[] = [
       note: "Symbols and separators are removed and negatives in parentheses get a minus sign.",
     },
     faq: [
-      { q: "Does it handle European formats like 1.234,50?", a: "Open the step to set the decimal separator your file uses; it is not guessed silently." },
+      { q: "Does it handle European formats like 1.234,50?", a: "Yes. Open the step and turn on the decimal comma option; it is not guessed silently. See the page on converting European numbers (/tools/convert-european-numbers-csv)." },
       { q: "Can I fix the number of decimals?", a: "Yes, the step can round to a fixed number of decimal places." },
     ],
     guide: { href: "/guides/currency-and-number-formats", label: "Guide: currency and number formats" },
@@ -733,6 +733,32 @@ export const TOOLS: ToolPage[] = [
       { q: "I need the opposite, day first.", a: "See the page on converting MM/DD/YYYY dates to DD/MM/YYYY." },
     ],
     guide: { href: "/guides/fix-excel-dates", label: "Guide: fix dates Excel got wrong" },
+  },
+  {
+    slug: "convert-european-numbers-csv",
+    title: "Convert European numbers (1.234,50) to 1234.50 in a CSV (free)",
+    h1: "Convert decimal-comma numbers (1.234,50) to 1234.50",
+    description:
+      "Turn numbers written with a decimal comma, like 1.234,50 or 2 450,75 €, into plain 1234.50 so Excel and import tools can add them up. Free, no upload.",
+    intro:
+      "Exports from European banks, shops and accounting tools write 1.234,50 with a comma for the decimals. A US-style spreadsheet or importer reads that as text, or worse as a different number. GridRinse reads the columns you choose with a decimal comma and rewrites them as plain numbers with a decimal point.",
+    stepName: "Clean numbers",
+    howTo: [
+      "Choose your CSV or Excel file above (or try the sample).",
+      "Open \"Clean numbers\", pick the amount columns and turn on the decimal comma option.",
+      "Check the review, then download the cleaned file.",
+    ],
+    example: {
+      input: { columns: ["Invoice", "Amount"], rows: [["A-1", "1.234,50"], ["A-2", "2 450,75 €"], ["A-3", "(45,00)"]] },
+      steps: [makeStep({ type: "formatNumbers", columns: ["Amount"], decimalComma: true, decimals: 2 })],
+      note: "1.234,50 becomes 1234.50, 2 450,75 € becomes 2450.75 and (45,00) becomes -45.00.",
+    },
+    faq: [
+      { q: "Why is the decimal comma an option and not automatic?", a: "A value like 1,234 is 1.234 in one convention and 1234 in another. You tell GridRinse which one your file uses, so nothing is guessed silently." },
+      { q: "Does it remove the euro sign?", a: "Yes. Currency symbols and codes such as € or EUR are removed from the cleaned columns, along with the thousands separators." },
+      { q: "Can I keep thousands separators in the output?", a: "The step has a thousands-separator option that adds commas to the cleaned numbers; leave it off for plain numbers." },
+    ],
+    guide: { href: "/guides/currency-and-number-formats", label: "Guide: currency and number formats" },
   },
 ];
 

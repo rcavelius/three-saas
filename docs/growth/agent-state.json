@@ -18,23 +18,6 @@
   "log": [
     {
       "date": "2026-11-19",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "did": [
-        "New guide /guides/clean-shopify-orders-export linking to trim-spaces, remove-duplicates, clean-numbers, fix-dates and remove-columns tool pages"
-      ],
-      "metrics": {
-        "visitors_7d": 62,
-        "tool_users_7d": 4,
-        "pricing_views_7d": 12,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-19",
       "agent": "pages",
       "generation": 1,
       "sales": 0,
@@ -1080,6 +1063,24 @@
       "metrics": {
         "visitors_7d": 4,
         "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS item 1 already live (before/after example above the cleaner on every /tools page). New page /tools/convert-european-numbers-csv (decimal-comma 1.234,50 to 1234.50) with engine-pinned test; linked from /tools/clean-numbers-csv FAQ."
+      ],
+      "metrics": {
+        "visitors_7d": 4,
+        "tool_users_7d": 0,
         "pricing_views_7d": 0,
         "checkout_starts_7d": 0,
         "active_paid": 0

@@ -198,3 +198,13 @@ describe("MM/DD/YYYY dates page", () => {
     ]);
   });
 });
+
+describe("European numbers page", () => {
+  it("rewrites decimal-comma amounts as plain numbers", () => {
+    expect(toolExample(TOOLS.find((t) => t.slug === "convert-european-numbers-csv")!).after.rows).toEqual([
+      ["A-1", "1234.50"],
+      ["A-2", "2450.75"],
+      ["A-3", "-45.00"],
+    ]);
+  });
+});
