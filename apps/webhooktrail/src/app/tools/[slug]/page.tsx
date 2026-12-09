@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { CreateEndpointButton } from "@/components/CreateEndpointButton";
 import { PassBuyButton } from "@/components/pass/PassPaywall";
 import { JsonLd } from "@/components/JsonLd";
-import { TOOLS, getTool, replayFromPrice, replayPassNote, replayPlanNames } from "@/content/tools";
+import { TOOLS, getTool, passAddsNote, replayFromPrice, replayPassNote, replayPlanNames } from "@/content/tools";
 import { CATALOG } from "@/lib/plans";
 import { PageHead } from "@/components/grid/PageHead";
 
@@ -53,6 +53,11 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
               </div>
             )}
             <p>{t.intro}</p>
+            {providerTester && passAddsNote && (
+              <p data-testid="pass-adds" className="mt-3 text-[13px] leading-[20px] text-fg-dim">
+                {passAddsNote} <Link href="/pricing" className="underline">See pricing</Link>.
+              </p>
+            )}
           </>
         }
         aside={

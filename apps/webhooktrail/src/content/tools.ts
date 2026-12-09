@@ -45,6 +45,14 @@ const replayPass = (CATALOG.passes ?? []).find((p) => p.features.replay);
 const replayPassPrice = replayPass ? `$${(replayPass.priceCents / 100).toFixed(replayPass.priceCents % 100 === 0 ? 0 : 2)}` : "";
 export const replayPassNote = replayPass ? `the ${replayPass.name} (${replayPassPrice} once, no subscription)` : "";
 
+/** What the one-time pass adds over the free endpoint, from the catalog numbers (shown on provider tester pages). */
+export const passAddsNote = replayPass
+  ? `Free is enough to capture and read requests. The ${replayPass.name} (${replayPassPrice} once, no subscription) adds replay to a verified destination, ` +
+    `up to ${formatCount(replayPass.limits.endpoints ?? 0)} endpoints instead of ${formatCount(free.endpoints)}, ` +
+    `${formatCount(replayPass.limits.requestsStored ?? 0)} stored requests per endpoint instead of ${formatCount(free.requestsStored)}, ` +
+    `and ${days(Math.round(replayPass.limits.historyDays ?? 0))} of history instead of ${days(free.historyDays)}, for ${days(Math.round(replayPass.durationHours / 24))}.`
+  : "";
+
 /** Free plan in one sentence (anonymous endpoints get the Free plan too). */
 export const freePlanFacts =
   `The Free plan needs no account: up to ${formatCount(free.endpoints)} endpoints, ${formatCount(free.requestsPerMonth)} captured requests a month, ` +

@@ -835,6 +835,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-09",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Provider tester pages (/tools/*-webhook-tester): added a plain-words line under the intro on what the 7-day pass adds beyond the free endpoint (replay, 25 vs 3 endpoints, 2,000 vs 100 stored requests, 7 days vs 1 day of history; numbers from the catalog) with a link to /pricing; test pinned. Skipped FOCUS item 2 (one unit today). Metrics 2026-12-09 (fresh)."
+      ],
+      "metrics": {
+        "visitors_7d": 5,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

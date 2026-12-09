@@ -8,7 +8,7 @@ import { formatCount, limits } from "@/lib/plans";
 import { isSensitiveHeader } from "@/lib/sensitive";
 import { CAPTURE_METHODS } from "@/lib/types";
 import { customResponseSchema } from "@/lib/validation";
-import { REPLAY_PLANS, TOOLS, freePlanFacts, paidPlanFacts, replayFromPrice, replayPlanNames } from "./tools";
+import { REPLAY_PLANS, TOOLS, freePlanFacts, passAddsNote, paidPlanFacts, replayFromPrice, replayPlanNames } from "./tools";
 
 vi.mock("@/lib/platform", () => ({
   getPlatform: async () => ({ support: { articleSlugs: async () => [] } }),
@@ -336,6 +336,16 @@ describe("tool landing pages", () => {
     const { default: sitemap } = await import("@/app/sitemap");
     const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
     expect(urls).toContain("/guides/verify-intercom-webhook-signatures");
+  });
+
+  it("states what the pass adds beyond the free endpoint on provider tester pages, from the catalog", () => {
+    const pass = WEBHOOKTRAIL_CATALOG.passes![0]!;
+    expect(passAddsNote).toContain(`$${pass.priceCents / 100} once`);
+    expect(passAddsNote).toContain(`${pass.limits.endpoints} endpoints`);
+    expect(passAddsNote).toContain("replay");
+    const page = src("../app/tools/[slug]/page.tsx");
+    expect(page).toContain("providerTester && passAddsNote");
+    expect(page).toContain('href="/pricing"');
   });
 
   it("lists the generic signature-mismatch guide, links it from the verify tool page and the sitemap", async () => {
