@@ -45,6 +45,13 @@ export default async function HelpArticlePage({ params }: Props) {
       <article className="mt-8">
         <HelpMarkdown markdown={a.body} />
       </article>
+      <aside className="mt-10 rounded-lg border border-rule p-5">
+        <p className="font-bold">Check your own site free, no account</p>
+        <p className="mt-1 text-ink-soft">
+          Paste your address into the <Link href="/#scan" className="text-accent underline">free scan</Link> to see broken links, mixed content, canonical, robots.txt and sitemap problems. See what a report looks like in the{" "}
+          <Link href="/sample-report" className="text-accent underline">sample report</Link>.
+        </p>
+      </aside>
       <p className="mt-12 border-t border-rule pt-6 text-ink-soft">
         Still stuck? <Link href="/support" className="text-accent underline">Ask the assistant or contact a person</Link>.
       </p>

@@ -872,6 +872,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-09",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added a 'Check your own site free' box (links to /#scan and /sample-report) to every /help/[slug] article page (getting-started, troubleshooting, docs-and-exports). Did not touch /support/tickets."
+      ],
+      "metrics": {
+        "visitors_7d": 9,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }
