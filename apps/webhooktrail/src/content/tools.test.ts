@@ -132,6 +132,7 @@ describe("tool landing pages", () => {
     expect(page).toContain('providerTester = t.slug.endsWith("-webhook-tester")');
     expect(page.indexOf('data-testid="provider-cta"')).toBeLessThan(page.indexOf("<p>{t.intro}</p>"));
     expect(page).toContain("One click, no account needed: the next screen shows your capture URL");
+    expect(page).toContain("{!providerTester && <CreateEndpointButton />}");
     expect(src("../components/CreateEndpointButton.tsx")).toContain('"/api/endpoints"');
     for (const slug of ["linear-webhook-tester", "intercom-webhook-tester", "hubspot-webhook-tester", "postmark-webhook-tester"]) {
       expect(TOOLS.find((t) => t.slug === slug)!.feature, slug).toBe("inspector");

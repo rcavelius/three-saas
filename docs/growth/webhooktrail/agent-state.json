@@ -817,6 +817,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-09",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Provider tester pages: Create endpoint was already the first action under the headline; removed the duplicate Create endpoint button from the side panel so one clear CTA remains (See pricing stays). Test pinned. Metrics 2026-12-09 (fresh)."
+      ],
+      "metrics": {
+        "visitors_7d": 5,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

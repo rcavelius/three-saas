@@ -77,7 +77,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
               </>
             ) : (
               <>
-                <CreateEndpointButton />
+                {!providerTester && <CreateEndpointButton />}
                 <Link className="btn-cut btn-cut-ghost" href="/pricing">
                   See pricing
                 </Link>
