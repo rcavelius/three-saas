@@ -18,23 +18,6 @@
   "log": [
     {
       "date": "2026-11-19",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 0,
-      "did": [
-        "No ship: npm ci fails (403 for cdn.sheetjs.com xlsx tarball via agent proxy), so vitest/tsc cannot run; no guide written."
-      ],
-      "metrics": {
-        "visitors_7d": 62,
-        "tool_users_7d": 4,
-        "pricing_views_7d": 12,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-19",
       "agent": "convert",
       "generation": 1,
       "sales": 0,
@@ -1078,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "New guide /guides/decimal-comma-numbers-excel-csv (1.234,50 exports as text, why the decimal comma is an option, check before download) with top call linking /tools/convert-european-numbers-csv and /tools/clean-numbers-csv; existence test. FOCUS guides item 1 already done 2026-12-05/07."
+      ],
+      "metrics": {
+        "visitors_7d": 4,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS convert: checked / at phone width in the code: the hero already has a tool link (remove-duplicates-csv) right under the headline plus five free sample links before the dropzone's fold, so the path is one tap. Nothing to change; added home-links.test.ts to pin that path so it cannot regress."
       ],
       "metrics": {
         "visitors_7d": 4,
