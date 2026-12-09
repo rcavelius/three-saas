@@ -853,6 +853,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-09",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added a try-it line with four provider tester links (Stripe, GitHub, Shopify, Twilio) in the first screen of /guides/webhook-signature-mismatch-raw-body (the only guide lacking a provider tester link before its first h2; all others already had one plus the shell's Create endpoint call); test pinned. Metrics 2026-12-09 (fresh)."
+      ],
+      "metrics": {
+        "visitors_7d": 5,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

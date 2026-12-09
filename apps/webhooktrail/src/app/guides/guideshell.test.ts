@@ -35,3 +35,13 @@ describe("guides link two tool pages near the top", () => {
     });
   }
 });
+
+describe("raw-body guide try-it line", () => {
+  it("links the endpoint creator context and a provider tester before the first h2", () => {
+    const src = readFileSync(join(__dirname, "webhook-signature-mismatch-raw-body", "page.tsx"), "utf8");
+    const start = src.indexOf('data-testid="guide-try-it"');
+    expect(start).toBeGreaterThan(-1);
+    expect(start).toBeLessThan(src.indexOf("<h2"));
+    expect(src.slice(start, src.indexOf("<h2"))).toContain("/tools/stripe-webhook-tester");
+  });
+});

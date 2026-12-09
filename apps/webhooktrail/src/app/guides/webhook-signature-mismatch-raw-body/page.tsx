@@ -22,6 +22,11 @@ export default function Page() {
         &quot;never matches&quot; almost always has one of the causes below. The details differ per provider, so confirm the signed content
         in the provider&apos;s own documentation; this guide stays generic.
       </p>
+      <p data-testid="guide-try-it">
+        Try it now: create a free capture URL above (no account), then point your sender at it. Provider testers with the headers to look for:{" "}
+        <Link href="/tools/stripe-webhook-tester">Stripe</Link>, <Link href="/tools/github-webhook-tester">GitHub</Link>,{" "}
+        <Link href="/tools/shopify-webhook-tester">Shopify</Link> and <Link href="/tools/twilio-webhook-tester">Twilio</Link>.
+      </p>
 
       <h2>1. The body was parsed before you hashed it</h2>
       <p>
