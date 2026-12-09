@@ -99,3 +99,9 @@ describe("guide merge-excel-sheets-different-columns", () => {
     expect(GUIDES.some((g) => g.slug === "merge-excel-sheets-different-columns")).toBe(true);
   });
 });
+
+describe("guide decimal-comma-numbers-excel-csv", () => {
+  it("exists", () => {
+    expect(GUIDES.some((g) => g.slug === "decimal-comma-numbers-excel-csv")).toBe(true);
+  });
+});

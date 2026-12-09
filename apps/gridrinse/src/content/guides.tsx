@@ -19,6 +19,48 @@ export interface Guide {
 
 export const GUIDES: Guide[] = [
   {
+    slug: "decimal-comma-numbers-excel-csv",
+    category: "dates-numbers",
+    title: "1.234,50 shows as text or the wrong number in Excel? Fix decimal-comma exports",
+    summary: "Why European exports with a decimal comma (1.234,50) break sums and imports, how the decimal-comma option converts them to 1234.50, and what to check first.",
+    body: (
+      <>
+        <p>
+          <strong>Try it on your file:</strong> <Link href="/tools/convert-european-numbers-csv">convert decimal-comma numbers (1.234,50) to 1234.50</Link> or{" "}
+          <Link href="/tools/clean-numbers-csv">clean currency and number formats in a CSV</Link>. Both run in your browser and show every change before you download.
+        </p>
+        <p>
+          An export from a European bank, shop or accounting tool writes <code>1.234,50</code>: the dot separates thousands and the comma marks the decimals. A spreadsheet set
+          to US settings reads that as text, so SUM returns 0, or it reads <code>1,234</code> as one thousand two hundred thirty-four when you meant 1.234.
+        </p>
+        <h2>1. Why it is not guessed</h2>
+        <p>
+          A value like <code>1,234</code> is 1.234 in one convention and 1234 in the other. GridRinse does not guess: you tick <em>Input uses a decimal comma</em> in the number
+          step, and then every value in the chosen columns is read that way.
+        </p>
+        <h2>2. What the step does</h2>
+        <p>
+          It removes currency symbols and codes such as € or EUR, spaces used as thousands separators, and dots used as thousands separators, then writes a plain number with a
+          decimal point. Accounting negatives like <code>(45,00)</code> become <code>-45.00</code>. Values it cannot read are left unchanged and counted in a warning.
+        </p>
+        <h2>3. Check before you download</h2>
+        <p>
+          Open the review and compare a few rows before and after, especially amounts under 1,000 such as <code>12,5</code>. Only run the option on columns that really use a
+          decimal comma; a column that already uses a decimal point should be left out.
+        </p>
+        <h2>4. Related</h2>
+        <p>
+          Dates from the same exports often need fixing too: <Link href="/guides/fix-excel-dates">fixing Excel dates</Link>. More on formats:{" "}
+          <Link href="/guides/currency-and-number-formats">currency and number formats</Link>. Ready-made layouts for the cleaned data are in the{" "}
+          <Link href="/templates">spreadsheet templates</Link>.
+        </p>
+        <p>
+          <Link href="/">Open the cleaner</Link>
+        </p>
+      </>
+    ),
+  },
+  {
     slug: "bank-export-wont-sum-in-budget-spreadsheet",
     category: "dates-numbers",
     title: "Bank export won\u2019t add up in your budget spreadsheet? Fix amounts that are really text",
