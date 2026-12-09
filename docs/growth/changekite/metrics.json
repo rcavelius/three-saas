@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:04:07.862Z",
+  "generated_at": "2026-12-09T00:12:24.383Z",
   "product": "changekite",
   "sources_tracked_since": "2026-11-23T08:41:02.669Z",
   "accounts_total": 0,
@@ -39,7 +39,7 @@
   },
   "last_1d": {
     "days": 1,
-    "visitors": 4,
+    "visitors": 6,
     "pageviews": 6,
     "tool_users": 0,
     "tool_runs": 0,
@@ -50,51 +50,81 @@
     "events": {
       "pageview": {
         "count": 6,
-        "visitors": 4
+        "visitors": 6
       }
     },
     "top_pages": [
       {
-        "path": "/support/tickets/cb1308de-b3e4-4fb1-bdf7-131aed7d5cdc",
-        "views": 3,
-        "visitors": 3
-      },
-      {
         "path": "/",
-        "views": 2,
+        "views": 1,
         "visitors": 1
       },
       {
-        "path": "/support/tickets/e76390f9-e789-46b2-b9ca-982503930335",
+        "path": "/help/docs-and-exports",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/help/getting-started",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/help/troubleshooting",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/support/tickets/834c45e0-3b72-471e-8940-eab92158386b",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/support/tickets/cb1308de-b3e4-4fb1-bdf7-131aed7d5cdc",
         "views": 1,
         "visitors": 1
       }
     ],
     "sources_available": true,
-    "visits": 5,
+    "visits": 6,
     "bot_pageviews": 0,
     "bot_share": 0,
-    "mobile_share": 1,
+    "mobile_share": 0.333,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
         "visits": 5,
-        "visitors": 4
+        "visitors": 5
+      },
+      {
+        "host": "android-app:com.google.android.gm",
+        "visits": 1,
+        "visitors": 1
       }
     ],
     "top_countries": [
       {
+        "country": "TR",
+        "visitors": 2
+      },
+      {
+        "country": "AT",
+        "visitors": 1
+      },
+      {
+        "country": "AU",
+        "visitors": 1
+      },
+      {
+        "country": "GB",
+        "visitors": 1
+      },
+      {
         "country": "US",
-        "visitors": 4
+        "visitors": 1
       }
     ],
     "top_landing_pages": [
-      {
-        "path": "/support/tickets/cb1308de-b3e4-4fb1-bdf7-131aed7d5cdc",
-        "visits": 3,
-        "visitors": 3,
-        "top_referrer": null
-      },
       {
         "path": "/",
         "visits": 1,
@@ -102,7 +132,31 @@
         "top_referrer": null
       },
       {
-        "path": "/support/tickets/e76390f9-e789-46b2-b9ca-982503930335",
+        "path": "/help/docs-and-exports",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/help/getting-started",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/help/troubleshooting",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/support/tickets/834c45e0-3b72-471e-8940-eab92158386b",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": "android-app:com.google.android.gm"
+      },
+      {
+        "path": "/support/tickets/cb1308de-b3e4-4fb1-bdf7-131aed7d5cdc",
         "visits": 1,
         "visitors": 1,
         "top_referrer": null
@@ -112,8 +166,8 @@
   },
   "last_7d": {
     "days": 7,
-    "visitors": 5,
-    "pageviews": 7,
+    "visitors": 9,
+    "pageviews": 11,
     "tool_users": 0,
     "tool_runs": 0,
     "pricing_views": 0,
@@ -122,43 +176,84 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 7,
-        "visitors": 5
+        "count": 11,
+        "visitors": 9
       }
     },
     "top_pages": [
-      {
-        "path": "/",
-        "views": 3,
-        "visitors": 2
-      },
       {
         "path": "/support/tickets/cb1308de-b3e4-4fb1-bdf7-131aed7d5cdc",
         "views": 3,
         "visitors": 3
       },
       {
+        "path": "/",
+        "views": 3,
+        "visitors": 2
+      },
+      {
+        "path": "/help/getting-started",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/support/tickets/834c45e0-3b72-471e-8940-eab92158386b",
+        "views": 1,
+        "visitors": 1
+      },
+      {
         "path": "/support/tickets/e76390f9-e789-46b2-b9ca-982503930335",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/help/troubleshooting",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/help/docs-and-exports",
         "views": 1,
         "visitors": 1
       }
     ],
     "sources_available": true,
-    "visits": 6,
+    "visits": 10,
     "bot_pageviews": 0,
     "bot_share": 0,
-    "mobile_share": 1,
+    "mobile_share": 0.556,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 6,
-        "visitors": 5
+        "visits": 9,
+        "visitors": 8
+      },
+      {
+        "host": "android-app:com.google.android.gm",
+        "visits": 1,
+        "visitors": 1
       }
     ],
     "top_countries": [
       {
         "country": "US",
-        "visitors": 5
+        "visitors": 4
+      },
+      {
+        "country": "TR",
+        "visitors": 2
+      },
+      {
+        "country": "AT",
+        "visitors": 1
+      },
+      {
+        "country": "AU",
+        "visitors": 1
+      },
+      {
+        "country": "GB",
+        "visitors": 1
       }
     ],
     "top_landing_pages": [
@@ -175,7 +270,31 @@
         "top_referrer": null
       },
       {
+        "path": "/help/getting-started",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/support/tickets/834c45e0-3b72-471e-8940-eab92158386b",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": "android-app:com.google.android.gm"
+      },
+      {
         "path": "/support/tickets/e76390f9-e789-46b2-b9ca-982503930335",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/help/troubleshooting",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/help/docs-and-exports",
         "visits": 1,
         "visitors": 1,
         "top_referrer": null
@@ -185,8 +304,8 @@
   },
   "last_30d": {
     "days": 30,
-    "visitors": 29,
-    "pageviews": 61,
+    "visitors": 34,
+    "pageviews": 66,
     "tool_users": 2,
     "tool_runs": 2,
     "pricing_views": 3,
@@ -195,8 +314,8 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 61,
-        "visitors": 29
+        "count": 66,
+        "visitors": 34
       },
       "paywall_shown": {
         "count": 1,
@@ -214,8 +333,8 @@
     "top_pages": [
       {
         "path": "/",
-        "views": 37,
-        "visitors": 26
+        "views": 38,
+        "visitors": 27
       },
       {
         "path": "/pricing",
@@ -233,12 +352,12 @@
         "visitors": 3
       },
       {
-        "path": "/signup",
+        "path": "/terms",
         "views": 2,
         "visitors": 2
       },
       {
-        "path": "/privacy",
+        "path": "/login",
         "views": 2,
         "visitors": 2
       },
@@ -248,7 +367,7 @@
         "visitors": 1
       },
       {
-        "path": "/login",
+        "path": "/privacy",
         "views": 2,
         "visitors": 2
       },
@@ -258,12 +377,32 @@
         "visitors": 1
       },
       {
-        "path": "/terms",
+        "path": "/signup",
         "views": 2,
         "visitors": 2
       },
       {
-        "path": "/support/tickets/e76390f9-e789-46b2-b9ca-982503930335",
+        "path": "/guides",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/help/docs-and-exports",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/help/getting-started",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/help/troubleshooting",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/support/tickets/834c45e0-3b72-471e-8940-eab92158386b",
         "views": 1,
         "visitors": 1
       },
@@ -273,21 +412,26 @@
         "visitors": 1
       },
       {
-        "path": "/guides",
+        "path": "/support/tickets/e76390f9-e789-46b2-b9ca-982503930335",
         "views": 1,
         "visitors": 1
       }
     ],
     "sources_available": true,
-    "visits": 32,
+    "visits": 37,
     "bot_pageviews": 20,
-    "bot_share": 0.247,
-    "mobile_share": 0.348,
+    "bot_share": 0.233,
+    "mobile_share": 0.321,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 32,
-        "visitors": 23
+        "visits": 36,
+        "visitors": 27
+      },
+      {
+        "host": "android-app:com.google.android.gm",
+        "visits": 1,
+        "visitors": 1
       }
     ],
     "top_countries": [
@@ -304,23 +448,39 @@
         "visitors": 2
       },
       {
+        "country": "TR",
+        "visitors": 2
+      },
+      {
         "country": "IE",
         "visitors": 2
+      },
+      {
+        "country": "NL",
+        "visitors": 1
+      },
+      {
+        "country": "AU",
+        "visitors": 1
+      },
+      {
+        "country": "AT",
+        "visitors": 1
       },
       {
         "country": "CA",
         "visitors": 1
       },
       {
-        "country": "NL",
+        "country": "GB",
         "visitors": 1
       }
     ],
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 27,
-        "visitors": 20,
+        "visits": 28,
+        "visitors": 21,
         "top_referrer": null
       },
       {
@@ -330,13 +490,37 @@
         "top_referrer": null
       },
       {
+        "path": "/help/getting-started",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/help/troubleshooting",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
         "path": "/sample-report",
         "visits": 1,
         "visitors": 1,
         "top_referrer": null
       },
       {
+        "path": "/support/tickets/834c45e0-3b72-471e-8940-eab92158386b",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": "android-app:com.google.android.gm"
+      },
+      {
         "path": "/support/tickets/e76390f9-e789-46b2-b9ca-982503930335",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/help/docs-and-exports",
         "visits": 1,
         "visitors": 1,
         "top_referrer": null

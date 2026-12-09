@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:04:11.143Z",
+  "generated_at": "2026-12-09T00:12:26.544Z",
   "product": "webhooktrail",
   "sources_tracked_since": "2026-11-23T08:26:02.921Z",
   "accounts_total": 0,
@@ -39,30 +39,8 @@
   },
   "last_1d": {
     "days": 1,
-    "visitors": 0,
-    "pageviews": 0,
-    "tool_users": 0,
-    "tool_runs": 0,
-    "pricing_views": 0,
-    "signup_starts": 0,
-    "checkout_starts": 0,
-    "new_accounts": 0,
-    "events": {},
-    "top_pages": [],
-    "sources_available": true,
-    "visits": 0,
-    "bot_pageviews": 0,
-    "bot_share": null,
-    "mobile_share": null,
-    "top_referrers": [],
-    "top_countries": [],
-    "top_landing_pages": [],
-    "utm_campaigns": []
-  },
-  "last_7d": {
-    "days": 7,
-    "visitors": 2,
-    "pageviews": 2,
+    "visitors": 3,
+    "pageviews": 3,
     "tool_users": 0,
     "tool_runs": 0,
     "pricing_views": 0,
@@ -71,40 +49,107 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 2,
-        "visitors": 2
+        "count": 3,
+        "visitors": 3
       }
     },
     "top_pages": [
       {
         "path": "/",
-        "views": 2,
-        "visitors": 2
+        "views": 3,
+        "visitors": 3
       }
     ],
     "sources_available": true,
-    "visits": 2,
+    "visits": 3,
     "bot_pageviews": 0,
     "bot_share": 0,
-    "mobile_share": 1,
+    "mobile_share": 0.667,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 2,
-        "visitors": 2
+        "visits": 3,
+        "visitors": 3
       }
     ],
     "top_countries": [
       {
+        "country": "FR",
+        "visitors": 1
+      },
+      {
+        "country": "IN",
+        "visitors": 1
+      },
+      {
         "country": "US",
-        "visitors": 2
+        "visitors": 1
       }
     ],
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 2,
-        "visitors": 2,
+        "visits": 3,
+        "visitors": 3,
+        "top_referrer": null
+      }
+    ],
+    "utm_campaigns": []
+  },
+  "last_7d": {
+    "days": 7,
+    "visitors": 5,
+    "pageviews": 5,
+    "tool_users": 0,
+    "tool_runs": 0,
+    "pricing_views": 0,
+    "signup_starts": 0,
+    "checkout_starts": 0,
+    "new_accounts": 0,
+    "events": {
+      "pageview": {
+        "count": 5,
+        "visitors": 5
+      }
+    },
+    "top_pages": [
+      {
+        "path": "/",
+        "views": 5,
+        "visitors": 5
+      }
+    ],
+    "sources_available": true,
+    "visits": 5,
+    "bot_pageviews": 0,
+    "bot_share": 0,
+    "mobile_share": 0.8,
+    "top_referrers": [
+      {
+        "host": "(direct or hidden)",
+        "visits": 5,
+        "visitors": 5
+      }
+    ],
+    "top_countries": [
+      {
+        "country": "US",
+        "visitors": 3
+      },
+      {
+        "country": "FR",
+        "visitors": 1
+      },
+      {
+        "country": "IN",
+        "visitors": 1
+      }
+    ],
+    "top_landing_pages": [
+      {
+        "path": "/",
+        "visits": 5,
+        "visitors": 5,
         "top_referrer": null
       }
     ],
@@ -112,8 +157,8 @@
   },
   "last_30d": {
     "days": 30,
-    "visitors": 22,
-    "pageviews": 44,
+    "visitors": 25,
+    "pageviews": 47,
     "tool_users": 1,
     "tool_runs": 1,
     "pricing_views": 2,
@@ -122,8 +167,8 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 44,
-        "visitors": 22
+        "count": 47,
+        "visitors": 25
       },
       "pass_checkout_started": {
         "count": 1,
@@ -141,8 +186,8 @@
     "top_pages": [
       {
         "path": "/",
-        "views": 27,
-        "visitors": 22
+        "views": 30,
+        "visitors": 25
       },
       {
         "path": "/tools/replay-webhook",
@@ -191,25 +236,29 @@
       }
     ],
     "sources_available": true,
-    "visits": 24,
+    "visits": 27,
     "bot_pageviews": 13,
-    "bot_share": 0.228,
-    "mobile_share": 0.412,
+    "bot_share": 0.217,
+    "mobile_share": 0.45,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 24,
-        "visitors": 17
+        "visits": 27,
+        "visitors": 20
       }
     ],
     "top_countries": [
       {
         "country": "US",
-        "visitors": 13
+        "visitors": 14
       },
       {
         "country": "(unknown)",
         "visitors": 6
+      },
+      {
+        "country": "FR",
+        "visitors": 2
       },
       {
         "country": "IE",
@@ -220,15 +269,15 @@
         "visitors": 1
       },
       {
-        "country": "FR",
+        "country": "IN",
         "visitors": 1
       }
     ],
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 21,
-        "visitors": 17,
+        "visits": 24,
+        "visitors": 20,
         "top_referrer": null
       },
       {
