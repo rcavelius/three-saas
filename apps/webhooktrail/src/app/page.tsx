@@ -87,8 +87,8 @@ export default function Home() {
           </div>
 
           <div className="g-row grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)_minmax(0,1fr)]">
-            {/* Mascot (first on phones, centre on desktop). */}
-            <div className="g-x relative flex items-end justify-center overflow-hidden pt-6 lg:order-2 lg:min-h-[560px] lg:pt-10">
+            {/* Mascot (after the action on phones, centre on desktop). */}
+            <div className="g-x relative order-2 flex items-end justify-center overflow-hidden pt-6 lg:order-2 lg:min-h-[560px] lg:pt-10">
               <Dot at="tr" />
               <div className="relative">
                 <div className="wt-float relative z-[1]">
@@ -100,7 +100,7 @@ export default function Home() {
             </div>
 
             {/* Promise + action. */}
-            <div className="g-x flex flex-col justify-between gap-6 p-4 md:p-5 lg:order-1 lg:p-6">
+            <div className="g-x order-1 flex flex-col justify-between gap-6 p-4 md:p-5 lg:order-1 lg:p-6">
               <div className="flex flex-col gap-5">
                 <div className="order-2 lg:order-1">
                   <p className="max-w-[26ch] text-[16px] leading-[25px] text-fg lg:text-[22px] lg:leading-[32px]">

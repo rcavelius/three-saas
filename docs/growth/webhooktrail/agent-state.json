@@ -871,6 +871,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-10",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Homepage at 390px: mascot sat between headline and Create endpoint button; reordered so the action (with curl hint) comes first on phones, desktop layout unchanged. Tests 175 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 5,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }
