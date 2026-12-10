@@ -213,7 +213,7 @@ export const TOOLS: ToolPage[] = [
     },
     faq: [
       { q: "Does it handle European formats like 1.234,50?", a: "Yes. Open the step and turn on the decimal comma option; it is not guessed silently. See the page on converting European numbers (/tools/convert-european-numbers-csv)." },
-      { q: "Can I fix the number of decimals?", a: "Yes, the step can round to a fixed number of decimal places." },
+      { q: "Can I fix the number of decimals?", a: "Yes, the step can round to a fixed number of decimal places. See the page on rounding numbers (/tools/round-numbers-csv)." },
     ],
     guide: { href: "/guides/currency-and-number-formats", label: "Guide: currency and number formats" },
   },
@@ -757,6 +757,32 @@ export const TOOLS: ToolPage[] = [
       { q: "Why is the decimal comma an option and not automatic?", a: "A value like 1,234 is 1.234 in one convention and 1234 in another. You tell GridRinse which one your file uses, so nothing is guessed silently." },
       { q: "Does it remove the euro sign?", a: "Yes. Currency symbols and codes such as € or EUR are removed from the cleaned columns, along with the thousands separators." },
       { q: "Can I keep thousands separators in the output?", a: "The step has a thousands-separator option that adds commas to the cleaned numbers; leave it off for plain numbers." },
+    ],
+    guide: { href: "/guides/currency-and-number-formats", label: "Guide: currency and number formats" },
+  },
+  {
+    slug: "round-numbers-csv",
+    title: "Round numbers to 2 decimal places in a CSV or Excel file (free)",
+    h1: "Round the numbers in a CSV to 2 decimal places",
+    description:
+      "Round prices and amounts like 19.999 or $1,234.5678 to a fixed number of decimals (2 for money) in a CSV or Excel file. Free, runs in your browser, no upload.",
+    intro:
+      "Exports often carry too many decimals (19.999, 1234.5678) or mixed ones (4.5, 7). GridRinse rewrites the columns you choose with the same number of decimal places, removing currency symbols and thousands separators on the way, so the column reads the same everywhere and imports cleanly.",
+    stepName: "Clean numbers",
+    howTo: [
+      "Choose your CSV or Excel file above (or try the sample).",
+      "Open \"Clean numbers\", pick the columns to round and set the number of decimals (2 for money).",
+      "Check the review, then download the cleaned file.",
+    ],
+    example: {
+      input: { columns: ["Item", "Price"], rows: [["A", "19.999"], ["B", "4.5"], ["C", "$1,234.5678"], ["D", "7"]] },
+      steps: [makeStep({ type: "formatNumbers", columns: ["Price"], decimals: 2 })],
+      note: "19.999 becomes 20.00, 4.5 becomes 4.50, $1,234.5678 becomes 1234.57 and 7 becomes 7.00.",
+    },
+    faq: [
+      { q: "Does it change the values or only how they look?", a: "The cleaned file contains the rounded values as text-free plain numbers, so the extra decimals are gone from the file you download. Your original file is not modified." },
+      { q: "Can I use a different number of decimals?", a: "Yes. The step lets you set the number of decimal places, from 0 up to 10." },
+      { q: "My numbers use a decimal comma.", a: "Turn on the decimal comma option in the same step, or see the page on converting European numbers (/tools/convert-european-numbers-csv)." },
     ],
     guide: { href: "/guides/currency-and-number-formats", label: "Guide: currency and number formats" },
   },

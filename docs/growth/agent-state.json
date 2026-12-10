@@ -17,23 +17,6 @@
   ],
   "log": [
     {
-      "date": "2026-11-19",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 0,
-      "did": [
-        "No ship: npm ci still fails (403 for cdn.sheetjs.com xlsx tarball via agent proxy), so vitest/tsc cannot run; no changes made."
-      ],
-      "metrics": {
-        "visitors_7d": 53,
-        "tool_users_7d": 3,
-        "pricing_views_7d": 8,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-11-20",
       "agent": "pages",
       "generation": 1,
@@ -1079,6 +1062,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS convert: checked / at phone width in the code: the hero already has a tool link (remove-duplicates-csv) right under the headline plus five free sample links before the dropzone's fold, so the path is one tap. Nothing to change; added home-links.test.ts to pin that path so it cannot regress."
+      ],
+      "metrics": {
+        "visitors_7d": 4,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS pages item 1: every /tools page already has the sample box (ToolSampleBox + sample in Cleaner), nothing to add. Item 2: new /tools/round-numbers-csv (round to fixed decimals, strips symbols), pinned by test, linked from /tools index and from the clean-numbers page FAQ."
       ],
       "metrics": {
         "visitors_7d": 4,

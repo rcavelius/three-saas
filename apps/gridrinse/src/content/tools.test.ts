@@ -208,3 +208,14 @@ describe("European numbers page", () => {
     ]);
   });
 });
+
+describe("round numbers page", () => {
+  it("rounds to a fixed number of decimals and strips symbols", () => {
+    expect(toolExample(TOOLS.find((t) => t.slug === "round-numbers-csv")!).after.rows).toEqual([
+      ["A", "20.00"],
+      ["B", "4.50"],
+      ["C", "1234.57"],
+      ["D", "7.00"],
+    ]);
+  });
+});
