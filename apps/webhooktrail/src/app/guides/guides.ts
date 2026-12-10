@@ -108,4 +108,10 @@ export const GUIDES: Guide[] = [
     description: "The usual reasons an HMAC webhook signature check fails (parsed body, wrong secret, wrong encoding, proxies changing bytes) and how to tell which with a captured real request.",
     updated: "2026-12-08",
   },
+  {
+    slug: "verify-typeform-webhook-signatures",
+    title: "Verify Typeform webhook signatures (Typeform-Signature and the raw body)",
+    description: "How Typeform signs webhook requests with a base64 HMAC-SHA256 of the raw body using your secret, and how to debug mismatches by capturing a real request.",
+    updated: "2026-12-10",
+  },
 ];

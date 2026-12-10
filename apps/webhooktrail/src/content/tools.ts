@@ -85,6 +85,7 @@ const GUIDE_BITBUCKET = { href: "/guides/verify-bitbucket-webhook-signatures", l
 const GUIDE_CALENDLY = { href: "/guides/verify-calendly-webhook-signatures", label: "Guide: verify Calendly webhook signatures" };
 const GUIDE_HUBSPOT = { href: "/guides/verify-hubspot-webhook-signatures", label: "Guide: verify HubSpot webhook signatures" };
 const GUIDE_INTERCOM = { href: "/guides/verify-intercom-webhook-signatures", label: "Guide: verify Intercom webhook signatures" };
+const GUIDE_TYPEFORM = { href: "/guides/verify-typeform-webhook-signatures", label: "Guide: verify Typeform webhook signatures" };
 const GUIDE_LINEAR = { href: "/guides/verify-linear-webhook-signatures", label: "Guide: verify Linear webhook signatures" };
 const GUIDE_SIG_MISMATCH = { href: "/guides/webhook-signature-mismatch-raw-body", label: "Guide: webhook signature does not match" };
 const GUIDE_REPLAY = { href: "/guides/test-webhook-retries-with-replay", label: "Guide: test retries and idempotency with replay" };
@@ -498,7 +499,7 @@ export const TOOLS: ToolPage[] = [
       },
       { q: "What are the limits?", a: freePlanFacts },
     ],
-    links: [HELP_START, HELP_MASKING, DOCS_CUSTOM],
+    links: [GUIDE_TYPEFORM, HELP_START, HELP_MASKING, DOCS_CUSTOM],
   },
   {
     slug: "gitlab-webhook-tester",

@@ -292,6 +292,20 @@ describe("tool landing pages", () => {
     expect(urls).toContain("/guides/verify-calendly-webhook-signatures");
   });
 
+  it("links the Typeform tool page and the Typeform guide to each other and lists the guide in the sitemap", async () => {
+    const c = TOOLS.find((t) => t.slug === "typeform-webhook-tester")!;
+    expect(c.links.map((l) => l.href)).toContain("/guides/verify-typeform-webhook-signatures");
+    expect(GUIDES.map((g) => g.slug)).toContain("verify-typeform-webhook-signatures");
+    const page = src("../app/guides/verify-typeform-webhook-signatures/page.tsx");
+    expect(page).toContain("/tools/typeform-webhook-tester");
+    expect(page).toContain("/tools/send-test-webhook");
+    expect(page).toContain("Typeform-Signature");
+    expect(page).toContain("public");
+    const { default: sitemap } = await import("@/app/sitemap");
+    const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
+    expect(urls).toContain("/guides/verify-typeform-webhook-signatures");
+  });
+
   it("links the HubSpot tool page and the HubSpot guide to each other and lists the guide in the sitemap", async () => {
     const c = TOOLS.find((t) => t.slug === "hubspot-webhook-tester")!;
     expect(c.links.map((l) => l.href)).toContain("/guides/verify-hubspot-webhook-signatures");
