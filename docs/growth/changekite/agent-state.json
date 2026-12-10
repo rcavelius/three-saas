@@ -908,6 +908,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-10",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added a free-scan/sample-report line before the first heading of /guides/robots-txt-blocking-search-engines and /guides/wrong-canonical-tag (the guides most linked from tool pages besides broken-links, which already had one). Tests 155 pass, tsc ok. metrics.json ~15h old."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

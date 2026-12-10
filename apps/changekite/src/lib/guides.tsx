@@ -123,6 +123,10 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
+          Check your own site free, no account needed: the <Link href="/#scan">free scan</Link> reads your robots.txt and reports what it blocks, or look
+          at the <Link href="/sample-report">sample report</Link> first.
+        </p>
+        <p>
           <code>robots.txt</code> tells crawlers which paths they may fetch. Two lines are enough to shut every search engine out of the whole site:
         </p>
         <pre className="mt-3 overflow-x-auto bg-paper-deep p-3 text-sm">
@@ -213,6 +217,10 @@ export const GUIDES: Guide[] = [
     ],
     body: (
       <>
+        <p>
+          Scan your own site free, no account needed: the <Link href="/#scan">free scan</Link> checks the canonical tag on each page it crawls, or see the{" "}
+          <Link href="/sample-report">sample report</Link> first.
+        </p>
         <p>
           A canonical tag, <code>&lt;link rel=&quot;canonical&quot; href=&quot;&hellip;&quot;&gt;</code> in the <code>&lt;head&gt;</code>, tells search
           engines which URL is the preferred version of a page. Pointed at the right address it merges duplicates such as tracking-parameter
