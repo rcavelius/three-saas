@@ -265,6 +265,17 @@ describe("tool landing pages", () => {
     expect(copy(t)).toContain("reported as a warning");
   });
 
+  it("canonical http page matches the canonical check", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/canonical.ts"), "utf8");
+    expect(c).toMatch(/id: "canonical-http",\s+check: "canonical",\s+severity: "warning"/);
+    expect(c).toContain("Canonical points to the insecure http:// version");
+    expect(c).toContain("Use the https:// URL in the canonical.");
+    const t = TOOLS.find((x) => x.slug === "canonical-points-to-http-checker")!;
+    expect(t.checks).toEqual(["canonical"]);
+    expect(copy(t)).toContain("Canonical points to the insecure http:// version");
+    expect(copy(t)).toContain("as a warning");
+  });
+
   it("title length page matches the titles check", () => {
     const c = readFileSync(join(src, "lib/scanner/checks/content.ts"), "utf8");
     expect(c).toContain("export const TITLE_MAX = 60;");

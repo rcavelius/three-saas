@@ -890,6 +890,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-10",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New /tools/canonical-points-to-http-checker (https pages whose canonical points to http://, with example finding wording), pinned in tools.test.ts. Focus item 1 already satisfied: every /tools/* page has the free scan form in the first screen above the explanation. Tests 155 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

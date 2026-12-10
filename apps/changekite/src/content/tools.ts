@@ -725,6 +725,29 @@ export const TOOLS: ToolPage[] = [
     guide: { href: "/tools/missing-meta-description-checker", label: "Also check for pages with no meta description at all" },
   },
   {
+    slug: "canonical-points-to-http-checker",
+    title: "Canonical tag points to http instead of https? Free checker",
+    h1: "Canonical tag pointing to http:// instead of https://",
+    description:
+      "Find https pages whose canonical tag points to the insecure http:// version. Free scan, no account needed; each finding names the page and the canonical URL.",
+    intro:
+      "After a move to HTTPS, a leftover canonical tag can still name the http:// address and tell search engines the insecure version is the real one. ChangeKite reads the canonical of every page it crawls and lists the https pages whose canonical points to http://. A finding reads \u201cCanonical points to the insecure http:// version\u201d, followed by the page address and the canonical URL.",
+    checks: ["canonical"],
+    rules: ["canonical-http", "canonical-cross-host"],
+    howTo: [
+      "Enter your homepage above and run the scan.",
+      "Open Canonical tags in the report: each finding names the https page and shows the http:// canonical it points to.",
+      "Change the canonical to the https:// URL of the page, usually in the template, SEO plugin or site URL setting that builds it.",
+      "Scan again to confirm the findings are gone.",
+    ],
+    faq: [
+      { q: "How serious is it?", a: "ChangeKite reports a canonical that points to the insecure http:// version of an https:// page as a warning, with the fix: use the https:// URL in the canonical." },
+      { q: "Does it only look at the http:// case?", a: "No. The same Canonical tags check also flags canonicals that point to a different host, redirect, return an error or cannot be fetched, plus missing, duplicate and invalid ones." },
+      { q: "Does it also check that http:// redirects to https://?", a: "Yes. The HTTPS check reports when http:// does not redirect to https://; see the HTTP to HTTPS redirect checker." },
+    ],
+    guide: { href: "/tools/http-to-https-redirect-checker", label: "Also check that http:// redirects to https://" },
+  },
+  {
     slug: "monitor-website-for-broken-links",
     title: "Monitor your website for broken links, with email alerts",
     h1: "Monitor your website for broken links",
