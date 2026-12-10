@@ -18,23 +18,6 @@
   "log": [
     {
       "date": "2026-11-20",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 0,
-      "did": [
-        "No ship: npm ci still fails (403 for cdn.sheetjs.com xlsx tarball via agent proxy), so vitest/tsc cannot run; no guide written."
-      ],
-      "metrics": {
-        "visitors_7d": 53,
-        "tool_users_7d": 3,
-        "pricing_views_7d": 8,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-20",
       "agent": "convert",
       "generation": 1,
       "sales": 0,
@@ -1081,6 +1064,24 @@
       "focus_followed": false,
       "did": [
         "New guide /guides/round-long-decimals-csv-export (19.999 / 1234.5678 -> fixed 2 decimals, pick columns, check before download) linked from /tools/round-numbers-csv and top-linking /tools/round-numbers-csv and /tools/clean-numbers-csv; existence test. FOCUS guides item 1 (try-it links) already present on guides, so took a new topic."
+      ],
+      "metrics": {
+        "visitors_7d": 4,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS convert: after a free sample download the page had no pricing link. Added a line to the 'That was the sample' box: free download limit (rows, one file/day), bigger files or the pass, with a 'See pricing' link to /pricing. Copy/link only; test added in Cleaner.test.tsx."
       ],
       "metrics": {
         "visitors_7d": 4,

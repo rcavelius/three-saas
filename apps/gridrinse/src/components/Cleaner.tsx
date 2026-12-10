@@ -1460,6 +1460,12 @@ export function Cleaner({ nextTools = [], freeLimits, loadEntitlements = fetchEn
                       choose a file
                     </button>
                     .
+                    {limits.downloadRows > 0 && !activePass && (
+                      <span className="mt-2 block text-[15px] font-medium">
+                        Free downloads cover up to {limits.downloadRows.toLocaleString("en-US")} rows, one file a day. Bigger files{pass ? ` or a ${pass.durationHours}-hour pass` : ""}?{" "}
+                        <Link href="/pricing" className="font-bold underline decoration-2 underline-offset-4">See pricing</Link>
+                      </span>
+                    )}
                   </p>
                 )}
               </>

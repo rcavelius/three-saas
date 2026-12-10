@@ -70,6 +70,7 @@ describe("Cleaner (main flow)", () => {
     fireEvent.click(csvButton);
     await waitFor(() => expect(blobs.length).toBe(1));
     expect(blobs[0]!.name).toBe("sample-orders-export-clean.csv");
+    expect(await screen.findByRole("link", { name: "See pricing" })).toHaveProperty("href", expect.stringMatching(/\/pricing$/));
     const text = await new Promise<string>((resolve) => {
       const reader = new FileReader();
       reader.onload = () => resolve(new TextDecoder("utf-8", { ignoreBOM: true }).decode(reader.result as ArrayBuffer));
