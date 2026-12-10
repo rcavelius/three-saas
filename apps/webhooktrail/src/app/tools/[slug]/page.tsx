@@ -53,6 +53,16 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
               </div>
             )}
             <p>{t.intro}</p>
+            {providerTester && (
+              <div data-testid="sample-capture" className="mt-4 border border-line p-3 font-mono text-[12px] leading-[18px]">
+                <p className="text-fg-dim">Example only, not a real request: what the inspector shows for each request sent to your URL</p>
+                <pre className="mt-2 overflow-x-auto whitespace-pre-wrap break-words">{`POST /h/your-slug
+content-type: application/json
+user-agent: (the sender's own)
+
+{"event":"order.paid","id":"evt_123"}`}</pre>
+              </div>
+            )}
             {providerTester && passAddsNote && (
               <p data-testid="pass-adds" className="mt-3 text-[13px] leading-[20px] text-fg-dim">
                 {passAddsNote} <Link href="/pricing" className="underline">See pricing</Link>.

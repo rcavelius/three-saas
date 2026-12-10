@@ -889,6 +889,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-10",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added a labelled 'Example only, not a real request' sample capture (method, headers, JSON body) right under the intro on all 19 provider tester pages (/tools/*-webhook-tester); test pinned. Tests 176 pass, tsc ok. Metrics 2026-12-10 (fresh)."
+      ],
+      "metrics": {
+        "visitors_7d": 3,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

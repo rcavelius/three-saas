@@ -361,4 +361,11 @@ describe("tool landing pages", () => {
     const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
     expect(urls).toContain("/guides/webhook-signature-mismatch-raw-body");
   });
+
+  it("shows a labelled example capture on provider tester pages", () => {
+    const page = src("../app/tools/[slug]/page.tsx");
+    expect(page).toContain('data-testid="sample-capture"');
+    expect(page).toContain("Example only, not a real request");
+    expect(page).toContain("providerTester && (\n              <div data-testid=\"sample-capture\"");
+  });
 });
