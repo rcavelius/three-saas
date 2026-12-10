@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:12:26.544Z",
+  "generated_at": "2026-12-10T04:21:22.208Z",
   "product": "webhooktrail",
   "sources_tracked_since": "2026-11-23T08:26:02.921Z",
   "accounts_total": 0,
@@ -39,6 +39,28 @@
   },
   "last_1d": {
     "days": 1,
+    "visitors": 0,
+    "pageviews": 0,
+    "tool_users": 0,
+    "tool_runs": 0,
+    "pricing_views": 0,
+    "signup_starts": 0,
+    "checkout_starts": 0,
+    "new_accounts": 0,
+    "events": {},
+    "top_pages": [],
+    "sources_available": true,
+    "visits": 0,
+    "bot_pageviews": 0,
+    "bot_share": null,
+    "mobile_share": null,
+    "top_referrers": [],
+    "top_countries": [],
+    "top_landing_pages": [],
+    "utm_campaigns": []
+  },
+  "last_7d": {
+    "days": 7,
     "visitors": 3,
     "pageviews": 3,
     "tool_users": 0,
@@ -91,65 +113,6 @@
         "path": "/",
         "visits": 3,
         "visitors": 3,
-        "top_referrer": null
-      }
-    ],
-    "utm_campaigns": []
-  },
-  "last_7d": {
-    "days": 7,
-    "visitors": 5,
-    "pageviews": 5,
-    "tool_users": 0,
-    "tool_runs": 0,
-    "pricing_views": 0,
-    "signup_starts": 0,
-    "checkout_starts": 0,
-    "new_accounts": 0,
-    "events": {
-      "pageview": {
-        "count": 5,
-        "visitors": 5
-      }
-    },
-    "top_pages": [
-      {
-        "path": "/",
-        "views": 5,
-        "visitors": 5
-      }
-    ],
-    "sources_available": true,
-    "visits": 5,
-    "bot_pageviews": 0,
-    "bot_share": 0,
-    "mobile_share": 0.8,
-    "top_referrers": [
-      {
-        "host": "(direct or hidden)",
-        "visits": 5,
-        "visitors": 5
-      }
-    ],
-    "top_countries": [
-      {
-        "country": "US",
-        "visitors": 3
-      },
-      {
-        "country": "FR",
-        "visitors": 1
-      },
-      {
-        "country": "IN",
-        "visitors": 1
-      }
-    ],
-    "top_landing_pages": [
-      {
-        "path": "/",
-        "visits": 5,
-        "visitors": 5,
         "top_referrer": null
       }
     ],
