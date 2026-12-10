@@ -19,6 +19,48 @@ export interface Guide {
 
 export const GUIDES: Guide[] = [
   {
+    slug: "round-long-decimals-csv-export",
+    category: "dates-numbers",
+    title: "Export has 19.999 or 1234.5678? Round long decimals to 2 places before importing",
+    summary: "Why exports carry too many or mixed decimals, how to set one fixed number of decimal places for money columns, and what to check before you import the file.",
+    body: (
+      <>
+        <p>
+          <strong>Try it on your file:</strong> <Link href="/tools/round-numbers-csv">round the numbers in a CSV to 2 decimal places</Link> or{" "}
+          <Link href="/tools/clean-numbers-csv">clean currency and number formats in a CSV</Link>. Both run in your browser and show every change before you download.
+        </p>
+        <p>
+          Prices and amounts in exports often come with too many decimals (<code>19.999</code>, <code>1234.5678</code>) or with mixed ones (<code>4.5</code>, <code>7</code>). An
+          accounting or shop import can reject those, and a column that reads <code>4.5</code> in one row and <code>4.50</code> in the next is hard to compare by eye.
+        </p>
+        <h2>1. Pick the columns, not the whole file</h2>
+        <p>
+          Round only money columns. An ID, a phone number or a quantity should not be touched. In the <em>Clean numbers</em> step you choose the columns it applies to.
+        </p>
+        <h2>2. Set the number of decimals</h2>
+        <p>
+          The step writes every value with the same number of decimal places, from 0 to 10. Use 2 for money. <code>19.999</code> becomes <code>20.00</code>, <code>4.5</code>{" "}
+          becomes <code>4.50</code> and <code>7</code> becomes <code>7.00</code>. Currency symbols and thousands separators are removed on the way, so{" "}
+          <code>$1,234.5678</code> becomes <code>1234.57</code>.
+        </p>
+        <h2>3. Check before you download</h2>
+        <p>
+          Open the review and compare a few rows before and after. Rounding is final in the file you download, so keep your original export if you may need the extra digits
+          later; GridRinse does not modify the original. If your numbers use a decimal comma, tick that option first (see{" "}
+          <Link href="/guides/decimal-comma-numbers-excel-csv">decimal-comma exports</Link>).
+        </p>
+        <h2>4. Related</h2>
+        <p>
+          More on formats: <Link href="/guides/currency-and-number-formats">currency and number formats</Link>. If sums still return 0, see{" "}
+          <Link href="/guides/bank-export-wont-sum-in-budget-spreadsheet">bank exports that will not sum</Link>.
+        </p>
+        <p>
+          <Link href="/">Open the cleaner</Link>
+        </p>
+      </>
+    ),
+  },
+  {
     slug: "decimal-comma-numbers-excel-csv",
     category: "dates-numbers",
     title: "1.234,50 shows as text or the wrong number in Excel? Fix decimal-comma exports",

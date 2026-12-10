@@ -105,3 +105,9 @@ describe("guide decimal-comma-numbers-excel-csv", () => {
     expect(GUIDES.some((g) => g.slug === "decimal-comma-numbers-excel-csv")).toBe(true);
   });
 });
+
+describe("guide round-long-decimals-csv-export", () => {
+  it("exists", () => {
+    expect(GUIDES.some((g) => g.slug === "round-long-decimals-csv-export")).toBe(true);
+  });
+});

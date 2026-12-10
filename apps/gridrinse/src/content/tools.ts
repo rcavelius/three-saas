@@ -784,7 +784,7 @@ export const TOOLS: ToolPage[] = [
       { q: "Can I use a different number of decimals?", a: "Yes. The step lets you set the number of decimal places, from 0 up to 10." },
       { q: "My numbers use a decimal comma.", a: "Turn on the decimal comma option in the same step, or see the page on converting European numbers (/tools/convert-european-numbers-csv)." },
     ],
-    guide: { href: "/guides/currency-and-number-formats", label: "Guide: currency and number formats" },
+    guide: { href: "/guides/round-long-decimals-csv-export", label: "Guide: round long decimals before importing" },
   },
 ];
 
