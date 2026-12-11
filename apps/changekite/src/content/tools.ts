@@ -411,6 +411,7 @@ export const TOOLS: ToolPage[] = [
       { q: "How serious is it?", a: "It is a warning. A canonical whose target returns 4xx or 5xx is critical, and one whose target redirects is a warning." },
       { q: "Where is the canonical read from?", a: "From <head> and from the Link HTTP header of each crawled page." },
     ],
+    guide: { href: "/guides/noindex-and-canonical-conflict", label: "Guide: noindex and canonical conflict" },
   },
   {
     slug: "sitemap-urls-redirect-or-404-checker",

@@ -741,6 +741,50 @@ export const GUIDES: Guide[] = [
       </>
     ),
   },
+  {
+    slug: "noindex-and-canonical-conflict",
+    title: "Page is noindex but has a canonical to another URL: which signal wins?",
+    description: "What the \u201cnoindex but also canonicalises to another URL\u201d warning in a ChangeKite report means, why mixed signals are risky, and how to pick one.",
+    updated: "2026-12-11",
+    steps: [
+      { name: "Scan your site", text: "Enter your homepage in the free scan, no account needed, and open the Canonical URLs section of the report." },
+      { name: "Find the pages named in the warning", text: "Each finding names a page that is noindex and whose canonical points at a different URL." },
+      { name: "Pick one signal", text: "Either keep noindex and remove the canonical, or make the page indexable and let the canonical consolidate it." },
+      { name: "Scan again", text: "Run the scan again and confirm the warning is gone." },
+    ],
+    body: (
+      <>
+        <p>
+          Start with the <Link href="/#scan">free scan</Link> (no account needed) or look at the <Link href="/sample-report">sample report</Link> first.
+          A ChangeKite report can warn that a page &ldquo;is noindex but also canonicalises to another URL&rdquo;.
+        </p>
+        <h2>Why it is a problem</h2>
+        <p>
+          <code>noindex</code> says &ldquo;keep this page out of search results&rdquo;. A canonical pointing at another URL says &ldquo;treat that other
+          page as the main version of this one&rdquo;. Together the page tells search engines two opposite things, and the mixed signal can drop the
+          target page too. ChangeKite reports it as a warning.
+        </p>
+        <h2>What is flagged, and what is not</h2>
+        <ul>
+          <li>Flagged: a noindex page whose canonical resolves to a different URL than the page itself.</li>
+          <li>Not flagged: a noindex page with a self-referencing canonical.</li>
+          <li>ChangeKite reads the canonical from &lt;head&gt; and from the Link HTTP header of each crawled page.</li>
+        </ul>
+        <h2>How to fix it</h2>
+        <ul>
+          <li>Page should stay out of search: keep noindex and remove the canonical to another URL (or point it at the page itself).</li>
+          <li>Page is a duplicate you want merged into another: remove noindex and keep the canonical, so the signals can be consolidated.</li>
+          <li>Check themes and SEO plugins: one often adds noindex while another adds the canonical.</li>
+        </ul>
+        <p>
+          The same check also reports canonicals whose target returns an error (critical) or redirects (warning); see{" "}
+          <Link href="/guides/wrong-canonical-tag">wrong canonical tag</Link>. Try the{" "}
+          <Link href="/tools/noindex-canonical-conflict-checker">noindex and canonical conflict checker</Link> or the{" "}
+          <Link href="/tools/canonical-tag-checker">canonical tag checker</Link>.
+        </p>
+      </>
+    ),
+  },
 ];
 
 export function getGuide(slug: string): Guide | undefined {
