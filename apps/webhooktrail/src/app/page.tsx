@@ -121,6 +121,14 @@ export default function Home() {
                       After you click, the next screen shows your real capture URL (with a copy button) and a ready-to-copy curl command. It waits live for the first request, then shows its method, headers and body.
                     </p>
                   </div>
+                  <div data-testid="home-sample-capture" className="mt-4 border border-line p-3 font-mono text-[12px] leading-[18px]">
+                    <p className="text-fg-dim">Example only, not a real request: what the inspector shows for each request sent to your URL</p>
+                    <pre className="mt-2 overflow-x-auto whitespace-pre-wrap break-words">{`POST /h/your-slug/hello
+content-type: application/json
+user-agent: (the sender's own)
+
+{"event":"ping","ok":true}`}</pre>
+                  </div>
                   <div className="mt-4">
                     <p className="g-cap text-fg-dim">Testing a provider?</p>
                     <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-1 font-mono text-[13px] leading-[26px]">

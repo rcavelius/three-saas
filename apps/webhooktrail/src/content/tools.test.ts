@@ -382,4 +382,12 @@ describe("tool landing pages", () => {
     expect(page).toContain("Example only, not a real request");
     expect(page).toContain("providerTester && (\n              <div data-testid=\"sample-capture\"");
   });
+
+  it("shows a labelled example capture on the homepage, after the create action and before the provider links", () => {
+    const page = src("../app/page.tsx");
+    expect(page).toContain("Example only, not a real request");
+    const at = (x: string) => page.indexOf(x);
+    expect(at("<CreateEndpointButton full />")).toBeLessThan(at('data-testid="home-sample-capture"'));
+    expect(at('data-testid="home-sample-capture"')).toBeLessThan(at("Testing a provider?"));
+  });
 });
