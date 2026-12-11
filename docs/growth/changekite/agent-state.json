@@ -178,7 +178,7 @@
       "units": 1,
       "focus_followed": true,
       "did": [
-        "Homepage hero chip now reads 'Free website health scan \u00b7 no signup' so the no-account promise sits above the scan form at phone width; copy only (Scanner already offers no-account scans)"
+        "Homepage hero chip now reads 'Free website health scan · no signup' so the no-account promise sits above the scan form at phone width; copy only (Scanner already offers no-account scans)"
       ],
       "metrics": {
         "visitors_7d": 16,
@@ -972,6 +972,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS item (sample-report + checker links atop top-3 guides) already shipped 2026-12-10; chose new guide /guides/noindex-and-canonical-conflict (links to /tools/noindex-canonical-conflict-checker, with sample-report line up top) and linked it back from that tool page. Tests 156 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 11,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 0,
+      "focus_followed": true,
+      "did": [
+        "FOCUS item (link /sample-report from every /tools/* page after the example findings) already satisfied: tools/[slug] page shows the example finding line followed by 'See a finished report' -> /sample-report under the scan form. Nothing honest left to add; shipped nothing. metrics.json ~17h old."
       ],
       "metrics": {
         "visitors_7d": 11,
