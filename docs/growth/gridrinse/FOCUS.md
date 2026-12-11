@@ -1,16 +1,17 @@
-# GridRinse focus — 2026-12-10
-Data: metrics generated 2026-12-10T04:21Z; visitors 7 d 4; visits 7 d 4; paid 0.
+# GridRinse focus — 2026-12-11
+Data: 2026-12-11T06:41:39Z; visitors 7 d 4; visits 7 d 4; paid 0.
 
 ## Diagnosis
-Money focus: nobody has paid and visitors do not try the tool. 7 d: 4 visitors, all direct, landing on / (2) and /guides/csv-encoding-excel (2); 0 tool users, 0 pricing views. 30 d: 116 visitors, 9 tool users, 20 pricing views, 0 checkout starts. Sample too small to conclude. Yesterday's before/after example is live; today a different lever: remove the effort of trying.
+Money focus. Leak: no visitors (0 in 24 h, 4 in 7 d, all direct, none used the tool). Search is not sending anyone yet. The two landings were / and /guides/csv-encoding-excel. Sample too small to conclude; the first job is getting found.
 
 ## pages
-1. On the homepage and the three most-linked /tools/* pages, offer a one-tap "try with sample data" link/button next to the dropzone so a visitor sees a cleaned result without having a file. Copy and links only; reuse existing sample files.
-2. Add one narrow tool page for a search not yet covered (check /tools first), linked from /tools and a neighbour page.
+1. Review title and meta description of the newest tool pages (/tools/round-numbers-csv, /tools/convert-european-numbers-csv) and the top 5 tool pages: lead with the exact search phrase a person would type, plain words.
+2. Add one narrow long-tail tool page next to /tools/remove-duplicates (same intent, neighbouring search), linked from that page.
 ## guides
-1. Add a one-line try-it link to the matching tool page in the first screen of /guides/csv-encoding-excel (2 landings in 7 d) and two other guides that lack one.
+1. Link /guides/csv-encoding-excel (a real landing page) to two tool pages near its top and to the newest decimal/rounding guides.
+2. Make sure each newer guide links back to its tool page and to one related guide.
 ## convert
-1. Check that the paid benefit (day pass) is visible on the page right after a free sample run, with a plain link to /pricing. Copy and links on your own pages only; do not touch pricing or paywall code.
+1. On /guides/csv-encoding-excel and the homepage, make the free try-it path obvious in the first screen (copy and links on your own pages only; no pricing or paywall code).
 
 ## Don't
-Don't touch pricing, paywall or billing code; don't repeat the before/after example task; don't lead with another neighbour page plus titles.
+No more sample-box or before/after work: already on every tool page. No new pricing-page work (off limits).

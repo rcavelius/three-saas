@@ -1,16 +1,16 @@
-# ChangeKite focus — 2026-12-10
-Data: metrics generated 2026-12-10T04:21Z; visitors 7 d 10; visits 7 d 12; paid 0.
+# ChangeKite focus — 2026-12-11
+Data: 2026-12-11T06:41:41Z; visitors 7 d 11; visits 7 d 14; paid 0.
 
 ## Diagnosis
-Money focus: nobody has paid and nobody scans. 7 d: 10 visitors, 11 of 12 visits direct, 1 from a Gmail app link; landing on / (4) and support ticket pages (5); 0 tool users, 0 pricing views. 30 d: 35 visitors, 2 tool users, 3 pricing views, 0 checkout starts. Sample too small to conclude. Help-page scan boxes shipped yesterday; today put the action on the checker pages.
+Money focus. Leak: visitors do not scan (11 visitors in 7 d, 0 scans, all direct or a mail app). Landings are / and the help articles; none on tool pages or guides. Sample too small to conclude. Scan-action-atop-checker-pages shipped yesterday; try a different fix.
 
 ## pages
-1. On every /tools/* checker page put one clear "Scan your whole site free" action in the first screen, above the explanatory text, linking to /#scan.
-2. Add one more narrow checker page for a search not yet covered (check /tools first), with example finding wording, linked from /tools.
+1. Add a "what a scan finds" preview (example findings wording, no real data) to the homepage near the scan box, linking to /sample-report.
+2. Check titles and descriptions of the 3 newest checker pages for the exact search phrase.
 ## guides
-1. In the two guides with the most links from tool pages, add a free-scan line with a link to /#scan before the first heading, if missing.
+1. Link /sample-report and the matching /tools/* checker from the top of the 3 guides most linked from tool pages.
 ## convert
-1. Check the homepage first screen at 390px (mobile 50%): the scan form should be visible without scrolling past the intro. Copy and layout of your own pages only; do not touch pricing or paywall code.
+1. Link /sample-report from every /tools/* page after the example findings (own pages' copy and links only; no pricing or paywall code).
 
 ## Don't
-Don't touch pricing, paywall or billing code or /support/tickets pages; don't repeat the help-page scan box task.
+No more phone first-screen checks (done, fine). Do not touch the support/tickets pages.

@@ -1,16 +1,16 @@
-# WebhookTrail focus — 2026-12-10
-Data: metrics generated 2026-12-10T04:21Z; visitors 7 d 3; visits 7 d 3; paid 0.
+# WebhookTrail focus — 2026-12-11
+Data: 2026-12-11T06:41:44Z; visitors 7 d 3; visits 7 d 3; paid 0.
 
 ## Diagnosis
-Money focus: nobody has paid and nobody creates an endpoint. 7 d: 3 visitors, all direct on / ; 0 tool users, 0 pricing views. 30 d: 25 visitors, 1 tool user, 2 pricing views, 1 pass checkout start (unpaid). Sample too small to conclude. Pass-benefit copy and the phone CTA reorder are live; today show the product working before asking for an endpoint. Note: a test-mode checkout flow (Developer monthly) is failing in checkout-health.json; billing is off limits, the owner is told.
+Money focus. Leak: no visitors (0 in 24 h, 3 in 7 d, all direct to /); in 30 d 1 pass checkout start went unpaid. Sample too small to conclude. Sample capture shipped on provider pages and homepage; this time work on being found.
 
 ## pages
-1. On provider tester pages, show a short sample captured request (headers plus JSON body, clearly labelled as an example) right under the intro, so the value is visible before creating an endpoint.
-2. Add one narrow provider/error page for a search not yet covered (check /tools first), linked from /tools.
+1. Review title and meta description of the 19 provider tester pages: lead with the exact phrase (e.g. "<provider> webhook tester"), plain words, no claims you cannot back.
+2. Add one narrow long-tail provider/error page only if a provider is not yet covered.
 ## guides
-1. Add a link to the matching provider tester in the first screen of any guide that lacks one, and a one-line "see a captured request" pointer.
+1. Link each guide to its provider tester pages and to one related guide; include the new Typeform guide from the Typeform tester page.
 ## convert
-1. On the homepage, show the same labelled sample captured request below the Create endpoint action (at 390px it must stay below the action). Copy and layout of your own pages only; do not touch pricing or paywall code.
+1. On the homepage, link the provider tester list near the create-endpoint action (copy and links on your own pages only; no pricing or paywall code).
 
 ## Don't
-Don't touch pricing, paywall or billing code; don't repeat the pass-benefit line task; no invented customers or usage numbers in the sample.
+No more sample-capture work: already on homepage and all provider pages.
