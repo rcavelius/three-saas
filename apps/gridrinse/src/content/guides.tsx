@@ -770,7 +770,10 @@ export const GUIDES: Guide[] = [
         <h2>Separators are a related trap</h2>
         <p>
           In countries that write decimals with a comma, Excel expects semicolons between columns. If everything lands in column A, export with the <em>semicolon</em>{" "}
-          separator, or use XLSX.
+          separator, or use XLSX. If the numbers themselves are the problem, see{" "}
+          <Link href="/guides/decimal-comma-numbers-excel-csv">decimal-comma exports</Link> (or{" "}
+          <Link href="/tools/convert-european-numbers-csv">convert European numbers in a CSV</Link>) and{" "}
+          <Link href="/guides/round-long-decimals-csv-export">rounding long decimals to 2 places</Link>.
         </p>
         <p>
           <Link href="/">Open the cleaner</Link>

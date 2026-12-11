@@ -18,23 +18,6 @@
   "log": [
     {
       "date": "2026-11-21",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 0,
-      "did": [
-        "No ship: npm ci still fails (403 for cdn.sheetjs.com xlsx tarball via agent proxy), so vitest/tsc cannot run; no page written."
-      ],
-      "metrics": {
-        "visitors_7d": 43,
-        "tool_users_7d": 3,
-        "pricing_views_7d": 8,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-21",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1083,6 +1066,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS pages item 2: new /tools/remove-duplicate-skus-csv (keep one row per SKU/product ID, ignore case, keep last), pinned by test, linked from /tools/remove-duplicates-csv. Item 1: newest titles already lead with the search phrase and are within limits; no change."
+      ],
+      "metrics": {
+        "visitors_7d": 4,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS guides item 1: /guides/csv-encoding-excel already links csv-to-excel and excel-to-csv tools near its top; added links to decimal-comma guide, /tools/convert-european-numbers-csv and the rounding guide. Item 2 partly: newer guides already link to their tool page and a related guide; no change."
       ],
       "metrics": {
         "visitors_7d": 4,
