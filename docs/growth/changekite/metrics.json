@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:21:20.553Z",
+  "generated_at": "2026-12-11T06:41:41.774Z",
   "product": "changekite",
   "sources_tracked_since": "2026-11-23T08:41:02.669Z",
   "accounts_total": 0,
@@ -39,7 +39,7 @@
   },
   "last_1d": {
     "days": 1,
-    "visitors": 1,
+    "visitors": 2,
     "pageviews": 2,
     "tool_users": 0,
     "tool_runs": 0,
@@ -50,14 +50,14 @@
     "events": {
       "pageview": {
         "count": 2,
-        "visitors": 1
+        "visitors": 2
       }
     },
     "top_pages": [
       {
         "path": "/",
         "views": 2,
-        "visitors": 1
+        "visitors": 2
       }
     ],
     "sources_available": true,
@@ -69,12 +69,16 @@
       {
         "host": "(direct or hidden)",
         "visits": 2,
-        "visitors": 1
+        "visitors": 2
       }
     ],
     "top_countries": [
       {
         "country": "KE",
+        "visitors": 1
+      },
+      {
+        "country": "US",
         "visitors": 1
       }
     ],
@@ -82,7 +86,7 @@
       {
         "path": "/",
         "visits": 2,
-        "visitors": 1,
+        "visitors": 2,
         "top_referrer": null
       }
     ],
@@ -90,8 +94,8 @@
   },
   "last_7d": {
     "days": 7,
-    "visitors": 10,
-    "pageviews": 13,
+    "visitors": 11,
+    "pageviews": 15,
     "tool_users": 0,
     "tool_runs": 0,
     "pricing_views": 0,
@@ -100,15 +104,15 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 13,
-        "visitors": 10
+        "count": 15,
+        "visitors": 11
       }
     },
     "top_pages": [
       {
         "path": "/",
-        "views": 5,
-        "visitors": 3
+        "views": 7,
+        "visitors": 4
       },
       {
         "path": "/support/tickets/cb1308de-b3e4-4fb1-bdf7-131aed7d5cdc",
@@ -142,15 +146,15 @@
       }
     ],
     "sources_available": true,
-    "visits": 12,
+    "visits": 14,
     "bot_pageviews": 0,
     "bot_share": 0,
-    "mobile_share": 0.5,
+    "mobile_share": 0.455,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 11,
-        "visitors": 9
+        "visits": 13,
+        "visitors": 10
       },
       {
         "host": "android-app:com.google.android.gm",
@@ -161,7 +165,7 @@
     "top_countries": [
       {
         "country": "US",
-        "visitors": 4
+        "visitors": 5
       },
       {
         "country": "TR",
@@ -187,8 +191,8 @@
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 4,
-        "visitors": 3,
+        "visits": 6,
+        "visitors": 4,
         "top_referrer": null
       },
       {
@@ -232,8 +236,8 @@
   },
   "last_30d": {
     "days": 30,
-    "visitors": 35,
-    "pageviews": 68,
+    "visitors": 36,
+    "pageviews": 70,
     "tool_users": 2,
     "tool_runs": 2,
     "pricing_views": 3,
@@ -242,8 +246,8 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 68,
-        "visitors": 35
+        "count": 70,
+        "visitors": 36
       },
       "paywall_shown": {
         "count": 1,
@@ -261,8 +265,8 @@
     "top_pages": [
       {
         "path": "/",
-        "views": 40,
-        "visitors": 28
+        "views": 42,
+        "visitors": 29
       },
       {
         "path": "/pricing",
@@ -346,15 +350,15 @@
       }
     ],
     "sources_available": true,
-    "visits": 39,
+    "visits": 41,
     "bot_pageviews": 20,
-    "bot_share": 0.227,
-    "mobile_share": 0.31,
+    "bot_share": 0.222,
+    "mobile_share": 0.3,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 38,
-        "visitors": 28
+        "visits": 40,
+        "visitors": 29
       },
       {
         "host": "android-app:com.google.android.gm",
@@ -365,7 +369,7 @@
     "top_countries": [
       {
         "country": "US",
-        "visitors": 17
+        "visitors": 18
       },
       {
         "country": "(unknown)",
@@ -411,8 +415,8 @@
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 30,
-        "visitors": 22,
+        "visits": 32,
+        "visitors": 23,
         "top_referrer": null
       },
       {
