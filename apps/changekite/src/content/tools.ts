@@ -748,6 +748,29 @@ export const TOOLS: ToolPage[] = [
     guide: { href: "/tools/http-to-https-redirect-checker", label: "Also check that http:// redirects to https://" },
   },
   {
+    slug: "robots-txt-disallow-all-checker",
+    title: "Is robots.txt blocking your whole site? Free Disallow: / checker",
+    h1: "robots.txt that blocks the whole site (Disallow: /)",
+    description:
+      "Find out if your robots.txt tells every crawler to stay away from the whole site with Disallow: /. Free scan, no account needed; it is a critical finding with the fix.",
+    intro:
+      "A staging robots.txt that ships to the live site is a classic way to vanish from search. ChangeKite fetches your robots.txt and checks the rules for all crawlers. If User-agent: * is followed by Disallow: /, it reports \u201crobots.txt blocks all crawlers from the whole site\u201d as critical, with the rule it found and how to fix it.",
+    checks: ["robots"],
+    rules: ["robots-blocks-all", "robots-blocks-changekite"],
+    howTo: [
+      "Enter your homepage above and run the scan.",
+      "Open Robots.txt in the report and look for the critical finding that robots.txt blocks all crawlers from the whole site.",
+      "Unless the site is meant to be hidden, such as staging, remove the Disallow: / line from the User-agent: * group.",
+      "Scan again to confirm the finding is gone.",
+    ],
+    faq: [
+      { q: "How serious is it?", a: "ChangeKite reports it as critical, because search engines will otherwise drop your pages." },
+      { q: "What if only ChangeKiteBot is blocked?", a: "Then the report shows a notice that robots.txt blocks ChangeKiteBot, so pages were not crawled. Allow that user agent if you want a full audit." },
+      { q: "Does it also check for a missing robots.txt or Sitemap line?", a: "Yes. The same Robots.txt check reports a missing file as a notice and a robots.txt with no Sitemap: line as a notice." },
+    ],
+    guide: { href: "/guides/robots-txt-blocking-search-engines", label: "Guide: robots.txt blocking search engines" },
+  },
+  {
     slug: "monitor-website-for-broken-links",
     title: "Monitor your website for broken links, with email alerts",
     h1: "Monitor your website for broken links",

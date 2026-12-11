@@ -301,6 +301,19 @@ describe("tool landing pages", () => {
     expect(copy(t)).toContain("over 160 or under 50 characters");
   });
 
+  it("robots disallow-all page matches the robots check", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/site.ts"), "utf8");
+    expect(c).toMatch(/id: "robots-blocks-all",\s+check: "robots",\s+severity: "critical"/);
+    expect(c).toMatch(/id: "robots-blocks-changekite",\s+check: "robots",\s+severity: "notice"/);
+    expect(c).toContain("robots.txt blocks all crawlers from the whole site");
+    expect(c).toContain("User-agent: * with Disallow: /");
+    const t = TOOLS.find((x) => x.slug === "robots-txt-disallow-all-checker")!;
+    expect(t.checks).toEqual(["robots"]);
+    expect(t.rules).toEqual(["robots-blocks-all", "robots-blocks-changekite"]);
+    expect(copy(t)).toContain("robots.txt blocks all crawlers from the whole site");
+    expect(copy(t)).toContain("as critical");
+  });
+
   it("every tool page and the index are in the sitemap", () => {
     const paths = sitemapPaths({ published: false }).map((p) => p.path);
     expect(paths).toContain("/tools");
