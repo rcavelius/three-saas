@@ -139,6 +139,15 @@ describe("tool landing pages", () => {
   });
 });
 
+describe("duplicate SKUs page", () => {
+  it("keeps the later row for a SKU repeated in different case", () => {
+    expect(toolExample(TOOLS.find((t) => t.slug === "remove-duplicate-skus-csv")!).after.rows).toEqual([
+      ["B-200", "Notebook", "6.50"],
+      ["a-100", "Desk lamp", "26.00"],
+    ]);
+  });
+});
+
 describe("Excel serial dates page", () => {
   it("converts serial numbers in the ticked column only", () => {
     expect(toolExample(TOOLS.find((t) => t.slug === "excel-serial-numbers-to-dates-csv")!).after.rows).toEqual([

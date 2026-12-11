@@ -144,6 +144,11 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
 
       <p className="mx-auto mt-4 max-w-5xl px-4 text-[15px] text-ink-2 sm:px-6">
         What happens to your file: it is opened in your browser and not uploaded. {t.slug === "remove-duplicates-csv" ? "You see the cleaned rows, the original and the removed rows before you download a new file; your original is not changed." : "You review the result before you download a new file; your original is not changed."}
+        {t.slug === "remove-duplicates-csv" && (
+          <>
+            {" "}Cleaning a product list? See <Link href="/tools/remove-duplicate-skus-csv" className="underline">remove duplicate SKUs or product IDs</Link>.
+          </>
+        )}
         {isMerge && (
           <>
             {" "}After merging, <Link href="/tools/remove-duplicates-csv" className="underline">remove duplicate rows</Link> from the combined file. {t.slug === "merge-csv-files" ? <>Merging Excel workbooks? See <Link href="/tools/merge-excel-files" className="underline">merge Excel files</Link>.</> : <>Working with CSV exports? See <Link href="/tools/merge-csv-files" className="underline">merge CSV files</Link>.</>}

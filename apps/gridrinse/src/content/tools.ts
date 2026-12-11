@@ -657,6 +657,39 @@ export const TOOLS: ToolPage[] = [
     guide: { href: "/guides/dedupe-strategies", label: "Guide: ways to deduplicate a spreadsheet" },
   },
   {
+    slug: "remove-duplicate-skus-csv",
+    title: "Remove duplicate SKUs or product IDs from a CSV or Excel file (free)",
+    h1: "Remove duplicate SKUs from a product list",
+    description:
+      "Keep one row per SKU or product ID in a product export or inventory CSV or Excel file, and choose whether the first or last row wins. Free, no upload.",
+    intro:
+      "Product exports, inventory sheets and marketplace uploads often list the same SKU twice, which breaks imports. GridRinse matches on the SKU column only, ignoring capitals and stray spaces if you ask it to, and shows which rows go before you download.",
+    stepName: "Remove duplicate rows",
+    howTo: [
+      "Choose your CSV or Excel file above.",
+      "Open the step \"Remove duplicate rows\", pick your SKU or product ID column as the key and, if codes vary in capitals, turn on ignore case. Choose whether to keep the first or the last row for each SKU.",
+      "Check the highlighted rows in the review, then download.",
+    ],
+    example: {
+      input: {
+        columns: ["SKU", "Product", "Price"],
+        rows: [
+          ["A-100", "Desk lamp", "24.00"],
+          ["B-200", "Notebook", "6.50"],
+          ["a-100", "Desk lamp", "26.00"],
+        ],
+      },
+      steps: [makeStep({ type: "dedupe", keys: ["SKU"], ignoreCase: true, keep: "last" })],
+      note: "A-100 and a-100 count as one SKU; the later row (price 26.00) is kept.",
+    },
+    faq: [
+      { q: "Which row is kept for each SKU?", a: "Your choice: the first row (default) or the last one, for example when later rows hold the newer price." },
+      { q: "Are A-100 and a-100 the same SKU?", a: "They are when \"ignore case\" is on. Otherwise they count as different." },
+      { q: "Does it change the other columns?", a: "No. It only removes whole rows whose SKU repeats; prices and names in the kept rows stay as they were." },
+    ],
+    guide: { href: "/guides/dedupe-strategies", label: "Guide: ways to deduplicate a spreadsheet" },
+  },
+  {
     slug: "excel-serial-numbers-to-dates-csv",
     title: "Convert Excel serial numbers like 45296 to dates in a CSV (free)",
     h1: "Turn Excel date numbers like 45296 into real dates",
