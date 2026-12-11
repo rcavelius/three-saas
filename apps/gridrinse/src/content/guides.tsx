@@ -732,8 +732,9 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/csv-to-excel">convert a CSV to Excel (XLSX)</Link>, which has no encoding question at all, or{" "}
-          <Link href="/tools/excel-to-csv">export an Excel sheet to a clean CSV</Link>. Both run in your browser, so the file is never uploaded.
+          <strong>Free, no account:</strong> <Link href="/#start">drop your CSV here</Link> to see it with the accents fixed, or{" "}
+          <Link href="/tools/csv-to-excel">convert a CSV to Excel (XLSX)</Link>, which has no encoding question at all, or{" "}
+          <Link href="/tools/excel-to-csv">export an Excel sheet to a clean CSV</Link>. All of it runs in your browser, so the file is never uploaded.
         </p>
         <p>
           A CSV file is just text, and text on disk is bytes. The file does not say which <em>encoding</em> turns those bytes back into letters, so every program has to
@@ -760,7 +761,7 @@ export const GUIDES: Guide[] = [
         </p>
         <h2>The fix</h2>
         <ol>
-          <li>Open the file in GridRinse. It tries strict UTF-8 first and falls back to Windows-1252 when the bytes are not valid UTF-8, and tells you which one it used.</li>
+          <li><Link href="/#start">Open the file in GridRinse</Link> (free, no account). It tries strict UTF-8 first and falls back to Windows-1252 when the bytes are not valid UTF-8, and tells you which one it used.</li>
           <li>Clean it as usual.</li>
           <li>
             Download as CSV with <em>Excel-friendly (UTF-8 BOM)</em> ticked (the default). Excel then opens accents correctly, and other tools ignore the BOM. If a system
@@ -776,7 +777,7 @@ export const GUIDES: Guide[] = [
           <Link href="/guides/round-long-decimals-csv-export">rounding long decimals to 2 places</Link>.
         </p>
         <p>
-          <Link href="/">Open the cleaner</Link>
+          <Link href="/#start">Open the cleaner and drop your file</Link>: free, no account, never uploaded.
         </p>
       </>
     ),
