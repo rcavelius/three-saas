@@ -45,3 +45,14 @@ describe("raw-body guide try-it line", () => {
     expect(src.slice(start, src.indexOf("<h2"))).toContain("/tools/stripe-webhook-tester");
   });
 });
+
+describe("every guide links a related guide", () => {
+  const dirs = readdirSync(__dirname, { withFileTypes: true }).filter((d) => d.isDirectory());
+  for (const d of dirs) {
+    it(`${d.name} links at least one other guide`, () => {
+      const src = readFileSync(join(__dirname, d.name, "page.tsx"), "utf8");
+      const links = (src.match(/\/guides\/[a-z0-9-]+/g) ?? []).filter((l) => l !== `/guides/${d.name}`);
+      expect(links.length).toBeGreaterThanOrEqual(1);
+    });
+  }
+});

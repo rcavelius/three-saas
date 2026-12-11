@@ -58,6 +58,11 @@ export default function Page() {
         check that the eventual success processes the event exactly once, for example by storing the provider&apos;s event id with a unique
         constraint. Each attempt, its status code and timing appear in the replay history.
       </p>
+      <p>
+        Related: <Link href="/guides/why-webhook-sender-keeps-retrying">why a webhook sender keeps retrying</Link>,{" "}
+        <Link href="/guides/webhook-signature-mismatch-raw-body">signature mismatches and the raw body</Link> and{" "}
+        <Link href="/tools/replay-webhook">the replay tool</Link>.
+      </p>
     </GuideShell>
   );
 }

@@ -59,6 +59,11 @@ function verifyGitHub(rawBody: Buffer, header: string | undefined, secret: strin
         uses the same secret, which makes it useful for testing handlers. Keep that in mind for production too: deduplicate on{" "}
         <code>X-GitHub-Delivery</code> if replays of a leaked request would be harmful.
       </p>
+      <p>
+        Related: <Link href="/tools/github-webhook-tester">the GitHub webhook tester</Link>,{" "}
+        <Link href="/guides/webhook-signature-mismatch-raw-body">why a signature check fails</Link> and{" "}
+        <Link href="/guides/verify-gitlab-webhook-secret-token">the GitLab secret token guide</Link>.
+      </p>
     </GuideShell>
   );
 }
