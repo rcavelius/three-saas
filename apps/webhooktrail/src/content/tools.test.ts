@@ -117,7 +117,7 @@ describe("tool landing pages", () => {
   });
 
   it("PayPal, SendGrid and Mailgun pages stay honest about signatures and integrations", () => {
-    for (const slug of ["paypal-webhook-tester", "sendgrid-webhook-tester", "mailgun-webhook-tester", "zapier-webhook-tester", "typeform-webhook-tester", "gitlab-webhook-tester", "bitbucket-webhook-tester", "jira-webhook-tester", "calendly-webhook-tester", "hubspot-webhook-tester", "linear-webhook-tester", "intercom-webhook-tester", "postmark-webhook-tester"]) {
+    for (const slug of ["paypal-webhook-tester", "sendgrid-webhook-tester", "mailgun-webhook-tester", "zapier-webhook-tester", "typeform-webhook-tester", "gitlab-webhook-tester", "bitbucket-webhook-tester", "jira-webhook-tester", "calendly-webhook-tester", "hubspot-webhook-tester", "linear-webhook-tester", "intercom-webhook-tester", "postmark-webhook-tester", "paddle-webhook-tester"]) {
       const t = TOOLS.find((x) => x.slug === slug)!;
       expect(t.faq.some((f) => f.a.includes("does not check signatures")), slug).toBe(true);
       expect(t.faq.some((f) => f.a.includes("No. WebhookTrail treats")), slug).toBe(true);
@@ -150,6 +150,8 @@ describe("tool landing pages", () => {
     expect(src("../app/page.tsx")).toContain('"intercom-webhook-tester"');
     expect(src("../app/tools/page.tsx")).toContain('"postmark-webhook-tester"');
     expect(src("../app/page.tsx")).toContain('"postmark-webhook-tester"');
+    expect(src("../app/tools/page.tsx")).toContain('"paddle-webhook-tester"');
+    expect(src("../app/page.tsx")).toContain('"paddle-webhook-tester"');
   });
 
   it("never claim forwarding to localhost or automatic forwarding", () => {

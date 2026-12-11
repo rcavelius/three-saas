@@ -758,6 +758,38 @@ export const TOOLS: ToolPage[] = [
     links: [HELP_START, HELP_MASKING, DOCS_CUSTOM, DOCS_CAPTURE],
   },
   {
+    slug: "paddle-webhook-tester",
+    title: "Paddle webhook tester: inspect subscription and transaction events",
+    h1: "Paddle webhook tester",
+    description:
+      "See what Paddle sends: set a WebhookTrail URL as a Paddle notification destination and read each subscription or transaction event's JSON body and headers.",
+    intro:
+      "Paddle can send webhook notifications to a destination URL as an HTTP POST with a JSON body when events such as subscription or transaction changes occur (per Paddle's public developer documentation). Use a WebhookTrail URL as the destination to see exactly what arrives before you write your handler.",
+    feature: "inspector",
+    featureName: "Capture URL and live inspector",
+    howTo: [
+      "Click Create endpoint and copy the capture URL.",
+      "In your Paddle sandbox's notification settings, add a destination, paste the capture URL as the URL and choose the events you want.",
+      "Trigger an event in the sandbox, then open the request in the inspector to read the headers and the JSON body.",
+    ],
+    faq: [
+      {
+        q: "Does WebhookTrail verify Paddle signatures?",
+        a: FAQ_NO_SIGNATURE_CHECK,
+      },
+      {
+        q: "Can I see the exact JSON Paddle sent?",
+        a: "Yes. The JSON body is shown formatted, and the Raw tab shows the exact bytes as received.",
+      },
+      {
+        q: "Is there a Paddle integration?",
+        a: "No. WebhookTrail treats Paddle like any webhook sender: it records the request as received and does not connect to your Paddle account.",
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [GUIDE_SIG_MISMATCH, HELP_START, HELP_MASKING, DOCS_CAPTURE],
+  },
+  {
     slug: "replay-webhook",
     title: "Replay a webhook to your server, once or with retries",
     h1: "Replay a captured webhook",
