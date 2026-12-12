@@ -228,3 +228,13 @@ describe("round numbers page", () => {
     ]);
   });
 });
+
+describe("remove time from dates page", () => {
+  it("keeps only the date part of date-time values", () => {
+    expect(toolExample(TOOLS.find((t) => t.slug === "remove-time-from-dates-csv")!).after.rows).toEqual([
+      ["1001", "2024-01-05"],
+      ["1002", "2024-02-15"],
+      ["1003", "2024-06-30"],
+    ]);
+  });
+});

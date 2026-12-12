@@ -136,6 +136,7 @@ export const TOOLS: ToolPage[] = [
       { q: "Can I choose the output format?", a: "Yes, open the step to pick the format you need." },
   { q: "My dates show as numbers like 45296. Can it fix those?", a: "Yes. Tick the column in the Standardize dates step and turn on the Excel date serials option; 45296 becomes 2024-01-05. See the page on Excel serial numbers to dates." },
       { q: "Can I get dotted dates like 05.01.2024?", a: "Yes, set the output format to DD.MM.YYYY. See the page on converting dates to DD.MM.YYYY." },
+      { q: "Can I drop the time and keep only the date?", a: "Yes. Turn off the keep-time option in the Standardize dates step. See the page on removing the time from dates (/tools/remove-time-from-dates-csv)." },
       { q: "Can I get US-style dates like 01/05/2024?", a: "Yes, set the output format to MM/DD/YYYY. See the page on converting dates to MM/DD/YYYY." },
     ],
     guide: { href: "/guides/fix-excel-dates", label: "Guide: fix dates Excel got wrong" },
@@ -792,6 +793,32 @@ export const TOOLS: ToolPage[] = [
       { q: "Can I keep thousands separators in the output?", a: "The step has a thousands-separator option that adds commas to the cleaned numbers; leave it off for plain numbers." },
     ],
     guide: { href: "/guides/currency-and-number-formats", label: "Guide: currency and number formats" },
+  },
+  {
+    slug: "remove-time-from-dates-csv",
+    title: "Remove the time from dates in a CSV or Excel file (free)",
+    h1: "Remove the time from a date column (2024-01-05 14:30 to 2024-01-05)",
+    description:
+      "Strip the time of day from date-time values like 2024-01-05 14:30:00 so the column holds only the date. Works on CSV and Excel files. Free, in your browser.",
+    intro:
+      "Exports often write a date together with a time (2024-01-05 14:30:00), which breaks grouping by day and makes the same day look like different values. GridRinse rewrites the date column you choose without the time part, in the output format you pick, and leaves every other column alone.",
+    stepName: "Standardize dates",
+    howTo: [
+      "Choose your CSV or Excel file above (or try the sample).",
+      "Open the step \"Standardize dates\", tick only the date-time column, and turn off \"Keep times after the date\".",
+      "Check the review of changed cells, then download the cleaned file.",
+    ],
+    example: {
+      input: { columns: ["Order", "Placed"], rows: [["1001", "2024-01-05 14:30:00"], ["1002", "2024-02-15T09:05:00"], ["1003", "2024-06-30 23:59"]] },
+      steps: [makeStep({ type: "formatDates", columns: ["Placed"], keepTime: false })],
+      note: "Each Placed value keeps only its date: 2024-01-05, 2024-02-15 and 2024-06-30.",
+    },
+    faq: [
+      { q: "Does it change the time zone or round the day?", a: "No. The time part is simply dropped, so 2024-06-30 23:59 stays 2024-06-30. No time-zone conversion happens." },
+      { q: "Can I keep the time for some columns?", a: "Yes. Only the columns you tick are rewritten, so another date-time column can keep its time." },
+      { q: "Can I also change the date format?", a: "Yes, set the output format in the same step, for example DD.MM.YYYY. See the page on converting dates to one format (/tools/fix-dates-csv)." },
+    ],
+    guide: { href: "/guides/fix-excel-dates", label: "Guide: fix dates Excel got wrong" },
   },
   {
     slug: "round-numbers-csv",
