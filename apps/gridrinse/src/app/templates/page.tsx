@@ -27,6 +27,14 @@ export default function TemplatesIndex() {
           Ready-made workbooks for money, shops and rentals. Pay once, download right away: an Excel file, a Google Sheets
           file and a quick-start guide for each. No subscription, no macros, no passwords.
         </p>
+        <p className="mt-4">
+          <Link href="/tools/clean-numbers-csv" className="btn-pop inline-block px-5 py-3 text-[16px] font-extrabold">
+            Try the cleaner on a sample file, free
+          </Link>
+          <span className="mt-2 block text-[14.5px] font-medium">
+            Opens a free tool with a built-in sample, so you see the before and after without uploading anything.
+          </span>
+        </p>
         <p className="mt-4 text-[16px] font-semibold">
           Just need to tidy a messy CSV or Excel export first?{" "}
           <Link href="/tools" className="underline decoration-2 underline-offset-4">
@@ -36,15 +44,11 @@ export default function TemplatesIndex() {
           <Link href="/tools/remove-duplicates-csv" className="underline decoration-2 underline-offset-4">
             remove duplicate rows
           </Link>
-          .
-        </p>
-        <p className="mt-4">
-          <Link href="/tools/clean-numbers-csv" className="btn-pop inline-block px-5 py-3 text-[16px] font-extrabold">
-            Try the cleaner on a sample file, free
+          , or{" "}
+          <Link href="/tools/fix-dates-csv" className="underline decoration-2 underline-offset-4">
+            fix mixed date formats
           </Link>
-          <span className="mt-2 block text-[14.5px] font-medium">
-            Opens a free tool with a built-in sample, so you see the before and after without uploading anything.
-          </span>
+          .
         </p>
       </PageHero>
 
