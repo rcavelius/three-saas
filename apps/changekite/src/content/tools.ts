@@ -772,6 +772,29 @@ export const TOOLS: ToolPage[] = [
     guide: { href: "/guides/robots-txt-blocking-search-engines", label: "Guide: robots.txt blocking search engines" },
   },
   {
+    slug: "form-submits-to-http-checker",
+    title: "Form submits to http://? Free insecure form action checker",
+    h1: "Forms that submit to an http:// URL",
+    description:
+      "Find forms on your https pages whose action posts to an insecure http:// address. Free scan, no account needed; it is a critical finding naming the page and the form.",
+    intro:
+      "A form on an https page that posts to an http:// address sends what visitors typed without encryption, and browsers can warn before it is sent. ChangeKite reads the HTML of every https page it crawls and reports \u201cA form submits to an http:// URL\u201d as critical, naming the page and the form action it found.",
+    checks: ["mixed-content"],
+    rules: ["mixed-content-form"],
+    howTo: [
+      "Enter your https homepage above and run the scan.",
+      "Open Mixed content in the report and look for the critical finding that a form submits to an http:// URL: it names the page and the form action.",
+      "Change the form action to an https:// URL, or to a relative URL, and make sure the endpoint answers over HTTPS.",
+      "Scan again to confirm the finding is gone.",
+    ],
+    faq: [
+      { q: "How serious is it?", a: "ChangeKite reports it as critical, because the form data would travel unencrypted." },
+      { q: "Does it also find scripts and images loaded over http://?", a: "Yes. The same Mixed content check reports scripts, stylesheets and frames over http:// as critical and images and media as a warning." },
+      { q: "Does it find forms added by JavaScript?", a: "No. ChangeKite reads the HTML your server sends and does not run JavaScript, so forms injected later by scripts are not seen." },
+    ],
+    guide: { href: "/tools/mixed-content-checker", label: "Also check for scripts and images loaded over http://" },
+  },
+  {
     slug: "monitor-website-for-broken-links",
     title: "Monitor your website for broken links, with email alerts",
     h1: "Monitor your website for broken links",

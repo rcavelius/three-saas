@@ -22,7 +22,7 @@ const copy = (t: (typeof TOOLS)[number]) => [t.title, t.h1, t.description, t.int
 describe("tool landing pages", () => {
   it("have 8-20 pages with unique slugs and search-sized titles and descriptions", () => {
     expect(TOOLS.length).toBeGreaterThanOrEqual(8);
-    expect(TOOLS.length).toBeLessThanOrEqual(32);
+    expect(TOOLS.length).toBeLessThanOrEqual(34);
     expect(new Set(TOOLS.map((t) => t.slug)).size).toBe(TOOLS.length);
     expect(new Set(TOOLS.map((t) => t.title)).size).toBe(TOOLS.length);
     for (const t of TOOLS) {
@@ -311,6 +311,17 @@ describe("tool landing pages", () => {
     expect(t.checks).toEqual(["robots"]);
     expect(t.rules).toEqual(["robots-blocks-all", "robots-blocks-changekite"]);
     expect(copy(t)).toContain("robots.txt blocks all crawlers from the whole site");
+    expect(copy(t)).toContain("as critical");
+  });
+
+  it("form-to-http page matches the mixed-content check", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/mixed-content.ts"), "utf8");
+    expect(c).toMatch(/id: "mixed-content-form",\s+check: "mixed-content",\s+severity: "critical"/);
+    expect(c).toContain("A form submits to an http:// URL");
+    const t = TOOLS.find((x) => x.slug === "form-submits-to-http-checker")!;
+    expect(t.checks).toEqual(["mixed-content"]);
+    expect(t.rules).toEqual(["mixed-content-form"]);
+    expect(copy(t)).toContain("A form submits to an http:// URL");
     expect(copy(t)).toContain("as critical");
   });
 
