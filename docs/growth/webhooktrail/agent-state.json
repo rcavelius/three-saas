@@ -979,6 +979,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-12",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 0,
+      "focus_followed": true,
+      "did": [
+        "FOCUS item (link provider testers near create-endpoint on homepage) already in place: all 19 provider tester pages are linked under 'Testing a provider?' right below the Create endpoint action. No honest conversion change left with 3 visitors in 7 d; no code changed. Metrics 2026-12-11 (fresh)."
+      ],
+      "metrics": {
+        "visitors_7d": 3,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }
