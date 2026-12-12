@@ -392,4 +392,16 @@ describe("tool landing pages", () => {
     expect(at("<CreateEndpointButton full />")).toBeLessThan(at('data-testid="home-sample-capture"'));
     expect(at('data-testid="home-sample-capture"')).toBeLessThan(at("Testing a provider?"));
   });
+
+  it("webhook-405-method-not-allowed page states the real accepted methods and is listed", async () => {
+    const t = TOOLS.find((x) => x.slug === "webhook-405-method-not-allowed")!;
+    expect(t).toBeTruthy();
+    const faq = t.faq.map((f) => f.a).join(" ");
+    for (const m of CAPTURE_METHODS) expect(faq).toContain(m);
+    expect(faq).toContain("Other methods get 405");
+    expect(src("../app/tools/page.tsx")).toContain('"webhook-405-method-not-allowed"');
+    const { default: sitemap } = await import("@/app/sitemap");
+    const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
+    expect(urls).toContain("/tools/webhook-405-method-not-allowed");
+  });
 });

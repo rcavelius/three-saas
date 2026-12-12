@@ -943,6 +943,38 @@ export const TOOLS: ToolPage[] = [
     ],
     links: [HELP_START, DOCS_CAPTURE, { href: "/docs#responses", label: "Docs: capture response codes" }],
   },
+  {
+    slug: "webhook-405-method-not-allowed",
+    title: "Webhook 405 Method Not Allowed: see which method the sender uses",
+    h1: "Webhook returns 405 Method Not Allowed? See the method the sender uses",
+    description:
+      "When a webhook fails with 405 on your server, point the sender at a WebhookTrail URL to see the exact HTTP method, path and headers it sends, then match your route to it.",
+    intro:
+      "A 405 means your route does not accept the method the sender used. Many frameworks only register POST, while a sender may probe with GET or HEAD, or send OPTIONS first. Point the sender at a capture URL and the inspector shows the method of every request it makes.",
+    feature: "inspector",
+    featureName: "Method, path and headers in the request list",
+    howTo: [
+      "Click Create endpoint and copy the capture URL.",
+      "Put the capture URL in the sender's webhook settings (or send a delivery to it), then trigger the event.",
+      "Open each captured request and read its method, sub-path, query string and headers. Register that method on your route (and the OPTIONS or HEAD checks the sender makes, if any), then retest.",
+    ],
+    faq: [
+      {
+        q: "Which methods does the capture URL accept?",
+        a: `${methods}. Any sub-path after the slug and the query string are stored too. Other methods get 405.`,
+      },
+      {
+        q: "Why would a sender send GET or HEAD to a webhook URL?",
+        a: "Some senders check that a URL is reachable before they save it. Whatever it sends is captured as its own request, so you can see it and make your route answer it.",
+      },
+      {
+        q: "Can I make the capture URL answer with a specific status?",
+        a: `Yes. Set a custom response in the endpoint settings (status, body and one of ${responseTypes}) to see how the sender reacts to it.`,
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [GUIDE_RETRYING, GUIDE_SIG_MISMATCH, DOCS_CAPTURE, DOCS_CUSTOM],
+  },
 ];
 
 export function getTool(slug: string): ToolPage | undefined {
