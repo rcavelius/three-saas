@@ -269,6 +269,11 @@ export default function HomePage() {
               </Link>
             </li>
             <li>
+              <Link href="/guides/noindex-and-canonical-conflict" className="inline-flex min-h-11 items-center rounded-full bg-paper-deep px-4 font-extrabold transition-colors hover:bg-yellow">
+                Guide: noindex and canonical conflict
+              </Link>
+            </li>
+            <li>
               <Link href="/guides" className="inline-flex min-h-11 items-center rounded-full bg-ink px-4 font-extrabold text-white">
                 Guides →
               </Link>

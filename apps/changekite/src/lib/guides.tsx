@@ -152,7 +152,8 @@ export const GUIDES: Guide[] = [
         </ul>
         <p>
           ChangeKite reads robots.txt on every scan, reports a site-wide block as critical, and with monitoring emails you once when the rule
-          appears. See <Link href="/docs#robots">the robots.txt check</Link>.
+          appears. See <Link href="/docs#robots">the robots.txt check</Link>. A related mixed signal is a
+          page that is <Link href="/guides/noindex-and-canonical-conflict">noindex but canonicalises to another URL</Link>.
         </p>
       </>
     ),
@@ -247,7 +248,7 @@ export const GUIDES: Guide[] = [
           critical and the others as warnings. A missing canonical is only a notice. It reads the HTML as delivered and does not run JavaScript, so a
           canonical added by a script is not seen. Try the <Link href="/tools/canonical-tag-checker">canonical tag checker</Link>, and check the
           related conflict with the{" "}
-          <Link href="/tools/noindex-canonical-conflict-checker">noindex and canonical conflict checker</Link>. Then scan your own site below.
+          <Link href="/tools/noindex-canonical-conflict-checker">noindex and canonical conflict checker</Link>. The guide on a <Link href="/guides/noindex-and-canonical-conflict">noindex page with a canonical to another URL</Link> explains that case. Then scan your own site below.
         </p>
       </>
     ),
