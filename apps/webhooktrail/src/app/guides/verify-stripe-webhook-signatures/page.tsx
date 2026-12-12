@@ -67,7 +67,8 @@ valid          = any v1 equals expected (constant-time compare) and |now - t| wi
       <p>
         Related: <Link href="/tools/stripe-webhook-tester">the Stripe webhook tester</Link>,{" "}
         <Link href="/guides/stripe-no-signatures-found-matching-expected-signature">the &quot;No signatures found&quot; error</Link> and{" "}
-        <Link href="/guides/test-webhook-retries-with-replay">testing retries with replay</Link>.
+        <Link href="/guides/test-webhook-retries-with-replay">testing retries with replay</Link>. Using Paddle instead? See{" "}
+        <Link href="/tools/paddle-webhook-tester">the Paddle webhook tester</Link>.
       </p>
     </GuideShell>
   );

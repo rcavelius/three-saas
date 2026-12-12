@@ -56,3 +56,12 @@ describe("every guide links a related guide", () => {
     });
   }
 });
+
+describe("cross-links to newer provider pages", () => {
+  it("Stripe guide links the Paddle tester and Shopify guide links the Typeform guide", () => {
+    const stripe = readFileSync(join(__dirname, "verify-stripe-webhook-signatures", "page.tsx"), "utf8");
+    const shopify = readFileSync(join(__dirname, "verify-shopify-webhook-signatures", "page.tsx"), "utf8");
+    expect(stripe).toContain("/tools/paddle-webhook-tester");
+    expect(shopify).toContain("/guides/verify-typeform-webhook-signatures");
+  });
+});

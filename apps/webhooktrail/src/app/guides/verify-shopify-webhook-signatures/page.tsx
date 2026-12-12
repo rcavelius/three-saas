@@ -75,7 +75,8 @@ function verifyShopify(rawBody: Buffer, headerHmac: string, clientSecret: string
       </p>
       <p>
         Related: <Link href="/guides/verify-mailgun-webhook-signatures">Mailgun signatures</Link>,{" "}
-        <Link href="/guides/verify-github-webhook-signatures">GitHub signatures</Link> and the general{" "}
+        <Link href="/guides/verify-github-webhook-signatures">GitHub signatures</Link>,{" "}
+        <Link href="/guides/verify-typeform-webhook-signatures">Typeform signatures</Link> and the general{" "}
         <Link href="/tools/verify-webhook-signature">signature debugging page</Link>.
       </p>
     </GuideShell>
