@@ -111,3 +111,16 @@ describe("guide round-long-decimals-csv-export", () => {
     expect(GUIDES.some((g) => g.slug === "round-long-decimals-csv-export")).toBe(true);
   });
 });
+
+describe("guide remove-time-from-date-column-csv", () => {
+  it("exists and its example matches the engine", async () => {
+    expect(GUIDES.some((g) => g.slug === "remove-time-from-date-column-csv")).toBe(true);
+    const { runPipeline } = await import("@/lib/engine");
+    const { makeStep } = await import("@/lib/engine/schema");
+    const res = runPipeline(
+      { columns: ["Placed"], rows: [["2024-01-05 14:30:00"], ["2024-02-15T09:05:00"], ["2024-06-30 23:59"]] },
+      [makeStep({ type: "formatDates", columns: ["Placed"], keepTime: false })],
+    );
+    expect(res.table.rows.map((r) => r[0])).toEqual(["2024-01-05", "2024-02-15", "2024-06-30"]);
+  });
+});

@@ -379,6 +379,68 @@ export const GUIDES: Guide[] = [
     ),
   },
   {
+    slug: "remove-time-from-date-column-csv",
+    category: "dates-numbers",
+    title: "Date column with a time attached (2024-01-05 14:30:00)? How to keep only the date",
+    summary: "Why date-time values break grouping and pivot tables by day, and how to strip the time from a CSV or Excel date column without touching the date itself.",
+    body: (
+      <>
+        <p>
+          <strong>Try it on your file:</strong> <Link href="/tools/remove-time-from-dates-csv">remove the time from a date column</Link>. To also change the
+          date style at the same time, use <Link href="/tools/fix-dates-csv">convert dates in a CSV to one format</Link>. Both run in your browser and show every changed
+          cell before you download.
+        </p>
+        <p>
+          Many exports write a date together with the time it happened: <code>2024-01-05 14:30:00</code>, or the ISO form <code>2024-02-15T09:05:00</code>. That is
+          useful for a log, and a nuisance when you want one row per day.
+        </p>
+        <h2>1. Why the time causes trouble</h2>
+        <ul>
+          <li>
+            A pivot table or <code>COUNTIF</code> by day sees <code>2024-01-05 14:30:00</code> and <code>2024-01-05 09:12:00</code> as two different values, so one day
+            splits into many groups.
+          </li>
+          <li>A lookup of a plain date such as <code>2024-01-05</code> finds nothing, because the text is not identical.</li>
+          <li>An import into another system that expects a date only may reject the whole file, or silently drop the rows.</li>
+        </ul>
+        <h2>2. The fix inside Excel</h2>
+        <p>
+          If the cells are real Excel dates, <code>=INT(A2)</code> removes the time part (the fraction of a day) and you can format the result as a date. If the cells are
+          text, which is common in CSV exports, <code>INT</code> does not work and you need <code>=LEFT(A2,10)</code> or a split on the space. Both are formulas you have
+          to fill down and then paste back as values.
+        </p>
+        <h2>3. The fix in GridRinse</h2>
+        <ol>
+          <li>Load the CSV or Excel file.</li>
+          <li>Open the <em>Standardize dates</em> step and tick only the date-time column.</li>
+          <li>
+            Turn off <em>Keep times after the date</em>. It is on by default, so the time is normally kept.
+          </li>
+          <li>Pick the output format you need (YYYY-MM-DD is the safest for further processing), check the review and download.</li>
+        </ol>
+        <p>
+          For example, <code>2024-01-05 14:30:00</code>, <code>2024-02-15T09:05:00</code> and <code>2024-06-30 23:59</code> become <code>2024-01-05</code>,{" "}
+          <code>2024-02-15</code> and <code>2024-06-30</code>.
+        </p>
+        <h2>4. What it does not do</h2>
+        <p>
+          The time is simply dropped: nothing is converted between time zones and nothing is rounded, so <code>2024-06-30 23:59</code> stays on 30 June. If your export is in
+          UTC and you need the local day, that needs a separate decision from you before any cleaning. Only the columns you tick are rewritten, so another column can
+          keep its time.
+        </p>
+        <h2>5. If the column shows numbers instead</h2>
+        <p>
+          A column of five-digit numbers like <code>45296.5</code> is a date with a time that lost its formatting. See{" "}
+          <Link href="/guides/excel-date-shows-number-45296">Excel date showing as a number</Link>. For text dates where day and month could be swapped, read{" "}
+          <Link href="/guides/fix-excel-dates">fixing dates that Excel mangled</Link> first.
+        </p>
+        <p>
+          <Link href="/tools/remove-time-from-dates-csv">Open the remove-time tool</Link>
+        </p>
+      </>
+    ),
+  },
+  {
     slug: "dedupe-strategies",
     category: "cleaning",
     title: "Removing duplicates without losing the rows you need",

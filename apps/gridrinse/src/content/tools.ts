@@ -818,7 +818,7 @@ export const TOOLS: ToolPage[] = [
       { q: "Can I keep the time for some columns?", a: "Yes. Only the columns you tick are rewritten, so another date-time column can keep its time." },
       { q: "Can I also change the date format?", a: "Yes, set the output format in the same step, for example DD.MM.YYYY. See the page on converting dates to one format (/tools/fix-dates-csv)." },
     ],
-    guide: { href: "/guides/fix-excel-dates", label: "Guide: fix dates Excel got wrong" },
+    guide: { href: "/guides/remove-time-from-date-column-csv", label: "Guide: keep only the date from a date-time column" },
   },
   {
     slug: "round-numbers-csv",
