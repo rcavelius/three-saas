@@ -1,16 +1,16 @@
-# ChangeKite focus — 2026-12-11
-Data: 2026-12-11T06:41:41Z; visitors 7 d 11; visits 7 d 14; paid 0.
+# ChangeKite focus — 2026-12-12
+Data: 2026-12-12T06:38:29Z; visitors 7 d 12; visits 7 d 18; paid 0.
 
 ## Diagnosis
-Money focus. Leak: visitors do not scan (11 visitors in 7 d, 0 scans, all direct or a mail app). Landings are / and the help articles; none on tool pages or guides. Sample too small to conclude. Scan-action-atop-checker-pages shipped yesterday; try a different fix.
+Money focus. Leak: visitors do not scan (12 visitors in 7 d, 0 tool users; 2 in 24 h, both on /; 30 d: 2 tool runs, 1 paywall view, 0 checkout starts). Sources are direct plus one mail app; nobody lands on tool pages or guides. Sample too small to conclude. Sample-report and scan-preview links shipped yesterday; try a different fix: widen the search surface.
 
 ## pages
-1. Add a "what a scan finds" preview (example findings wording, no real data) to the homepage near the scan box, linking to /sample-report.
-2. Check titles and descriptions of the 3 newest checker pages for the exact search phrase.
+1. Add one narrow checker page next to the newest ones (robots-txt-disallow-all, noindex-canonical-conflict): a neighbouring common SEO fault, linked from those pages and from /tools.
+2. On the homepage, add a short "what the free scan checks" list linking to 3 checker pages (copy and links only).
 ## guides
-1. Link /sample-report and the matching /tools/* checker from the top of the 3 guides most linked from tool pages.
+1. Link the new /guides/noindex-and-canonical-conflict from /guides, from the homepage guide list and from two related guides.
 ## convert
-1. Link /sample-report from every /tools/* page after the example findings (own pages' copy and links only; no pricing or paywall code).
+1. On the homepage, state in one plain line who the scan is for and that the first scan is free, right above the scan box (own copy only; no pricing or paywall code).
 
 ## Don't
-No more phone first-screen checks (done, fine). Do not touch the support/tickets pages.
+Do not touch the support ticket pages. No more /sample-report linking: already on every tool page.

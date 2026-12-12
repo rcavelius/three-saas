@@ -1,16 +1,15 @@
-# WebhookTrail focus — 2026-12-11
-Data: 2026-12-11T06:41:44Z; visitors 7 d 3; visits 7 d 3; paid 0.
+# WebhookTrail focus — 2026-12-12
+Data: 2026-12-12T06:38:30Z; visitors 7 d 11; visits 7 d 11; paid 0.
 
 ## Diagnosis
-Money focus. Leak: no visitors (0 in 24 h, 3 in 7 d, all direct to /); in 30 d 1 pass checkout start went unpaid. Sample too small to conclude. Sample capture shipped on provider pages and homepage; this time work on being found.
+Money focus. Leak: visitors do not create an endpoint (8 in 24 h, 11 in 7 d, all direct; 5 landed on /, one each on /login, /signup and a pricing pass link; 0 tool users in 7 d). 30 d: 1 pass checkout start went unpaid. The test-mode Developer monthly checkout failed at Stripe (hCaptcha) on 2026-12-07; live smoke is fine. Sample too small to conclude. Provider titles and tester links shipped; try a different fix.
 
 ## pages
-1. Review title and meta description of the 19 provider tester pages: lead with the exact phrase (e.g. "<provider> webhook tester"), plain words, no claims you cannot back.
-2. Add one narrow long-tail provider/error page only if a provider is not yet covered.
+1. Add one narrow page for a common webhook debugging problem (e.g. a specific signature or timeout error), linked from the relevant provider tester and guide.
 ## guides
-1. Link each guide to its provider tester pages and to one related guide; include the new Typeform guide from the Typeform tester page.
+1. Link the new /tools/paddle-webhook-tester and the Typeform guide from /guides and from one related guide each.
 ## convert
-1. On the homepage, link the provider tester list near the create-endpoint action (copy and links on your own pages only; no pricing or paywall code).
+1. On the homepage, say plainly above the Create endpoint action that no account is needed to get a test URL (only if that is true in the app today; check the code), copy only; no pricing or paywall code.
 
 ## Don't
-No more sample-capture work: already on homepage and all provider pages.
+No more sample-capture or provider-list-link work: already on the homepage. No work on pricing/checkout (off limits).
