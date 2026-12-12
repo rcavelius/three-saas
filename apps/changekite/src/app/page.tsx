@@ -70,7 +70,7 @@ export default function HomePage() {
             Find what&rsquo;s broken on your site.
           </h1>
           <p className="ck-in mt-4 max-w-[34rem] text-base font-bold sm:text-lg" style={{ ["--d" as string]: "100ms" }}>
-            Paste your address. No account needed. A score and a fix for every issue, in about a minute.
+            For site owners, freelancers and agencies: paste your address and your first scan is free, no account needed. You get a score and a fix for every issue, in about a minute.
           </p>
           <Scanner layout="tile" offer={offer} resultsId="scan-results" />
           <Link href="/sample-report" className="mt-3 inline-block text-sm font-bold underline underline-offset-4">
