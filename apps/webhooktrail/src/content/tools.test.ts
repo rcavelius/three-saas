@@ -256,6 +256,22 @@ describe("tool landing pages", () => {
     expect(urls).toContain("/guides/why-webhook-sender-keeps-retrying");
   });
 
+  it("links the timeout guide with two tool pages and lists it in the sitemap", async () => {
+    for (const slug of ["test-webhook-retries", "webhook-not-received"]) {
+      const t = TOOLS.find((x) => x.slug === slug)!;
+      expect(t.links.map((l) => l.href)).toContain("/guides/webhook-timeout-respond-fast-process-later");
+    }
+    expect(GUIDES.map((g) => g.slug)).toContain("webhook-timeout-respond-fast-process-later");
+    const page = src("../app/guides/webhook-timeout-respond-fast-process-later/page.tsx");
+    expect(page).toContain("/tools/webhook-not-received");
+    expect(page).toContain("/tools/test-webhook-retries");
+    expect(page).toContain("/tools/replay-webhook");
+    expect(page).toContain("cannot add a delay");
+    const { default: sitemap } = await import("@/app/sitemap");
+    const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
+    expect(urls).toContain("/guides/webhook-timeout-respond-fast-process-later");
+  });
+
   it("links the Bitbucket tool page and the Bitbucket guide to each other and lists the guide in the sitemap", async () => {
     const bb = TOOLS.find((t) => t.slug === "bitbucket-webhook-tester")!;
     expect(bb.links.map((l) => l.href)).toContain("/guides/verify-bitbucket-webhook-signatures");

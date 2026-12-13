@@ -1069,6 +1069,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-13",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added guide /guides/webhook-timeout-respond-fast-process-later (timeouts, acknowledge then process), linking /tools/webhook-not-received, /tools/test-webhook-retries and /tools/replay-webhook; linked back from the first two tool pages; sitemap/test pinned"
+      ],
+      "metrics": {
+        "visitors_7d": 11,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }

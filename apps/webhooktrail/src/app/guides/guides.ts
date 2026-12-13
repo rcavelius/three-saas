@@ -114,4 +114,10 @@ export const GUIDES: Guide[] = [
     description: "How Typeform signs webhook requests with a base64 HMAC-SHA256 of the raw body using your secret, and how to debug mismatches by capturing a real request.",
     updated: "2026-12-10",
   },
+  {
+    slug: "webhook-timeout-respond-fast-process-later",
+    title: "Webhook timeouts: respond with 2xx fast and process the event later",
+    description: "Why a webhook handler that works can still time out, how to acknowledge first and process in the background, and how to check it with a captured request and replay.",
+    updated: "2026-12-13",
+  },
 ];

@@ -89,6 +89,7 @@ const GUIDE_TYPEFORM = { href: "/guides/verify-typeform-webhook-signatures", lab
 const GUIDE_LINEAR = { href: "/guides/verify-linear-webhook-signatures", label: "Guide: verify Linear webhook signatures" };
 const GUIDE_SIG_MISMATCH = { href: "/guides/webhook-signature-mismatch-raw-body", label: "Guide: webhook signature does not match" };
 const GUIDE_REPLAY = { href: "/guides/test-webhook-retries-with-replay", label: "Guide: test retries and idempotency with replay" };
+const GUIDE_TIMEOUT = { href: "/guides/webhook-timeout-respond-fast-process-later", label: "Guide: webhook timeouts, respond fast and process later" };
 const GUIDE_RETRYING = { href: "/guides/why-webhook-sender-keeps-retrying", label: "Guide: why a webhook sender keeps retrying" };
 const HELP_START = { href: "/help/getting-started", label: "Help: getting started" };
 const HELP_REPLAY = { href: "/help/replay-and-destinations", label: "Help: replay requests to verified destinations" };
@@ -131,7 +132,7 @@ export const TOOLS: ToolPage[] = [
       },
       { q: "What are the limits?", a: freePlanFacts },
     ],
-    links: [HELP_START, DOCS_CAPTURE],
+    links: [GUIDE_TIMEOUT, HELP_START, DOCS_CAPTURE],
   },
   {
     slug: "webhook-tester",
@@ -882,7 +883,7 @@ export const TOOLS: ToolPage[] = [
         a: `For your plan's history period: ${plans.map((p) => `${days(p.lim.historyDays)} on ${p.def.name}`).join(", ")}.`,
       },
     ],
-    links: [GUIDE_RETRYING, GUIDE_REPLAY, DOCS_CUSTOM, HELP_REPLAY],
+    links: [GUIDE_RETRYING, GUIDE_TIMEOUT, GUIDE_REPLAY, DOCS_CUSTOM, HELP_REPLAY],
   },
   {
     slug: "verify-webhook-signature",
