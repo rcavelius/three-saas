@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:38:29.109Z",
+  "generated_at": "2026-12-13T05:18:10.502Z",
   "product": "changekite",
   "sources_tracked_since": "2026-11-23T08:41:02.669Z",
   "accounts_total": 0,
@@ -39,8 +39,8 @@
   },
   "last_1d": {
     "days": 1,
-    "visitors": 2,
-    "pageviews": 4,
+    "visitors": 1,
+    "pageviews": 1,
     "tool_users": 0,
     "tool_runs": 0,
     "pricing_views": 0,
@@ -49,44 +49,40 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 4,
-        "visitors": 2
+        "count": 1,
+        "visitors": 1
       }
     },
     "top_pages": [
       {
         "path": "/",
-        "views": 4,
-        "visitors": 2
+        "views": 1,
+        "visitors": 1
       }
     ],
     "sources_available": true,
-    "visits": 4,
+    "visits": 1,
     "bot_pageviews": 0,
     "bot_share": 0,
-    "mobile_share": 0.5,
+    "mobile_share": 0,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 4,
-        "visitors": 2
+        "visits": 1,
+        "visitors": 1
       }
     ],
     "top_countries": [
       {
-        "country": "KE",
-        "visitors": 1
-      },
-      {
-        "country": "US",
+        "country": "DE",
         "visitors": 1
       }
     ],
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 4,
-        "visitors": 2,
+        "visits": 1,
+        "visitors": 1,
         "top_referrer": null
       }
     ],
@@ -94,8 +90,8 @@
   },
   "last_7d": {
     "days": 7,
-    "visitors": 12,
-    "pageviews": 19,
+    "visitors": 13,
+    "pageviews": 20,
     "tool_users": 0,
     "tool_runs": 0,
     "pricing_views": 0,
@@ -104,15 +100,15 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 19,
-        "visitors": 12
+        "count": 20,
+        "visitors": 13
       }
     },
     "top_pages": [
       {
         "path": "/",
-        "views": 11,
-        "visitors": 5
+        "views": 12,
+        "visitors": 6
       },
       {
         "path": "/support/tickets/cb1308de-b3e4-4fb1-bdf7-131aed7d5cdc",
@@ -146,15 +142,15 @@
       }
     ],
     "sources_available": true,
-    "visits": 18,
+    "visits": 19,
     "bot_pageviews": 0,
     "bot_share": 0,
-    "mobile_share": 0.5,
+    "mobile_share": 0.462,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 17,
-        "visitors": 11
+        "visits": 18,
+        "visitors": 12
       },
       {
         "host": "android-app:com.google.android.gm",
@@ -172,11 +168,15 @@
         "visitors": 2
       },
       {
+        "country": "DE",
+        "visitors": 1
+      },
+      {
         "country": "AT",
         "visitors": 1
       },
       {
-        "country": "AU",
+        "country": "KE",
         "visitors": 1
       },
       {
@@ -184,15 +184,15 @@
         "visitors": 1
       },
       {
-        "country": "KE",
+        "country": "AU",
         "visitors": 1
       }
     ],
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 10,
-        "visitors": 5,
+        "visits": 11,
+        "visitors": 6,
         "top_referrer": null
       },
       {
@@ -236,8 +236,8 @@
   },
   "last_30d": {
     "days": 30,
-    "visitors": 35,
-    "pageviews": 60,
+    "visitors": 36,
+    "pageviews": 61,
     "tool_users": 2,
     "tool_runs": 2,
     "pricing_views": 1,
@@ -246,8 +246,8 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 60,
-        "visitors": 35
+        "count": 61,
+        "visitors": 36
       },
       "paywall_shown": {
         "count": 1,
@@ -261,8 +261,8 @@
     "top_pages": [
       {
         "path": "/",
-        "views": 44,
-        "visitors": 28
+        "views": 45,
+        "visitors": 29
       },
       {
         "path": "/support/tickets/cb1308de-b3e4-4fb1-bdf7-131aed7d5cdc",
@@ -326,15 +326,15 @@
       }
     ],
     "sources_available": true,
-    "visits": 45,
+    "visits": 46,
     "bot_pageviews": 20,
-    "bot_share": 0.25,
-    "mobile_share": 0.323,
+    "bot_share": 0.247,
+    "mobile_share": 0.313,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 44,
-        "visitors": 30
+        "visits": 45,
+        "visitors": 31
       },
       {
         "host": "android-app:com.google.android.gm",
@@ -364,6 +364,10 @@
         "visitors": 2
       },
       {
+        "country": "GB",
+        "visitors": 1
+      },
+      {
         "country": "KE",
         "visitors": 1
       },
@@ -384,15 +388,15 @@
         "visitors": 1
       },
       {
-        "country": "GB",
+        "country": "DE",
         "visitors": 1
       }
     ],
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 36,
-        "visitors": 24,
+        "visits": 37,
+        "visitors": 25,
         "top_referrer": null
       },
       {

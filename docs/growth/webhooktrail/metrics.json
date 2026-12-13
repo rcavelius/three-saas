@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:38:30.003Z",
+  "generated_at": "2026-12-13T05:18:11.523Z",
   "product": "webhooktrail",
   "sources_tracked_since": "2026-11-23T08:26:02.921Z",
   "accounts_total": 0,
@@ -39,8 +39,8 @@
   },
   "last_1d": {
     "days": 1,
-    "visitors": 8,
-    "pageviews": 8,
+    "visitors": 2,
+    "pageviews": 2,
     "tool_users": 0,
     "tool_runs": 0,
     "pricing_views": 0,
@@ -49,18 +49,13 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 8,
-        "visitors": 8
+        "count": 2,
+        "visitors": 2
       }
     },
     "top_pages": [
       {
         "path": "/",
-        "views": 5,
-        "visitors": 5
-      },
-      {
-        "path": "/login",
         "views": 1,
         "visitors": 1
       },
@@ -68,68 +63,39 @@
         "path": "/pricing%23plan-pass",
         "views": 1,
         "visitors": 1
-      },
-      {
-        "path": "/signup",
-        "views": 1,
-        "visitors": 1
       }
     ],
     "sources_available": true,
-    "visits": 8,
+    "visits": 2,
     "bot_pageviews": 0,
     "bot_share": 0,
-    "mobile_share": 0.125,
+    "mobile_share": 0,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 8,
-        "visitors": 8
+        "visits": 2,
+        "visitors": 2
       }
     ],
     "top_countries": [
       {
-        "country": "DE",
-        "visitors": 2
-      },
-      {
-        "country": "NL",
-        "visitors": 2
-      },
-      {
-        "country": "US",
-        "visitors": 2
-      },
-      {
-        "country": "FR",
+        "country": "HK",
         "visitors": 1
       },
       {
-        "country": "HK",
+        "country": "US",
         "visitors": 1
       }
     ],
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 5,
-        "visitors": 5,
-        "top_referrer": null
-      },
-      {
-        "path": "/login",
         "visits": 1,
         "visitors": 1,
         "top_referrer": null
       },
       {
         "path": "/pricing%23plan-pass",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/signup",
         "visits": 1,
         "visitors": 1,
         "top_referrer": null

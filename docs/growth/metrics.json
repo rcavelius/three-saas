@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:38:28.094Z",
+  "generated_at": "2026-12-13T05:18:09.374Z",
   "product": "gridrinse",
   "sources_tracked_since": "2026-11-23T08:26:00.448Z",
   "accounts_total": 0,
@@ -39,8 +39,8 @@
   },
   "last_1d": {
     "days": 1,
-    "visitors": 1,
-    "pageviews": 1,
+    "visitors": 2,
+    "pageviews": 18,
     "tool_users": 0,
     "tool_runs": 0,
     "pricing_views": 0,
@@ -49,38 +49,222 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 1,
-        "visitors": 1
+        "count": 18,
+        "visitors": 2
       }
     },
     "top_pages": [
       {
+        "path": "/tools/clean-numbers-csv",
+        "views": 2,
+        "visitors": 1
+      },
+      {
+        "path": "/help",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/how-it-works",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/privacy",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/terms",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/clean-csv-headers",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/combine-columns-csv",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/csv-to-excel",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/excel-to-csv",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/find-replace-csv",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/fix-dates-csv",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/merge-csv-files",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/remove-columns-csv",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/rename-columns-csv",
+        "views": 1,
+        "visitors": 1
+      },
+      {
         "path": "/",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/split-column-csv",
         "views": 1,
         "visitors": 1
       }
     ],
     "sources_available": true,
-    "visits": 1,
+    "visits": 18,
     "bot_pageviews": 0,
     "bot_share": 0,
-    "mobile_share": 1,
+    "mobile_share": 0,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 1,
-        "visitors": 1
+        "visits": 18,
+        "visitors": 2
       }
     ],
     "top_countries": [
       {
-        "country": "US",
+        "country": "GB",
+        "visitors": 1
+      },
+      {
+        "country": "IN",
+        "visitors": 1
+      },
+      {
+        "country": "NL",
         "visitors": 1
       }
     ],
     "top_landing_pages": [
       {
+        "path": "/tools/clean-numbers-csv",
+        "visits": 2,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/help",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/how-it-works",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/privacy",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/terms",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/clean-csv-headers",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/combine-columns-csv",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/csv-to-excel",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/excel-to-csv",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/find-replace-csv",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/fix-dates-csv",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/merge-csv-files",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/remove-columns-csv",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/rename-columns-csv",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
         "path": "/",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/split-column-csv",
         "visits": 1,
         "visitors": 1,
         "top_referrer": null
@@ -90,8 +274,8 @@
   },
   "last_7d": {
     "days": 7,
-    "visitors": 4,
-    "pageviews": 4,
+    "visitors": 5,
+    "pageviews": 21,
     "tool_users": 0,
     "tool_runs": 0,
     "pricing_views": 0,
@@ -100,8 +284,8 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 4,
-        "visitors": 4
+        "count": 21,
+        "visitors": 5
       }
     },
     "top_pages": [
@@ -111,21 +295,101 @@
         "visitors": 3
       },
       {
+        "path": "/tools/clean-numbers-csv",
+        "views": 2,
+        "visitors": 1
+      },
+      {
+        "path": "/help",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/how-it-works",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/privacy",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/terms",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/clean-csv-headers",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/combine-columns-csv",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/csv-to-excel",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/excel-to-csv",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/find-replace-csv",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/fix-dates-csv",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/merge-csv-files",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/remove-columns-csv",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/rename-columns-csv",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/split-column-csv",
+        "views": 1,
+        "visitors": 1
+      },
+      {
         "path": "/guides/csv-encoding-excel",
         "views": 1,
         "visitors": 1
       }
     ],
     "sources_available": true,
-    "visits": 4,
+    "visits": 21,
     "bot_pageviews": 0,
     "bot_share": 0,
-    "mobile_share": 0.5,
+    "mobile_share": 0.4,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 4,
-        "visitors": 4
+        "visits": 21,
+        "visitors": 5
       }
     ],
     "top_countries": [
@@ -138,7 +402,15 @@
         "visitors": 1
       },
       {
-        "country": "FR",
+        "country": "GB",
+        "visitors": 1
+      },
+      {
+        "country": "IN",
+        "visitors": 1
+      },
+      {
+        "country": "NL",
         "visitors": 1
       }
     ],
@@ -147,6 +419,102 @@
         "path": "/",
         "visits": 3,
         "visitors": 3,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/clean-numbers-csv",
+        "visits": 2,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/help",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/how-it-works",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/privacy",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/terms",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/clean-csv-headers",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/combine-columns-csv",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/csv-to-excel",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/excel-to-csv",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/find-replace-csv",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/fix-dates-csv",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/merge-csv-files",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/remove-columns-csv",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/rename-columns-csv",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/split-column-csv",
+        "visits": 1,
+        "visitors": 1,
         "top_referrer": null
       },
       {
@@ -160,8 +528,8 @@
   },
   "last_30d": {
     "days": 30,
-    "visitors": 112,
-    "pageviews": 199,
+    "visitors": 104,
+    "pageviews": 207,
     "tool_users": 8,
     "tool_runs": 9,
     "pricing_views": 16,
@@ -170,8 +538,8 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 199,
-        "visitors": 112
+        "count": 207,
+        "visitors": 104
       },
       "signup_started": {
         "count": 5,
@@ -185,8 +553,8 @@
     "top_pages": [
       {
         "path": "/",
-        "views": 124,
-        "visitors": 95
+        "views": 115,
+        "visitors": 86
       },
       {
         "path": "/pricing",
@@ -200,13 +568,8 @@
       },
       {
         "path": "/how-it-works",
-        "views": 6,
-        "visitors": 2
-      },
-      {
-        "path": "/signup",
-        "views": 5,
-        "visitors": 2
+        "views": 7,
+        "visitors": 3
       },
       {
         "path": "/features",
@@ -220,16 +583,26 @@
       },
       {
         "path": "/help",
-        "views": 4,
+        "views": 5,
+        "visitors": 3
+      },
+      {
+        "path": "/signup",
+        "views": 5,
+        "visitors": 2
+      },
+      {
+        "path": "/tools/merge-csv-files",
+        "views": 3,
         "visitors": 2
       },
       {
         "path": "/tools",
-        "views": 2,
-        "visitors": 2
+        "views": 3,
+        "visitors": 3
       },
       {
-        "path": "/login",
+        "path": "/tools/split-column-csv",
         "views": 2,
         "visitors": 2
       },
@@ -239,22 +612,52 @@
         "visitors": 2
       },
       {
-        "path": "/tools/merge-csv-files",
+        "path": "/login",
+        "views": 2,
+        "visitors": 2
+      },
+      {
+        "path": "/privacy",
+        "views": 2,
+        "visitors": 2
+      },
+      {
+        "path": "/tools/clean-numbers-csv",
         "views": 2,
         "visitors": 1
       },
       {
-        "path": "/tools/split-column-csv",
+        "path": "/tools/fix-dates-csv",
+        "views": 2,
+        "visitors": 2
+      },
+      {
+        "path": "/tools/rename-columns-csv",
         "views": 1,
         "visitors": 1
       },
       {
-        "path": "/guides/dedupe-strategies",
+        "path": "/tools/combine-columns-csv",
         "views": 1,
         "visitors": 1
       },
       {
-        "path": "/privacy",
+        "path": "/tools/csv-to-excel",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/excel-to-csv",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/find-replace-csv",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/for/ecommerce-exports",
         "views": 1,
         "visitors": 1
       },
@@ -264,26 +667,36 @@
         "visitors": 1
       },
       {
-        "path": "/tools/fix-dates-csv",
+        "path": "/tools/remove-columns-csv",
         "views": 1,
         "visitors": 1
       },
       {
-        "path": "/for/ecommerce-exports",
+        "path": "/guides/dedupe-strategies",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/terms",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/clean-csv-headers",
         "views": 1,
         "visitors": 1
       }
     ],
     "sources_available": true,
-    "visits": 53,
+    "visits": 71,
     "bot_pageviews": 31,
-    "bot_share": 0.135,
-    "mobile_share": 0.585,
+    "bot_share": 0.13,
+    "mobile_share": 0.558,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 51,
-        "visitors": 39
+        "visits": 69,
+        "visitors": 41
       },
       {
         "host": "google.com",
@@ -294,22 +707,26 @@
     "top_countries": [
       {
         "country": "(unknown)",
-        "visitors": 72
+        "visitors": 62
       },
       {
         "country": "US",
         "visitors": 32
       },
       {
+        "country": "IN",
+        "visitors": 2
+      },
+      {
         "country": "IE",
         "visitors": 2
       },
       {
-        "country": "DE",
+        "country": "FR",
         "visitors": 1
       },
       {
-        "country": "FR",
+        "country": "GB",
         "visitors": 1
       },
       {
@@ -317,11 +734,11 @@
         "visitors": 1
       },
       {
-        "country": "IN",
+        "country": "NA",
         "visitors": 1
       },
       {
-        "country": "NA",
+        "country": "NL",
         "visitors": 1
       },
       {
@@ -331,13 +748,17 @@
       {
         "country": "BD",
         "visitors": 1
+      },
+      {
+        "country": "DE",
+        "visitors": 1
       }
     ],
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 34,
-        "visitors": 29,
+        "visits": 35,
+        "visitors": 30,
         "top_referrer": null
       },
       {
@@ -354,8 +775,8 @@
       },
       {
         "path": "/tools/merge-csv-files",
-        "visits": 2,
-        "visitors": 1,
+        "visits": 3,
+        "visitors": 2,
         "top_referrer": null
       },
       {
@@ -365,16 +786,82 @@
         "top_referrer": null
       },
       {
-        "path": "/for/ecommerce-exports",
+        "path": "/tools/fix-dates-csv",
+        "visits": 2,
+        "visitors": 2,
+        "top_referrer": "google.com"
+      },
+      {
+        "path": "/tools/clean-numbers-csv",
+        "visits": 2,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/terms",
         "visits": 1,
         "visitors": 1,
         "top_referrer": null
       },
       {
-        "path": "/templates",
+        "path": "/tools",
         "visits": 1,
         "visitors": 1,
-        "top_referrer": "google.com"
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/clean-csv-headers",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/combine-columns-csv",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/csv-to-excel",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/excel-to-csv",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/find-replace-csv",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/remove-columns-csv",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/rename-columns-csv",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/split-column-csv",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/for/ecommerce-exports",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
       },
       {
         "path": "/guides/dedupe-strategies",
@@ -383,10 +870,10 @@
         "top_referrer": null
       },
       {
-        "path": "/tools/fix-dates-csv",
+        "path": "/help",
         "visits": 1,
         "visitors": 1,
-        "top_referrer": "google.com"
+        "top_referrer": null
       }
     ],
     "utm_campaigns": []
