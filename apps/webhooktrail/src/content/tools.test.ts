@@ -4,7 +4,7 @@ import { describe, expect, it, vi } from "vitest";
 import { WEBHOOKTRAIL_CATALOG } from "@repo/billing";
 import { GUIDES } from "@/app/guides/guides";
 import { captureResponseHeaders } from "@/lib/capture";
-import { formatCount, limits } from "@/lib/plans";
+import { formatBytesShort, formatCount, limits, planLimitsFor } from "@/lib/plans";
 import { isSensitiveHeader } from "@/lib/sensitive";
 import { CAPTURE_METHODS } from "@/lib/types";
 import { customResponseSchema } from "@/lib/validation";
@@ -21,7 +21,7 @@ const free = WEBHOOKTRAIL_CATALOG.plans.find((p) => p.id === WEBHOOKTRAIL_CATALO
 describe("tool landing pages", () => {
   it("have unique slugs and search-sized titles and descriptions", () => {
     expect(TOOLS.length).toBeGreaterThanOrEqual(8);
-    expect(TOOLS.length).toBeLessThanOrEqual(28);
+    expect(TOOLS.length).toBeLessThanOrEqual(32);
     expect(new Set(TOOLS.map((t) => t.slug)).size).toBe(TOOLS.length);
     expect(new Set(TOOLS.map((t) => t.title)).size).toBe(TOOLS.length);
     for (const t of TOOLS) {
@@ -411,5 +411,18 @@ describe("tool landing pages", () => {
     const { default: sitemap } = await import("@/app/sitemap");
     const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
     expect(urls).toContain("/tools/webhook-405-method-not-allowed");
+  });
+
+  it("webhook-413-payload-too-large page pins plan size limits to the catalog and is listed", async () => {
+    const t = TOOLS.find((x) => x.slug === "webhook-413-payload-too-large")!;
+    expect(t).toBeTruthy();
+    const faq = t.faq.map((f) => f.a).join(" ");
+    for (const p of WEBHOOKTRAIL_CATALOG.plans) expect(faq).toContain(`${formatBytesShort(planLimitsFor(p.id).maxBodyBytes)} on ${p.name}`);
+    expect(faq).toContain("payload_too_large");
+    expect(src("../lib/capture.ts")).toContain('captureError(413, "payload_too_large"');
+    expect(src("../app/tools/page.tsx")).toContain('"webhook-413-payload-too-large"');
+    const { default: sitemap } = await import("@/app/sitemap");
+    const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
+    expect(urls).toContain("/tools/webhook-413-payload-too-large");
   });
 });

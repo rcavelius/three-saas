@@ -975,6 +975,38 @@ export const TOOLS: ToolPage[] = [
     ],
     links: [GUIDE_RETRYING, GUIDE_SIG_MISMATCH, DOCS_CAPTURE, DOCS_CUSTOM],
   },
+  {
+    slug: "webhook-413-payload-too-large",
+    title: "Webhook 413 Payload Too Large: check how big the sender's body is",
+    h1: "Webhook fails with 413 Payload Too Large? Check the body size",
+    description:
+      "When a webhook fails with 413, point the sender at a WebhookTrail URL to read the body size it sends, then compare it with your server's or proxy's request size limit.",
+    intro:
+      "A 413 means a server or proxy refused the request body as too large. Point the sender at a capture URL: if the request is captured, the inspector shows the body size in bytes, which you can compare with your own server's limit. A body over the plan's limit is rejected with 413 and not stored.",
+    feature: "inspector",
+    featureName: "Body size in the request inspector",
+    howTo: [
+      "Click Create endpoint and copy the capture URL.",
+      "Put the capture URL in the sender's webhook settings, then trigger the event that fails with 413 on your server.",
+      "Open the captured request and read the body size shown above the body. Raise your server or proxy limit above it, or ask the sender to send less.",
+    ],
+    faq: [
+      {
+        q: "What body size does the capture URL accept?",
+        a: `Up to your plan's payload limit (${plans.map((p) => `${formatBytesShort(p.lim.maxBodyBytes)} on ${p.def.name}`).join(", ")}). A larger body gets 413 with payload_too_large and the limit in bytes, and is not stored or counted.`,
+      },
+      {
+        q: "Does the inspector keep the whole body?",
+        a: `Up to your plan's stored size (${plans.map((p) => `${formatBytesShort(p.lim.storedBodyBytes)} on ${p.def.name}`).join(", ")}). If a body is longer, the inspector flags it as truncated and shows the full received size next to the stored size.`,
+      },
+      {
+        q: "Can I test a 413 myself?",
+        a: "Yes. In the endpoint console, Send a test payload has an oversized sample of about 1.1 MB, sent from your browser to your own capture URL.",
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [GUIDE_RETRYING, DOCS_CAPTURE, { href: "/docs#responses", label: "Docs: capture response codes" }, HELP_MASKING],
+  },
 ];
 
 export function getTool(slug: string): ToolPage | undefined {
