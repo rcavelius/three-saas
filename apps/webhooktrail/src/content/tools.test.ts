@@ -393,6 +393,14 @@ describe("tool landing pages", () => {
     expect(at('data-testid="home-sample-capture"')).toBeLessThan(at("Testing a provider?"));
   });
 
+  it("homepage says no account is needed above the create action (true: endpoints are created without signup)", () => {
+    const page = src("../app/page.tsx");
+    const at = (x: string) => page.indexOf(x);
+    expect(at('data-testid="home-no-account"')).toBeGreaterThan(-1);
+    expect(at('data-testid="home-no-account"')).toBeLessThan(at("<CreateEndpointButton full />"));
+    expect(page).toContain("No account needed: one click gives you a test URL.");
+  });
+
   it("webhook-405-method-not-allowed page states the real accepted methods and is listed", async () => {
     const t = TOOLS.find((x) => x.slug === "webhook-405-method-not-allowed")!;
     expect(t).toBeTruthy();

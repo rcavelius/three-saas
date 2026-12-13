@@ -1033,6 +1033,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0
       }
+    },
+    {
+      "date": "2026-12-13",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Homepage: added 'No account needed: one click gives you a test URL.' directly above the Create endpoint button (true: endpoints are created without signup); test pinned. Tests 200 pass, tsc ok. Metrics 2026-12-12 (fresh)."
+      ],
+      "metrics": {
+        "visitors_7d": 11,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
     }
   ]
 }
