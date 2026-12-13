@@ -215,6 +215,7 @@ export const TOOLS: ToolPage[] = [
     faq: [
       { q: "Does it handle European formats like 1.234,50?", a: "Yes. Open the step and turn on the decimal comma option; it is not guessed silently. See the page on converting European numbers (/tools/convert-european-numbers-csv)." },
       { q: "Can I fix the number of decimals?", a: "Yes, the step can round to a fixed number of decimal places. See the page on rounding numbers (/tools/round-numbers-csv)." },
+      { q: "What about percentages like 12.5%?", a: "The same step can drop the % sign or turn 12.5% into 0.125. See the page on converting percentages (/tools/convert-percentages-to-numbers-csv)." },
     ],
     guide: { href: "/guides/currency-and-number-formats", label: "Guide: currency and number formats" },
   },
@@ -845,6 +846,32 @@ export const TOOLS: ToolPage[] = [
       { q: "My numbers use a decimal comma.", a: "Turn on the decimal comma option in the same step, or see the page on converting European numbers (/tools/convert-european-numbers-csv)." },
     ],
     guide: { href: "/guides/round-long-decimals-csv-export", label: "Guide: round long decimals before importing" },
+  },
+  {
+    slug: "convert-percentages-to-numbers-csv",
+    title: "Convert percentages (12.5%) to numbers or decimals in a CSV (free)",
+    h1: "Convert percentages like 12.5% to 12.5 or 0.125",
+    description:
+      "Turn text percentages such as 12.5% or 50% into plain numbers (12.5) or fractions (0.125) so they sort, sum and import correctly. Free, in your browser.",
+    intro:
+      "Exports often write percentages as text with a % sign (12.5%, 50%), which importers reject and formulas can't add up. GridRinse rewrites the columns you choose either as plain numbers (12.5) or as fractions (0.125), whichever your import expects, and leaves the other columns alone.",
+    stepName: "Clean numbers",
+    howTo: [
+      "Choose your CSV or Excel file above (or try the sample).",
+      "Open \"Clean numbers\", pick the percentage columns and set \"Percentages\" to \"Drop the sign\" or \"As a fraction\".",
+      "Check the review, then download the cleaned file.",
+    ],
+    example: {
+      input: { columns: ["Campaign", "Open rate"], rows: [["Spring", "12.5%"], ["Summer", "50%"], ["Autumn", "3%"]] },
+      steps: [makeStep({ type: "formatNumbers", columns: ["Open rate"], percent: "fraction" })],
+      note: "12.5% becomes 0.125, 50% becomes 0.5 and 3% becomes 0.03. Choose \"Drop the sign\" instead to get 12.5, 50 and 3.",
+    },
+    faq: [
+      { q: "Should I pick a plain number or a fraction?", a: "It depends on where the file goes. 12.5 means 12.5 percent to a person; 0.125 is what a spreadsheet expects in a cell formatted as a percentage. Check your import's example row, then pick the matching option." },
+      { q: "Does it also remove $ signs and thousands separators?", a: "Yes, the same step cleans currency symbols and separators in the columns you tick. See the page on removing $ signs and commas (/tools/clean-numbers-csv)." },
+      { q: "Can I fix the number of decimals at the same time?", a: "Yes. Set the decimals in the same step. See the page on rounding numbers (/tools/round-numbers-csv)." },
+    ],
+    guide: { href: "/guides/currency-and-number-formats", label: "Guide: currency and number formats" },
   },
 ];
 

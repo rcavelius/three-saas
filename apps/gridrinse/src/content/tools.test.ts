@@ -238,3 +238,13 @@ describe("remove time from dates page", () => {
     ]);
   });
 });
+
+describe("convert percentages page", () => {
+  it("rewrites percentages as fractions", () => {
+    expect(toolExample(TOOLS.find((t) => t.slug === "convert-percentages-to-numbers-csv")!).after.rows).toEqual([
+      ["Spring", "0.125"],
+      ["Summer", "0.5"],
+      ["Autumn", "0.03"],
+    ]);
+  });
+});
