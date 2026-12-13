@@ -238,7 +238,7 @@ export const TOOLS: ToolPage[] = [
       { q: "Are gzipped sitemaps supported?", a: "Yes. Gzipped sitemap files (.xml.gz) are decompressed and checked the same way." },
       { q: "Does it check every URL in the sitemap?", a: "No. It samples up to five listed URLs and checks that each returns 200 without redirecting and lives on the same host. For a sitemap index it opens up to three child sitemaps." },
       { q: "What if I have no sitemap?", a: "The report gives a warning and explains how to add one. Small, well-linked sites still get crawled, but a sitemap helps new and large sites." },
-    ],
+    ],    guide: { href: "/tools/sitemap-size-limit-checker", label: "Sitemap empty or over 50,000 URLs?" },
   },
   {
     slug: "robots-txt-checker",
@@ -793,6 +793,29 @@ export const TOOLS: ToolPage[] = [
       { q: "Does it find forms added by JavaScript?", a: "No. ChangeKite reads the HTML your server sends and does not run JavaScript, so forms injected later by scripts are not seen." },
     ],
     guide: { href: "/tools/mixed-content-checker", label: "Also check for scripts and images loaded over http://" },
+  },
+  {
+    slug: "sitemap-size-limit-checker",
+    title: "Sitemap empty or over 50,000 URLs? Free sitemap size checker",
+    h1: "Sitemap that is empty or over the 50,000 URL limit",
+    description:
+      "Find a sitemap that lists no URLs or more than 50,000 URLs in one file. Free scan, no account needed; the report shows how many URLs your sitemap lists.",
+    intro:
+      "A sitemap file may list at most 50,000 URLs, and a sitemap that lists none helps nobody. ChangeKite finds your sitemap, counts the URLs it lists (for a sitemap index it adds up the first three child sitemaps) and warns when the count is zero or above 50,000, with the count in the message.",
+    checks: ["sitemap"],
+    rules: ["sitemap-empty", "sitemap-too-many-urls"],
+    howTo: [
+      "Enter your homepage above (not the sitemap URL) and run the scan.",
+      "Open XML sitemap in the report: it shows how many URLs the sitemap lists, and a warning if the sitemap lists no URLs or more than 50,000.",
+      "For an empty sitemap, make the generator include your published pages. For an oversized one, split it into several sitemaps under a sitemap index.",
+      "Scan again to confirm the warning is gone.",
+    ],
+    faq: [
+      { q: "What is the limit?", a: "50,000 URLs per sitemap file. ChangeKite warns when a file lists more than that and suggests splitting it under a sitemap index." },
+      { q: "How are sitemap indexes counted?", a: "ChangeKite opens up to three child sitemaps of an index and adds up the URLs they list, so very large indexes are only partly counted." },
+      { q: "How serious is it?", a: "Both findings are reported as warnings." },
+    ],
+    guide: { href: "/tools/sitemap-checker", label: "Run the full XML sitemap check" },
   },
   {
     slug: "monitor-website-for-broken-links",

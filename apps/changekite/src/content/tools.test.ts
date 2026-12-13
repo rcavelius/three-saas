@@ -325,6 +325,21 @@ describe("tool landing pages", () => {
     expect(copy(t)).toContain("as critical");
   });
 
+  it("sitemap size page matches the sitemap check", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/site.ts"), "utf8");
+    expect(c).toMatch(/id: "sitemap-empty",\s+check: "sitemap",\s+severity: "warning"/);
+    expect(c).toMatch(/id: "sitemap-too-many-urls",\s+check: "sitemap",\s+severity: "warning"/);
+    expect(c).toContain("sitemap.urlCount > 50_000");
+    expect(c).toContain("The sitemap lists no URLs");
+    const sc = readFileSync(join(src, "lib/scanner/scan.ts"), "utf8");
+    expect(sc).toContain("parsed.locs.slice(0, 3)");
+    const t = TOOLS.find((x) => x.slug === "sitemap-size-limit-checker")!;
+    expect(t.checks).toEqual(["sitemap"]);
+    expect(t.rules).toEqual(["sitemap-empty", "sitemap-too-many-urls"]);
+    expect(copy(t)).toContain("50,000");
+    expect(copy(t)).toContain("first three child sitemaps");
+  });
+
   it("every tool page and the index are in the sitemap", () => {
     const paths = sitemapPaths({ published: false }).map((p) => p.path);
     expect(paths).toContain("/tools");
