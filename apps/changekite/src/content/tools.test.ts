@@ -350,3 +350,19 @@ describe("tool landing pages", () => {
     expect(sitemapPaths({ published: true }).map((p) => p.path)).toEqual(expect.arrayContaining(["/terms", "/privacy"]));
   });
 });
+
+describe("checker pages link back to their guides", () => {
+  it("points each checker at a guide that exists", async () => {
+    const { GUIDES } = await import("@/lib/guides");
+    const slugs = new Set(GUIDES.map((g) => g.slug));
+    for (const [tool, guide] of [
+      ["missing-page-title-checker", "missing-page-title"],
+      ["missing-meta-description-checker", "missing-meta-description"],
+      ["canonical-tag-checker", "noindex-and-canonical-conflict"],
+      ["title-and-meta-description-checker", "missing-meta-description"],
+    ] as const) {
+      expect(slugs.has(guide)).toBe(true);
+      expect(TOOLS.find((t) => t.slug === tool)?.guide?.href).toBe(`/guides/${guide}`);
+    }
+  });
+});

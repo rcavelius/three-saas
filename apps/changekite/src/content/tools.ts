@@ -218,6 +218,7 @@ export const TOOLS: ToolPage[] = [
       { q: "What counts as a broken canonical?", a: "A canonical whose target returns 4xx or 5xx. That is critical; a target that redirects is a warning." },
       { q: "Is a missing canonical an error?", a: "It is only a notice. Pages without a canonical work; adding a self-referencing one removes ambiguity about duplicate URLs." },
     ],
+    guide: { href: "/guides/noindex-and-canonical-conflict", label: "Guide: page is noindex but has a canonical to another URL" },
   },
   {
     slug: "sitemap-checker",
@@ -325,6 +326,7 @@ export const TOOLS: ToolPage[] = [
       { q: "How are duplicates found?", a: "Titles and descriptions are compared across all crawled pages, case-insensitively. Pages marked noindex are left out of the comparison." },
       { q: "Which problems are most serious?", a: "A missing or empty title is critical. A missing, empty or duplicated description, and duplicated titles, are warnings." },
     ],
+    guide: { href: "/guides/missing-meta-description", label: "Guide: missing, empty or doubled meta descriptions" },
   },
   {
     slug: "image-alt-text-checker",
@@ -656,6 +658,7 @@ export const TOOLS: ToolPage[] = [
       { q: "What if a page has two titles?", a: "ChangeKite reports it and tells you to keep exactly one <title> in <head>; browsers and search engines use only the first, and the rest are usually left over from a template or plugin." },
       { q: "Does it also check title length and duplicates?", a: "Yes. The same check flags titles that are too long or too short and titles shared by several pages." },
     ],
+    guide: { href: "/guides/missing-page-title", label: "Guide: page has no title tag, how to fix it" },
   },
   {
     slug: "missing-meta-description-checker",
@@ -678,6 +681,7 @@ export const TOOLS: ToolPage[] = [
       { q: "What does ChangeKite tell me to add?", a: "A <meta name=\"description\" content=\"…\"> tag with a one- or two-sentence summary of about 70 to 160 characters." },
       { q: "Does it also check description length and duplicates?", a: "Yes. The same check flags descriptions that are too short or too long and descriptions shared by several pages." },
     ],
+    guide: { href: "/guides/missing-meta-description", label: "Guide: page has no meta description, how to add one" },
   },
   {
     slug: "title-tag-length-checker",
