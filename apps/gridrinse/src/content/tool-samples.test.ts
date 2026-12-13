@@ -124,3 +124,18 @@ describe("guide remove-time-from-date-column-csv", () => {
     expect(res.table.rows.map((r) => r[0])).toEqual(["2024-01-05", "2024-02-15", "2024-06-30"]);
   });
 });
+
+describe("guide percentages-import-as-text-or-wrong-value", () => {
+  it("exists, is linked from its tool page, and its example matches the engine", async () => {
+    expect(GUIDES.some((g) => g.slug === "percentages-import-as-text-or-wrong-value")).toBe(true);
+    const { TOOLS } = await import("@/content/tools");
+    expect(TOOLS.find((t) => t.slug === "convert-percentages-to-numbers-csv")?.guide?.href).toBe("/guides/percentages-import-as-text-or-wrong-value");
+    const { runPipeline } = await import("@/lib/engine");
+    const { makeStep } = await import("@/lib/engine/schema");
+    const rows = [["12.5%"], ["50%"], ["3%"]];
+    const run = (percent: "number" | "fraction") =>
+      runPipeline({ columns: ["Rate"], rows }, [makeStep({ type: "formatNumbers", columns: ["Rate"], percent })]).table.rows.map((r) => r[0]);
+    expect(run("fraction")).toEqual(["0.125", "0.5", "0.03"]);
+    expect(run("number")).toEqual(["12.5", "50", "3"]);
+  });
+});

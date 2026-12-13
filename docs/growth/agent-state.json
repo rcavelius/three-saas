@@ -22,23 +22,6 @@
       "generation": 1,
       "sales": 0,
       "units": 1,
-      "did": [
-        "New tool page /tools/rename-columns-csv (rename and reorder columns for import templates) with pinned test; npm ci works again"
-      ],
-      "metrics": {
-        "visitors_7d": 37,
-        "tool_users_7d": 2,
-        "pricing_views_7d": 9,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-23",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
       "focus_followed": true,
       "did": [
         "New tool page /tools/remove-duplicate-emails-csv (dedupe by Email, ignore case, keep first/last; neighbour of remove-duplicates-csv) with pinned test"
@@ -1089,6 +1072,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS pages item 1: new /tools/convert-percentages-to-numbers-csv (12.5% to 12.5 or 0.125 via the existing Clean numbers percent option), pinned by test. Item 2: /tools/clean-numbers-csv already linked two related tools; added a third FAQ link to the new page."
+      ],
+      "metrics": {
+        "visitors_7d": 5,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New guide /guides/percentages-import-as-text-or-wrong-value (percent sign vs fraction; decimal-comma guide already existed so a neighbouring numbers topic was chosen), links to /tools/convert-percentages-to-numbers-csv, /tools/clean-numbers-csv and two related guides; linked back from the percentages tool page; test pins example."
       ],
       "metrics": {
         "visitors_7d": 5,

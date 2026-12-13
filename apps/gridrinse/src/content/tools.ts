@@ -871,7 +871,7 @@ export const TOOLS: ToolPage[] = [
       { q: "Does it also remove $ signs and thousands separators?", a: "Yes, the same step cleans currency symbols and separators in the columns you tick. See the page on removing $ signs and commas (/tools/clean-numbers-csv)." },
       { q: "Can I fix the number of decimals at the same time?", a: "Yes. Set the decimals in the same step. See the page on rounding numbers (/tools/round-numbers-csv)." },
     ],
-    guide: { href: "/guides/currency-and-number-formats", label: "Guide: currency and number formats" },
+    guide: { href: "/guides/percentages-import-as-text-or-wrong-value", label: "Guide: percentages that import as text or the wrong value" },
   },
 ];
 

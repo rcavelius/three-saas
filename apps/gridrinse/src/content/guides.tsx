@@ -103,6 +103,50 @@ export const GUIDES: Guide[] = [
     ),
   },
   {
+    slug: "percentages-import-as-text-or-wrong-value",
+    category: "dates-numbers",
+    title: "Percentages import as text, or 50% becomes 50 instead of 0.5? Fix the % column first",
+    summary: "Why a column of 12.5% values breaks sums and imports, when to drop the sign (12.5) and when to use a fraction (0.125), and how to check the result before you download.",
+    body: (
+      <>
+        <p>
+          <strong>Try it on your file:</strong> <Link href="/tools/convert-percentages-to-numbers-csv">convert percentages like 12.5% to numbers or decimals</Link> or{" "}
+          <Link href="/tools/clean-numbers-csv">clean currency and number formats in a CSV</Link>. Both run in your browser and show every change before you download.
+        </p>
+        <p>
+          A CSV export often writes a rate as text with a percent sign: <code>12.5%</code>, <code>50%</code>. An importer may reject the sign, and a formula cannot add up text.
+          The opposite surprise also happens: you drop the sign, import <code>50</code> into a cell formatted as a percentage, and it shows 5000%.
+        </p>
+        <h2>1. Decide what the destination expects</h2>
+        <p>
+          <code>12.5</code> means 12.5 percent to a person. <code>0.125</code> is what a spreadsheet cell formatted as a percentage stores for the same value. Look at an example
+          row in the import template or documentation for the place the file is going, and pick the matching style. If you only need the data to sort and sum, either works as
+          long as the whole column uses the same one.
+        </p>
+        <h2>2. What the step does</h2>
+        <p>
+          In the <em>Clean numbers</em> step, the <em>Percentages</em> setting has three choices: keep the % sign, drop the sign, or write a fraction. With a fraction,{" "}
+          <code>12.5%</code> becomes <code>0.125</code>, <code>50%</code> becomes <code>0.5</code> and <code>3%</code> becomes <code>0.03</code>. Dropping the sign gives{" "}
+          <code>12.5</code>, <code>50</code> and <code>3</code>. You choose the columns, so other columns are left alone.
+        </p>
+        <h2>3. Check before you download</h2>
+        <p>
+          Open the review and compare a few rows before and after. Only apply the option to columns that really hold percentages. Values without a % sign are not treated as
+          percentages, so check that a column does not mix <code>50%</code> with a bare <code>0.5</code> for the same kind of value. If the numbers use a decimal comma, see{" "}
+          <Link href="/guides/decimal-comma-numbers-excel-csv">decimal-comma exports</Link>.
+        </p>
+        <h2>4. Related</h2>
+        <p>
+          Fix the number of decimals in the same step: <Link href="/guides/round-long-decimals-csv-export">rounding long decimals</Link>. More on formats:{" "}
+          <Link href="/guides/currency-and-number-formats">currency and number formats</Link>.
+        </p>
+        <p>
+          <Link href="/">Open the cleaner</Link>
+        </p>
+      </>
+    ),
+  },
+  {
     slug: "bank-export-wont-sum-in-budget-spreadsheet",
     category: "dates-numbers",
     title: "Bank export won\u2019t add up in your budget spreadsheet? Fix amounts that are really text",
