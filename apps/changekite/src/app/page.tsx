@@ -73,10 +73,17 @@ export default function HomePage() {
             For site owners, freelancers and agencies: paste your address and your first scan is free, no account needed. You get a score and a fix for every issue, in about a minute.
           </p>
           <Scanner layout="tile" offer={offer} resultsId="scan-results" />
-          <Link href="/sample-report" className="mt-3 inline-block text-sm font-bold underline underline-offset-4">
-            Not ready to scan? See a sample report &rarr;
-          </Link>
-          <p className="mt-3 text-sm font-semibold">
+          <p className="mt-3 text-base font-extrabold">
+            Next step: press Scan free. Your score and top {offer.freeIssues} fixes appear right below this box.
+          </p>
+          <p className="mt-2 text-sm font-semibold">
+            Not ready to scan?{" "}
+            <Link href="/sample-report" className="font-bold underline underline-offset-4">
+              See a sample report
+            </Link>
+            .
+          </p>
+          <p className="mt-2 text-sm font-semibold">
             We check: {CHECK_DOCS.map((d) => d.title).join(", ")}.
           </p>
         </section>
