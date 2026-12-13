@@ -1,16 +1,16 @@
-# GridRinse focus — 2026-12-12
-Data: 2026-12-12T06:38:28Z; visitors 7 d 4; visits 7 d 4; paid 0.
+# GridRinse focus — 2026-12-13
+Data: 2026-12-13T05:18:09Z; visitors 7 d 5; visits 7 d 21; paid 0.
 
 ## Diagnosis
-Money focus. Leak: almost no visitors (1 in 24 h, 4 in 7 d, all direct, none used the tool). In 30 d the only search referrals were google.com to /tools/fix-dates-csv and /templates (1 visit each), and 112 visitors / 8 tool users / 16 pricing views / 0 checkout starts. Sample too small to conclude; the first job is still getting found, now by copying the intent that Google has already sent someone to.
+Money focus. Leak: almost no visitors, none use the tool (7 d: 5 visitors, 0 tool users, all direct). Yesterday's 18 pageviews from 2 visitors was one view each of about 15 tool pages, likely a crawler or QA walk, not demand. In 30 d the only search referral is google.com (2 visits). Sample too small to conclude; the job is still being found via long-tail search.
 
 ## pages
-1. Add one narrow long-tail tool page next to /tools/fix-dates-csv (neighbouring date-format search, e.g. a specific date-format problem in exports), linked from that page and from /tools.
-2. Add a short line and link on /templates to the two most relevant free tool pages (own pages' copy and links only).
+1. Add one narrow tool page for a different neighbouring date/number problem than the pages already shipped (check /tools first, no duplicates), linked from /tools and from a related tool page.
+2. Make sure /tools/clean-numbers-csv (2 visits this week) links to two related tool pages.
 ## guides
-1. Add or extend one guide on a date-format problem and link it to /tools/fix-dates-csv and one related guide; link it back from that tool page.
+1. Add one guide on a numbers or locale-format problem (e.g. decimal comma) linking to /tools/clean-numbers-csv and one related guide; link it back from the tool page.
 ## convert
-1. On /tools/fix-dates-csv and /templates, make the free try-it step the first thing under the heading (copy and links on your own pages only; no pricing or paywall code).
+1. On /tools/clean-numbers-csv make the free try-it step the first thing under the heading (copy and links on your own pages only; no pricing or paywall code).
 
 ## Don't
-No more sample-box, before/after or homepage first-screen work: already done. No pricing-page work (off limits).
+No more date-page clones (remove-time-from-dates already shipped). No homepage first-screen or sample-box work. No pricing-page work (off limits).
