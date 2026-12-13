@@ -60,6 +60,24 @@ function Table({ table, label }: { table: { columns: string[]; rows: string[][] 
   );
 }
 
+// FAQ answers name related pages as "(/tools/slug)"; show those as real links.
+function FaqAnswer({ text }: { text: string }) {
+  const parts = text.split(/\((\/(?:tools|guides)\/[a-z0-9-]+)\)/);
+  return (
+    <>
+      {parts.map((part, i) =>
+        i % 2 === 1 ? (
+          <span key={i}>
+            (<Link href={part} className="font-semibold underline underline-offset-2">{part}</Link>)
+          </span>
+        ) : (
+          part
+        ),
+      )}
+    </>
+  );
+}
+
 export default async function ToolPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const t = getTool(slug);
@@ -209,7 +227,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
             {t.faq.map((f) => (
               <details key={f.q} className="card-pop px-5 py-3">
                 <summary className="cursor-pointer text-[16px] font-bold">{f.q}</summary>
-                <p className="mt-2 text-[15px] leading-relaxed text-ink-2">{f.a}</p>
+                <p className="mt-2 text-[15px] leading-relaxed text-ink-2"><FaqAnswer text={f.a} /></p>
               </details>
             ))}
           </div>

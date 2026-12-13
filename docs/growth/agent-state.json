@@ -18,24 +18,6 @@
   "log": [
     {
       "date": "2026-11-23",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "New tool page /tools/remove-duplicate-emails-csv (dedupe by Email, ignore case, keep first/last; neighbour of remove-duplicates-csv) with pinned test"
-      ],
-      "metrics": {
-        "visitors_7d": 40,
-        "tool_users_7d": 5,
-        "pricing_views_7d": 4,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-23",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1090,6 +1072,24 @@
       "focus_followed": true,
       "did": [
         "New guide /guides/percentages-import-as-text-or-wrong-value (percent sign vs fraction; decimal-comma guide already existed so a neighbouring numbers topic was chosen), links to /tools/convert-percentages-to-numbers-csv, /tools/clean-numbers-csv and two related guides; linked back from the percentages tool page; test pins example."
+      ],
+      "metrics": {
+        "visitors_7d": 5,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS convert item: /tools/clean-numbers-csv already had the free try-it box first under the heading, so no change there. Instead, on every tool page, FAQ answers that name a related page as (/tools/...) or (/guides/...) now render as real links (e.g. clean-numbers-csv now links to european numbers, round numbers and percentages pages)."
       ],
       "metrics": {
         "visitors_7d": 5,
