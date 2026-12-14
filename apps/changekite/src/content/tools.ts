@@ -591,6 +591,7 @@ export const TOOLS: ToolPage[] = [
       { q: "Why is a link marked could not be verified instead of broken?", a: "Some sites answer automated requests with 403 or 429, time out or reset the connection. Those are grouped into one notice rather than reported as broken; open them in a browser to confirm they work." },
       { q: "Is a 500 error on another site reported?", a: "Yes, as a warning for a server error. It may be temporary, so re-check later before removing the link." },
     ],
+    guide: { href: "/tools/links-to-localhost-checker", label: "Also find links to localhost or private addresses" },
   },
   {
     slug: "pages-blocked-by-robots-txt-checker",
@@ -820,6 +821,29 @@ export const TOOLS: ToolPage[] = [
       { q: "How serious is it?", a: "Both findings are reported as warnings." },
     ],
     guide: { href: "/tools/sitemap-checker", label: "Run the full XML sitemap check" },
+  },
+  {
+    slug: "links-to-localhost-checker",
+    title: "Links to localhost or private IPs? Free broken-link checker",
+    h1: "Links that point to localhost, private IPs or odd ports",
+    description:
+      "Find outbound links to localhost, intranet hosts, raw IP addresses or unusual ports that cannot work for visitors. Free scan, no account needed.",
+    intro:
+      "A link copied from a development setup, such as http://localhost:3000 or an intranet host, works on your machine and nowhere else. ChangeKite collects the external links it finds while crawling and reports, in one notice, those that point to private, local or non-standard addresses. It does not fetch them, so the notice lists the addresses it found.",
+    checks: ["external-links"],
+    rules: ["external-link-private"],
+    howTo: [
+      "Enter your homepage above and run the scan.",
+      "Open External links in the report and look for the notice about links to private, local or non-standard addresses: it lists up to six of the addresses.",
+      "Replace each one with the public https:// address of the page, or remove the link.",
+      "Scan again to confirm the notice is gone.",
+    ],
+    faq: [
+      { q: "Does ChangeKite open these links?", a: "No. Links to localhost, intranet hosts, raw IPs or unusual ports are not fetched for security reasons, so the report lists them instead of testing them." },
+      { q: "How serious is it?", a: "It is reported as a notice, because visitors simply get a dead link." },
+      { q: "Does it also find dead domains and bad certificates?", a: "Yes. The same External links check reports outbound links whose domain does not resolve, whose certificate fails or that return an error status." },
+    ],
+    guide: { href: "/tools/external-links-dead-domain-checker", label: "Also check outbound links for dead domains and bad certificates" },
   },
   {
     slug: "monitor-website-for-broken-links",

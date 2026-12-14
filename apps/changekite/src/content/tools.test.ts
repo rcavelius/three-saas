@@ -22,7 +22,7 @@ const copy = (t: (typeof TOOLS)[number]) => [t.title, t.h1, t.description, t.int
 describe("tool landing pages", () => {
   it("have 8-20 pages with unique slugs and search-sized titles and descriptions", () => {
     expect(TOOLS.length).toBeGreaterThanOrEqual(8);
-    expect(TOOLS.length).toBeLessThanOrEqual(34);
+    expect(TOOLS.length).toBeLessThanOrEqual(40);
     expect(new Set(TOOLS.map((t) => t.slug)).size).toBe(TOOLS.length);
     expect(new Set(TOOLS.map((t) => t.title)).size).toBe(TOOLS.length);
     for (const t of TOOLS) {
@@ -338,6 +338,20 @@ describe("tool landing pages", () => {
     expect(t.rules).toEqual(["sitemap-empty", "sitemap-too-many-urls"]);
     expect(copy(t)).toContain("50,000");
     expect(copy(t)).toContain("first three child sitemaps");
+  });
+
+  it("localhost links page matches the external links check", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/links.ts"), "utf8");
+    expect(c).toMatch(/id: "external-link-private",\s+check: "external-links",\s+severity: "notice"/);
+    expect(c).toContain('code.startsWith("BLOCKED_")');
+    expect(c).toContain("blocked.slice(0, 6)");
+    expect(c).toContain("We do not fetch them for security reasons");
+    const t = TOOLS.find((x) => x.slug === "links-to-localhost-checker")!;
+    expect(t.checks).toEqual(["external-links"]);
+    expect(t.rules).toEqual(["external-link-private"]);
+    expect(copy(t)).toContain("up to six");
+    expect(copy(t)).toContain("reported as a notice");
+    expect(TOOLS.find((x) => x.slug === "external-links-dead-domain-checker")?.guide?.href).toBe("/tools/links-to-localhost-checker");
   });
 
   it("every tool page and the index are in the sitemap", () => {

@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-11-23",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added guide /guides/not-secure-after-moving-to-https (mixed content after HTTPS move), linking to /tools/mixed-content-checker, /tools/http-to-https-redirect-checker and /docs#https; claims checked against checks/mixed-content.ts"
-      ],
-      "metrics": {
-        "visitors_7d": 5,
-        "tool_users_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-23",
       "agent": "convert",
       "generation": 1,
       "sales": 0,
@@ -1080,6 +1062,24 @@
       "focus_followed": true,
       "did": [
         "Homepage hero: one explicit next step under the scan box ('press Scan free; score and top fixes appear right below'), sample-report link and check list demoted to secondary lines. Copy only. Tests 159 pass, tsc ok. Phone-width first screen not browser-checked."
+      ],
+      "metrics": {
+        "visitors_7d": 13,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New /tools/links-to-localhost-checker (external-link-private rule: links to localhost, intranet hosts, raw IPs, odd ports), linked from /tools index and back-linked from external-links-dead-domain-checker; pinned in tools.test.ts (tool cap raised 34->40). Tests 160 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 13,
