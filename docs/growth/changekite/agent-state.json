@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-11-24",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added /tools/noindex-canonical-conflict-checker (claims pinned in tools.test.ts; page cap raised 14->15). FOCUS asked for 2 pages but generation 1 = 1 unit."
-      ],
-      "metrics": {
-        "visitors_7d": 10,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 1,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-11-25",
       "agent": "pages",
       "generation": 1,
@@ -1080,6 +1062,24 @@
       "focus_followed": true,
       "did": [
         "Two newest guides (missing-meta-description, noindex-and-canonical-conflict): checker links now name the scan step ('To run step 1 now, scan with ... then scan again after the fix (step 4)'). Copy only. Tests 160 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 13,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Browser-checked the homepage first screen at 390x844 (Playwright): scan input (y 410-468) and Scan free button (y 478-536) are fully visible without scrolling; also fit a 640px-high screen. No change needed, no code shipped."
       ],
       "metrics": {
         "visitors_7d": 13,
