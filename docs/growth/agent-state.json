@@ -17,25 +17,6 @@
   ],
   "log": [
     {
-      "date": "2026-11-24",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "New tool page /tools/remove-duplicates-by-column-csv (dedupe on Order ID/key column, keep last) with pinned test, linked from every tool page and /tools",
-        "Tool pages: hero now shows only the first intro sentence so the drop box sits higher on phones; the rest of the intro moved to 'How to do it'"
-      ],
-      "metrics": {
-        "visitors_7d": 50,
-        "tool_users_7d": 5,
-        "pricing_views_7d": 14,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-11-25",
       "agent": "pages",
       "generation": 1,
@@ -1090,6 +1071,24 @@
       "focus_followed": true,
       "did": [
         "Guide csv-encoding-excel: opening line now 'Try it on your file, free, no account' with try-it link text; the other three visited guides (fix-excel-dates, vlookup-not-matching-spaces, dedupe-strategies) already link two tool pages with the try-it step"
+      ],
+      "metrics": {
+        "visitors_7d": 13,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Guides fix-excel-dates, vlookup-not-matching-spaces, dedupe-strategies: try-it line right after the intro now reads 'Try it on your file, free, no account' (csv-encoding-excel already did); all four link matching tool pages"
       ],
       "metrics": {
         "visitors_7d": 13,

@@ -247,7 +247,7 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/trim-spaces-csv">remove extra spaces from CSV and Excel cells</Link>, then{" "}
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/trim-spaces-csv">remove extra spaces from CSV and Excel cells</Link>, then{" "}
           <Link href="/tools/remove-duplicates-csv">remove duplicate rows</Link>. Both run in your browser and show every changed cell before you download.
         </p>
         <p>
@@ -296,7 +296,7 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/fix-dates-csv">convert dates in a CSV to one format</Link> or, when the source writes day first,{" "}
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/fix-dates-csv">convert dates in a CSV to one format</Link> or, when the source writes day first,{" "}
           <Link href="/tools/convert-dd-mm-yyyy-to-yyyy-mm-dd-csv">convert DD/MM/YYYY to YYYY-MM-DD</Link>. Need the other direction? Write dates as{" "}
           <Link href="/tools/convert-dates-to-mm-dd-yyyy-csv">US MM/DD/YYYY</Link> or <Link href="/tools/convert-dates-to-dd-mm-yyyy-dot-csv">European DD.MM.YYYY</Link>. All run in
           your browser and show every changed cell before you download.
@@ -492,7 +492,7 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/remove-duplicates-csv">remove duplicate rows from a CSV</Link> or{" "}
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/remove-duplicates-csv">remove duplicate rows from a CSV</Link> or{" "}
           <Link href="/tools/remove-duplicates-by-column-csv">remove duplicates by a key column</Link>. Both run in your browser and list every removed row. Working with
           an Excel file? See <Link href="/tools/remove-duplicates-excel-xlsx">remove duplicates in an .xlsx without Excel</Link>. Capitals and stray spaces hiding
           duplicates? Try <Link href="/tools/remove-duplicates-ignore-case-csv">remove duplicates ignoring case and spaces</Link>.
