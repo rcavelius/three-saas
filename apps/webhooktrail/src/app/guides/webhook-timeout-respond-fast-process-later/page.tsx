@@ -24,8 +24,8 @@ export default function Page() {
   return (
     <GuideShell guide={guide} steps={STEPS}>
       <p>
-        If a sender reports timeouts, start by checking <Link href="/tools/webhook-not-received">why a webhook is not received</Link>, then{" "}
-        <Link href="/tools/test-webhook-retries">test the sender&apos;s retries</Link> against a capture URL. Senders wait only a limited time
+        If a sender reports timeouts, start by checking <Link href="/tools/webhook-not-received">why a webhook is not received</Link> (create a test URL to see what
+        arrives), then <Link href="/tools/test-webhook-retries">create a test URL to test the sender&apos;s retries</Link>. Senders wait only a limited time
         for your answer, and the limit differs per sender, so read the sender&apos;s own documentation for its timeout. A handler that
         finishes its work after the sender has given up still looks like a failed delivery, and the sender will usually send the event again.
       </p>

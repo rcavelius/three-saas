@@ -24,8 +24,8 @@ export default function Page() {
   return (
     <GuideShell guide={guide} steps={STEPS}>
       <p>
-        <Link href="/tools/typeform-webhook-tester">Test a Typeform webhook</Link> or{" "}
-        <Link href="/tools/send-test-webhook">send a test webhook</Link> first to see a real request. This guide follows Typeform&apos;s public
+        <Link href="/tools/typeform-webhook-tester">Create a test URL for Typeform</Link> or{" "}
+        <Link href="/tools/send-test-webhook">create a test URL to send a test webhook</Link> first to see a real request. This guide follows Typeform&apos;s public
         developer documentation on webhook security; check it for the current details. According to that documentation, when a secret is set,
         requests carry a <code>Typeform-Signature</code> header of the form <code>sha256=signature</code>, where the signature is the
         base64 HMAC-SHA256 of the raw request body.

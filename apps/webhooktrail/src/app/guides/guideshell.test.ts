@@ -65,3 +65,12 @@ describe("cross-links to newer provider pages", () => {
     expect(shopify).toContain("/guides/verify-typeform-webhook-signatures");
   });
 });
+
+describe("newest guides name the create-a-test-URL action in tool links", () => {
+  for (const name of ["verify-typeform-webhook-signatures", "webhook-timeout-respond-fast-process-later"]) {
+    it(`${name} has a tool link with "create a test URL" text`, () => {
+      const src = readFileSync(join(__dirname, name, "page.tsx"), "utf8");
+      expect(src).toMatch(/\/tools\/[a-z-]+">[^<]*[Cc]reate a test URL/);
+    });
+  }
+});
