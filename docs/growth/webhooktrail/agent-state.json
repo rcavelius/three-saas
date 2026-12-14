@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-11-23",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added /tools/twilio-webhook-tester and /tools/slack-webhook-tester (2 narrow pages per FOCUS, one unit), listed on /tools, tests pinned"
-      ],
-      "metrics": {
-        "visitors_7d": 4,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-23",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "Added guide /guides/webhook-timeout-respond-fast-process-later (timeouts, acknowledge then process), linking /tools/webhook-not-received, /tools/test-webhook-retries and /tools/replay-webhook; linked back from the first two tool pages; sitemap/test pinned"
+      ],
+      "metrics": {
+        "visitors_7d": 11,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Tool pages (incl. /tools/webhook-413-payload-too-large and /tools/replay-webhook): Create endpoint button + no-account line now first under the headline on every tool page (replay page says replaying later needs an account); duplicate aside button removed; test pinned. Tests 204 pass, tsc ok. Metrics 2026-12-13 (fresh)."
       ],
       "metrics": {
         "visitors_7d": 11,

@@ -44,14 +44,14 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
         title={t.h1}
         lead={
           <>
-            {providerTester && (
-              <div data-testid="provider-cta" className="mb-5 grid gap-2">
-                <CreateEndpointButton />
-                <p className="text-[13px] leading-[20px] text-fg-dim">
-                  One click, no account needed: the next screen shows your capture URL, and each request sent to it appears live in the inspector.
-                </p>
-              </div>
-            )}
+            <div data-testid={providerTester ? "provider-cta" : "tool-cta"} className="mb-5 grid gap-2">
+              <CreateEndpointButton />
+              <p className="text-[13px] leading-[20px] text-fg-dim">
+                {paidOnly
+                  ? "One click, no account needed, to capture a request: the next screen shows your capture URL. Replaying it later needs an account."
+                  : "One click, no account needed: the next screen shows your capture URL, and each request sent to it appears live in the inspector."}
+              </p>
+            </div>
             <p>{t.intro}</p>
             {providerTester && (
               <div data-testid="sample-capture" className="mt-4 border border-line p-3 font-mono text-[12px] leading-[18px]">
@@ -84,7 +84,6 @@ user-agent: (the sender's own)
         <div className="mt-4 flex flex-wrap items-start gap-3">
             {paidOnly ? (
               <>
-                <CreateEndpointButton />
                 <PassBuyButton reason="replay" />
                 <Link className="btn-cut btn-cut-ghost" href="/pricing">
                   See pricing
@@ -92,7 +91,6 @@ user-agent: (the sender's own)
               </>
             ) : (
               <>
-                {!providerTester && <CreateEndpointButton />}
                 <Link className="btn-cut btn-cut-ghost" href="/pricing">
                   See pricing
                 </Link>
