@@ -838,8 +838,8 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Free, no account:</strong> <Link href="/#start">drop your CSV here</Link> to see it with the accents fixed, or{" "}
-          <Link href="/tools/csv-to-excel">convert a CSV to Excel (XLSX)</Link>, which has no encoding question at all, or{" "}
+          <strong>Try it on your file, free, no account:</strong> <Link href="/#start">drop your CSV here to see it with the accents fixed</Link>, or{" "}
+          <Link href="/tools/csv-to-excel">convert your CSV to Excel (XLSX)</Link>, which has no encoding question at all, or{" "}
           <Link href="/tools/excel-to-csv">export an Excel sheet to a clean CSV</Link>. All of it runs in your browser, so the file is never uploaded.
         </p>
         <p>

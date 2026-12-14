@@ -17,24 +17,6 @@
   ],
   "log": [
     {
-      "date": "2026-11-23",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Homepage: 'Or pick a job' links under the hero drop box to five tool pages (remove-duplicates, trim-spaces, fix-dates, split-column, merge)"
-      ],
-      "metrics": {
-        "visitors_7d": 31,
-        "tool_users_7d": 5,
-        "pricing_views_7d": 9,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-11-24",
       "agent": "pages",
       "generation": 1,
@@ -1090,6 +1072,24 @@
       "focus_followed": true,
       "did": [
         "New tool page /tools/reorder-columns-csv (move columns to the front; example computed by the engine, bespoke sample, test pins output); linked from /tools/rename-columns-csv FAQ, and it links back to rename-columns-csv and clean-csv-headers."
+      ],
+      "metrics": {
+        "visitors_7d": 13,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Guide csv-encoding-excel: opening line now 'Try it on your file, free, no account' with try-it link text; the other three visited guides (fix-excel-dates, vlookup-not-matching-spaces, dedupe-strategies) already link two tool pages with the try-it step"
       ],
       "metrics": {
         "visitors_7d": 13,
