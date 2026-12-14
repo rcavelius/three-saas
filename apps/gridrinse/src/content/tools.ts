@@ -458,6 +458,32 @@ export const TOOLS: ToolPage[] = [
       { q: "What if the new name already exists?", a: "The renamed column gets a _2 suffix so every column name stays unique, and you see a warning in the review." },
       { q: "What happens to columns I don't list when reordering?", a: "They follow the listed columns in their current order. Nothing is removed; use \"Drop columns\" for that." },
       { q: "Is my data changed?", a: "No. Only the header names and the column order change; the cells stay as they are." },
+      { q: "Do I only need to change the order?", a: "Then see the page on moving columns to the front (/tools/reorder-columns-csv). To tidy header text, see the page on cleaning headers (/tools/clean-csv-headers)." },
+    ],
+  },
+  {
+    slug: "reorder-columns-csv",
+    title: "Move a column to the front or change column order in a CSV (free)",
+    h1: "Move columns to the front or change the column order of a CSV",
+    description:
+      "Put the columns an import asks for first and keep the rest after them, in a CSV or Excel file. Free, in your browser, and your file is never uploaded.",
+    intro:
+      "Many importers read columns by position, so the order of your export matters. GridRinse moves the columns you list to the front in the order you give, keeps every other column after them, and shows the new header row before you download.",
+    stepName: "Reorder columns",
+    howTo: [
+      "Choose your file above (or try the sample).",
+      "Add the step \"Reorder columns\" and list the columns that should come first, in the order you want.",
+      "Check the new header row in the review, then download.",
+    ],
+    example: {
+      input: { columns: ["Notes", "Amount", "Email", "Name"], rows: [["vip", "40.00", "ann@example.com", "Ann Lee"], ["", "15.50", "sam@example.com", "Sam Park"]] },
+      steps: [makeStep({ type: "reorderColumns", order: ["Name", "Email"] })],
+      note: "Name and Email move in front, followed by Notes and Amount in their old order. No cell is changed.",
+    },
+    faq: [
+      { q: "What happens to columns I don't list?", a: "They follow the listed columns in their current order. Nothing is removed; use \"Drop columns\" for that." },
+      { q: "Can I also rename the columns?", a: "Yes. Add \"Rename columns\" in the same run. See the page on renaming columns (/tools/rename-columns-csv)." },
+      { q: "Can I tidy the header text too?", a: "Yes, the \"Tidy column headers\" step trims spaces and switches to snake_case, Title Case or lower case. See the page on cleaning headers (/tools/clean-csv-headers)." },
     ],
   },
   {

@@ -328,6 +328,20 @@ const BESPOKE: Record<string, { name: string; csv: string }[]> = {
       ),
     },
   ],
+  "reorder-columns-csv": [
+    {
+      name: "reorder-columns-csv-sample.csv",
+      csv: csv(
+        ["Notes", "Amount", "Email", "Name"],
+        [
+          ["vip", "40.00", "ann@example.com", "Ann Lee"],
+          ["", "15.50", "sam@example.com", "Sam Park"],
+          ["late", "99.00", "maria.lopez@example.com", "Maria Lopez"],
+          ["", "8.25", "aiko.t@example.net", "Aiko Tanaka"],
+        ],
+      ),
+    },
+  ],
   "rename-columns-csv": [
     {
       name: "rename-columns-csv-sample.csv",

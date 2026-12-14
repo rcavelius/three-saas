@@ -96,6 +96,12 @@ describe("tool landing pages", () => {
     expect(r.rows[0]).toEqual(["Ann Lee", "ann@example.com", "555-0101"]);
   });
 
+  it("reorder puts Name and Email first and keeps the rest in order", () => {
+    const r = ex("reorder-columns-csv").after;
+    expect(r.columns).toEqual(["Name", "Email", "Notes", "Amount"]);
+    expect(r.rows[0]).toEqual(["Ann Lee", "ann@example.com", "vip", "40.00"]);
+  });
+
   it("duplicate emails match ignoring case and keep the last row", () => {
     expect(ex("remove-duplicate-emails-csv").after.rows).toEqual([
       ["sam@example.com", "Sam Park", "2024-01-09"],
