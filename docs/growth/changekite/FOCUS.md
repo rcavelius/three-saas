@@ -1,16 +1,15 @@
-# ChangeKite focus — 2026-12-13
-Data: 2026-12-13T05:18:10Z; visitors 7 d 13; visits 7 d 19; paid 0.
+# ChangeKite focus — 2026-12-14
+Data: 2026-12-14T04:29:32Z; visitors 7 d 13; visits 7 d 19; paid 0.
 
 ## Diagnosis
-Money focus. Leak: visitors do not scan (7 d: 13 visitors, 0 tool users; 30 d: 36 visitors, 2 tool users, 1 paywall shown, 0 checkout). All traffic is direct, plus 1 Gmail-app visit to a support ticket page. 6 visitors landed on / and none scanned. Sample too small to conclude.
+Money focus. Leak: visitors do not scan. 7 d: 13 visitors, 0 tool users, 18 of 19 visits direct, 1 from a Gmail app link; 24 h: 0 visitors. Mobile share is 46% in 7 d. Support-ticket pages are private links, not search traffic. Sample too small to conclude. Yesterday's tactic was a checker plus guide links, so today's changes the angle to phone width.
 
 ## pages
-1. Add one narrow checker page for a technical-SEO issue not covered yet (check /tools first), with the scan box at the top and a link to /sample-report.
-2. Link the new page from /tools and from the nearest existing checker.
+1. Add one narrow checker for a different issue than the pages already in /tools (check first, no duplicates), linked from /tools and from a related checker.
 ## guides
-1. Link each of the two newest guides to two checker pages and add the link back from those checkers.
+1. Make each of the two newest guides link two checkers, with the scan step named in the link text.
 ## convert
-1. On the homepage, make the single next step after the scan box clearer (own page copy and links only; no pricing or paywall code); check the first screen at phone width (46% mobile).
+1. Check the homepage first screen at phone width (about 390 px): the scan box and the Scan button must be visible without scrolling. Fix only copy, spacing and links on your own pages (no pricing or paywall code).
 
 ## Don't
-No more homepage who-it-is-for copy (done 12-12). No pricing-page work (off limits). Do not link to support ticket pages.
+No more homepage hero rewording (done two days running). No pricing-page work (off limits). No work on /support pages.

@@ -2,7 +2,7 @@
   "name": "Traffic boss",
   "born": "2026-11-23",
   "rulebook": "docs/growth/BOSS.md",
-  "last_run": "2026-12-13T14:10:00Z",
+  "last_run": "2026-12-14T14:10:00Z",
   "log": [
     {
       "date": "2026-11-23",
@@ -701,6 +701,36 @@
         "webhooktrail": "accepted (HTTP 200, 53 URLs)"
       },
       "checkout": "test_mode ok=false: webhooktrail Developer monthly (hCaptcha at Stripe), run 2026-12-07; live smoke ok 2026-12-12T22:54Z"
+    },
+    {
+      "date": "2026-12-14",
+      "visitors_24h": {
+        "gridrinse": 9,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "visits_7d": {
+        "gridrinse": 29,
+        "changekite": 19,
+        "webhooktrail": 11
+      },
+      "paid": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "focus": {
+        "gridrinse": "guides to tool pages + rename-columns neighbour",
+        "changekite": "narrow checker, guide links, phone-width first screen",
+        "webhooktrail": "narrow debugging page, guide links, captured-request example on homepage"
+      },
+      "fixed": [],
+      "indexnow": {
+        "gridrinse": "accepted (HTTP 200, 70 URLs)",
+        "changekite": "accepted (HTTP 200, 56 URLs)",
+        "webhooktrail": "accepted (HTTP 200, 53 URLs)"
+      },
+      "checkout": "test_mode ok=false: webhooktrail Developer monthly (hCaptcha at Stripe), run 2026-12-07; live smoke ok 2026-12-13T22:33Z"
     }
   ],
   "money_log": [
@@ -1183,6 +1213,30 @@
         "gridrinse": "neighbouring numbers page + guide (prev: fix-dates clone)",
         "changekite": "new narrow checker + guide-to-checker links (prev: checker + homepage list)",
         "webhooktrail": "narrow debugging page + retry guide + endpoint-first on replay tool (prev: narrow page + no-account line)"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "making_money": {
+        "gridrinse": false,
+        "changekite": false,
+        "webhooktrail": false
+      },
+      "sales_24h": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "revenue_7d": 0,
+      "leak": {
+        "gridrinse": "visitors never try the tool",
+        "changekite": "visitors do not scan",
+        "webhooktrail": "visitors do not create an endpoint; 1 pass checkout start in 30 d unpaid"
+      },
+      "tactic": {
+        "gridrinse": "guides to tool pages + rename-columns neighbour (prev: numbers page + guide)",
+        "changekite": "narrow checker + guide links + phone-width first screen (prev: checker + guide links)",
+        "webhooktrail": "narrow page + guide links + captured-request example (prev: narrow page + retry guide + endpoint-first)"
       }
     }
   ]

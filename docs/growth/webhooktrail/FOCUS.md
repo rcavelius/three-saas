@@ -1,15 +1,15 @@
-# WebhookTrail focus — 2026-12-13
-Data: 2026-12-13T05:18:11Z; visitors 7 d 11; visits 7 d 11; paid 0.
+# WebhookTrail focus — 2026-12-14
+Data: 2026-12-14T04:29:34Z; visitors 7 d 11; visits 7 d 11; paid 0.
 
 ## Diagnosis
-Money focus. Leak: visitors do not create an endpoint (7 d: 11 visitors, 0 tool users; 30 d: 31 visitors, 1 tool user, 1 pass checkout start, unpaid). All traffic is direct; 8 landed on /. Bots were 24% of 30 d pageviews, so ignore part of the raw count. Sample too small to conclude.
+Money focus. Leak: visitors do not create an endpoint. 7 d: 11 visitors, 8 landed on /, 0 tool users, all direct; 24 h: 0 visitors. 30 d: 1 pass checkout start, unpaid. Mobile share is 27%. Sample too small to conclude. Yesterday's tactic was a no-account line plus endpoint-first on tool pages, so today's is to show what the result looks like.
 
 ## pages
-1. Add one narrow debugging page for an HTTP error or sender behaviour not covered yet (check /tools first), linked from /tools and the nearest tester.
+1. Add one narrow debugging page for a different status or header problem than those already in /tools (check first, no duplicates), linked from /tools and from a related page.
 ## guides
-1. Add or extend one guide on a webhook retry/timeout problem; link it to two testers or tools and back.
+1. Make the two newest guides link two tool pages each, with "create a test URL" named in the link text.
 ## convert
-1. On the new narrow page and on /tools/replay-webhook (the only tool page with repeat landings), put the create-endpoint action first, with the no-account line (own page copy and links only; no pricing or paywall code).
+1. On the homepage, show right under the Create endpoint button what a captured request looks like (a static example built from the real inspector fields; no invented numbers or customers), and check it at phone width. Copy and links on your own pages only (no pricing or paywall code).
 
 ## Don't
-No more homepage no-account line or provider-tester link work (done). No pricing-page work (off limits). The checkout test failure (hCaptcha at Stripe) is not for crews.
+No more no-account-line work (done). No pricing-page work (off limits).
