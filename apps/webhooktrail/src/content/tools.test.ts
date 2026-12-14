@@ -443,4 +443,17 @@ describe("tool landing pages", () => {
     const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
     expect(urls).toContain("/tools/webhook-413-payload-too-large");
   });
+
+  it("webhook-401-unauthorized page claims match the code and is listed", async () => {
+    const t = TOOLS.find((x) => x.slug === "webhook-401-unauthorized")!;
+    expect(t).toBeTruthy();
+    expect(src("../lib/sensitive.ts")).toContain('"authorization"');
+    expect(src("../lib/sensitive.ts")).toContain("MASK");
+    expect(src("../lib/validation.ts")).toContain("max(599)");
+    expect(src("../app/tools/page.tsx")).toContain('"webhook-401-unauthorized"');
+    expect(TOOLS.find((x) => x.slug === "webhook-405-method-not-allowed")!.faq.some((f) => f.a.includes("/tools/webhook-401-unauthorized"))).toBe(true);
+    const { default: sitemap } = await import("@/app/sitemap");
+    const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
+    expect(urls).toContain("/tools/webhook-401-unauthorized");
+  });
 });

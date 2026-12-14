@@ -972,6 +972,10 @@ export const TOOLS: ToolPage[] = [
         q: "Can I make the capture URL answer with a specific status?",
         a: `Yes. Set a custom response in the endpoint settings (status, body and one of ${responseTypes}) to see how the sender reacts to it.`,
       },
+      {
+        q: "What if my server answers 401 or 403 instead?",
+        a: "That is an authentication problem, not a method problem. See /tools/webhook-401-unauthorized to check which auth headers the sender sends.",
+      },
       { q: "What are the limits?", a: freePlanFacts },
     ],
     links: [GUIDE_RETRYING, GUIDE_SIG_MISMATCH, DOCS_CAPTURE, DOCS_CUSTOM],
@@ -1007,6 +1011,38 @@ export const TOOLS: ToolPage[] = [
       { q: "What are the limits?", a: freePlanFacts },
     ],
     links: [GUIDE_RETRYING, DOCS_CAPTURE, { href: "/docs#responses", label: "Docs: capture response codes" }, HELP_MASKING],
+  },
+  {
+    slug: "webhook-401-unauthorized",
+    title: "Webhook 401 Unauthorized: see which auth headers the sender sends",
+    h1: "Webhook returns 401 Unauthorized? See which auth headers the sender sends",
+    description:
+      "When a webhook gets 401 or 403 on your server, point the sender at a WebhookTrail URL to see which auth headers it sends, then match your route to them.",
+    intro:
+      "A 401 or 403 on your webhook route usually means the sender's credentials are missing, in a different header, or in a different format than your server expects. Point the sender at a capture URL and the inspector lists every header it sent. Secret values like Authorization and signature headers are masked until you reveal them, with the auth scheme (Bearer, Basic) still readable.",
+    feature: "inspector",
+    featureName: "Request headers in the inspector, secrets masked until revealed",
+    howTo: [
+      "Click Create endpoint and copy the capture URL.",
+      "Put the capture URL in the sender's webhook settings, with the same auth option you use for your own server (secret, token or basic auth), then trigger the event.",
+      "Open the captured request and read the header names. Check whether the credential arrives at all, in which header, and with which scheme. Reveal a masked value only when you need to compare it, then fix your route's check and retest.",
+    ],
+    faq: [
+      {
+        q: "Does the inspector show the Authorization header?",
+        a: "Yes, it is stored with the request and shown masked by default (for example 'Bearer' followed by dots), so the scheme is visible without exposing the token. You can reveal it when you need to.",
+      },
+      {
+        q: "What if the sender signs the body instead of sending a token?",
+        a: "Then the signature header is what to check, and a 401 often means the body was changed before it was hashed. The Raw tab shows the body bytes as received.",
+      },
+      {
+        q: "Can the capture URL answer with 401 or 403 itself?",
+        a: `Yes. Set a custom response in the endpoint settings (any status from 200 to 599, a body and one of ${responseTypes}) to see how the sender reacts to a rejected delivery.`,
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [GUIDE_SIG_MISMATCH, GUIDE_RETRYING, HELP_MASKING, DOCS_CAPTURE, DOCS_CUSTOM],
   },
 ];
 

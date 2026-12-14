@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-11-23",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added guide /guides/verify-slack-request-signatures, linked from /tools/slack-webhook-tester, tests pinned"
-      ],
-      "metrics": {
-        "visitors_7d": 4,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-11-24",
       "agent": "convert",
       "generation": 1,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "Tool pages (incl. /tools/webhook-413-payload-too-large and /tools/replay-webhook): Create endpoint button + no-account line now first under the headline on every tool page (replay page says replaying later needs an account); duplicate aside button removed; test pinned. Tests 204 pass, tsc ok. Metrics 2026-12-13 (fresh)."
+      ],
+      "metrics": {
+        "visitors_7d": 11,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New /tools/webhook-401-unauthorized: narrow debugging page (auth headers in inspector, masked until revealed, custom response 200-599, claims pinned to sensitive.ts/validation.ts), listed on /tools and linked from the 405 page FAQ. Tests 205 pass, tsc ok. Metrics 2026-12-14 (fresh)."
       ],
       "metrics": {
         "visitors_7d": 11,
