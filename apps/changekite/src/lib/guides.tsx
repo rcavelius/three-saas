@@ -734,9 +734,9 @@ export const GUIDES: Guide[] = [
         </ul>
         <p>
           Descriptions that are too short, too long or shared by several pages are flagged by the same check; see{" "}
-          <Link href="/guides/meta-description-warnings">meta description warnings</Link>. Try the{" "}
+          <Link href="/guides/meta-description-warnings">meta description warnings</Link>. To run step 1 now, scan with the{" "}
           <Link href="/tools/missing-meta-description-checker">missing meta description checker</Link> or the{" "}
-          <Link href="/tools/title-and-meta-description-checker">title and meta description checker</Link>. Missing titles have their own guide:{" "}
+          <Link href="/tools/title-and-meta-description-checker">title and meta description checker</Link>, then scan again after the fix (step 4). Missing titles have their own guide:{" "}
           <Link href="/guides/missing-page-title">page has no title tag</Link>.
         </p>
       </>
@@ -779,9 +779,9 @@ export const GUIDES: Guide[] = [
         </ul>
         <p>
           The same check also reports canonicals whose target returns an error (critical) or redirects (warning); see{" "}
-          <Link href="/guides/wrong-canonical-tag">wrong canonical tag</Link>. Try the{" "}
+          <Link href="/guides/wrong-canonical-tag">wrong canonical tag</Link>. To run step 1 now, scan with the{" "}
           <Link href="/tools/noindex-canonical-conflict-checker">noindex and canonical conflict checker</Link> or the{" "}
-          <Link href="/tools/canonical-tag-checker">canonical tag checker</Link>.
+          <Link href="/tools/canonical-tag-checker">canonical tag checker</Link>, then scan again after the fix (step 4).
         </p>
       </>
     ),
