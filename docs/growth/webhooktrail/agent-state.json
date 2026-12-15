@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-11-25",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added /tools/mailgun-webhook-tester, listed on /tools, tests pinned (tool-count cap raised to 20)"
-      ],
-      "metrics": {
-        "visitors_7d": 11,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-25",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: homepage example capture moved directly under the Create endpoint button and rebuilt from the real inspector fields (method, path, received, size, content-type, source ip, masked headers, body, copy as cURL/replay), labelled example only, no invented numbers; test pinned. Tests 208 pass, tsc ok. Metrics 2026-12-14 (fresh)."
+      ],
+      "metrics": {
+        "visitors_7d": 11,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added /tools/webhook-404-not-found (path, query and method the sender requests), listed on /tools, linked from /tools/replay-webhook and /tools/webhook-401-unauthorized FAQs; tests pinned"
       ],
       "metrics": {
         "visitors_7d": 11,

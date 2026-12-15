@@ -465,4 +465,19 @@ describe("tool landing pages", () => {
     const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
     expect(urls).toContain("/tools/webhook-401-unauthorized");
   });
+
+  it("webhook-404-not-found page claims match the code, links replay and is listed", async () => {
+    const t = TOOLS.find((x) => x.slug === "webhook-404-not-found")!;
+    expect(t).toBeTruthy();
+    expect(src("../lib/capture.ts")).toContain("subpathFromUrl");
+    expect(src("../lib/capture.ts")).toContain("query: url.search");
+    expect(src("../lib/capture.ts")).toContain('captureError(404, "not_found"');
+    expect(t.faq.map((f) => f.a).join(" ")).toContain("/tools/replay-webhook");
+    expect(TOOLS.find((x) => x.slug === "replay-webhook")!.faq.some((f) => f.a.includes("/tools/webhook-404-not-found"))).toBe(true);
+    expect(TOOLS.find((x) => x.slug === "webhook-401-unauthorized")!.faq.some((f) => f.a.includes("/tools/webhook-404-not-found"))).toBe(true);
+    expect(src("../app/tools/page.tsx")).toContain('"webhook-404-not-found"');
+    const { default: sitemap } = await import("@/app/sitemap");
+    const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
+    expect(urls).toContain("/tools/webhook-404-not-found");
+  });
 });

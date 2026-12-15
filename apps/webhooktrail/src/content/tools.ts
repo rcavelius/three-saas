@@ -818,6 +818,10 @@ export const TOOLS: ToolPage[] = [
         a: "No. Replays only go to verified destinations on public internet addresses (ports 80 and 443), never to private, loopback or cloud metadata addresses, and redirects are not followed. Use a public staging URL or a tunnel you control.",
       },
       {
+        q: "My server returned 404 for the original delivery. Can I replay it after fixing the route?",
+        a: "Yes. Fix the route, then replay the captured request to your verified destination. To see which path the sender really requested first, see /tools/webhook-404-not-found.",
+      },
+      {
         q: "How do retries work?",
         a: "With more than one attempt (up to 5), the first is sent at once; if it does not get a 2xx, the next follow after about 10, 20, 40 and 80 seconds, stopping at the first 2xx.",
       },
@@ -1033,6 +1037,10 @@ export const TOOLS: ToolPage[] = [
         a: "Yes, it is stored with the request and shown masked by default (for example 'Bearer' followed by dots), so the scheme is visible without exposing the token. You can reveal it when you need to.",
       },
       {
+        q: "What if my server answers 404 instead?",
+        a: "That is a path problem, not an auth problem. See /tools/webhook-404-not-found to check which path the sender requests.",
+      },
+      {
         q: "What if the sender signs the body instead of sending a token?",
         a: "Then the signature header is what to check, and a 401 often means the body was changed before it was hashed. The Raw tab shows the body bytes as received.",
       },
@@ -1043,6 +1051,42 @@ export const TOOLS: ToolPage[] = [
       { q: "What are the limits?", a: freePlanFacts },
     ],
     links: [GUIDE_SIG_MISMATCH, GUIDE_RETRYING, HELP_MASKING, DOCS_CAPTURE, DOCS_CUSTOM],
+  },
+  {
+    slug: "webhook-404-not-found",
+    title: "Webhook 404 Not Found: see the exact path the sender requests",
+    h1: "Webhook returns 404 Not Found? See the exact path the sender requests",
+    description:
+      "When a webhook gets 404 on your server, point the sender at a WebhookTrail URL to see the exact path, query string and method it requests, then match your route to it.",
+    intro:
+      "A 404 on your webhook route usually means the sender is requesting a different path than your server serves: a missing or extra trailing segment, a wrong prefix, or a query string your router does not expect. Point the sender at a capture URL and the inspector shows the sub-path and query string of every request it makes.",
+    feature: "inspector",
+    featureName: "Sub-path, query string and method in the request list",
+    howTo: [
+      "Click Create endpoint and copy the capture URL.",
+      "Set the sender's webhook URL to the capture URL plus the same path you use on your own server (for example the capture URL followed by /hooks/orders), then trigger the event.",
+      "Open the captured request and read its method, sub-path and query string. Compare them with the route your server registers, fix the route or the URL you gave the sender, and retest. If you need the same delivery again after the fix, replay it to your server.",
+    ],
+    faq: [
+      {
+        q: "Does the capture URL keep a path after the slug?",
+        a: "Yes. Any sub-path after the endpoint slug and the query string are stored with the request, so you can see exactly what the sender asked for.",
+      },
+      {
+        q: "Why would the capture URL itself return 404?",
+        a: "The slug does not match an endpoint, or the endpoint was deleted. Copy the URL again from the endpoint console. Free endpoints also expire after a set time.",
+      },
+      {
+        q: "Can I resend the delivery to my fixed route?",
+        a: `Yes, on plans with replay (${replayPlanNames}) or with ${replayPassNote || "the one-time pass"}. A captured request can be replayed to a verified destination you own. See /tools/replay-webhook.`,
+      },
+      {
+        q: "What if the route exists but the method is wrong?",
+        a: "That returns 405, not 404. See /tools/webhook-405-method-not-allowed.",
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [GUIDE_RETRYING, HELP_START, DOCS_CAPTURE, HELP_REPLAY],
   },
 ];
 
