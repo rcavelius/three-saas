@@ -32,7 +32,14 @@ export default function ToolsIndex() {
       <PageHero
         art="/art/wrench.webp"
         title="Website checkers"
-        lede="Each checker is the same free scan, explained for one job. One scan runs every check, so you only need to scan once."
+        lede={
+          <>
+            <Link href="/#scan" className="underline underline-offset-4">
+              Scan your own site free
+            </Link>
+            , no account needed. Each checker below is the same scan, explained for one job. One scan runs every check, so you only need to scan once.
+          </>
+        }
       />
       <div className="mx-auto max-w-[1360px] px-5 md:px-8 lg:px-12">
         <section aria-labelledby="free" className="pt-20 lg:pt-28">

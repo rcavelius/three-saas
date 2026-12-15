@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-11-25",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Homepage: added 'What you get from your first scan' section (score, severity-sorted issues, top N fixes free with how to fix, shareable report link) with #scan CTA; copy only"
-      ],
-      "metrics": {
-        "visitors_7d": 13,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 1,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-11-26",
       "agent": "pages",
       "generation": 1,
@@ -70,7 +52,7 @@
       "units": 1,
       "focus_followed": true,
       "did": [
-        "Homepage hero chip now reads 'Free website health scan · no signup' so the no-account promise sits above the scan form at phone width; copy only (Scanner already offers no-account scans)"
+        "Homepage hero chip now reads 'Free website health scan \u00b7 no signup' so the no-account promise sits above the scan form at phone width; copy only (Scanner already offers no-account scans)"
       ],
       "metrics": {
         "visitors_7d": 16,
@@ -1080,6 +1062,24 @@
       "focus_followed": true,
       "did": [
         "New guide /guides/robots-txt-server-error (scan + sample-report line up top, links /tools/robots-txt-server-error-checker with scan step named, plus robots guides); claims checked against robots-server-error in checks/site.ts. Older guide robots-txt-blocking-search-engines now links the newest checker. Tests 161 pass, tsc ok. FOCUS item 1 (two newest guides) was already done 2026-12-14."
+      ],
+      "metrics": {
+        "visitors_7d": 5,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "/tools index: first line under the headline is now one link 'Scan your own site free' (to /#scan), no account needed. Checker pages already had the scan form first, so unchanged. Tests 161 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 5,
