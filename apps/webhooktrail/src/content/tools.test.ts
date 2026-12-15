@@ -411,6 +411,15 @@ describe("tool landing pages", () => {
     expect(at('data-testid="home-sample-capture"')).toBeLessThan(at("Testing a provider?"));
   });
 
+  it("homepage example capture sits right under the create action and uses the real inspector fields", () => {
+    const page = src("../app/page.tsx");
+    const detail = src("../components/inspector/RequestDetail.tsx");
+    const at = (x: string) => page.indexOf(x);
+    expect(at('data-testid="home-sample-capture"')).toBeLessThan(at("Then send your first test"));
+    for (const f of ["received", "size", "content-type", "source ip", "Copy as cURL"]) expect(detail).toContain(f);
+    for (const f of ["received", "size", "content-type", "source ip"]) expect(page).toContain(`>${f}</dt>`);
+  });
+
   it("homepage says no account is needed above the create action (true: endpoints are created without signup)", () => {
     const page = src("../app/page.tsx");
     const at = (x: string) => page.indexOf(x);

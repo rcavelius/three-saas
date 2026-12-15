@@ -112,6 +112,22 @@ export default function Home() {
                   <p data-testid="home-no-account" className="mb-2.5 font-mono text-[13px] leading-[20px] text-fg">No account needed: one click gives you a test URL.</p>
                   <CreateEndpointButton full />
                   <p className="mt-2.5 font-mono text-[12px] leading-[18px] text-fg-dim">No signup. curl command ready to paste. {freePlanFacts}</p>
+                  <div data-testid="home-sample-capture" className="mt-4 border border-line p-3 font-mono text-[12px] leading-[18px]">
+                    <p className="text-fg-dim">Example only, not a real request: this is what the inspector shows for each request sent to your URL</p>
+                    <p className="mt-2 break-all font-semibold">
+                      <span className="mr-2 border border-line px-1.5">POST</span>/h/your-slug/hello
+                    </p>
+                    <dl className="mt-2 grid grid-cols-2 gap-x-4 gap-y-1 text-[11.5px]">
+                      <div><dt className="text-fg-dim">received</dt><dd>time and how long ago</dd></div>
+                      <div><dt className="text-fg-dim">size</dt><dd>body size in bytes</dd></div>
+                      <div className="min-w-0"><dt className="text-fg-dim">content-type</dt><dd className="truncate">application/json</dd></div>
+                      <div><dt className="text-fg-dim">source ip</dt><dd>the sender&apos;s address</dd></div>
+                    </dl>
+                    <p className="mt-2 text-fg-dim">Headers: every header sent, secrets masked until you reveal them</p>
+                    <p className="mt-2 text-fg-dim">Body</p>
+                    <pre className="overflow-x-auto whitespace-pre-wrap break-words">{`{"event":"ping","ok":true}`}</pre>
+                    <p className="mt-2 text-fg-dim">Then: copy as cURL, or replay it to a URL you verified.</p>
+                  </div>
                   <div className="mt-4 border border-line bg-bg p-3">
                     <p className="g-cap text-fg-dim">Then send your first test</p>
                     <pre className="mt-2 overflow-x-auto font-mono text-[12px] leading-[18px]">
@@ -122,14 +138,6 @@ export default function Home() {
                     <p className="mt-2 font-mono text-[12px] leading-[18px] text-fg-dim">
                       After you click, the next screen shows your real capture URL (with a copy button) and a ready-to-copy curl command. It waits live for the first request, then shows its method, headers and body.
                     </p>
-                  </div>
-                  <div data-testid="home-sample-capture" className="mt-4 border border-line p-3 font-mono text-[12px] leading-[18px]">
-                    <p className="text-fg-dim">Example only, not a real request: what the inspector shows for each request sent to your URL</p>
-                    <pre className="mt-2 overflow-x-auto whitespace-pre-wrap break-words">{`POST /h/your-slug/hello
-content-type: application/json
-user-agent: (the sender's own)
-
-{"event":"ping","ok":true}`}</pre>
                   </div>
                   <div className="mt-4">
                     <p className="g-cap text-fg-dim">Testing a provider?</p>
