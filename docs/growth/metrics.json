@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:29:30.764Z",
+  "generated_at": "2026-12-15T10:54:15.617Z",
   "product": "gridrinse",
   "sources_tracked_since": "2026-11-23T08:26:00.448Z",
   "accounts_total": 0,
@@ -39,8 +39,8 @@
   },
   "last_1d": {
     "days": 1,
-    "visitors": 9,
-    "pageviews": 9,
+    "visitors": 1,
+    "pageviews": 1,
     "tool_users": 0,
     "tool_runs": 0,
     "pricing_views": 0,
@@ -49,120 +49,38 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 9,
-        "visitors": 9
+        "count": 1,
+        "visitors": 1
       }
     },
     "top_pages": [
       {
-        "path": "/",
-        "views": 3,
-        "visitors": 3
-      },
-      {
-        "path": "/guides/dedupe-strategies",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/guides/fix-excel-dates",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/guides/vlookup-not-matching-spaces",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/templates/etsy-seller-profit-tracker",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/tools/remove-duplicates-ignore-case-csv",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/tools/rename-columns-csv",
+        "path": "/for/crm-imports",
         "views": 1,
         "visitors": 1
       }
     ],
     "sources_available": true,
-    "visits": 9,
+    "visits": 1,
     "bot_pageviews": 0,
     "bot_share": 0,
     "mobile_share": 0,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 9,
-        "visitors": 9
+        "visits": 1,
+        "visitors": 1
       }
     ],
     "top_countries": [
       {
         "country": "CN",
-        "visitors": 3
-      },
-      {
-        "country": "US",
-        "visitors": 3
-      },
-      {
-        "country": "HK",
-        "visitors": 1
-      },
-      {
-        "country": "IN",
-        "visitors": 1
-      },
-      {
-        "country": "SG",
         "visitors": 1
       }
     ],
     "top_landing_pages": [
       {
-        "path": "/",
-        "visits": 3,
-        "visitors": 3,
-        "top_referrer": null
-      },
-      {
-        "path": "/guides/dedupe-strategies",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/guides/fix-excel-dates",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/guides/vlookup-not-matching-spaces",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/templates/etsy-seller-profit-tracker",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools/remove-duplicates-ignore-case-csv",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools/rename-columns-csv",
+        "path": "/for/crm-imports",
         "visits": 1,
         "visitors": 1,
         "top_referrer": null
@@ -172,8 +90,8 @@
   },
   "last_7d": {
     "days": 7,
-    "visitors": 13,
-    "pageviews": 29,
+    "visitors": 19,
+    "pageviews": 35,
     "tool_users": 0,
     "tool_runs": 0,
     "pricing_views": 0,
@@ -182,15 +100,15 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 29,
-        "visitors": 13
+        "count": 35,
+        "visitors": 19
       }
     },
     "top_pages": [
       {
         "path": "/",
-        "views": 5,
-        "visitors": 5
+        "views": 6,
+        "visitors": 6
       },
       {
         "path": "/tools/clean-numbers-csv",
@@ -201,6 +119,21 @@
         "path": "/tools/rename-columns-csv",
         "views": 2,
         "visitors": 2
+      },
+      {
+        "path": "/guides",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/guides/csv-encoding-excel",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/guides/dedupe-strategies",
+        "views": 1,
+        "visitors": 1
       },
       {
         "path": "/guides/fix-excel-dates",
@@ -218,12 +151,22 @@
         "visitors": 1
       },
       {
+        "path": "/help/getting-help",
+        "views": 1,
+        "visitors": 1
+      },
+      {
         "path": "/how-it-works",
         "views": 1,
         "visitors": 1
       },
       {
         "path": "/privacy",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/templates/annual-budget-planner",
         "views": 1,
         "visitors": 1
       },
@@ -293,44 +236,40 @@
         "visitors": 1
       },
       {
-        "path": "/guides/csv-encoding-excel",
+        "path": "/for/bookkeeping-exports",
         "views": 1,
         "visitors": 1
       },
       {
-        "path": "/guides/dedupe-strategies",
+        "path": "/for/crm-imports",
         "views": 1,
         "visitors": 1
       }
     ],
     "sources_available": true,
-    "visits": 29,
+    "visits": 35,
     "bot_pageviews": 0,
     "bot_share": 0,
-    "mobile_share": 0.154,
+    "mobile_share": 0.105,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 29,
-        "visitors": 13
+        "visits": 35,
+        "visitors": 19
       }
     ],
     "top_countries": [
+      {
+        "country": "CN",
+        "visitors": 7
+      },
       {
         "country": "US",
         "visitors": 5
       },
       {
-        "country": "CN",
-        "visitors": 3
-      },
-      {
         "country": "HK",
-        "visitors": 1
-      },
-      {
-        "country": "BD",
-        "visitors": 1
+        "visitors": 3
       },
       {
         "country": "NL",
@@ -347,13 +286,17 @@
       {
         "country": "GB",
         "visitors": 1
+      },
+      {
+        "country": "BD",
+        "visitors": 1
       }
     ],
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 5,
-        "visitors": 5,
+        "visits": 6,
+        "visitors": 6,
         "top_referrer": null
       },
       {
@@ -366,6 +309,24 @@
         "path": "/tools/rename-columns-csv",
         "visits": 2,
         "visitors": 2,
+        "top_referrer": null
+      },
+      {
+        "path": "/guides",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/guides/csv-encoding-excel",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/guides/dedupe-strategies",
+        "visits": 1,
+        "visitors": 1,
         "top_referrer": null
       },
       {
@@ -387,6 +348,12 @@
         "top_referrer": null
       },
       {
+        "path": "/help/getting-help",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
         "path": "/how-it-works",
         "visits": 1,
         "visitors": 1,
@@ -394,6 +361,12 @@
       },
       {
         "path": "/privacy",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/templates/annual-budget-planner",
         "visits": 1,
         "visitors": 1,
         "top_referrer": null
@@ -439,44 +412,14 @@
         "visits": 1,
         "visitors": 1,
         "top_referrer": null
-      },
-      {
-        "path": "/tools/find-replace-csv",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools/fix-dates-csv",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools/merge-csv-files",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools/remove-columns-csv",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools/remove-duplicates-ignore-case-csv",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
       }
     ],
     "utm_campaigns": []
   },
   "last_30d": {
     "days": 30,
-    "visitors": 103,
-    "pageviews": 206,
+    "visitors": 97,
+    "pageviews": 200,
     "tool_users": 8,
     "tool_runs": 9,
     "pricing_views": 16,
@@ -485,8 +428,8 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 206,
-        "visitors": 103
+        "count": 200,
+        "visitors": 97
       },
       "signup_started": {
         "count": 5,
@@ -500,8 +443,8 @@
     "top_pages": [
       {
         "path": "/",
-        "views": 108,
-        "visitors": 79
+        "views": 97,
+        "visitors": 68
       },
       {
         "path": "/pricing",
@@ -519,6 +462,11 @@
         "visitors": 3
       },
       {
+        "path": "/guides",
+        "views": 6,
+        "visitors": 3
+      },
+      {
         "path": "/signup",
         "views": 5,
         "visitors": 2
@@ -532,11 +480,6 @@
         "path": "/help",
         "views": 5,
         "visitors": 3
-      },
-      {
-        "path": "/guides",
-        "views": 5,
-        "visitors": 2
       },
       {
         "path": "/tools",
@@ -589,6 +532,26 @@
         "visitors": 2
       },
       {
+        "path": "/templates/annual-budget-planner",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/templates/etsy-seller-profit-tracker",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/terms",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/guides/fix-excel-dates",
+        "views": 1,
+        "visitors": 1
+      },
+      {
         "path": "/tools/clean-csv-headers",
         "views": 1,
         "visitors": 1
@@ -619,12 +582,12 @@
         "visitors": 1
       },
       {
-        "path": "/for/ecommerce-exports",
+        "path": "/for/bookkeeping-exports",
         "views": 1,
         "visitors": 1
       },
       {
-        "path": "/guides/vlookup-not-matching-spaces",
+        "path": "/for/ecommerce-exports",
         "views": 1,
         "visitors": 1
       },
@@ -634,17 +597,17 @@
         "visitors": 1
       },
       {
-        "path": "/guides/fix-excel-dates",
+        "path": "/help/getting-help",
         "views": 1,
         "visitors": 1
       },
       {
-        "path": "/templates/etsy-seller-profit-tracker",
+        "path": "/for/crm-imports",
         "views": 1,
         "visitors": 1
       },
       {
-        "path": "/terms",
+        "path": "/guides/vlookup-not-matching-spaces",
         "views": 1,
         "visitors": 1
       },
@@ -655,15 +618,15 @@
       }
     ],
     "sources_available": true,
-    "visits": 79,
+    "visits": 85,
     "bot_pageviews": 31,
-    "bot_share": 0.131,
-    "mobile_share": 0.471,
+    "bot_share": 0.134,
+    "mobile_share": 0.421,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 77,
-        "visitors": 49
+        "visits": 83,
+        "visitors": 55
       },
       {
         "host": "google.com",
@@ -674,7 +637,7 @@
     "top_countries": [
       {
         "country": "(unknown)",
-        "visitors": 53
+        "visitors": 41
       },
       {
         "country": "US",
@@ -682,6 +645,10 @@
       },
       {
         "country": "CN",
+        "visitors": 8
+      },
+      {
+        "country": "HK",
         "visitors": 4
       },
       {
@@ -689,15 +656,11 @@
         "visitors": 2
       },
       {
-        "country": "HK",
-        "visitors": 2
-      },
-      {
         "country": "IN",
         "visitors": 2
       },
       {
-        "country": "SG",
+        "country": "FR",
         "visitors": 1
       },
       {
@@ -717,7 +680,7 @@
         "visitors": 1
       },
       {
-        "country": "FR",
+        "country": "SG",
         "visitors": 1
       },
       {
@@ -728,8 +691,8 @@
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 37,
-        "visitors": 32,
+        "visits": 38,
+        "visitors": 33,
         "top_referrer": null
       },
       {
@@ -751,9 +714,21 @@
         "top_referrer": null
       },
       {
+        "path": "/tools/rename-columns-csv",
+        "visits": 2,
+        "visitors": 2,
+        "top_referrer": null
+      },
+      {
         "path": "/guides/csv-encoding-excel",
         "visits": 2,
         "visitors": 2,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/clean-numbers-csv",
+        "visits": 2,
+        "visitors": 1,
         "top_referrer": null
       },
       {
@@ -769,14 +744,32 @@
         "top_referrer": null
       },
       {
-        "path": "/tools/rename-columns-csv",
-        "visits": 2,
-        "visitors": 2,
+        "path": "/how-it-works",
+        "visits": 1,
+        "visitors": 1,
         "top_referrer": null
       },
       {
-        "path": "/tools/clean-numbers-csv",
-        "visits": 2,
+        "path": "/privacy",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/templates",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": "google.com"
+      },
+      {
+        "path": "/templates/annual-budget-planner",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/templates/etsy-seller-profit-tracker",
+        "visits": 1,
         "visitors": 1,
         "top_referrer": null
       },
@@ -812,36 +805,6 @@
       },
       {
         "path": "/tools/excel-to-csv",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools/find-replace-csv",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools/remove-columns-csv",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools/remove-duplicates-ignore-case-csv",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools/split-column-csv",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/for/ecommerce-exports",
         "visits": 1,
         "visitors": 1,
         "top_referrer": null

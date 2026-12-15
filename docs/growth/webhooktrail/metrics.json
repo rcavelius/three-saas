@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:29:34.017Z",
+  "generated_at": "2026-12-15T10:54:20.079Z",
   "product": "webhooktrail",
   "sources_tracked_since": "2026-11-23T08:26:02.921Z",
   "accounts_total": 0,
@@ -51,8 +51,8 @@
     "top_pages": [],
     "sources_available": true,
     "visits": 0,
-    "bot_pageviews": 0,
-    "bot_share": null,
+    "bot_pageviews": 63,
+    "bot_share": 1,
     "mobile_share": null,
     "top_referrers": [],
     "top_countries": [],
@@ -99,8 +99,8 @@
     ],
     "sources_available": true,
     "visits": 11,
-    "bot_pageviews": 0,
-    "bot_share": 0,
+    "bot_pageviews": 63,
+    "bot_share": 0.851,
     "mobile_share": 0.273,
     "top_referrers": [
       {
@@ -230,8 +230,8 @@
     ],
     "sources_available": true,
     "visits": 35,
-    "bot_pageviews": 13,
-    "bot_share": 0.241,
+    "bot_pageviews": 76,
+    "bot_share": 0.65,
     "mobile_share": 0.357,
     "top_referrers": [
       {
