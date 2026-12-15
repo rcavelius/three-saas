@@ -74,3 +74,10 @@ describe("newest guides name the create-a-test-URL action in tool links", () => 
     });
   }
 });
+
+describe("older guides link the replay tool page", () => {
+  it("Intercom guide links /tools/replay-webhook", () => {
+    const src = readFileSync(join(__dirname, "verify-intercom-webhook-signatures", "page.tsx"), "utf8");
+    expect(src).toContain("/tools/replay-webhook");
+  });
+});

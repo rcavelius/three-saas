@@ -62,7 +62,8 @@ function verifyIntercom(rawBody: Buffer, header: string | undefined, clientSecre
         </li>
         <li>
           <strong>Retries.</strong> Intercom can resend deliveries that fail, per its documentation, so make your handler idempotent.
-          The <Link href="/guides/test-webhook-retries-with-replay">replay guide</Link> shows how to test that.
+          The <Link href="/guides/test-webhook-retries-with-replay">replay guide</Link> shows how to test that, and the{" "}
+          <Link href="/tools/replay-webhook">replay webhook tool page</Link> explains what replay does.
         </li>
       </ul>
       <h2>Inspecting a real request</h2>

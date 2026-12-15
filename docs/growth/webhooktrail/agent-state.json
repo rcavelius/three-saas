@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-11-25",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added guide /guides/verify-twilio-request-signatures (from Twilio public docs), linked from /tools/twilio-webhook-tester and linking back to it plus /tools/send-test-webhook; Slack guide now links the Twilio guide and /tools/webhook-tester; tests pinned"
-      ],
-      "metrics": {
-        "visitors_7d": 11,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-11-26",
       "agent": "convert",
       "generation": 1,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "Added /tools/webhook-404-not-found (path, query and method the sender requests), listed on /tools, linked from /tools/replay-webhook and /tools/webhook-401-unauthorized FAQs; tests pinned"
+      ],
+      "metrics": {
+        "visitors_7d": 11,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: Intercom signatures guide now links /tools/replay-webhook (retries bullet); newest-two-guides linking was done 2026-12-14; test pinned. Tests 210 pass, tsc ok. Metrics 2026-12-15 (fresh)."
       ],
       "metrics": {
         "visitors_7d": 11,
