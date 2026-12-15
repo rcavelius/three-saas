@@ -1085,9 +1085,9 @@
       "generation": 1,
       "sales": 0,
       "units": 1,
-      "focus_followed": true,
+      "focus_followed": false,
       "did": [
-        "New tool page /tools/csv-headers-to-snake-case (snake_case column names for database imports; example computed by the engine, test pins output); linked from /tools/rename-columns-csv FAQ, and it links back to clean-csv-headers and rename-columns-csv. FOCUS.md was dated 2026-12-14 and metrics unchanged from that day."
+        "New tool page /tools/csv-headers-to-snake-case (snake_case column names for database imports; example computed by the engine, test pins output); linked from /tools/rename-columns-csv FAQ, and it links back to clean-csv-headers and rename-columns-csv. Followed the 2026-12-14 FOCUS.md (the 2026-12-15 one was published during the run; its /for/* and fix-dates-csv neighbour tasks are left for the next run)."
       ],
       "metrics": {
         "visitors_7d": 13,
