@@ -17,24 +17,6 @@
   ],
   "log": [
     {
-      "date": "2026-11-25",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Homepage: labelled before/after example (made-up rows, computed by the engine) between the hero and the cleaner, with a 'Try it on your file' link to /tools/remove-duplicates-csv"
-      ],
-      "metrics": {
-        "visitors_7d": 43,
-        "tool_users_7d": 3,
-        "pricing_views_7d": 7,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-11-26",
       "agent": "pages",
       "generation": 1,
@@ -1088,6 +1070,24 @@
       "focus_followed": true,
       "did": [
         "/for/* pages (bookkeeping-exports, ecommerce-exports, crm-imports): the two tool links now read 'Try it on your file, free: <tool> (try it on your file, free)' (shared template in app/for/[slug]/page.tsx)"
+      ],
+      "metrics": {
+        "visitors_7d": 19,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "/for/* pages (crm-imports, bookkeeping-exports, ecommerce-exports): the free try-it line with both tool links moved from under the example tables to right after the intro, with 'no sign-up' and the browser-only note; stacks on phone width (wrapping paragraph)"
       ],
       "metrics": {
         "visitors_7d": 19,

@@ -77,6 +77,20 @@ export default async function AudiencePage({ params }: { params: Promise<{ slug:
     <article>
       <PageHero eyebrow={a.label} title={a.title}>
         <p>{a.summary}</p>
+        {tools.length ? (
+          <p className="mt-5 text-[16px] font-medium text-ink-2">
+            Try it on your file, free, no sign-up:{" "}
+            {tools.map((t, i) => (
+              <span key={t.slug}>
+                {i > 0 ? " · " : ""}
+                <Link href={`/tools/${t.slug}`} className="font-bold underline decoration-2 underline-offset-4">
+                  {t.label}
+                </Link>
+              </span>
+            ))}
+            . Each runs in your browser; your file is not uploaded.
+          </p>
+        ) : null}
         <div className="mt-7 flex flex-wrap gap-4">
           {tools[0] ? (
             <Link href={`/tools/${tools[0].slug}`} className="btn-pop">
@@ -98,22 +112,6 @@ export default async function AudiencePage({ params }: { params: Promise<{ slug:
         <Table rows={a.example.after} label="After" />
         <figcaption className="text-[15px] font-medium text-ink-2">{a.example.caption}</figcaption>
       </figure>
-
-      {tools.length ? (
-        <p className="mt-8 text-[16px] font-medium text-ink-2">
-          Try it on your file, free:{" "}
-          {tools.map((t, i) => (
-            <span key={t.slug}>
-              {i > 0 ? " · " : ""}
-              <Link href={`/tools/${t.slug}`} className="font-bold underline decoration-2 underline-offset-4">
-                {t.label}
-              </Link>
-              {" "}(try it on your file, free)
-            </span>
-          ))}
-          . Each runs in your browser.
-        </p>
-      ) : null}
 
       <div className="prose-doc card-pop mt-10 px-5 py-4 text-[17px] sm:px-8 sm:py-6">{a.body}</div>
 
