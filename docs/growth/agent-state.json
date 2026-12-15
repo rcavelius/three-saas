@@ -18,25 +18,6 @@
   "log": [
     {
       "date": "2026-11-25",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "New tool page /tools/remove-duplicates-excel-xlsx (dedupe an .xlsx/.xls without Excel, save as .xlsx) with pinned test; linked from every tool page and /tools",
-        "/tools/remove-duplicates-csv: labelled before/after example table now sits right under the sample box, above the drop box (copy only)"
-      ],
-      "metrics": {
-        "visitors_7d": 48,
-        "tool_users_7d": 3,
-        "pricing_views_7d": 7,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-25",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1089,6 +1070,24 @@
       "focus_followed": true,
       "did": [
         "Guides fix-excel-dates, vlookup-not-matching-spaces, dedupe-strategies: try-it line right after the intro now reads 'Try it on your file, free, no account' (csv-encoding-excel already did); all four link matching tool pages"
+      ],
+      "metrics": {
+        "visitors_7d": 13,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New tool page /tools/csv-headers-to-snake-case (snake_case column names for database imports; example computed by the engine, test pins output); linked from /tools/rename-columns-csv FAQ, and it links back to clean-csv-headers and rename-columns-csv. FOCUS.md was dated 2026-12-14 and metrics unchanged from that day."
       ],
       "metrics": {
         "visitors_7d": 13,

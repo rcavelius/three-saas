@@ -96,6 +96,12 @@ describe("tool landing pages", () => {
     expect(r.rows[0]).toEqual(["Ann Lee", "ann@example.com", "555-0101"]);
   });
 
+  it("snake_case headers become database-style names", () => {
+    const r = ex("csv-headers-to-snake-case").after;
+    expect(r.columns).toEqual(["order_id", "customer_e_mail", "ship_to_city", "total", "order_date"]);
+    expect(r.rows[0]).toEqual(["1001", "ann@example.com", "Austin", "40.00", "2024-01-17"]);
+  });
+
   it("reorder puts Name and Email first and keeps the rest in order", () => {
     const r = ex("reorder-columns-csv").after;
     expect(r.columns).toEqual(["Name", "Email", "Notes", "Amount"]);

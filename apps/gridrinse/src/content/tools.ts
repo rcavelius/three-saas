@@ -458,6 +458,7 @@ export const TOOLS: ToolPage[] = [
       { q: "What if the new name already exists?", a: "The renamed column gets a _2 suffix so every column name stays unique, and you see a warning in the review." },
       { q: "What happens to columns I don't list when reordering?", a: "They follow the listed columns in their current order. Nothing is removed; use \"Drop columns\" for that." },
       { q: "Is my data changed?", a: "No. Only the header names and the column order change; the cells stay as they are." },
+      { q: "Do I need snake_case names for a database?", a: "Then see the page on converting column names to snake_case (/tools/csv-headers-to-snake-case)." },
       { q: "Do I only need to change the order?", a: "Then see the page on moving columns to the front (/tools/reorder-columns-csv). To tidy header text, see the page on cleaning headers (/tools/clean-csv-headers)." },
     ],
   },
@@ -898,6 +899,32 @@ export const TOOLS: ToolPage[] = [
       { q: "Can I fix the number of decimals at the same time?", a: "Yes. Set the decimals in the same step. See the page on rounding numbers (/tools/round-numbers-csv)." },
     ],
     guide: { href: "/guides/percentages-import-as-text-or-wrong-value", label: "Guide: percentages that import as text or the wrong value" },
+  },
+  {
+    slug: "csv-headers-to-snake-case",
+    title: "Convert CSV column names to snake_case for a database import (free)",
+    h1: "Convert CSV column names to snake_case",
+    description:
+      "Turn headers like Order ID and Ship-To City into order_id and ship_to_city before a database or API import. Free, in your browser, your file is never uploaded.",
+    intro:
+      "Database and API imports usually want lower-case column names with underscores and no spaces or symbols. GridRinse rewrites every header in snake_case, names blank headers and adds a _2 suffix to clashes, and shows the new header row before you download.",
+    stepName: "Tidy column headers",
+    howTo: [
+      "Choose your file above (or try the sample).",
+      "Open the step \"Tidy column headers\" and pick the style snake_case.",
+      "Check the new header row in the review, then download.",
+    ],
+    example: {
+      input: { columns: ["Order ID", "Customer E-mail", "Ship-To City", "Total ($)", " Order Date "], rows: [["1001", "ann@example.com", "Austin", "40.00", "2024-01-17"], ["1002", "sam@example.com", "Denver", "15.50", "2024-02-03"]] },
+      steps: [makeStep({ type: "normalizeHeaders", style: "snake" })],
+      note: "The headers become order_id, customer_e_mail, ship_to_city, total and order_date. Symbols such as - and ($) are dropped; the rows below are not changed.",
+    },
+    faq: [
+      { q: "What happens to symbols and accents in a header?", a: "Anything that is not a letter or a digit becomes a word break, so Ship-To City turns into ship_to_city and a trailing ($) is dropped. Letters with accents are kept." },
+      { q: "What if two headers end up with the same name?", a: "The second one gets a _2 suffix, and blank headers get a name like column_4, so every column name is unique." },
+      { q: "Do I want lower case with spaces, or Title Case instead?", a: "The same step also offers Title Case and lower case. See the page on cleaning headers (/tools/clean-csv-headers)." },
+      { q: "Can I choose my own names?", a: "Yes. Add \"Rename columns\" to type the exact names an import template expects. See the page on renaming columns (/tools/rename-columns-csv)." },
+    ],
   },
 ];
 
