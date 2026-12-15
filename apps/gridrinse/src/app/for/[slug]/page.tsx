@@ -101,13 +101,14 @@ export default async function AudiencePage({ params }: { params: Promise<{ slug:
 
       {tools.length ? (
         <p className="mt-8 text-[16px] font-medium text-ink-2">
-          Free tool pages for this:{" "}
+          Try it on your file, free:{" "}
           {tools.map((t, i) => (
             <span key={t.slug}>
               {i > 0 ? " · " : ""}
               <Link href={`/tools/${t.slug}`} className="font-bold underline decoration-2 underline-offset-4">
                 {t.label}
               </Link>
+              {" "}(try it on your file, free)
             </span>
           ))}
           . Each runs in your browser.
