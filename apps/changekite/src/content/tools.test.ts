@@ -340,6 +340,18 @@ describe("tool landing pages", () => {
     expect(copy(t)).toContain("first three child sitemaps");
   });
 
+  it("robots.txt server error page matches the robots check", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/site.ts"), "utf8");
+    expect(c).toMatch(/id: "robots-server-error",\s+check: "robots",\s+severity: "critical"/);
+    expect(c).toContain("robots.status >= 500");
+    expect(c).toMatch(/id: "robots-missing",\s+check: "robots",\s+severity: "notice"/);
+    const t = TOOLS.find((x) => x.slug === "robots-txt-server-error-checker")!;
+    expect(t.checks).toEqual(["robots"]);
+    expect(t.rules).toEqual(["robots-server-error"]);
+    expect(copy(t)).toContain("critical");
+    expect(TOOLS.find((x) => x.slug === "robots-txt-sitemap-line-checker")?.guide?.href).toBe("/tools/robots-txt-server-error-checker");
+  });
+
   it("localhost links page matches the external links check", () => {
     const c = readFileSync(join(src, "lib/scanner/checks/links.ts"), "utf8");
     expect(c).toMatch(/id: "external-link-private",\s+check: "external-links",\s+severity: "notice"/);

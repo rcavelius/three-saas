@@ -637,6 +637,7 @@ export const TOOLS: ToolPage[] = [
       { q: "What does ChangeKite tell me to add?", a: "A line like Sitemap: https://yoursite/sitemap.xml in robots.txt, so every crawler can find the sitemap." },
       { q: "Does ChangeKite also check the sitemap itself?", a: "Yes. The sitemap check looks for a missing, invalid or empty sitemap, and for URLs in it that point to another host." },
     ],
+    guide: { href: "/tools/robots-txt-server-error-checker", label: "Also check that robots.txt does not return a server error" },
   },
   {
     slug: "missing-page-title-checker",
@@ -775,6 +776,29 @@ export const TOOLS: ToolPage[] = [
       { q: "Does it also check for a missing robots.txt or Sitemap line?", a: "Yes. The same Robots.txt check reports a missing file as a notice and a robots.txt with no Sitemap: line as a notice." },
     ],
     guide: { href: "/guides/robots-txt-blocking-search-engines", label: "Guide: robots.txt blocking search engines" },
+  },
+  {
+    slug: "robots-txt-server-error-checker",
+    title: "robots.txt returns a 5xx error? Free robots.txt server error checker",
+    h1: "robots.txt that returns a server error",
+    description:
+      "Find out whether your robots.txt answers with a 5xx server error, which Google reads as do not crawl anything. Free scan, no account needed; reported as critical.",
+    intro:
+      "When /robots.txt answers with a 5xx error, Google treats it as a reason not to crawl the site until the file can be read again. ChangeKite requests your robots.txt on every scan and, if the status is 500 or above, reports \u201crobots.txt returns a server error\u201d as critical with the status code.",
+    checks: ["robots"],
+    rules: ["robots-server-error"],
+    howTo: [
+      "Enter your homepage above and run the scan.",
+      "Open robots.txt in the report and look for the critical finding that robots.txt returns a server error: it shows the status code.",
+      "Make /robots.txt answer 200 with your rules, or 404 if you have no file. Check the server or plugin that generates it.",
+      "Scan again to confirm the finding is gone.",
+    ],
+    faq: [
+      { q: "Why is it critical?", a: "Google treats a 5xx robots.txt as do not crawl anything, so a broken file can stall crawling of the whole site until it is fixed." },
+      { q: "Is a missing robots.txt the same problem?", a: "No. A missing file (404) is only a notice, because crawlers then assume everything may be crawled. Only a server error is critical." },
+      { q: "What if the error is temporary?", a: "The report shows the status at the time of the scan, so scan again after a fix or a restart. Monitoring on a paid plan re-scans on a schedule and emails you when a site changes." },
+    ],
+    guide: { href: "/tools/robots-txt-checker", label: "Run the full robots.txt check" },
   },
   {
     slug: "form-submits-to-http-checker",

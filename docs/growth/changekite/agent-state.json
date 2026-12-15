@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-11-25",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added /tools/sitemap-urls-redirect-or-404-checker (claims pinned in tools.test.ts; page cap raised 15->16). Scan form already sits at the top of every tool page, so no CTA change needed."
-      ],
-      "metrics": {
-        "visitors_7d": 11,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 1,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-25",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -106,7 +88,7 @@
       "units": 1,
       "focus_followed": true,
       "did": [
-        "Homepage hero chip now reads 'Free website health scan \u00b7 no signup' so the no-account promise sits above the scan form at phone width; copy only (Scanner already offers no-account scans)"
+        "Homepage hero chip now reads 'Free website health scan · no signup' so the no-account promise sits above the scan form at phone width; copy only (Scanner already offers no-account scans)"
       ],
       "metrics": {
         "visitors_7d": 16,
@@ -1083,6 +1065,24 @@
       ],
       "metrics": {
         "visitors_7d": 13,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New /tools/robots-txt-server-error-checker (robots-server-error, critical), linked from robots-txt-sitemap-line-checker; test pinned. Tests 161 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 5,
         "tool_users_7d": 0,
         "pricing_views_7d": 0,
         "checkout_starts_7d": 0,
