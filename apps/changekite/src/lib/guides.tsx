@@ -147,7 +147,7 @@ export const GUIDES: Guide[] = [
         <ul>
           <li>Rules match by path prefix: <code>Disallow: /p</code> also blocks <code>/products</code> and <code>/pricing</code>.</li>
           <li>A crawler obeys only the most specific group that names it; a separate <code>User-agent: Googlebot</code> group replaces the <code>*</code> rules for Google.</li>
-          <li>A robots.txt that answers 5xx can make crawlers treat the whole site as off-limits until it recovers.</li>
+          <li>A robots.txt that answers 5xx can make crawlers treat the whole site as off-limits until it recovers; see <Link href="/guides/robots-txt-server-error">robots.txt returns a server error</Link> or try the <Link href="/tools/robots-txt-server-error-checker">robots.txt server error checker</Link>.</li>
           <li>List your sitemap with a <code>Sitemap:</code> line so crawlers find it.</li>
         </ul>
         <p>
@@ -782,6 +782,48 @@ export const GUIDES: Guide[] = [
           <Link href="/guides/wrong-canonical-tag">wrong canonical tag</Link>. To run step 1 now, scan with the{" "}
           <Link href="/tools/noindex-canonical-conflict-checker">noindex and canonical conflict checker</Link> or the{" "}
           <Link href="/tools/canonical-tag-checker">canonical tag checker</Link>, then scan again after the fix (step 4).
+        </p>
+      </>
+    ),
+  },
+  {
+    slug: "robots-txt-server-error",
+    title: "robots.txt returns a 5xx server error: why Google may stop crawling and how to fix it",
+    description: "What the critical \u201crobots.txt returns a server error\u201d finding in a ChangeKite report means, why a 5xx robots.txt is worse than a missing one, and how to fix it.",
+    updated: "2026-12-15",
+    steps: [
+      { name: "Scan your site", text: "Enter your homepage in the free scan, no account needed, and open the robots.txt section of the report." },
+      { name: "Read the status code", text: "The critical finding shows the status code your /robots.txt returned, 500 or above." },
+      { name: "Make robots.txt answer normally", text: "Make /robots.txt return 200 with your rules, or 404 if you have no file. Check the server, plugin or app that generates it." },
+      { name: "Scan again", text: "Run the scan again and confirm the finding is gone." },
+    ],
+    body: (
+      <>
+        <p>
+          Start with the <Link href="/#scan">free scan</Link> (no account needed) or look at the <Link href="/sample-report">sample report</Link> first.
+          A ChangeKite report can say &ldquo;robots.txt returns a server error&rdquo; followed by a status code such as 500 or 503.
+        </p>
+        <h2>Why it is critical</h2>
+        <p>
+          ChangeKite requests your robots.txt on every scan. If the status is 500 or above, it reports a critical finding, because Google treats a 5xx
+          robots.txt as &ldquo;do not crawl anything&rdquo;. Crawling can stall for the whole site until the file can be read again.
+        </p>
+        <h2>A server error is not the same as a missing file</h2>
+        <ul>
+          <li>No robots.txt (404): reported only as a notice, because crawlers then assume everything may be crawled.</li>
+          <li>robots.txt with a 5xx status: reported as critical, and ChangeKite stops there without reading any rules.</li>
+        </ul>
+        <h2>How to fix it</h2>
+        <ul>
+          <li>Make /robots.txt return 200 with your rules, or 404 if you have none.</li>
+          <li>Check what generates the file: a plugin, a framework route or a server rule that fails on that path.</li>
+          <li>The report shows the status at the time of the scan, so scan again after a fix or a restart.</li>
+        </ul>
+        <p>
+          To run step 1 now, scan with the <Link href="/tools/robots-txt-server-error-checker">robots.txt server error checker</Link>, then scan again
+          after the fix (step 4). A site-wide block is a different problem; see{" "}
+          <Link href="/guides/robots-txt-blocking-search-engines">is robots.txt blocking your whole site?</Link> and{" "}
+          <Link href="/guides/robots-txt-no-sitemap-line">robots.txt does not reference a sitemap</Link>.
         </p>
       </>
     ),
