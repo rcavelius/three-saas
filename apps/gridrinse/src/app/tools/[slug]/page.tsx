@@ -156,6 +156,15 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
               </>
             )}
             <Link href="/pricing" className="font-semibold underline underline-offset-2">compare plans</Link>.
+            {(t.slug === "remove-duplicates-csv" || t.slug === "rename-columns-csv") && (
+              <>
+                {" "}
+                {t.slug === "remove-duplicates-csv"
+                  ? "Finding the duplicates and seeing the removed rows is free at any size the preview handles."
+                  : "Seeing the renamed columns on your own file is free, with no account."}{" "}
+                You only need a plan when you want to download more than the free limit, or run a bigger file or many files at once.
+              </>
+            )}
           </p>
         );
       })()}
