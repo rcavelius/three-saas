@@ -134,6 +134,11 @@ describe("tool landing pages", () => {
     expect(page).toContain("One click, no account needed: the next screen shows your capture URL");
     expect(page).toContain('"tool-cta"');
     expect(page).toContain("Replaying it later needs an account.");
+    // The replay page shows an example of the replay history, using the real panel's columns and statuses.
+    expect(page).toContain('data-testid="replay-example"');
+    const panel = src("../components/inspector/ReplayPanel.tsx");
+    for (const w of ["destination", "try", "result", "Replay history (audit)", "delivered", "failed"]) expect(panel).toContain(w);
+    expect(page.indexOf('data-testid="replay-example"')).toBeGreaterThan(page.indexOf("<p>{t.intro}</p>"));
     expect(page.match(/<CreateEndpointButton \/>/g)?.length).toBe(1);
     expect(src("../components/CreateEndpointButton.tsx")).toContain('"/api/endpoints"');
     for (const slug of ["linear-webhook-tester", "intercom-webhook-tester", "hubspot-webhook-tester", "postmark-webhook-tester"]) {

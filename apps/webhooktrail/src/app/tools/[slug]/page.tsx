@@ -53,6 +53,40 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
               </p>
             </div>
             <p>{t.intro}</p>
+            {paidOnly && (
+              <div data-testid="replay-example" className="mt-4 border border-line p-3 font-mono text-[12px] leading-[18px]">
+                <p className="text-fg-dim">Example only, not a real request: a captured delivery, replayed to your verified destination with 3 attempts</p>
+                <pre className="mt-2 overflow-x-auto whitespace-pre-wrap break-words">{`POST /h/your-slug
+content-type: application/json
+
+{"event":"order.paid","id":"evt_123"}`}</pre>
+                <p className="mt-3 text-fg-dim">Replay history (audit): what the inspector then lists for each attempt</p>
+                <div className="overflow-x-auto">
+                  <table className="mt-1 w-full min-w-[320px] text-[11.5px]">
+                    <thead>
+                      <tr className="text-left text-fg-dim">
+                        <th className="py-1 pr-3 font-normal">destination</th>
+                        <th className="py-1 pr-3 font-normal">try</th>
+                        <th className="py-1 font-normal">result</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr className="border-t border-line">
+                        <td className="py-1 pr-3 break-all">https://staging.example.com/hooks</td>
+                        <td className="py-1 pr-3">1/3</td>
+                        <td className="py-1 text-err">failed 500</td>
+                      </tr>
+                      <tr className="border-t border-line">
+                        <td className="py-1 pr-3 break-all">https://staging.example.com/hooks</td>
+                        <td className="py-1 pr-3">2/3</td>
+                        <td className="py-1 text-ok">delivered 200</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p className="mt-2 text-fg-dim">The inspector also shows who replayed it, when, and how many milliseconds each attempt took. Retries stop at the first 2xx.</p>
+              </div>
+            )}
             {providerTester && (
               <div data-testid="sample-capture" className="mt-4 border border-line p-3 font-mono text-[12px] leading-[18px]">
                 <p className="text-fg-dim">Example only, not a real request: what the inspector shows for each request sent to your URL</p>
@@ -102,17 +136,6 @@ user-agent: (the sender's own)
               <p className="text-[13px] text-fg-muted">
                 Step 1 is free: create an endpoint above and capture a request, no account needed. To replay it, <Link href="/signup" className="underline">create a free account</Link>, claim the endpoint and verify your destination.
               </p>
-              <div className="border border-line p-3 text-[12px] leading-[18px]">
-                <p className="text-fg-dim">Example only, not a real request</p>
-                <pre className="mt-2 overflow-x-auto whitespace-pre-wrap break-words">{`POST /h/your-slug
-content-type: application/json
-
-{"event":"order.paid","id":"evt_123"}
-
-Replay to https://staging.example.com/hooks
-attempt 1 → 500
-attempt 2 → 200`}</pre>
-              </div>
             </div>
           )}
           </div>
