@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-11-26",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added /tools/zapier-webhook-tester, listed on /tools, tests pinned (tool-count cap raised to 21)"
-      ],
-      "metrics": {
-        "visitors_7d": 12,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-26",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1082,6 +1064,24 @@
       ],
       "metrics": {
         "visitors_7d": 11,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: added /tools/lemon-squeezy-webhook-tester (provider tester clone of the PayPal search-visit intent), listed on /tools and the homepage provider list; tests pinned. Direct link from PayPal page skipped: tool-to-tool links are not allowed by the links test. PayPal CTA already first under headline (pinned). Tests 210 pass, tsc ok. Metrics 2026-12-16 (fresh)."
+      ],
+      "metrics": {
+        "visitors_7d": 9,
         "signup_starts_7d": 0,
         "pricing_views_7d": 0,
         "checkout_starts_7d": 0,

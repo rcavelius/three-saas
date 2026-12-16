@@ -791,6 +791,38 @@ export const TOOLS: ToolPage[] = [
     links: [GUIDE_SIG_MISMATCH, HELP_START, HELP_MASKING, DOCS_CAPTURE],
   },
   {
+    slug: "lemon-squeezy-webhook-tester",
+    title: "Lemon Squeezy webhook tester: inspect order and subscription events",
+    h1: "Lemon Squeezy webhook tester",
+    description:
+      "See what Lemon Squeezy sends: set a WebhookTrail URL as a Lemon Squeezy webhook endpoint and read each order or subscription event's JSON body and headers.",
+    intro:
+      "Lemon Squeezy can send webhooks to a URL you choose as an HTTP POST with a JSON body when events such as orders or subscriptions change, and its public documentation describes an X-Signature header and an X-Event-Name header on each request. Use a WebhookTrail URL as the webhook URL to see exactly what arrives before you write your handler.",
+    feature: "inspector",
+    featureName: "Capture URL and live inspector",
+    howTo: [
+      "Click Create endpoint and copy the capture URL.",
+      "In your Lemon Squeezy store's webhook settings (test mode is a good place to start), add a webhook, paste the capture URL as the callback URL, enter a signing secret and choose the events you want.",
+      "Make a test purchase or change a test subscription, then open the request in the inspector to read the headers and the JSON body.",
+    ],
+    faq: [
+      {
+        q: "Does WebhookTrail verify Lemon Squeezy signatures?",
+        a: FAQ_NO_SIGNATURE_CHECK,
+      },
+      {
+        q: "Can I see the exact JSON Lemon Squeezy sent?",
+        a: "Yes. The JSON body is shown formatted, and the Raw tab shows the exact bytes as received.",
+      },
+      {
+        q: "Is there a Lemon Squeezy integration?",
+        a: "No. WebhookTrail treats Lemon Squeezy like any webhook sender: it records the request as received and does not connect to your Lemon Squeezy account.",
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [GUIDE_SIG_MISMATCH, HELP_START, HELP_MASKING, DOCS_CAPTURE],
+  },
+  {
     slug: "replay-webhook",
     title: "Replay a webhook to your server, once or with retries",
     h1: "Replay a captured webhook",
