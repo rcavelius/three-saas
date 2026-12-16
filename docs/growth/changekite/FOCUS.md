@@ -1,15 +1,16 @@
-# ChangeKite focus — 2026-12-15
-Data: 2026-12-15T10:54:17Z; visitors 7 d 5; visits 7 d 11; paid 0.
+# ChangeKite focus — 2026-12-16
+Data: 2026-12-16T06:41:09Z; visitors 7 d 5; visits 7 d 10; paid 0.
 
 ## Diagnosis
-Money focus. Leak: visitors do not scan. 7 d: 5 visitors, 11 visits, every one landed on / and came direct, 0 tool users; 24 h: 0 visitors. 30 d: 37 visitors, 2 tool uses, 1 paywall shown. Nobody lands on a checker or guide yet, so the homepage is the only door. Sample too small to conclude. Yesterday's angle was phone width, so today is homepage-to-checker links and search long-tail.
+Money focus. Leak: visitors do not scan. 24 h: 0 visitors (1 bot pageview). 7 d: 5 visitors, 10 visits, every one landing on / and "(direct or hidden)"; countries US 3, DE 1, KE 1; 0 tool users, 0 pricing views; mobile 20%, bot share 9.1%. 30 d: 37 visitors, 2 tool users, 1 paywall shown, 0 checkout starts. Nobody lands on tools or guides, so search is not sending anyone yet. Sample far too small to conclude.
 
 ## pages
-1. Add one narrow checker for an issue not yet in /tools (check first, no duplicates), linked from /tools and from a related checker.
+1. One new narrow long-tail checker (a single specific site fault; check /tools first, no duplicates), linked from two related checkers and listed on /tools.
 ## guides
-1. Make each of the two newest guides link two checkers with the scan step named in the link text, and add one link from an older guide to the newest checker.
+1. One new guide for a problem the newest checker catches, with the scan step named and linked; link it from the matching older guide.
+2. Add titles/descriptions that match how people search ("why is my site ...") to the two newest guides if they read like internal names.
 ## convert
-1. On /tools and the checker pages, make the "scan your own site free" step the first thing under the headline, one link, plain wording (copy and links on your own pages only; no pricing or paywall code).
+1. On the homepage, make the sample report link and the scan box sit together on the first screen (check it at phone width, 390 px). Only if it is not already so; otherwise log "no change needed". Own pages only, no pricing code.
 
 ## Don't
-No homepage hero rewording. No phone-width check again (done 2026-12-14). No pricing-page work (off limits). No work on /support pages.
+No more scan-step-first edits on /tools (done 2026-12-15). Nothing on pricing pages.
