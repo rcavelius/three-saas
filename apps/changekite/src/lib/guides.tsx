@@ -538,7 +538,8 @@ export const GUIDES: Guide[] = [
         </p>
         <p>
           Run the <Link href="/tools/external-links-dead-domain-checker">external link checker</Link> on your homepage, or look at the{" "}
-          <Link href="/sample-report">sample report</Link> to see what a finished report looks like.
+          <Link href="/sample-report">sample report</Link> to see what a finished report looks like. Links to localhost or private addresses are
+          reported separately: see <Link href="/guides/links-to-localhost">why your site links to localhost</Link>.
         </p>
       </>
     ),
@@ -824,6 +825,48 @@ export const GUIDES: Guide[] = [
           after the fix (step 4). A site-wide block is a different problem; see{" "}
           <Link href="/guides/robots-txt-blocking-search-engines">is robots.txt blocking your whole site?</Link> and{" "}
           <Link href="/guides/robots-txt-no-sitemap-line">robots.txt does not reference a sitemap</Link>.
+        </p>
+      </>
+    ),
+  },
+  {
+    slug: "links-to-localhost",
+    title: "Why does my site link to localhost or a private IP? How to find and fix those links",
+    description: "A link to http://localhost:3000 or an intranet address works on your machine and nowhere else. What the ChangeKite notice means and how to fix each link.",
+    updated: "2026-12-16",
+    steps: [
+      { name: "Scan your site", text: "Enter your homepage in the free scan, no account needed, and open External links in the report." },
+      { name: "Read the notice", text: "Look for the notice about links to private, local or non-standard addresses. It lists up to six of the addresses it found." },
+      { name: "Replace each link", text: "Use the public https:// address of the page, or remove the link." },
+      { name: "Scan again", text: "Run the scan again and confirm the notice is gone." },
+    ],
+    body: (
+      <>
+        <p>
+          Start with the <Link href="/#scan">free scan</Link> (no account needed) or look at the <Link href="/sample-report">sample report</Link> first.
+          A ChangeKite report can say that some links &ldquo;point to private, local or non-standard addresses&rdquo;.
+        </p>
+        <h2>Why it happens</h2>
+        <p>
+          A link like http://localhost:3000/pricing or an intranet host name works on the computer or network where it was written, so it often
+          slips into content during development and gets published. For visitors it is a dead link.
+        </p>
+        <h2>What ChangeKite does and does not do</h2>
+        <ul>
+          <li>It collects the external links it finds while crawling and lists those that point to localhost, intranet hosts, raw IP addresses or unusual ports.</li>
+          <li>It does not fetch these links for security reasons, so the notice lists the addresses instead of testing them.</li>
+          <li>It is reported as a notice, not a warning.</li>
+        </ul>
+        <h2>How to fix it</h2>
+        <ul>
+          <li>Replace each address with the public https:// address of the page it should point to.</li>
+          <li>If the target is not public, remove the link.</li>
+          <li>Search your templates and editor content for the addresses in the notice, then scan again.</li>
+        </ul>
+        <p>
+          To run step 1 now, scan with the <Link href="/tools/links-to-localhost-checker">localhost links checker</Link>, then scan again after the fix
+          (step 4). Outbound links that fail in other ways are covered in{" "}
+          <Link href="/guides/external-links-dead-domain">outbound links to dead domains or bad certificates</Link>.
         </p>
       </>
     ),

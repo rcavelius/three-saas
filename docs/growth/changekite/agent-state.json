@@ -10,31 +10,13 @@
   "log": [
     {
       "date": "2026-11-26",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added guide /guides/sitemap-urls-redirect-or-404, linking to /tools/sitemap-urls-redirect-or-404-checker and /tools/sitemap-checker; claims checked against checks/site.ts and scan.ts. No sample report exists to link; /guides lists all guides automatically."
-      ],
-      "metrics": {
-        "visitors_7d": 13,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 1,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-26",
       "agent": "convert",
       "generation": 1,
       "sales": 0,
       "units": 1,
       "focus_followed": true,
       "did": [
-        "Homepage hero chip now reads 'Free website health scan \u00b7 no signup' so the no-account promise sits above the scan form at phone width; copy only (Scanner already offers no-account scans)"
+        "Homepage hero chip now reads 'Free website health scan · no signup' so the no-account promise sits above the scan form at phone width; copy only (Scanner already offers no-account scans)"
       ],
       "metrics": {
         "visitors_7d": 16,
@@ -1080,6 +1062,24 @@
       "focus_followed": true,
       "did": [
         "New /tools/external-links-certificate-error-checker (external-link-tls, warning), linked from links-to-localhost-checker and linking to external-links-dead-domain-checker; test pinned. Tests 162 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 5,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New guide /guides/links-to-localhost (scan + sample-report line up top, links /tools/links-to-localhost-checker with scan step named; claims checked against external-link-private in checks/links.ts); linked back from guide external-links-dead-domain. Tests 162 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 5,
