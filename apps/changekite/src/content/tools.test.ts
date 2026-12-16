@@ -366,6 +366,18 @@ describe("tool landing pages", () => {
     expect(TOOLS.find((x) => x.slug === "external-links-dead-domain-checker")?.guide?.href).toBe("/tools/links-to-localhost-checker");
   });
 
+  it("external link certificate page matches the external links check", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/links.ts"), "utf8");
+    expect(c).toMatch(/id: "external-link-tls",\s+check: "external-links",\s+severity: "warning"/);
+    expect(c).toContain('code === "TLS_ERROR"');
+    expect(c).toContain("External link has a certificate problem");
+    const t = TOOLS.find((x) => x.slug === "external-links-certificate-error-checker")!;
+    expect(t.checks).toEqual(["external-links"]);
+    expect(t.rules).toEqual(["external-link-tls"]);
+    expect(copy(t)).toContain("warning");
+    expect(TOOLS.find((x) => x.slug === "links-to-localhost-checker")?.guide?.href).toBe("/tools/external-links-certificate-error-checker");
+  });
+
   it("every tool page and the index are in the sitemap", () => {
     const paths = sitemapPaths({ published: false }).map((p) => p.path);
     expect(paths).toContain("/tools");

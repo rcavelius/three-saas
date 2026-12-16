@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-11-26",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added /tools/website-status-code-checker (claims pinned in tools.test.ts; page cap test raised 16->20). Scan form chips already say Free / No account."
-      ],
-      "metrics": {
-        "visitors_7d": 13,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 1,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-26",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1080,6 +1062,24 @@
       "focus_followed": true,
       "did": [
         "/tools index: first line under the headline is now one link 'Scan your own site free' (to /#scan), no account needed. Checker pages already had the scan form first, so unchanged. Tests 161 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 5,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New /tools/external-links-certificate-error-checker (external-link-tls, warning), linked from links-to-localhost-checker and linking to external-links-dead-domain-checker; test pinned. Tests 162 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 5,

@@ -847,6 +847,29 @@ export const TOOLS: ToolPage[] = [
     guide: { href: "/tools/sitemap-checker", label: "Run the full XML sitemap check" },
   },
   {
+    slug: "external-links-certificate-error-checker",
+    title: "Linking to a site with a bad SSL certificate? Free link checker",
+    h1: "Outbound links to sites with a certificate problem",
+    description:
+      "Find outbound links whose target site fails its TLS certificate check, so visitors get a browser security warning when they click. Free scan, no account needed.",
+    intro:
+      "If a site you link to lets its certificate expire or serves the wrong one, your visitors land on a browser security warning. ChangeKite tries the external links it finds while crawling and reports each one whose TLS connection fails as \u201cExternal link has a certificate problem\u201d, with the error and the page that links to it.",
+    checks: ["external-links"],
+    rules: ["external-link-tls"],
+    howTo: [
+      "Enter your homepage above and run the scan.",
+      "Open External links in the report and look for the warning that an external link has a certificate problem: it names the outbound URL, the error and the page that links to it.",
+      "Link to a working https address, check whether the other site has a new address, or remove the link.",
+      "Scan again to confirm the finding is gone.",
+    ],
+    faq: [
+      { q: "How serious is it?", a: "ChangeKite reports it as a warning, because visitors who click the link see a security warning from their browser." },
+      { q: "Does it check the certificate of my own site?", a: "Yes, separately. The SSL certificate checker covers your own site's certificate and its expiry." },
+      { q: "Does it also find dead domains and 404s on other sites?", a: "Yes. The same External links check reports outbound links whose domain does not resolve and links that return an error status." },
+    ],
+    guide: { href: "/tools/external-links-dead-domain-checker", label: "Also check outbound links for dead domains and error pages" },
+  },
+  {
     slug: "links-to-localhost-checker",
     title: "Links to localhost or private IPs? Free broken-link checker",
     h1: "Links that point to localhost, private IPs or odd ports",
@@ -867,7 +890,7 @@ export const TOOLS: ToolPage[] = [
       { q: "How serious is it?", a: "It is reported as a notice, because visitors simply get a dead link." },
       { q: "Does it also find dead domains and bad certificates?", a: "Yes. The same External links check reports outbound links whose domain does not resolve, whose certificate fails or that return an error status." },
     ],
-    guide: { href: "/tools/external-links-dead-domain-checker", label: "Also check outbound links for dead domains and bad certificates" },
+    guide: { href: "/tools/external-links-certificate-error-checker", label: "Also find outbound links to sites with a certificate problem" },
   },
   {
     slug: "monitor-website-for-broken-links",
