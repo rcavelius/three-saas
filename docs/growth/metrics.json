@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:41:08.488Z",
+  "generated_at": "2026-12-16T21:50:57.370Z",
   "product": "gridrinse",
   "sources_tracked_since": "2026-11-23T08:26:00.448Z",
   "accounts_total": 0,
@@ -39,30 +39,8 @@
   },
   "last_1d": {
     "days": 1,
-    "visitors": 0,
-    "pageviews": 0,
-    "tool_users": 0,
-    "tool_runs": 0,
-    "pricing_views": 0,
-    "signup_starts": 0,
-    "checkout_starts": 0,
-    "new_accounts": 0,
-    "events": {},
-    "top_pages": [],
-    "sources_available": true,
-    "visits": 0,
-    "bot_pageviews": 78,
-    "bot_share": 1,
-    "mobile_share": null,
-    "top_referrers": [],
-    "top_countries": [],
-    "top_landing_pages": [],
-    "utm_campaigns": []
-  },
-  "last_7d": {
-    "days": 7,
-    "visitors": 17,
-    "pageviews": 33,
+    "visitors": 1,
+    "pageviews": 1,
     "tool_users": 0,
     "tool_runs": 0,
     "pricing_views": 0,
@@ -71,8 +49,59 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 33,
-        "visitors": 17
+        "count": 1,
+        "visitors": 1
+      }
+    },
+    "top_pages": [
+      {
+        "path": "/guides/csv-encoding-excel",
+        "views": 1,
+        "visitors": 1
+      }
+    ],
+    "sources_available": true,
+    "visits": 1,
+    "bot_pageviews": 78,
+    "bot_share": 0.987,
+    "mobile_share": 0,
+    "top_referrers": [
+      {
+        "host": "(direct or hidden)",
+        "visits": 1,
+        "visitors": 1
+      }
+    ],
+    "top_countries": [
+      {
+        "country": "FR",
+        "visitors": 1
+      }
+    ],
+    "top_landing_pages": [
+      {
+        "path": "/guides/csv-encoding-excel",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      }
+    ],
+    "utm_campaigns": []
+  },
+  "last_7d": {
+    "days": 7,
+    "visitors": 18,
+    "pageviews": 34,
+    "tool_users": 0,
+    "tool_runs": 0,
+    "pricing_views": 0,
+    "signup_starts": 0,
+    "checkout_starts": 0,
+    "new_accounts": 0,
+    "events": {
+      "pageview": {
+        "count": 34,
+        "visitors": 18
       }
     },
     "top_pages": [
@@ -93,6 +122,11 @@
       },
       {
         "path": "/guides",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/guides/csv-encoding-excel",
         "views": 1,
         "visitors": 1
       },
@@ -213,15 +247,15 @@
       }
     ],
     "sources_available": true,
-    "visits": 33,
+    "visits": 34,
     "bot_pageviews": 78,
-    "bot_share": 0.703,
-    "mobile_share": 0.059,
+    "bot_share": 0.696,
+    "mobile_share": 0.056,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 33,
-        "visitors": 17
+        "visits": 34,
+        "visitors": 18
       }
     ],
     "top_countries": [
@@ -238,7 +272,7 @@
         "visitors": 3
       },
       {
-        "country": "SG",
+        "country": "GB",
         "visitors": 1
       },
       {
@@ -246,11 +280,15 @@
         "visitors": 1
       },
       {
-        "country": "GB",
+        "country": "NL",
         "visitors": 1
       },
       {
-        "country": "NL",
+        "country": "SG",
+        "visitors": 1
+      },
+      {
+        "country": "FR",
         "visitors": 1
       }
     ],
@@ -275,6 +313,12 @@
       },
       {
         "path": "/guides",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/guides/csv-encoding-excel",
         "visits": 1,
         "visitors": 1,
         "top_referrer": null
@@ -368,20 +412,14 @@
         "visits": 1,
         "visitors": 1,
         "top_referrer": null
-      },
-      {
-        "path": "/tools/find-replace-csv",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
       }
     ],
     "utm_campaigns": []
   },
   "last_30d": {
     "days": 30,
-    "visitors": 96,
-    "pageviews": 188,
+    "visitors": 85,
+    "pageviews": 170,
     "tool_users": 7,
     "tool_runs": 8,
     "pricing_views": 15,
@@ -390,8 +428,8 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 188,
-        "visitors": 96
+        "count": 170,
+        "visitors": 85
       },
       "signup_started": {
         "count": 5,
@@ -405,8 +443,8 @@
     "top_pages": [
       {
         "path": "/",
-        "views": 92,
-        "visitors": 67
+        "views": 77,
+        "visitors": 55
       },
       {
         "path": "/pricing",
@@ -424,11 +462,6 @@
         "visitors": 3
       },
       {
-        "path": "/signup",
-        "views": 5,
-        "visitors": 2
-      },
-      {
         "path": "/guides",
         "views": 5,
         "visitors": 3
@@ -439,8 +472,18 @@
         "visitors": 2
       },
       {
+        "path": "/signup",
+        "views": 5,
+        "visitors": 2
+      },
+      {
         "path": "/help",
         "views": 4,
+        "visitors": 3
+      },
+      {
+        "path": "/tools",
+        "views": 3,
         "visitors": 3
       },
       {
@@ -449,7 +492,7 @@
         "visitors": 2
       },
       {
-        "path": "/tools",
+        "path": "/guides/csv-encoding-excel",
         "views": 3,
         "visitors": 3
       },
@@ -459,17 +502,7 @@
         "visitors": 2
       },
       {
-        "path": "/guides/csv-encoding-excel",
-        "views": 2,
-        "visitors": 2
-      },
-      {
         "path": "/guides/dedupe-strategies",
-        "views": 2,
-        "visitors": 2
-      },
-      {
-        "path": "/login",
         "views": 2,
         "visitors": 2
       },
@@ -487,6 +520,11 @@
         "path": "/tools/rename-columns-csv",
         "views": 2,
         "visitors": 2
+      },
+      {
+        "path": "/guides/vlookup-not-matching-spaces",
+        "views": 1,
+        "visitors": 1
       },
       {
         "path": "/templates",
@@ -564,6 +602,11 @@
         "visitors": 1
       },
       {
+        "path": "/login",
+        "views": 1,
+        "visitors": 1
+      },
+      {
         "path": "/help/getting-help",
         "views": 1,
         "visitors": 1
@@ -572,23 +615,18 @@
         "path": "/privacy",
         "views": 1,
         "visitors": 1
-      },
-      {
-        "path": "/guides/vlookup-not-matching-spaces",
-        "views": 1,
-        "visitors": 1
       }
     ],
     "sources_available": true,
-    "visits": 85,
+    "visits": 86,
     "bot_pageviews": 109,
-    "bot_share": 0.367,
-    "mobile_share": 0.421,
+    "bot_share": 0.391,
+    "mobile_share": 0.414,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 83,
-        "visitors": 55
+        "visits": 84,
+        "visitors": 56
       },
       {
         "host": "google.com",
@@ -598,12 +636,12 @@
     ],
     "top_countries": [
       {
-        "country": "(unknown)",
-        "visitors": 40
-      },
-      {
         "country": "US",
         "visitors": 35
+      },
+      {
+        "country": "(unknown)",
+        "visitors": 28
       },
       {
         "country": "CN",
@@ -618,12 +656,12 @@
         "visitors": 2
       },
       {
-        "country": "IN",
+        "country": "FR",
         "visitors": 2
       },
       {
-        "country": "FR",
-        "visitors": 1
+        "country": "IN",
+        "visitors": 2
       },
       {
         "country": "DE",
@@ -670,27 +708,21 @@
         "top_referrer": null
       },
       {
+        "path": "/guides/csv-encoding-excel",
+        "visits": 3,
+        "visitors": 3,
+        "top_referrer": null
+      },
+      {
         "path": "/tools/merge-csv-files",
         "visits": 3,
         "visitors": 2,
         "top_referrer": null
       },
       {
-        "path": "/tools/rename-columns-csv",
+        "path": "/guides/dedupe-strategies",
         "visits": 2,
         "visitors": 2,
-        "top_referrer": null
-      },
-      {
-        "path": "/guides/csv-encoding-excel",
-        "visits": 2,
-        "visitors": 2,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools/clean-numbers-csv",
-        "visits": 2,
-        "visitors": 1,
         "top_referrer": null
       },
       {
@@ -700,9 +732,15 @@
         "top_referrer": "google.com"
       },
       {
-        "path": "/guides/dedupe-strategies",
+        "path": "/tools/rename-columns-csv",
         "visits": 2,
         "visitors": 2,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/clean-numbers-csv",
+        "visits": 2,
+        "visitors": 1,
         "top_referrer": null
       },
       {

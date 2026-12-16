@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:41:09.456Z",
+  "generated_at": "2026-12-16T21:51:00.466Z",
   "product": "changekite",
   "sources_tracked_since": "2026-11-23T08:41:02.669Z",
   "accounts_total": 0,
@@ -39,59 +39,154 @@
   },
   "last_1d": {
     "days": 1,
-    "visitors": 0,
-    "pageviews": 0,
-    "tool_users": 0,
-    "tool_runs": 0,
-    "pricing_views": 0,
-    "signup_starts": 0,
-    "checkout_starts": 0,
-    "new_accounts": 0,
-    "events": {},
-    "top_pages": [],
-    "sources_available": true,
-    "visits": 0,
-    "bot_pageviews": 1,
-    "bot_share": 1,
-    "mobile_share": null,
-    "top_referrers": [],
-    "top_countries": [],
-    "top_landing_pages": [],
-    "utm_campaigns": []
-  },
-  "last_7d": {
-    "days": 7,
-    "visitors": 5,
-    "pageviews": 10,
-    "tool_users": 0,
-    "tool_runs": 0,
+    "visitors": 2,
+    "pageviews": 6,
+    "tool_users": 1,
+    "tool_runs": 1,
     "pricing_views": 0,
     "signup_starts": 0,
     "checkout_starts": 0,
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 10,
-        "visitors": 5
+        "count": 6,
+        "visitors": 2
+      },
+      "paywall_shown": {
+        "count": 1,
+        "visitors": 1
+      },
+      "tool_used": {
+        "count": 1,
+        "visitors": 1
       }
     },
     "top_pages": [
       {
         "path": "/",
-        "views": 10,
-        "visitors": 5
+        "views": 2,
+        "visitors": 2
+      },
+      {
+        "path": "/tools",
+        "views": 2,
+        "visitors": 1
+      },
+      {
+        "path": "/support/tickets/54fea261-d121-4f41-8af4-0f9e01aecfd7",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/mixed-content-checker",
+        "views": 1,
+        "visitors": 1
       }
     ],
     "sources_available": true,
-    "visits": 10,
+    "visits": 2,
+    "bot_pageviews": 0,
+    "bot_share": 0,
+    "mobile_share": 0.5,
+    "top_referrers": [
+      {
+        "host": "(direct or hidden)",
+        "visits": 1,
+        "visitors": 1
+      },
+      {
+        "host": "google.com",
+        "visits": 1,
+        "visitors": 1
+      }
+    ],
+    "top_countries": [
+      {
+        "country": "AT",
+        "visitors": 1
+      },
+      {
+        "country": "GB",
+        "visitors": 1
+      }
+    ],
+    "top_landing_pages": [
+      {
+        "path": "/",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": "google.com"
+      },
+      {
+        "path": "/support/tickets/54fea261-d121-4f41-8af4-0f9e01aecfd7",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      }
+    ],
+    "utm_campaigns": []
+  },
+  "last_7d": {
+    "days": 7,
+    "visitors": 7,
+    "pageviews": 15,
+    "tool_users": 1,
+    "tool_runs": 1,
+    "pricing_views": 0,
+    "signup_starts": 0,
+    "checkout_starts": 0,
+    "new_accounts": 0,
+    "events": {
+      "pageview": {
+        "count": 15,
+        "visitors": 7
+      },
+      "paywall_shown": {
+        "count": 1,
+        "visitors": 1
+      },
+      "tool_used": {
+        "count": 1,
+        "visitors": 1
+      }
+    },
+    "top_pages": [
+      {
+        "path": "/",
+        "views": 11,
+        "visitors": 7
+      },
+      {
+        "path": "/tools",
+        "views": 2,
+        "visitors": 1
+      },
+      {
+        "path": "/support/tickets/54fea261-d121-4f41-8af4-0f9e01aecfd7",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/tools/mixed-content-checker",
+        "views": 1,
+        "visitors": 1
+      }
+    ],
+    "sources_available": true,
+    "visits": 11,
     "bot_pageviews": 1,
-    "bot_share": 0.091,
-    "mobile_share": 0.2,
+    "bot_share": 0.063,
+    "mobile_share": 0.286,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
         "visits": 10,
-        "visitors": 5
+        "visitors": 6
+      },
+      {
+        "host": "google.com",
+        "visits": 1,
+        "visitors": 1
       }
     ],
     "top_countries": [
@@ -100,7 +195,15 @@
         "visitors": 3
       },
       {
+        "country": "AT",
+        "visitors": 1
+      },
+      {
         "country": "DE",
+        "visitors": 1
+      },
+      {
+        "country": "GB",
         "visitors": 1
       },
       {
@@ -112,7 +215,13 @@
       {
         "path": "/",
         "visits": 10,
-        "visitors": 5,
+        "visitors": 6,
+        "top_referrer": "google.com"
+      },
+      {
+        "path": "/support/tickets/54fea261-d121-4f41-8af4-0f9e01aecfd7",
+        "visits": 1,
+        "visitors": 1,
         "top_referrer": null
       }
     ],
@@ -120,33 +229,33 @@
   },
   "last_30d": {
     "days": 30,
-    "visitors": 37,
-    "pageviews": 63,
-    "tool_users": 2,
-    "tool_runs": 2,
+    "visitors": 39,
+    "pageviews": 69,
+    "tool_users": 3,
+    "tool_runs": 3,
     "pricing_views": 1,
     "signup_starts": 0,
     "checkout_starts": 0,
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 63,
-        "visitors": 37
+        "count": 69,
+        "visitors": 39
       },
       "paywall_shown": {
-        "count": 1,
-        "visitors": 1
-      },
-      "tool_used": {
         "count": 2,
         "visitors": 2
+      },
+      "tool_used": {
+        "count": 3,
+        "visitors": 3
       }
     },
     "top_pages": [
       {
         "path": "/",
-        "views": 47,
-        "visitors": 30
+        "views": 49,
+        "visitors": 32
       },
       {
         "path": "/support/tickets/cb1308de-b3e4-4fb1-bdf7-131aed7d5cdc",
@@ -154,9 +263,9 @@
         "visitors": 3
       },
       {
-        "path": "/docs",
-        "views": 2,
-        "visitors": 1
+        "path": "/tools",
+        "views": 3,
+        "visitors": 2
       },
       {
         "path": "/sample-report",
@@ -164,8 +273,8 @@
         "visitors": 1
       },
       {
-        "path": "/help/getting-started",
-        "views": 1,
+        "path": "/docs",
+        "views": 2,
         "visitors": 1
       },
       {
@@ -175,6 +284,11 @@
       },
       {
         "path": "/pricing",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/support/tickets/54fea261-d121-4f41-8af4-0f9e01aecfd7",
         "views": 1,
         "visitors": 1
       },
@@ -189,7 +303,7 @@
         "visitors": 1
       },
       {
-        "path": "/tools",
+        "path": "/tools/mixed-content-checker",
         "views": 1,
         "visitors": 1
       },
@@ -207,21 +321,31 @@
         "path": "/help/docs-and-exports",
         "views": 1,
         "visitors": 1
+      },
+      {
+        "path": "/help/getting-started",
+        "views": 1,
+        "visitors": 1
       }
     ],
     "sources_available": true,
-    "visits": 48,
+    "visits": 50,
     "bot_pageviews": 21,
-    "bot_share": 0.25,
-    "mobile_share": 0.303,
+    "bot_share": 0.233,
+    "mobile_share": 0.314,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 47,
-        "visitors": 32
+        "visits": 48,
+        "visitors": 33
       },
       {
         "host": "android-app:com.google.android.gm",
+        "visits": 1,
+        "visitors": 1
+      },
+      {
+        "host": "google.com",
         "visits": 1,
         "visitors": 1
       }
@@ -236,11 +360,7 @@
         "visitors": 5
       },
       {
-        "country": "IE",
-        "visitors": 2
-      },
-      {
-        "country": "TR",
+        "country": "AT",
         "visitors": 2
       },
       {
@@ -249,22 +369,18 @@
       },
       {
         "country": "GB",
-        "visitors": 1
+        "visitors": 2
       },
       {
-        "country": "KE",
-        "visitors": 1
+        "country": "IE",
+        "visitors": 2
       },
       {
-        "country": "NL",
-        "visitors": 1
+        "country": "TR",
+        "visitors": 2
       },
       {
         "country": "AU",
-        "visitors": 1
-      },
-      {
-        "country": "AT",
         "visitors": 1
       },
       {
@@ -272,16 +388,24 @@
         "visitors": 1
       },
       {
+        "country": "KE",
+        "visitors": 1
+      },
+      {
         "country": "DE",
+        "visitors": 1
+      },
+      {
+        "country": "NL",
         "visitors": 1
       }
     ],
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 39,
-        "visitors": 26,
-        "top_referrer": null
+        "visits": 40,
+        "visitors": 27,
+        "top_referrer": "google.com"
       },
       {
         "path": "/support/tickets/cb1308de-b3e4-4fb1-bdf7-131aed7d5cdc",
@@ -303,6 +427,12 @@
       },
       {
         "path": "/sample-report",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/support/tickets/54fea261-d121-4f41-8af4-0f9e01aecfd7",
         "visits": 1,
         "visitors": 1,
         "top_referrer": null
