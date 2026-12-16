@@ -164,7 +164,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
         What happens to your file: it is opened in your browser and not uploaded. {t.slug === "remove-duplicates-csv" ? "You see the cleaned rows, the original and the removed rows before you download a new file; your original is not changed." : "You review the result before you download a new file; your original is not changed."}
         {t.slug === "remove-duplicates-csv" && (
           <>
-            {" "}Cleaning a product list? See <Link href="/tools/remove-duplicate-skus-csv" className="underline">remove duplicate SKUs or product IDs</Link>.
+            {" "}Cleaning a product list? See <Link href="/tools/remove-duplicate-skus-csv" className="underline">remove duplicate SKUs or product IDs</Link>. Orders export? See <Link href="/tools/remove-duplicate-order-ids-csv" className="underline">remove duplicate order IDs</Link>.
           </>
         )}
         {isMerge && (

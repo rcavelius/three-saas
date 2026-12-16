@@ -719,6 +719,39 @@ export const TOOLS: ToolPage[] = [
     guide: { href: "/guides/dedupe-strategies", label: "Guide: ways to deduplicate a spreadsheet" },
   },
   {
+    slug: "remove-duplicate-order-ids-csv",
+    title: "Remove duplicate order IDs from an orders CSV or Excel file (free)",
+    h1: "Remove duplicate order IDs from an orders export",
+    description:
+      "Keep one row per order ID in an orders CSV or Excel export, for example after merging two date ranges that overlap. Free, in your browser, no upload.",
+    intro:
+      "Overlapping date ranges or a file merged twice can leave the same order in your export two times, which double-counts sales. GridRinse matches on the order ID column only and shows which rows go before you download. If your export has one row per line item, an order ID legitimately repeats, so check the review before you accept.",
+    stepName: "Remove duplicate rows",
+    howTo: [
+      "Choose your orders file above (or try the sample).",
+      "Open the step \"Remove duplicate rows\" and pick the order ID column as the key. Choose whether to keep the first or the last row for each order.",
+      "Check the highlighted rows in the review, then download.",
+    ],
+    example: {
+      input: {
+        columns: ["Order ID", "Customer", "Total"],
+        rows: [
+          ["1001", "Ann Lee", "40.00"],
+          ["1002", "Sam Park", "15.50"],
+          ["1001", "Ann Lee", "40.00"],
+        ],
+      },
+      steps: [makeStep({ type: "dedupe", keys: ["Order ID"] })],
+      note: "Order 1001 appears twice; the repeat is removed so the order is counted once.",
+    },
+    faq: [
+      { q: "My export has one row per product in an order. Will this remove real data?", a: "It can: with one row per line item, the order ID repeats on purpose. Pick the order ID and the product column together as the key, or check the review before you download." },
+      { q: "Which row is kept for each order?", a: "Your choice: the first row (default) or the last one." },
+      { q: "Can it match whole rows instead?", a: "Yes. Leave the key columns empty to compare whole rows. See the page on removing duplicate rows (/tools/remove-duplicates-csv)." },
+    ],
+    guide: { href: "/guides/dedupe-strategies", label: "Guide: ways to deduplicate a spreadsheet" },
+  },
+  {
     slug: "excel-serial-numbers-to-dates-csv",
     title: "Convert Excel serial numbers like 45296 to dates in a CSV (free)",
     h1: "Turn Excel date numbers like 45296 into real dates",

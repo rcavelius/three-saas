@@ -160,6 +160,15 @@ describe("duplicate SKUs page", () => {
   });
 });
 
+describe("duplicate order IDs page", () => {
+  it("keeps the first row for an order ID that appears twice", () => {
+    expect(toolExample(TOOLS.find((t) => t.slug === "remove-duplicate-order-ids-csv")!).after.rows).toEqual([
+      ["1001", "Ann Lee", "40.00"],
+      ["1002", "Sam Park", "15.50"],
+    ]);
+  });
+});
+
 describe("Excel serial dates page", () => {
   it("converts serial numbers in the ticked column only", () => {
     expect(toolExample(TOOLS.find((t) => t.slug === "excel-serial-numbers-to-dates-csv")!).after.rows).toEqual([
