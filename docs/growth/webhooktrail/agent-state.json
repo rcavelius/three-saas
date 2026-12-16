@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-11-26",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added guide /guides/verify-sendgrid-event-webhook-signatures (from SendGrid public docs; links /tools/sendgrid-webhook-tester and /tools/send-test-webhook near top), linked from the SendGrid tool page; tests pinned"
-      ],
-      "metrics": {
-        "visitors_7d": 12,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-11-27",
       "agent": "convert",
       "generation": 1,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: added /tools/lemon-squeezy-webhook-tester (provider tester clone of the PayPal search-visit intent), listed on /tools and the homepage provider list; tests pinned. Direct link from PayPal page skipped: tool-to-tool links are not allowed by the links test. PayPal CTA already first under headline (pinned). Tests 210 pass, tsc ok. Metrics 2026-12-16 (fresh)."
+      ],
+      "metrics": {
+        "visitors_7d": 9,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New guide /guides/paypal-webhook-signature-verification-failed (FOCUS: PayPal failure guide), links /tools/paypal-webhook-tester and /tools/replay-webhook with 'create a test URL' link text; hedged to PayPal public docs. Tests 212 pass, tsc ok. Metrics 2026-12-16 (fresh)."
       ],
       "metrics": {
         "visitors_7d": 9,

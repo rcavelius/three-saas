@@ -120,4 +120,10 @@ export const GUIDES: Guide[] = [
     description: "Why a webhook handler that works can still time out, how to acknowledge first and process in the background, and how to check it with a captured request and replay.",
     updated: "2026-12-13",
   },
+  {
+    slug: "paypal-webhook-signature-verification-failed",
+    title: "PayPal webhook signature verification failed? Check the webhook ID, headers and raw body",
+    description: "The usual reasons PayPal webhook verification fails (wrong webhook ID, changed body, missing headers, sandbox vs live) and how to tell which with a captured real event.",
+    updated: "2026-12-16",
+  },
 ];
