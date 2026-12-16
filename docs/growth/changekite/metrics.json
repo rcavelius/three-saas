@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:54:17.858Z",
+  "generated_at": "2026-12-16T06:41:09.456Z",
   "product": "changekite",
   "sources_tracked_since": "2026-11-23T08:41:02.669Z",
   "accounts_total": 0,
@@ -51,8 +51,8 @@
     "top_pages": [],
     "sources_available": true,
     "visits": 0,
-    "bot_pageviews": 0,
-    "bot_share": null,
+    "bot_pageviews": 1,
+    "bot_share": 1,
     "mobile_share": null,
     "top_referrers": [],
     "top_countries": [],
@@ -62,7 +62,7 @@
   "last_7d": {
     "days": 7,
     "visitors": 5,
-    "pageviews": 11,
+    "pageviews": 10,
     "tool_users": 0,
     "tool_runs": 0,
     "pricing_views": 0,
@@ -71,26 +71,26 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 11,
+        "count": 10,
         "visitors": 5
       }
     },
     "top_pages": [
       {
         "path": "/",
-        "views": 11,
+        "views": 10,
         "visitors": 5
       }
     ],
     "sources_available": true,
-    "visits": 11,
-    "bot_pageviews": 0,
-    "bot_share": 0,
+    "visits": 10,
+    "bot_pageviews": 1,
+    "bot_share": 0.091,
     "mobile_share": 0.2,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 11,
+        "visits": 10,
         "visitors": 5
       }
     ],
@@ -111,7 +111,7 @@
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 11,
+        "visits": 10,
         "visitors": 5,
         "top_referrer": null
       }
@@ -211,8 +211,8 @@
     ],
     "sources_available": true,
     "visits": 48,
-    "bot_pageviews": 20,
-    "bot_share": 0.241,
+    "bot_pageviews": 21,
+    "bot_share": 0.25,
     "mobile_share": 0.303,
     "top_referrers": [
       {

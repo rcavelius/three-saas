@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:54:20.079Z",
+  "generated_at": "2026-12-16T06:41:10.422Z",
   "product": "webhooktrail",
   "sources_tracked_since": "2026-11-23T08:26:02.921Z",
   "accounts_total": 0,
@@ -39,30 +39,8 @@
   },
   "last_1d": {
     "days": 1,
-    "visitors": 0,
-    "pageviews": 0,
-    "tool_users": 0,
-    "tool_runs": 0,
-    "pricing_views": 0,
-    "signup_starts": 0,
-    "checkout_starts": 0,
-    "new_accounts": 0,
-    "events": {},
-    "top_pages": [],
-    "sources_available": true,
-    "visits": 0,
-    "bot_pageviews": 63,
-    "bot_share": 1,
-    "mobile_share": null,
-    "top_referrers": [],
-    "top_countries": [],
-    "top_landing_pages": [],
-    "utm_campaigns": []
-  },
-  "last_7d": {
-    "days": 7,
-    "visitors": 11,
-    "pageviews": 11,
+    "visitors": 1,
+    "pageviews": 1,
     "tool_users": 0,
     "tool_runs": 0,
     "pricing_views": 0,
@@ -71,15 +49,66 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 11,
-        "visitors": 11
+        "count": 1,
+        "visitors": 1
+      }
+    },
+    "top_pages": [
+      {
+        "path": "/tools/paypal-webhook-tester",
+        "views": 1,
+        "visitors": 1
+      }
+    ],
+    "sources_available": true,
+    "visits": 1,
+    "bot_pageviews": 63,
+    "bot_share": 0.984,
+    "mobile_share": 0,
+    "top_referrers": [
+      {
+        "host": "duckduckgo.com",
+        "visits": 1,
+        "visitors": 1
+      }
+    ],
+    "top_countries": [
+      {
+        "country": "AT",
+        "visitors": 1
+      }
+    ],
+    "top_landing_pages": [
+      {
+        "path": "/tools/paypal-webhook-tester",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": "duckduckgo.com"
+      }
+    ],
+    "utm_campaigns": []
+  },
+  "last_7d": {
+    "days": 7,
+    "visitors": 9,
+    "pageviews": 9,
+    "tool_users": 0,
+    "tool_runs": 0,
+    "pricing_views": 0,
+    "signup_starts": 0,
+    "checkout_starts": 0,
+    "new_accounts": 0,
+    "events": {
+      "pageview": {
+        "count": 9,
+        "visitors": 9
       }
     },
     "top_pages": [
       {
         "path": "/",
-        "views": 8,
-        "visitors": 8
+        "views": 5,
+        "visitors": 5
       },
       {
         "path": "/login",
@@ -95,31 +124,33 @@
         "path": "/signup",
         "views": 1,
         "visitors": 1
+      },
+      {
+        "path": "/tools/paypal-webhook-tester",
+        "views": 1,
+        "visitors": 1
       }
     ],
     "sources_available": true,
-    "visits": 11,
+    "visits": 9,
     "bot_pageviews": 63,
-    "bot_share": 0.851,
-    "mobile_share": 0.273,
+    "bot_share": 0.875,
+    "mobile_share": 0.111,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 11,
-        "visitors": 11
+        "visits": 8,
+        "visitors": 8
+      },
+      {
+        "host": "duckduckgo.com",
+        "visits": 1,
+        "visitors": 1
       }
     ],
     "top_countries": [
       {
-        "country": "US",
-        "visitors": 3
-      },
-      {
         "country": "DE",
-        "visitors": 2
-      },
-      {
-        "country": "FR",
         "visitors": 2
       },
       {
@@ -127,19 +158,27 @@
         "visitors": 2
       },
       {
-        "country": "HK",
+        "country": "US",
+        "visitors": 2
+      },
+      {
+        "country": "AT",
         "visitors": 1
       },
       {
-        "country": "IN",
+        "country": "FR",
+        "visitors": 1
+      },
+      {
+        "country": "HK",
         "visitors": 1
       }
     ],
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 8,
-        "visitors": 8,
+        "visits": 5,
+        "visitors": 5,
         "top_referrer": null
       },
       {
@@ -159,14 +198,20 @@
         "visits": 1,
         "visitors": 1,
         "top_referrer": null
+      },
+      {
+        "path": "/tools/paypal-webhook-tester",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": "duckduckgo.com"
       }
     ],
     "utm_campaigns": []
   },
   "last_30d": {
     "days": 30,
-    "visitors": 31,
-    "pageviews": 41,
+    "visitors": 32,
+    "pageviews": 42,
     "tool_users": 1,
     "tool_runs": 1,
     "pricing_views": 0,
@@ -175,8 +220,8 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 41,
-        "visitors": 31
+        "count": 42,
+        "visitors": 32
       },
       "pass_checkout_started": {
         "count": 1,
@@ -208,6 +253,11 @@
         "visitors": 1
       },
       {
+        "path": "/pricing%23plan-pass",
+        "views": 1,
+        "visitors": 1
+      },
+      {
         "path": "/signup",
         "views": 1,
         "visitors": 1
@@ -218,7 +268,7 @@
         "visitors": 1
       },
       {
-        "path": "/pricing%23plan-pass",
+        "path": "/tools/paypal-webhook-tester",
         "views": 1,
         "visitors": 1
       },
@@ -229,15 +279,20 @@
       }
     ],
     "sources_available": true,
-    "visits": 35,
+    "visits": 36,
     "bot_pageviews": 76,
-    "bot_share": 0.65,
-    "mobile_share": 0.357,
+    "bot_share": 0.644,
+    "mobile_share": 0.345,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
         "visits": 35,
         "visitors": 28
+      },
+      {
+        "host": "duckduckgo.com",
+        "visits": 1,
+        "visitors": 1
       }
     ],
     "top_countries": [
@@ -254,6 +309,10 @@
         "visitors": 3
       },
       {
+        "country": "DE",
+        "visitors": 2
+      },
+      {
         "country": "IE",
         "visitors": 2
       },
@@ -262,19 +321,19 @@
         "visitors": 2
       },
       {
-        "country": "DE",
-        "visitors": 2
+        "country": "AT",
+        "visitors": 1
       },
       {
         "country": "IN",
         "visitors": 1
       },
       {
-        "country": "HK",
+        "country": "FI",
         "visitors": 1
       },
       {
-        "country": "FI",
+        "country": "HK",
         "visitors": 1
       }
     ],
@@ -292,16 +351,22 @@
         "top_referrer": null
       },
       {
-        "path": "/login",
+        "path": "/pricing%23plan-pass",
         "visits": 1,
         "visitors": 1,
         "top_referrer": null
       },
       {
-        "path": "/pricing%23plan-pass",
+        "path": "/tools",
         "visits": 1,
         "visitors": 1,
         "top_referrer": null
+      },
+      {
+        "path": "/tools/paypal-webhook-tester",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": "duckduckgo.com"
       },
       {
         "path": "/signup",
@@ -310,7 +375,7 @@
         "top_referrer": null
       },
       {
-        "path": "/tools",
+        "path": "/login",
         "visits": 1,
         "visitors": 1,
         "top_referrer": null
