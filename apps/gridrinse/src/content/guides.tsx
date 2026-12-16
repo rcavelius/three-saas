@@ -971,7 +971,10 @@ export const GUIDES: Guide[] = [
           as <code>-45.00</code>. See <Link href="/guides/currency-and-number-formats">number formats</Link>.
         </p>
         <h2>6. Headers</h2>
-        <p>Check that there is exactly one header row, that no two columns share a name, and that the names match what the importing system expects.</p>
+        <p>
+          Check that there is exactly one header row, that no two columns share a name, and that the names match what the importing system expects. If a database or API wants
+          lower-case names with underscores, the <Link href="/tools/csv-headers-to-snake-case">snake_case header converter</Link> (free, no account) does it and shows the new header row first.
+        </p>
         <h2>7. Encoding</h2>
         <p>
           If accented letters show up as <code>Ã©</code>, the file was read with the wrong character encoding. Save it as UTF-8. See{" "}
@@ -1075,7 +1078,8 @@ export const GUIDES: Guide[] = [
         <h2>3. Match the import template</h2>
         <p>
           Import templates expect exact column names in a set order. Rename the columns and move the required ones to the front with the{" "}
-          <Link href="/tools/rename-columns-csv">rename and reorder columns tool</Link>. Only headers and column order change; the cells stay as they are.
+          <Link href="/tools/rename-columns-csv">rename and reorder columns tool</Link>. Only headers and column order change; the cells stay as they are. If the target wants snake_case names such as <code>first_name</code>, the{" "}
+          <Link href="/tools/csv-headers-to-snake-case">snake_case header tool</Link> is free, no account.
         </p>
         <h2>4. Drop columns you do not need</h2>
         <p>
