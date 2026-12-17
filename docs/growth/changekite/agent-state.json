@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-11-27",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Homepage: added 'Pick your problem' section deep-linking to six existing /tools/ pages (noindex/canonical conflict, broken links, canonical, redirect chains, mixed content, sitemap URLs); copy and links only. Content tests + tsc pass; full vitest run hung in this sandbox so only src/content tests were run."
-      ],
-      "metrics": {
-        "visitors_7d": 18,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 1,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-11-28",
       "agent": "pages",
       "generation": 1,
@@ -1080,6 +1062,24 @@
       "focus_followed": true,
       "did": [
         "New guide /guides/images-loaded-over-http (scan + sample-report line first, links /tools/images-loaded-over-http-checker and /tools/mixed-content-checker; claims checked against checks/mixed-content.ts and html.ts); linked from guide not-secure-after-moving-to-https. Test pinned. Tests 164 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Scanner (homepage + every /tools page): after an unlocked scan result, a line says what the free scan covers (pages, issues) and that monitoring plans from the catalog price rescan on a schedule and email on changes, linked to /pricing. Paywall untouched. Tests 164 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 7,

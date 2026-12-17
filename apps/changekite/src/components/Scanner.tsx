@@ -315,6 +315,15 @@ export function Scanner({
               }
             />
           </div>
+          {!state.locked && (
+            <p className="no-print mt-4 text-sm text-muted">
+              This free scan reads up to {offer.freePages} pages and lists up to {offer.freeIssues} issues in full. It runs once.{" "}
+              <a href="/pricing" className="text-accent underline">
+                Monitoring plans from {offer.soloPrice}/month
+              </a>{" "}
+              rescan on a schedule and email you when something changes.
+            </p>
+          )}
         </div>
       )}
       </>,
