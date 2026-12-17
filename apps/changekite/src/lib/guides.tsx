@@ -104,7 +104,8 @@ export const GUIDES: Guide[] = [
         <p>
           You can read the expiry yourself with <code>openssl s_client -connect example.com:443 -servername example.com</code> and look at
           &ldquo;NotAfter&rdquo;. ChangeKite checks the certificate on every scan, warns under 30 days and treats under 14 days as critical; with
-          monitoring it emails you once when that happens. See <Link href="/docs#https">the HTTPS check</Link>.
+          monitoring it emails you once when that happens. See <Link href="/docs#https">the HTTPS check</Link>. If only images are affected, read{" "}
+          <Link href="/guides/images-loaded-over-http">images loaded over http://</Link>.
         </p>
       </>
     ),
@@ -867,6 +868,56 @@ export const GUIDES: Guide[] = [
           To run step 1 now, scan with the <Link href="/tools/links-to-localhost-checker">localhost links checker</Link>, then scan again after the fix
           (step 4). Outbound links that fail in other ways are covered in{" "}
           <Link href="/guides/external-links-dead-domain">outbound links to dead domains or bad certificates</Link>.
+        </p>
+      </>
+    ),
+  },
+  {
+    slug: "images-loaded-over-http",
+    title: "Why an https page shows “not fully secure” because of images loaded over http://",
+    description: "One image served over http:// can keep a padlock from showing. Where those images hide, what ChangeKite reports for them and how to fix each one.",
+    updated: "2026-12-17",
+    steps: [
+      { name: "Scan your site", text: "Enter your https homepage in the free scan, no account needed, and open Mixed content in the report." },
+      { name: "Read the warning", text: "Look for the warning about image/media resources loaded over http://. It names the page and up to five of the URLs." },
+      { name: "Switch each URL to https", text: "Change the address to https:// or to a relative URL, and make sure the file is served over HTTPS. If the other host has no HTTPS, host the file yourself or remove it." },
+      { name: "Scan again", text: "Run the scan again and confirm the warning is gone." },
+    ],
+    body: (
+      <>
+        <p>
+          Start with the <Link href="/#scan">free scan</Link> (no account needed) or look at the <Link href="/sample-report">sample report</Link> first.
+          A ChangeKite report can say that a page has &ldquo;image/media resources loaded over http://&rdquo;.
+        </p>
+        <h2>Why one image matters</h2>
+        <p>
+          The page is delivered over HTTPS, but an image on it is requested over plain <code>http://</code>. Browsers may upgrade or block such
+          passive content and can show the page as not fully secure. Scripts, stylesheets and frames over http:// are a different, more serious
+          case (ChangeKite reports them as critical); this guide is about images and media.
+        </p>
+        <h2>Where these images hide</h2>
+        <ul>
+          <li>Pictures inside older articles, stored with <code>http://</code> addresses in the database.</li>
+          <li><code>srcset</code> lists and <code>&lt;source&gt;</code> tags, which are easy to miss when searching for <code>src=</code>.</li>
+          <li>Video posters, audio and video files and <code>&lt;track&gt;</code> files.</li>
+          <li>Favicons and preload links in the page head.</li>
+        </ul>
+        <h2>What ChangeKite does and does not do</h2>
+        <ul>
+          <li>It reads the HTML of every https page it crawls and lists the http:// image and media URLs it finds, by page.</li>
+          <li>It reports them as a warning.</li>
+          <li>It does not run JavaScript, so images that scripts add after load are not seen.</li>
+        </ul>
+        <h2>How to fix it</h2>
+        <ul>
+          <li>Change each address to <code>https://</code> or to a relative URL such as <code>/images/photo.jpg</code>.</li>
+          <li>If the other host does not serve HTTPS, copy the file to your own server or remove it.</li>
+          <li>Fix the source (template, theme setting, database content), then scan again.</li>
+        </ul>
+        <p>
+          To run step 1 now, use the <Link href="/tools/images-loaded-over-http-checker">images over http:// checker</Link>. For scripts, stylesheets
+          and forms over http://, use the <Link href="/tools/mixed-content-checker">mixed content checker</Link>, and see the wider{" "}
+          <Link href="/guides/not-secure-after-moving-to-https">&ldquo;not secure&rdquo; after moving to HTTPS</Link> guide.
         </p>
       </>
     ),

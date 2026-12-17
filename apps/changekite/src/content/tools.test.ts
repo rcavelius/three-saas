@@ -416,3 +416,17 @@ describe("checker pages link back to their guides", () => {
     }
   });
 });
+
+describe("images-loaded-over-http guide", () => {
+  it("exists and links to both checkers", async () => {
+    const { GUIDES } = await import("@/lib/guides");
+    const g = GUIDES.find((x) => x.slug === "images-loaded-over-http");
+    expect(g).toBeTruthy();
+    const { readFileSync } = await import("node:fs");
+    const file = readFileSync(new URL("../lib/guides.tsx", import.meta.url), "utf8");
+    const src = file.slice(file.indexOf('slug: "images-loaded-over-http"'));
+    expect(src).toContain("/tools/images-loaded-over-http-checker");
+    expect(src).toContain("/tools/mixed-content-checker");
+    expect(TOOLS.some((t) => t.slug === "images-loaded-over-http-checker")).toBe(true);
+  });
+});
