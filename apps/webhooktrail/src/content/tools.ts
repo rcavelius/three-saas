@@ -1120,6 +1120,42 @@ export const TOOLS: ToolPage[] = [
     ],
     links: [GUIDE_RETRYING, HELP_START, DOCS_CAPTURE, HELP_REPLAY],
   },
+  {
+    slug: "webhook-catcher",
+    title: "Webhook catcher: get a URL that catches and records every webhook",
+    h1: "Webhook catcher: a URL that records every request sent to it",
+    description:
+      "A webhook catcher in one click: get a public URL, point any sender at it, and read each request's method, headers and body afterwards. No account needed to start.",
+    intro:
+      "Need something that simply catches a webhook so you can look at it? Click Create endpoint, paste the URL into the sender, and every request that arrives is recorded and listed in the inspector, so you can read it after the sender has already moved on.",
+    feature: "capture",
+    featureName: "Capture URL",
+    howTo: [
+      "Click Create endpoint to get a capture URL. No account is needed.",
+      "Paste it into the sender's webhook settings, or call it yourself with curl or a script, and trigger an event.",
+      "Open the caught request in the inspector to read its headers, query string and body, or use Copy as cURL to reproduce it.",
+    ],
+    faq: [
+      {
+        q: "What does the catcher record?",
+        a: "Method, path, query, headers, the body up to your plan's stored size, the full body size, content type, the sender's IP address and the time received. WebhookTrail's own cookies are removed from stored headers.",
+      },
+      {
+        q: "What does the sender get back?",
+        a: "A success response by default. You can set a custom status, body and content type if the sender expects something specific; see /tools/mock-webhook-response.",
+      },
+      {
+        q: "Which HTTP methods are caught?",
+        a: `${methods}. Other methods get 405.`,
+      },
+      {
+        q: "Can I send a caught request to my own server later?",
+        a: `Yes, on plans with replay (${replayPlanNames}) or with ${replayPassNote || "the one-time pass"}, to a destination you have verified. See /tools/replay-webhook.`,
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [HELP_START, DOCS_CAPTURE, DOCS_CUSTOM, GUIDE_RETRYING],
+  },
 ];
 
 export function getTool(slug: string): ToolPage | undefined {

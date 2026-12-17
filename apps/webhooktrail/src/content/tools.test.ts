@@ -21,7 +21,7 @@ const free = WEBHOOKTRAIL_CATALOG.plans.find((p) => p.id === WEBHOOKTRAIL_CATALO
 describe("tool landing pages", () => {
   it("have unique slugs and search-sized titles and descriptions", () => {
     expect(TOOLS.length).toBeGreaterThanOrEqual(8);
-    expect(TOOLS.length).toBeLessThanOrEqual(32);
+    expect(TOOLS.length).toBeLessThanOrEqual(40);
     expect(new Set(TOOLS.map((t) => t.slug)).size).toBe(TOOLS.length);
     expect(new Set(TOOLS.map((t) => t.title)).size).toBe(TOOLS.length);
     for (const t of TOOLS) {
@@ -495,5 +495,20 @@ describe("tool landing pages", () => {
     const { default: sitemap } = await import("@/app/sitemap");
     const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
     expect(urls).toContain("/tools/webhook-404-not-found");
+  });
+
+  it("webhook-catcher page claims match the code and is listed", async () => {
+    const t = TOOLS.find((x) => x.slug === "webhook-catcher")!;
+    expect(t).toBeTruthy();
+    const faq = t.faq.map((f) => f.a).join(" ");
+    for (const m of CAPTURE_METHODS) expect(faq).toContain(m);
+    expect(faq).toContain("Other methods get 405");
+    expect(faq).toContain("/tools/mock-webhook-response");
+    expect(faq).toContain("/tools/replay-webhook");
+    expect(src("../lib/capture.ts")).toContain("subpathFromUrl");
+    expect(src("../app/tools/page.tsx")).toContain('"webhook-catcher"');
+    const { default: sitemap } = await import("@/app/sitemap");
+    const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
+    expect(urls).toContain("/tools/webhook-catcher");
   });
 });
