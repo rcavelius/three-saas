@@ -86,7 +86,13 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
   const ex = toolExample(t);
   const isMerge = t.slug === "merge-csv-files" || t.slug === "merge-excel-files";
   const at = TOOLS.findIndex((x) => x.slug === t.slug);
-  const nextTools = [1, 2, 3].flatMap((n) => { const x = TOOLS[(at + n) % TOOLS.length]; return x ? [{ slug: x.slug, label: x.h1 }] : []; });
+  // Hand-picked next steps for pages that follow each other in a real cleanup; others rotate through neighbours.
+  const NEXT: Record<string, string[]> = {
+    "clean-numbers-csv": ["convert-parentheses-negative-numbers-csv", "rename-columns-csv", "remove-duplicates-csv"],
+    "rename-columns-csv": ["clean-numbers-csv", "reorder-columns-csv", "remove-duplicates-csv"],
+  };
+  const picked = (NEXT[t.slug] ?? []).flatMap((s) => { const x = TOOLS.find((y) => y.slug === s); return x ? [{ slug: x.slug, label: x.h1 }] : []; });
+  const nextTools = picked.length ? picked : [1, 2, 3].flatMap((n) => { const x = TOOLS[(at + n) % TOOLS.length]; return x ? [{ slug: x.slug, label: x.h1 }] : []; });
   const others = TOOLS.filter((o) => o.slug !== t.slug);
   const base = appUrl();
   const sample = toolSample(t);

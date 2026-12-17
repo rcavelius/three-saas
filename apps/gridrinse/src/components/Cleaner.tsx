@@ -1434,9 +1434,9 @@ export function Cleaner({ nextTools = [], freeLimits, loadEntitlements = fetchEn
                     }
                   />
                 )}
-                {downloaded && nextTools.length > 0 && (
+                {ready && nextTools.length > 0 && (
                   <p className="text-[15px] font-semibold text-ink-2">
-                    Another free job:{" "}
+                    {downloaded ? "Another free job:" : "Next, also free, no account:"}{" "}
                     {nextTools.map((t, i) => (
                       <span key={t.slug}>
                         {i > 0 && " · "}
