@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:50:57.370Z",
+  "generated_at": "2026-12-17T18:32:05.406Z",
   "product": "gridrinse",
   "sources_tracked_since": "2026-11-23T08:26:00.448Z",
   "accounts_total": 0,
@@ -39,53 +39,24 @@
   },
   "last_1d": {
     "days": 1,
-    "visitors": 1,
-    "pageviews": 1,
+    "visitors": 0,
+    "pageviews": 0,
     "tool_users": 0,
     "tool_runs": 0,
     "pricing_views": 0,
     "signup_starts": 0,
     "checkout_starts": 0,
     "new_accounts": 0,
-    "events": {
-      "pageview": {
-        "count": 1,
-        "visitors": 1
-      }
-    },
-    "top_pages": [
-      {
-        "path": "/guides/csv-encoding-excel",
-        "views": 1,
-        "visitors": 1
-      }
-    ],
+    "events": {},
+    "top_pages": [],
     "sources_available": true,
-    "visits": 1,
-    "bot_pageviews": 78,
-    "bot_share": 0.987,
-    "mobile_share": 0,
-    "top_referrers": [
-      {
-        "host": "(direct or hidden)",
-        "visits": 1,
-        "visitors": 1
-      }
-    ],
-    "top_countries": [
-      {
-        "country": "FR",
-        "visitors": 1
-      }
-    ],
-    "top_landing_pages": [
-      {
-        "path": "/guides/csv-encoding-excel",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      }
-    ],
+    "visits": 0,
+    "bot_pageviews": 0,
+    "bot_share": null,
+    "mobile_share": null,
+    "top_referrers": [],
+    "top_countries": [],
+    "top_landing_pages": [],
     "utm_campaigns": []
   },
   "last_7d": {
@@ -418,37 +389,37 @@
   },
   "last_30d": {
     "days": 30,
-    "visitors": 85,
-    "pageviews": 170,
-    "tool_users": 7,
-    "tool_runs": 8,
-    "pricing_views": 15,
+    "visitors": 82,
+    "pageviews": 148,
+    "tool_users": 6,
+    "tool_runs": 7,
+    "pricing_views": 13,
     "signup_starts": 2,
     "checkout_starts": 0,
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 170,
-        "visitors": 85
+        "count": 148,
+        "visitors": 82
       },
       "signup_started": {
-        "count": 5,
+        "count": 3,
         "visitors": 2
       },
       "tool_used": {
-        "count": 8,
-        "visitors": 7
+        "count": 7,
+        "visitors": 6
       }
     },
     "top_pages": [
       {
         "path": "/",
-        "views": 77,
-        "visitors": 55
+        "views": 66,
+        "visitors": 52
       },
       {
         "path": "/pricing",
-        "views": 15,
+        "views": 13,
         "visitors": 8
       },
       {
@@ -462,27 +433,17 @@
         "visitors": 3
       },
       {
-        "path": "/guides",
-        "views": 5,
-        "visitors": 3
-      },
-      {
         "path": "/features",
         "views": 5,
         "visitors": 2
       },
       {
-        "path": "/signup",
-        "views": 5,
-        "visitors": 2
-      },
-      {
-        "path": "/help",
+        "path": "/guides",
         "views": 4,
         "visitors": 3
       },
       {
-        "path": "/tools",
+        "path": "/guides/csv-encoding-excel",
         "views": 3,
         "visitors": 3
       },
@@ -492,9 +453,14 @@
         "visitors": 2
       },
       {
-        "path": "/guides/csv-encoding-excel",
+        "path": "/tools",
         "views": 3,
         "visitors": 3
+      },
+      {
+        "path": "/signup",
+        "views": 3,
+        "visitors": 2
       },
       {
         "path": "/tools/split-column-csv",
@@ -520,6 +486,11 @@
         "path": "/tools/rename-columns-csv",
         "views": 2,
         "visitors": 2
+      },
+      {
+        "path": "/privacy",
+        "views": 1,
+        "visitors": 1
       },
       {
         "path": "/guides/vlookup-not-matching-spaces",
@@ -602,17 +573,17 @@
         "visitors": 1
       },
       {
-        "path": "/login",
-        "views": 1,
-        "visitors": 1
-      },
-      {
         "path": "/help/getting-help",
         "views": 1,
         "visitors": 1
       },
       {
-        "path": "/privacy",
+        "path": "/login",
+        "views": 1,
+        "visitors": 1
+      },
+      {
+        "path": "/help",
         "views": 1,
         "visitors": 1
       }
@@ -620,7 +591,7 @@
     "sources_available": true,
     "visits": 86,
     "bot_pageviews": 109,
-    "bot_share": 0.391,
+    "bot_share": 0.424,
     "mobile_share": 0.414,
     "top_referrers": [
       {
@@ -641,7 +612,7 @@
       },
       {
         "country": "(unknown)",
-        "visitors": 28
+        "visitors": 25
       },
       {
         "country": "CN",

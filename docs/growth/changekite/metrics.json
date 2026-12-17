@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:51:00.466Z",
+  "generated_at": "2026-12-17T18:32:08.954Z",
   "product": "changekite",
   "sources_tracked_since": "2026-11-23T08:41:02.669Z",
   "accounts_total": 0,
@@ -39,91 +39,24 @@
   },
   "last_1d": {
     "days": 1,
-    "visitors": 2,
-    "pageviews": 6,
-    "tool_users": 1,
-    "tool_runs": 1,
+    "visitors": 0,
+    "pageviews": 0,
+    "tool_users": 0,
+    "tool_runs": 0,
     "pricing_views": 0,
     "signup_starts": 0,
     "checkout_starts": 0,
     "new_accounts": 0,
-    "events": {
-      "pageview": {
-        "count": 6,
-        "visitors": 2
-      },
-      "paywall_shown": {
-        "count": 1,
-        "visitors": 1
-      },
-      "tool_used": {
-        "count": 1,
-        "visitors": 1
-      }
-    },
-    "top_pages": [
-      {
-        "path": "/",
-        "views": 2,
-        "visitors": 2
-      },
-      {
-        "path": "/tools",
-        "views": 2,
-        "visitors": 1
-      },
-      {
-        "path": "/support/tickets/54fea261-d121-4f41-8af4-0f9e01aecfd7",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/tools/mixed-content-checker",
-        "views": 1,
-        "visitors": 1
-      }
-    ],
+    "events": {},
+    "top_pages": [],
     "sources_available": true,
-    "visits": 2,
+    "visits": 0,
     "bot_pageviews": 0,
-    "bot_share": 0,
-    "mobile_share": 0.5,
-    "top_referrers": [
-      {
-        "host": "(direct or hidden)",
-        "visits": 1,
-        "visitors": 1
-      },
-      {
-        "host": "google.com",
-        "visits": 1,
-        "visitors": 1
-      }
-    ],
-    "top_countries": [
-      {
-        "country": "AT",
-        "visitors": 1
-      },
-      {
-        "country": "GB",
-        "visitors": 1
-      }
-    ],
-    "top_landing_pages": [
-      {
-        "path": "/",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": "google.com"
-      },
-      {
-        "path": "/support/tickets/54fea261-d121-4f41-8af4-0f9e01aecfd7",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      }
-    ],
+    "bot_share": null,
+    "mobile_share": null,
+    "top_referrers": [],
+    "top_countries": [],
+    "top_landing_pages": [],
     "utm_campaigns": []
   },
   "last_7d": {

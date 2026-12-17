@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:51:03.374Z",
+  "generated_at": "2026-12-17T18:32:12.516Z",
   "product": "webhooktrail",
   "sources_tracked_since": "2026-11-23T08:26:02.921Z",
   "accounts_total": 0,
@@ -39,88 +39,24 @@
   },
   "last_1d": {
     "days": 1,
-    "visitors": 3,
-    "pageviews": 3,
+    "visitors": 0,
+    "pageviews": 0,
     "tool_users": 0,
     "tool_runs": 0,
     "pricing_views": 0,
     "signup_starts": 0,
     "checkout_starts": 0,
     "new_accounts": 0,
-    "events": {
-      "pageview": {
-        "count": 3,
-        "visitors": 3
-      }
-    },
-    "top_pages": [
-      {
-        "path": "/tools/paypal-webhook-tester",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/tools/request-bin",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/tools/send-test-webhook",
-        "views": 1,
-        "visitors": 1
-      }
-    ],
+    "events": {},
+    "top_pages": [],
     "sources_available": true,
-    "visits": 3,
+    "visits": 0,
     "bot_pageviews": 0,
-    "bot_share": 0,
-    "mobile_share": 0.333,
-    "top_referrers": [
-      {
-        "host": "google.com",
-        "visits": 2,
-        "visitors": 2
-      },
-      {
-        "host": "duckduckgo.com",
-        "visits": 1,
-        "visitors": 1
-      }
-    ],
-    "top_countries": [
-      {
-        "country": "AT",
-        "visitors": 1
-      },
-      {
-        "country": "PH",
-        "visitors": 1
-      },
-      {
-        "country": "PK",
-        "visitors": 1
-      }
-    ],
-    "top_landing_pages": [
-      {
-        "path": "/tools/paypal-webhook-tester",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": "duckduckgo.com"
-      },
-      {
-        "path": "/tools/request-bin",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": "google.com"
-      },
-      {
-        "path": "/tools/send-test-webhook",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": "google.com"
-      }
-    ],
+    "bot_share": null,
+    "mobile_share": null,
+    "top_referrers": [],
+    "top_countries": [],
+    "top_landing_pages": [],
     "utm_campaigns": []
   },
   "last_7d": {
