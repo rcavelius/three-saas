@@ -215,6 +215,7 @@ export const TOOLS: ToolPage[] = [
     faq: [
       { q: "Does it handle European formats like 1.234,50?", a: "Yes. Open the step and turn on the decimal comma option; it is not guessed silently. See the page on converting European numbers (/tools/convert-european-numbers-csv)." },
       { q: "Can I fix the number of decimals?", a: "Yes, the step can round to a fixed number of decimal places. See the page on rounding numbers (/tools/round-numbers-csv)." },
+      { q: "How are negatives like (45.00) or 120.00- handled?", a: "Both become a normal negative number. See the page on converting negative numbers (/tools/convert-parentheses-negative-numbers-csv)." },
       { q: "What about percentages like 12.5%?", a: "The same step can drop the % sign or turn 12.5% into 0.125. See the page on converting percentages (/tools/convert-percentages-to-numbers-csv)." },
     ],
     guide: { href: "/guides/currency-and-number-formats", label: "Guide: currency and number formats" },
@@ -957,6 +958,32 @@ export const TOOLS: ToolPage[] = [
       { q: "What if two headers end up with the same name?", a: "The second one gets a _2 suffix, and blank headers get a name like column_4, so every column name is unique." },
       { q: "Do I want lower case with spaces, or Title Case instead?", a: "The same step also offers Title Case and lower case. See the page on cleaning headers (/tools/clean-csv-headers)." },
       { q: "Can I choose my own names?", a: "Yes. Add \"Rename columns\" to type the exact names an import template expects. See the page on renaming columns (/tools/rename-columns-csv)." },
+    ],
+  },
+  {
+    slug: "convert-parentheses-negative-numbers-csv",
+    title: "Convert (45.00) and 120.00- to negative numbers in a CSV (free)",
+    h1: "Turn (45.00) and 120.00- into -45.00 and -120.00",
+    description:
+      "Free, no account: turn accounting negatives such as (45.00), 120.00- or -$5 into real negative numbers in a CSV or Excel file. Runs in your browser, no upload.",
+    intro:
+      "Free, no account. Accounting and bank exports often write negatives as (45.00) or with the minus sign at the end (120.00-). Spreadsheets and importers read those as text or as positive numbers, so totals come out wrong. GridRinse rewrites the columns you choose with a normal leading minus and strips currency symbols on the way.",
+    stepName: "Clean numbers",
+    howTo: [
+      "Choose your CSV or Excel file above (or try the sample).",
+      "Open \"Clean numbers\" and pick the amount columns.",
+      "Check the review: negatives now start with a minus sign. Then download.",
+    ],
+    example: {
+      input: { columns: ["Account", "Balance"], rows: [["Cash", "$1,200.00"], ["Refund", "(45.00)"], ["Overdraft", "120.00-"], ["Fee", "USD 7"]] },
+      steps: [makeStep({ type: "formatNumbers", columns: ["Balance"], decimals: 2 })],
+      note: "(45.00) becomes -45.00, 120.00- becomes -120.00, $1,200.00 becomes 1200.00 and USD 7 becomes 7.00.",
+    },
+    faq: [
+      { q: "Does it only look at parentheses?", a: "No. It also reads a trailing minus (120.00-), a leading minus, and a minus written as the typographic character, and removes common currency symbols and three-letter codes such as USD or EUR." },
+      { q: "What happens to values it cannot read?", a: "They are left unchanged and the review warns how many there were, with up to three examples, so nothing is silently altered." },
+      { q: "My numbers use a decimal comma.", a: "Turn on the decimal comma option in the same step, or see the page on converting European numbers (/tools/convert-european-numbers-csv)." },
+      { q: "Can I also remove $ signs and thousands separators?", a: "The same step does that. See the page on removing $ signs and commas (/tools/clean-numbers-csv)." },
     ],
   },
 ];

@@ -269,3 +269,14 @@ describe("convert percentages page", () => {
     ]);
   });
 });
+
+describe("accounting negatives page", () => {
+  it("rewrites parentheses and trailing minus as negative numbers", () => {
+    expect(toolExample(TOOLS.find((t) => t.slug === "convert-parentheses-negative-numbers-csv")!).after.rows).toEqual([
+      ["Cash", "1200.00"],
+      ["Refund", "-45.00"],
+      ["Overdraft", "-120.00"],
+      ["Fee", "7.00"],
+    ]);
+  });
+});
