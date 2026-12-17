@@ -65,6 +65,10 @@ export default function Page() {
         staging receiver after each change instead of triggering a new payment every time.
       </p>
       <p>
+        Want to see a PayPal-style request first? <Link href="/tools/request-bin">Create a test URL (a request bin)</Link> to read every header
+        and the raw body, or <Link href="/tools/send-test-webhook">create a test URL and send a test webhook</Link> to it yourself.
+      </p>
+      <p>
         Related: <Link href="/guides/webhook-signature-mismatch-raw-body">webhook signature mismatch and the raw body</Link>,{" "}
         <Link href="/guides">all guides</Link> and <Link href="/tools">all webhook tools</Link>.
       </p>

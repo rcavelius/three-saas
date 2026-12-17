@@ -66,6 +66,10 @@ export default function Page() {
         <Link href="/guides/test-webhook-retries-with-replay">replay guide</Link> covers sending it once or with retries.
       </p>
       <p>
+        No receiver to point the sender at yet? <Link href="/tools/request-bin">Create a test URL (a request bin)</Link> and read what the sender
+        delivers, or <Link href="/tools/send-test-webhook">create a test URL and send a test webhook</Link> to it yourself.
+      </p>
+      <p>
         Related: <Link href="/guides/why-webhook-sender-keeps-retrying">why a webhook sender keeps retrying</Link>,{" "}
         <Link href="/guides">all guides</Link> and <Link href="/tools">all webhook tools</Link>.
       </p>

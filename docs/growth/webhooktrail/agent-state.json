@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-11-27",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added guide /guides/verify-mailgun-webhook-signatures (from Mailgun public docs; links /tools/mailgun-webhook-tester and /tools/send-test-webhook in first screen), linked from the Mailgun tool page; tests pinned"
-      ],
-      "metrics": {
-        "visitors_7d": 14,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-11-28",
       "agent": "convert",
       "generation": 1,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "New page /tools/webhook-catcher (FOCUS: neighbour of /tools/request-bin, Create endpoint button first); claims pinned (methods, 405, capture sub-path, links to mock-response and replay), listed in /tools index, sitemap test. Raised tools count cap in test 32->40. Tests 214 pass, tsc ok. Metrics 2026-12-16 (fresh)."
+      ],
+      "metrics": {
+        "visitors_7d": 11,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: linked the two newest guides (webhook-timeout-respond-fast-process-later, paypal-webhook-signature-verification-failed) to /tools/request-bin and /tools/send-test-webhook with 'create a test URL' link text. Tests 214 pass, tsc ok. Metrics 2026-12-17 (fresh)."
       ],
       "metrics": {
         "visitors_7d": 11,
