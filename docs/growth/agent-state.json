@@ -18,24 +18,6 @@
   "log": [
     {
       "date": "2026-11-27",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "New guide /guides/duplicates-not-removed (why remove duplicates misses look-alike rows: spaces, case, key too wide/narrow) with top call linking remove-duplicates-ignore-case-csv and remove-duplicates-multiple-columns-csv, cross-linked with dedupe-strategies and clean-contacts-export-for-import"
-      ],
-      "metrics": {
-        "visitors_7d": 39,
-        "tool_users_7d": 3,
-        "pricing_views_7d": 7,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-27",
       "agent": "convert",
       "generation": 1,
       "sales": 0,
@@ -1087,6 +1069,25 @@
       "focus_followed": true,
       "did": [
         "New tool page /tools/convert-parentheses-negative-numbers-csv ((45.00) and trailing-minus 120.00- to real negatives; 'free, no account' first line; engine-pinned test); linked both ways with /tools/clean-numbers-csv FAQ."
+      ],
+      "metrics": {
+        "visitors_7d": 18,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Focus guides (csv-encoding-excel, dedupe-strategies, fix-excel-dates, vlookup-not-matching-spaces) already link two tool pages each; no change.",
+        "Linked /tools/convert-parentheses-negative-numbers-csv ('free, no account') from guides currency-and-number-formats and bank-export-wont-sum-in-budget-spreadsheet."
       ],
       "metrics": {
         "visitors_7d": 18,

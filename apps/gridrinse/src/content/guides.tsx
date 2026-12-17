@@ -154,7 +154,8 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/clean-numbers-csv">clean currency and number formats in a CSV</Link>, then paste the result into a
+          <strong>Try it on your file:</strong> <Link href="/tools/clean-numbers-csv">clean currency and number formats in a CSV</Link> or, for bank negatives like <code>(45.00)</code> only,{" "}
+          <Link href="/tools/convert-parentheses-negative-numbers-csv">convert parentheses negatives to real negatives</Link>, then paste the result into a
           ready-made layout from the <Link href="/templates">budget spreadsheet templates</Link>. The cleaner runs in your browser and shows every change before you download.
         </p>
         <p>
@@ -713,7 +714,8 @@ export const GUIDES: Guide[] = [
             Thousands separators: commas, apostrophes (<code>1&apos;234.50</code>) and spaces, including the non-breaking spaces French and German exports use.
           </li>
           <li>
-            Accounting negatives: <code>(45.00)</code> and the trailing minus <code>45.00-</code> both become <code>-45.00</code>.
+            Accounting negatives: <code>(45.00)</code> and the trailing minus <code>45.00-</code> both become <code>-45.00</code>. Only have those negatives to fix? Use{" "}
+            <Link href="/tools/convert-parentheses-negative-numbers-csv">convert parentheses and trailing-minus negatives to real negatives</Link>, free, no account.
           </li>
         </ul>
         <p>
