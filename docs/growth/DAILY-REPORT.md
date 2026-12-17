@@ -1,62 +1,61 @@
-**CHECKOUT BROKEN (test mode): webhooktrail "Developer monthly $9" failed in the weekly Stripe test-card run (2026-12-15T04:01Z): "stopped: Stripe did not return to the app after Pay (session open/unpaid, hCaptcha challenge visible)". All other 6 test flows passed. The daily live smoke (2026-12-16T02:47Z) passed for all apps, including webhooktrail developer $9/month. The failure looks like a Stripe hCaptcha challenge in the test browser, not a confirmed app fault, but the owner should look.**
+# Daily traffic report — 2026-12-17 (generated 14:10 UTC by the traffic boss)
 
-# Daily traffic report — 2026-12-16 (generated 14:03 UTC by the traffic boss)
+**CHECKOUT BROKEN (partial):** `checkout-health.json` has `ok: false`. Weekly test-mode run (2026-12-15T04:01Z): webhooktrail "Developer monthly $9" stopped: "Stripe did not return to the app after Pay (session open/unpaid, hCaptcha challenge visible)". All other test-mode flows passed. Live smoke (2026-12-17T13:57Z) is ok for every flow, so live checkout sessions open fine; the failure looks like a Stripe test-card/hCaptcha limit of the test, not proven to affect real buyers. Billing code is off limits to me; flagged for the owner.
 
 ## ARE WE MAKING MONEY? NO
-- GridRinse: NO. Sales 24 h 0 / 7 d 0; pass revenue 30 d $0; MRR $0; 0 sales ever.
-- ChangeKite: NO. Sales 24 h 0 / 7 d 0; pass revenue 30 d $0; MRR $0; 0 sales ever.
-- WebhookTrail: NO. Sales 24 h 0 / 7 d 0; pass revenue 30 d $0; MRR $0; 0 sales ever.
-- Total last 7 days: $0.
+- GridRinse: NO. Sales 24 h 0 / 7 d 0; pass revenue 30 d $0; MRR $0; paid subscriptions 0; sales ever 0.
+- ChangeKite: NO. Sales 24 h 0 / 7 d 0; pass revenue 30 d $0; MRR $0; paid 0; sales ever 0.
+- WebhookTrail: NO. Sales 24 h 0 / 7 d 0; pass revenue 30 d $0; MRR $0; paid 0; sales ever 0.
+- Total revenue in the last 7 days: $0 (Stripe live mode on all three; no sale has ever happened).
 
 Why not:
-- GridRinse: almost no human visitors (17 in 7 d, 70.3% of pageviews are bots) and none used the tool in 7 d.
-- ChangeKite: 5 visitors in 7 d, all on the homepage; none scanned.
-- WebhookTrail: 9 visitors in 7 d; none created an endpoint. 1 pass checkout start in 30 d, unpaid.
-
-Today's money move:
-- GridRinse: neighbour page to the most used tool (remove-duplicates-csv), snake-case guide links, free-vs-paid copy on own tool pages.
-- ChangeKite: new narrow checker + guide; sample report and scan box together on the first screen at phone width.
-- WebhookTrail: clone the one search visit (duckduckgo → paypal-webhook-tester): new provider page + guide + captured-request example on that page.
+- GridRinse: almost no human visitors (7 d: 18 visitors, 70% of pageviews are bots, every visit is direct/hidden), and none of the 18 tried the tool.
+- ChangeKite: too few visitors (7 d: 7); 1 of them scanned and saw the paywall, 0 pricing views, 0 checkout starts.
+- WebhookTrail: 11 visitors in 7 d, 0 used the tool; 1 pass checkout start in 30 d, unpaid.
+Today's money move: GridRinse — a new narrow long-tail tool page (a different neighbour of the visited tools) and guide-to-tool links; ChangeKite — land Google visitors on the scan: a homepage-intent narrow checker plus sample-report link, and a paywall-explainer line on checker pages; WebhookTrail — clone the search intents that actually brought Google/DuckDuckGo visits (request-bin, send-test-webhook, paypal tester) with the create-endpoint step first.
 
 ## Summary
-Visitors 24 h: 1 across the three sites (GridRinse 0, ChangeKite 0, WebhookTrail 1). 7 d: 31 (17 / 5 / 9). Revenue: $0 everywhere, live Stripe mode. Biggest problem: almost no human traffic and no tool use; the single search referral in the data is duckduckgo.com to WebhookTrail's PayPal tester. Samples are too small to conclude anything. Bots dominate 24 h pageviews.
+Visitors across the three sites: 24 h 6 (GridRinse 1, ChangeKite 2, WebhookTrail 3), 7 d 36 (18 / 7 / 11). Revenue $0. Samples are far too small to conclude anything. Most important problem: organic search is only starting to send people (ChangeKite 1 google visit in 24 h, WebhookTrail 2 google + 1 duckduckgo in 24 h landing straight on tool pages), while GridRinse traffic is mostly bots. Checkout: WebhookTrail Developer monthly test flow failed at Stripe (see top).
 
 ## GridRinse
-- Visitors: 24 h 0 (visits 0) · 7 d 17 · 30 d 96; bots 70.3% of pageviews (7 d); mobile 5.9%
-- Where they came from (7 d): (direct or hidden) 33 visits; countries CN 7, US 4, HK 3, SG 1, IN 1, GB 1, NL 1; utm campaigns: none tagged
-- Where they landed (7 d): / 5, /tools/clean-numbers-csv 2, /tools/rename-columns-csv 2, then one visit each on guides, /for pages, templates and other tools (all with no referrer)
-- What they did (7 d): tool users 0, runs 0, pricing views 0, signup starts 0, new accounts 0, checkout starts 0; only pageview events. 30 d: 7 tool users, 8 runs, 15 pricing views, 2 signup starts, 0 checkout starts
-- Funnel: 17 visitors → 0 tool users → 0 pricing views → 0 signup → 0 checkout → 0 paid. Biggest drop: visitors never try the tool (sample too small to conclude)
-- Revenue: active paid 0, MRR $0, subscriptions ever 0, pass sales 1 d 0 / 7 d 0 / 30 d 0, pass revenue $0
-- Crew shipped since last report: pages (12-15) new /tools/csv-headers-to-snake-case; guides (12-15) /for/* try-it link wording; convert (12-15) /for/* try-it line moved to right after intro
-- Technical SEO: site-check 2026-12-16T06:41Z: sitemap 70 URLs all 200, 71 links checked, no faults; nothing to fix
+- Visitors: 24 h 1 (visits 1) · 7 d 18 (visits 34) · 30 d 85 (visits 86); bots 98.7% of pageviews (24 h), 69.6% (7 d); mobile 0% (24 h), 5.6% (7 d). Sample too small.
+- Where they came from (7 d): (direct or hidden) 34 visits; countries CN 7, US 4, HK 3, GB 1, IN 1 visitors; utm campaigns: none tagged.
+- Where they landed (7 d): / 5 visits, /tools/clean-numbers-csv 2, /tools/rename-columns-csv 2, one visit each on several guides; no referrer on any.
+- What they did (7 d): tool users 0, tool runs 0, pricing views 0, signup starts 0, new accounts 0, checkout starts 0. (30 d: 7 tool users, 15 pricing views, 2 signup starts.)
+- Funnel: 18 visitors → 0 tool users. Biggest drop: visitors → tool use; and these are mostly direct/bot-like (CN/HK), so likely not real prospects.
+- Revenue: active paid 0, MRR $0, subscriptions ever 0, pass sales 1 d 0 / 7 d 0 / 30 d 0, pass revenue 30 d $0.
+- Crew shipped since last report (2026-12-16): pages — new /tools/remove-duplicate-order-ids-csv; guides — linked csv-headers-to-snake-case from two guides; convert — free-run/plan wording on remove-duplicates and rename-columns pages. (Crew logs of 12-16 are the latest.)
+- Technical SEO: site-check 2026-12-16T21:51Z: sitemap 70 URLs all 200, 0 broken links, 0 missing from sitemap, 0 page faults. Nothing to fix.
 
 ## ChangeKite
-- Visitors: 24 h 0 (visits 0) · 7 d 5 · 30 d 37; bots 9.1% of pageviews (7 d); mobile 20%
-- Where they came from (7 d): (direct or hidden) 10 visits; countries US 3, DE 1, KE 1; utm campaigns: none tagged
-- Where they landed (7 d): / 10 visits, no referrer
-- What they did (7 d): tool users 0, runs 0, pricing views 0, signup starts 0, new accounts 0, checkout starts 0. 30 d: 2 tool users, 1 paywall shown, 0 checkout starts
-- Funnel: 5 visitors → 0 scans → 0 pricing views → 0 checkout → 0 paid. Biggest drop: visitors do not scan (sample too small to conclude)
-- Revenue: active paid 0, MRR $0, subscriptions ever 0, pass sales 1 d 0 / 7 d 0 / 30 d 0, pass revenue $0
-- Crew shipped since last report: pages (12-15) /tools/robots-txt-server-error-checker; guides (12-15) /guides/robots-txt-server-error; convert (12-15) /tools index "Scan your own site free" link
-- Technical SEO: site-check 2026-12-16T06:41Z: sitemap 56 URLs all 200, 57 links checked, no faults; nothing to fix
+- Visitors: 24 h 2 (visits 2) · 7 d 7 (visits 11) · 30 d 39 (visits 50); bots 0% (24 h), 6.3% (7 d); mobile 50% (24 h), 28.6% (7 d). Sample too small.
+- Where they came from (7 d): (direct or hidden) 10 visits, google.com 1; countries US 3, AT 1, DE 1, GB 1, KE 1; utm campaigns: none tagged.
+- Where they landed (7 d): / 10 visits (top referrer google.com), one support-ticket page 1.
+- What they did (7 d): tool users 1, tool runs 1, paywall shown 1, pricing views 0, signup starts 0, new accounts 0, checkout starts 0.
+- Funnel: 7 visitors → 1 tool user → 1 paywall seen → 0 pricing views. Biggest drop: paywall shown → pricing view / checkout.
+- Revenue: active paid 0, MRR $0, subscriptions ever 0, pass sales 1 d 0 / 7 d 0 / 30 d 0, pass revenue 30 d $0.
+- Crew shipped since last report: pages — new /tools/external-links-certificate-error-checker; guides — new guide /guides/links-to-localhost; convert — checked homepage at 390x844, no change needed (all 2026-12-16).
+- Technical SEO: site-check 2026-12-16T21:51Z: sitemap 56 URLs all 200, 0 broken links, 0 page faults. Nothing to fix.
 
 ## WebhookTrail
-- Visitors: 24 h 1 (visits 1) · 7 d 9 · 30 d 32; bots 98.4% of pageviews (24 h), 87.5% (7 d); mobile 11.1% (7 d)
-- Where they came from (7 d): (direct or hidden) 8 visits, duckduckgo.com 1; countries DE 2, NL 2, US 2, AT 1, FR 1, HK 1; utm campaigns: none tagged
-- Where they landed (7 d): / 5 (direct), /tools/paypal-webhook-tester 1 (duckduckgo.com), /login 1, /signup 1, /pricing 1
-- What they did (7 d): tool users 0, runs 0, pricing views 0, signup starts 0, new accounts 0, checkout starts 0. 30 d: 1 tool use, 1 paywall shown, 1 pass checkout start
-- Funnel: 9 visitors → 0 tool users → 0 pricing views → 0 checkout (7 d). Biggest drop: visitors do not create an endpoint (sample too small to conclude)
-- Revenue: active paid 0, MRR $0, subscriptions ever 0, pass sales 1 d 0 / 7 d 0 / 30 d 0, pass revenue $0
-- Crew shipped since last report: convert (12-15) homepage captured-request example; pages (12-15) /tools/webhook-404-not-found; guides (12-15) Intercom guide links replay tool; convert (12-16) replay-webhook captured-request + replay-history example
-- Technical SEO: site-check 2026-12-16T06:41Z: sitemap 53 URLs all 200, 55 links checked, no faults; nothing to fix
+- Visitors: 24 h 3 (visits 3) · 7 d 11 (visits 11) · 30 d 34 (visits 38); bots 0% (24 h), 85.1% (7 d); mobile 33.3% (24 h), 18.2% (7 d). Sample too small.
+- Where they came from (7 d): (direct or hidden) 8 visits, google.com 2, duckduckgo.com 1; countries US 2, DE 2, NL 2, HK 1, AT 1; utm campaigns: none tagged.
+- Where they landed (7 d): / 5 visits; /tools/paypal-webhook-tester (duckduckgo.com), /tools/request-bin (google.com), /tools/send-test-webhook (google.com) 1 each; /login, /signup, /pricing%23plan-pass 1 each.
+- What they did (7 d): tool users 0, runs 0, pricing views 0, signup starts 0, new accounts 0, checkout starts 0. (30 d: 1 tool user, 1 pass checkout start.)
+- Funnel: 11 visitors → 0 tool users. Biggest drop: search visitors land on tool pages but no one creates an endpoint.
+- Revenue: active paid 0, MRR $0, subscriptions ever 0, pass sales 1 d 0 / 7 d 0 / 30 d 0, pass revenue 30 d $0.
+- Crew shipped since last report: pages — /tools/lemon-squeezy-webhook-tester; guides — guide paypal-webhook-signature-verification-failed; convert — example capture rebuilt on provider tester pages (12-16 and 12-17).
+- Technical SEO: site-check 2026-12-16T21:51Z: sitemap 53 URLs all 200, 0 broken links, 0 page faults. One landing path `/pricing%23plan-pass` appeared once (an encoded `#`); the site's own link is `/pricing#plan-pass`, so it is an external/bot-style link, not fixed.
 
-## IndexNow (2026-12-16T06:41Z)
-- gridrinse.com: submitted 70 URLs → HTTP 200 (accepted)
-- changekite.com: submitted 56 URLs → HTTP 200 (accepted)
-- webhooktrail.com: submitted 53 URLs → HTTP 200 (accepted)
+## IndexNow (2026-12-16T21:51Z)
+- gridrinse.com: 70 URLs → HTTP 200 (accepted)
+- changekite.com: 56 URLs → HTTP 200 (accepted)
+- webhooktrail.com: 53 URLs → HTTP 200 (accepted)
+
+## Fixed by the boss today
+Nothing: site-check found no faults on any site.
 
 ## Today's focus
-- GridRinse: neighbour page to remove-duplicates-csv, snake-case guide links, free-vs-paid copy on own tool pages
-- ChangeKite: new narrow checker + guide; sample report and scan box together at phone width
-- WebhookTrail: clone the PayPal tester search intent (provider page, guide, captured-request example)
+- GridRinse: money focus — new narrow page next to the visited tools (clean-numbers / rename-columns); link guides to tools; no more /for pages.
+- ChangeKite: money focus — Google lands on `/`, so a new narrow checker plus a sample-report line; paywall-explainer on pages leading to it.
+- WebhookTrail: money focus — clone the request-bin / send-test-webhook intents; endpoint-creation step first on those pages.

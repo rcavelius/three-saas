@@ -1,16 +1,15 @@
-# WebhookTrail focus — 2026-12-16
-Data: 2026-12-16T06:41:10Z; visitors 7 d 9; visits 7 d 9; paid 0.
+# WebhookTrail focus — 2026-12-17
+Data: 2026-12-16T21:51Z; visitors 7 d 11; visits 7 d 11; paid 0.
 
 ## Diagnosis
-Money focus. Leak: visitors do not create an endpoint. 24 h: 1 visitor, who came from duckduckgo.com and landed on /tools/paypal-webhook-tester, the first search referral in the data; bot share 98.4%. 7 d: 9 visitors, 5 landed on / (direct), 0 tool users, 0 pricing views; mobile 11.1%. 30 d: 1 tool use, 1 paywall shown, 1 pass checkout start, unpaid. Sample too small to conclude, but the one search visit points at provider tester pages.
+Money focus. 7 d: 11 visitors, 85% of pageviews are bots; the human search visits (google.com 2, duckduckgo.com 1) landed directly on /tools/request-bin, /tools/send-test-webhook and /tools/paypal-webhook-tester, but 0 tool users. Sample too small; the intent is real, the first step is not being taken.
 
 ## pages
-1. Clone the intent that just got a search visit: one new provider tester page for another payment or SaaS provider not yet in /tools (check first), linked from /tools/paypal-webhook-tester and /tools.
-2. On /tools/paypal-webhook-tester, check title and description read like the search query and that Create endpoint is visible without scrolling at phone width.
+- A new narrow page cloning the /tools/request-bin intent (e.g. a neighbouring "webhook catcher"-style search), with the Create endpoint button first.
 ## guides
-1. One guide on the most common PayPal webhook failure, linking /tools/paypal-webhook-tester and /tools/replay-webhook with "create a test URL" in the link text.
+- Link the newest two guides to /tools/request-bin and /tools/send-test-webhook with "create a test URL" link text.
 ## convert
-1. On /tools/paypal-webhook-tester (own page): add the same captured-request example under the Create endpoint button that /tools/replay-webhook has (real inspector fields, labelled example, no invented numbers). Copy only; no pricing or paywall code.
+- On /tools/request-bin and /tools/send-test-webhook put the Create endpoint button and a captured-request example above everything else (copy/layout on own pages only; no pricing/paywall edits).
 
 ## Don't
-No more replay-webhook or homepage example work (done 2026-12-15/16). No pricing-page work.
+No more provider-clone pages beyond one per day; do not count the 63 bot pageviews as demand.
