@@ -411,6 +411,14 @@ describe("tool landing pages", () => {
     expect(page).toContain("providerTester && (\n              <div data-testid=\"sample-capture\"");
   });
 
+  it("provider tester example capture uses the real inspector fields, directly under the intro and create button", () => {
+    const page = src("../app/tools/[slug]/page.tsx");
+    const detail = src("../components/inspector/RequestDetail.tsx");
+    for (const f of ["received", "size", "content-type", "source ip", "Copy as cURL"]) expect(detail).toContain(f);
+    for (const f of ["received", "size", "content-type", "source ip"]) expect(page).toContain(`>${f}</dt>`);
+    expect(page.indexOf("<CreateEndpointButton />")).toBeLessThan(page.indexOf('data-testid="sample-capture"'));
+  });
+
   it("shows a labelled example capture on the homepage, after the create action and before the provider links", () => {
     const page = src("../app/page.tsx");
     expect(page).toContain("Example only, not a real request");

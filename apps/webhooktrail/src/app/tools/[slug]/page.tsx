@@ -90,11 +90,19 @@ content-type: application/json
             {providerTester && (
               <div data-testid="sample-capture" className="mt-4 border border-line p-3 font-mono text-[12px] leading-[18px]">
                 <p className="text-fg-dim">Example only, not a real request: what the inspector shows for each request sent to your URL</p>
-                <pre className="mt-2 overflow-x-auto whitespace-pre-wrap break-words">{`POST /h/your-slug
-content-type: application/json
-user-agent: (the sender's own)
-
-{"event":"order.paid","id":"evt_123"}`}</pre>
+                <p className="mt-2 break-all font-semibold">
+                  <span className="mr-2 border border-line px-1.5">POST</span>/h/your-slug
+                </p>
+                <dl className="mt-2 grid grid-cols-2 gap-x-4 gap-y-1 text-[11.5px]">
+                  <div><dt className="text-fg-dim">received</dt><dd>time and how long ago</dd></div>
+                  <div><dt className="text-fg-dim">size</dt><dd>body size in bytes</dd></div>
+                  <div className="min-w-0"><dt className="text-fg-dim">content-type</dt><dd className="truncate">application/json</dd></div>
+                  <div><dt className="text-fg-dim">source ip</dt><dd>the sender&apos;s address</dd></div>
+                </dl>
+                <p className="mt-2 text-fg-dim">Headers: every header the sender sent, secrets masked until you reveal them</p>
+                <p className="mt-2 text-fg-dim">Body</p>
+                <pre className="overflow-x-auto whitespace-pre-wrap break-words">{`{"event":"order.paid","id":"evt_123"}`}</pre>
+                <p className="mt-2 text-fg-dim">Then: copy as cURL, or replay it to a URL you verified (replay needs a paid plan or pass).</p>
               </div>
             )}
             {providerTester && passAddsNote && (
