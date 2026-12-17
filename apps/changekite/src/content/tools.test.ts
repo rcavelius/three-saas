@@ -325,6 +325,18 @@ describe("tool landing pages", () => {
     expect(copy(t)).toContain("as critical");
   });
 
+  it("images-over-http page matches the mixed-content check", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/mixed-content.ts"), "utf8");
+    expect(c).toMatch(/id: "mixed-content-passive",\s+check: "mixed-content",\s+severity: "warning"/);
+    expect(c).toContain("loaded over http://");
+    const h = readFileSync(join(src, "lib/scanner/html.ts"), "utf8");
+    expect(h).toContain('"img", "passive"');
+    const t = TOOLS.find((x) => x.slug === "images-loaded-over-http-checker")!;
+    expect(t.checks).toEqual(["mixed-content"]);
+    expect(t.rules).toEqual(["mixed-content-passive"]);
+    expect(copy(t)).toContain("as a warning");
+  });
+
   it("sitemap size page matches the sitemap check", () => {
     const c = readFileSync(join(src, "lib/scanner/checks/site.ts"), "utf8");
     expect(c).toMatch(/id: "sitemap-empty",\s+check: "sitemap",\s+severity: "warning"/);

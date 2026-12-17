@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-11-27",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added /tools/duplicate-page-titles-checker (claims pinned in tools.test.ts against checks/content.ts). Scan form already at top of tool pages."
-      ],
-      "metrics": {
-        "visitors_7d": 16,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 1,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-27",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1080,6 +1062,24 @@
       "focus_followed": true,
       "did": [
         "Checked homepage at 390x844: scan form bottom at 620px, 'See a sample report' link bottom at 707px, both on the first screen directly together. No change needed."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New /tools/images-loaded-over-http-checker (mixed-content-passive, warning), linked both ways with /tools/mixed-content-checker; test pinned. Tests 163 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 7,

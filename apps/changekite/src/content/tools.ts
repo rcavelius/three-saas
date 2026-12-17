@@ -187,6 +187,7 @@ export const TOOLS: ToolPage[] = [
         a: "No. ChangeKite reads the HTML your server sends and does not run JavaScript, so resources injected later by scripts are not seen.",
       },
     ],
+    guide: { href: "/tools/images-loaded-over-http-checker", label: "Only seeing a not-fully-secure warning? Check images and media loaded over http://" },
   },
   {
     slug: "canonical-tag-checker",
@@ -822,6 +823,29 @@ export const TOOLS: ToolPage[] = [
       { q: "Does it find forms added by JavaScript?", a: "No. ChangeKite reads the HTML your server sends and does not run JavaScript, so forms injected later by scripts are not seen." },
     ],
     guide: { href: "/tools/mixed-content-checker", label: "Also check for scripts and images loaded over http://" },
+  },
+  {
+    slug: "images-loaded-over-http-checker",
+    title: "Images loading over http://? Free insecure image checker",
+    h1: "Images and media loaded over http:// on https pages",
+    description:
+      "Find images, audio, video and icons loaded over http:// on your https pages. Free scan, no account needed; the report names each page and URL.",
+    intro:
+      "An https page that pulls in an image over plain http can be shown by the browser as not fully secure. ChangeKite reads the HTML of every https page it crawls and reports \u201cimage/media resources loaded over http://\u201d as a warning, naming the page and the http:// URLs it found.",
+    checks: ["mixed-content"],
+    rules: ["mixed-content-passive"],
+    howTo: [
+      "Enter your https homepage above and run the scan.",
+      "Open Mixed content in the report and look for the warning about image/media resources loaded over http://: it names the page and the URLs.",
+      "Change those URLs to https:// (or to relative URLs) and make sure the files are served over HTTPS.",
+      "Scan again to confirm the warning is gone.",
+    ],
+    faq: [
+      { q: "Which tags are checked?", a: "img, srcset, audio, video, source and track, video posters, and icon and preload links." },
+      { q: "How serious is it?", a: "ChangeKite reports it as a warning. Scripts, stylesheets and frames over http:// are reported separately as critical." },
+      { q: "Does it find images added by JavaScript?", a: "No. ChangeKite reads the HTML your server sends and does not run JavaScript, so images injected later by scripts are not seen." },
+    ],
+    guide: { href: "/tools/mixed-content-checker", label: "Also check for scripts and forms loaded over http://" },
   },
   {
     slug: "sitemap-size-limit-checker",
