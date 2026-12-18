@@ -276,6 +276,18 @@ describe("tool landing pages", () => {
     expect(copy(t)).toContain("as a warning");
   });
 
+  it("internal links redirect page matches the internal links check", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/links.ts"), "utf8");
+    expect(c).toMatch(/id: "internal-link-redirect",\s+check: "internal-links",\s+severity: "notice"/);
+    expect(c).toContain("st.status >= 300 && st.status < 400");
+    expect(c).toContain("Link directly to the final URL.");
+    const t = TOOLS.find((x) => x.slug === "internal-links-redirect-checker")!;
+    expect(t.checks).toEqual(["internal-links"]);
+    expect(t.rules).toEqual(["internal-link-redirect"]);
+    expect(copy(t)).toContain("reported as a notice");
+    expect(TOOLS.find((x) => x.slug === "redirect-chain-checker")?.guide?.href).toBe("/tools/internal-links-redirect-checker");
+  });
+
   it("title length page matches the titles check", () => {
     const c = readFileSync(join(src, "lib/scanner/checks/content.ts"), "utf8");
     expect(c).toContain("export const TITLE_MAX = 60;");

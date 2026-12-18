@@ -160,6 +160,7 @@ export const TOOLS: ToolPage[] = [
       { q: "Does it show 301 versus 302?", a: "Yes. Each hop in the chain is listed with its URL and HTTP status code." },
       { q: "How serious is it?", a: "Redirect chains and redirecting links are notices: the pages still load, they are just slower and easy to tidy up." },
     ],
+    guide: { href: "/tools/internal-links-redirect-checker", label: "Focus on internal links that point at redirecting URLs" },
   },
   {
     slug: "mixed-content-checker",
@@ -754,6 +755,29 @@ export const TOOLS: ToolPage[] = [
       { q: "Does it also check that http:// redirects to https://?", a: "Yes. The HTTPS check reports when http:// does not redirect to https://; see the HTTP to HTTPS redirect checker." },
     ],
     guide: { href: "/tools/http-to-https-redirect-checker", label: "Also check that http:// redirects to https://" },
+  },
+  {
+    slug: "internal-links-redirect-checker",
+    title: "Internal links that redirect? Free redirecting link checker",
+    h1: "Find internal links that point at redirecting URLs",
+    description:
+      "Find internal links whose target redirects (http:// links, missing trailing slashes, old slugs). Free scan, no account needed; the finding lists link and destination.",
+    intro:
+      "A link that points at an address which only redirects works, but every click pays an extra round-trip and the link points at the old address instead of the real page. ChangeKite checks the target of every internal link it finds and lists those that answer with a redirect, each shown as the linked URL followed by the address it redirects to.",
+    checks: ["internal-links"],
+    rules: ["internal-link-redirect"],
+    howTo: [
+      "Enter your homepage above and run the scan.",
+      "Open Internal links in the report and find the entry saying how many internal link targets redirect; it lists each link target and where it redirects to.",
+      "Change those links in your navigation, content or templates to the final URL shown after the arrow.",
+      "Scan again to confirm the entry is gone.",
+    ],
+    faq: [
+      { q: "How serious is it?", a: "It is reported as a notice: the pages still load, the links are just slower than they need to be and easy to tidy up. The fix is to link directly to the final URL." },
+      { q: "What usually causes it?", a: "Often an http:// link on an https:// site, or a link without the trailing slash that the server redirects to the version with it." },
+      { q: "Is this the same as a redirect chain?", a: "No. A chain is a page that needs two or more redirects to load. This check is about links whose target redirects at all. Both are covered by the redirect chain checker." },
+    ],
+    guide: { href: "/tools/redirect-chain-checker", label: "Also check for redirect chains of two or more hops" },
   },
   {
     slug: "robots-txt-disallow-all-checker",

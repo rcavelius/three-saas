@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-11-28",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added /tools/duplicate-meta-descriptions-checker (claims pinned in tools.test.ts against checks/content.ts); every tool page now shows 'This scan checks: <check names>' under the scan form (from CHECK_DOCS titles)"
-      ],
-      "metrics": {
-        "visitors_7d": 18,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 1,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-28",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1080,6 +1062,24 @@
       "focus_followed": true,
       "did": [
         "Scanner (homepage + every /tools page): after an unlocked scan result, a line says what the free scan covers (pages, issues) and that monitoring plans from the catalog price rescan on a schedule and email on changes, linked to /pricing. Paywall untouched. Tests 164 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Added /tools/internal-links-redirect-checker (redirect family; claims pinned in tools.test.ts against checks/links.ts); linked from /tools/redirect-chain-checker"
       ],
       "metrics": {
         "visitors_7d": 7,
