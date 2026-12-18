@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:32:08.954Z",
+  "generated_at": "2026-12-18T18:13:30.743Z",
   "product": "changekite",
   "sources_tracked_since": "2026-11-23T08:41:02.669Z",
   "accounts_total": 0,
@@ -39,30 +39,59 @@
   },
   "last_1d": {
     "days": 1,
-    "visitors": 0,
-    "pageviews": 0,
+    "visitors": 1,
+    "pageviews": 1,
     "tool_users": 0,
     "tool_runs": 0,
     "pricing_views": 0,
     "signup_starts": 0,
     "checkout_starts": 0,
     "new_accounts": 0,
-    "events": {},
-    "top_pages": [],
+    "events": {
+      "pageview": {
+        "count": 1,
+        "visitors": 1
+      }
+    },
+    "top_pages": [
+      {
+        "path": "/guides/images-missing-alt-text",
+        "views": 1,
+        "visitors": 1
+      }
+    ],
     "sources_available": true,
-    "visits": 0,
+    "visits": 1,
     "bot_pageviews": 0,
-    "bot_share": null,
-    "mobile_share": null,
-    "top_referrers": [],
-    "top_countries": [],
-    "top_landing_pages": [],
+    "bot_share": 0,
+    "mobile_share": 0,
+    "top_referrers": [
+      {
+        "host": "google.com",
+        "visits": 1,
+        "visitors": 1
+      }
+    ],
+    "top_countries": [
+      {
+        "country": "GB",
+        "visitors": 1
+      }
+    ],
+    "top_landing_pages": [
+      {
+        "path": "/guides/images-missing-alt-text",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": "google.com"
+      }
+    ],
     "utm_campaigns": []
   },
   "last_7d": {
     "days": 7,
     "visitors": 7,
-    "pageviews": 15,
+    "pageviews": 11,
     "tool_users": 1,
     "tool_runs": 1,
     "pricing_views": 0,
@@ -71,7 +100,7 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 15,
+        "count": 11,
         "visitors": 7
       },
       "paywall_shown": {
@@ -86,12 +115,17 @@
     "top_pages": [
       {
         "path": "/",
-        "views": 11,
-        "visitors": 7
+        "views": 6,
+        "visitors": 6
       },
       {
         "path": "/tools",
         "views": 2,
+        "visitors": 1
+      },
+      {
+        "path": "/guides/images-missing-alt-text",
+        "views": 1,
         "visitors": 1
       },
       {
@@ -106,26 +140,30 @@
       }
     ],
     "sources_available": true,
-    "visits": 11,
+    "visits": 7,
     "bot_pageviews": 1,
-    "bot_share": 0.063,
+    "bot_share": 0.083,
     "mobile_share": 0.286,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 10,
-        "visitors": 6
+        "visits": 5,
+        "visitors": 5
       },
       {
         "host": "google.com",
-        "visits": 1,
-        "visitors": 1
+        "visits": 2,
+        "visitors": 2
       }
     ],
     "top_countries": [
       {
+        "country": "GB",
+        "visitors": 2
+      },
+      {
         "country": "US",
-        "visitors": 3
+        "visitors": 2
       },
       {
         "country": "AT",
@@ -136,10 +174,6 @@
         "visitors": 1
       },
       {
-        "country": "GB",
-        "visitors": 1
-      },
-      {
         "country": "KE",
         "visitors": 1
       }
@@ -147,8 +181,14 @@
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 10,
-        "visitors": 6,
+        "visits": 5,
+        "visitors": 5,
+        "top_referrer": "google.com"
+      },
+      {
+        "path": "/guides/images-missing-alt-text",
+        "visits": 1,
+        "visitors": 1,
         "top_referrer": "google.com"
       },
       {
@@ -162,8 +202,8 @@
   },
   "last_30d": {
     "days": 30,
-    "visitors": 39,
-    "pageviews": 69,
+    "visitors": 40,
+    "pageviews": 70,
     "tool_users": 3,
     "tool_runs": 3,
     "pricing_views": 1,
@@ -172,8 +212,8 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 69,
-        "visitors": 39
+        "count": 70,
+        "visitors": 40
       },
       "paywall_shown": {
         "count": 2,
@@ -208,6 +248,11 @@
       {
         "path": "/docs",
         "views": 2,
+        "visitors": 1
+      },
+      {
+        "path": "/help/getting-started",
+        "views": 1,
         "visitors": 1
       },
       {
@@ -246,6 +291,11 @@
         "visitors": 1
       },
       {
+        "path": "/guides/images-missing-alt-text",
+        "views": 1,
+        "visitors": 1
+      },
+      {
         "path": "/help",
         "views": 1,
         "visitors": 1
@@ -254,18 +304,13 @@
         "path": "/help/docs-and-exports",
         "views": 1,
         "visitors": 1
-      },
-      {
-        "path": "/help/getting-started",
-        "views": 1,
-        "visitors": 1
       }
     ],
     "sources_available": true,
-    "visits": 50,
+    "visits": 51,
     "bot_pageviews": 21,
-    "bot_share": 0.233,
-    "mobile_share": 0.314,
+    "bot_share": 0.231,
+    "mobile_share": 0.306,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
@@ -273,12 +318,12 @@
         "visitors": 33
       },
       {
-        "host": "android-app:com.google.android.gm",
-        "visits": 1,
-        "visitors": 1
+        "host": "google.com",
+        "visits": 2,
+        "visitors": 2
       },
       {
-        "host": "google.com",
+        "host": "android-app:com.google.android.gm",
         "visits": 1,
         "visitors": 1
       }
@@ -293,15 +338,15 @@
         "visitors": 5
       },
       {
-        "country": "AT",
-        "visitors": 2
+        "country": "GB",
+        "visitors": 3
       },
       {
         "country": "CN",
         "visitors": 2
       },
       {
-        "country": "GB",
+        "country": "AT",
         "visitors": 2
       },
       {
@@ -317,11 +362,11 @@
         "visitors": 1
       },
       {
-        "country": "CA",
+        "country": "KE",
         "visitors": 1
       },
       {
-        "country": "KE",
+        "country": "NL",
         "visitors": 1
       },
       {
@@ -329,7 +374,7 @@
         "visitors": 1
       },
       {
-        "country": "NL",
+        "country": "CA",
         "visitors": 1
       }
     ],
@@ -344,6 +389,12 @@
         "path": "/support/tickets/cb1308de-b3e4-4fb1-bdf7-131aed7d5cdc",
         "visits": 3,
         "visitors": 3,
+        "top_referrer": null
+      },
+      {
+        "path": "/help/docs-and-exports",
+        "visits": 1,
+        "visitors": 1,
         "top_referrer": null
       },
       {
@@ -383,10 +434,10 @@
         "top_referrer": null
       },
       {
-        "path": "/help/docs-and-exports",
+        "path": "/guides/images-missing-alt-text",
         "visits": 1,
         "visitors": 1,
-        "top_referrer": null
+        "top_referrer": "google.com"
       }
     ],
     "utm_campaigns": []

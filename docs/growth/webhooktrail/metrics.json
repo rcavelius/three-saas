@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:32:12.516Z",
+  "generated_at": "2026-12-18T18:13:34.024Z",
   "product": "webhooktrail",
   "sources_tracked_since": "2026-11-23T08:26:02.921Z",
   "accounts_total": 0,
@@ -39,30 +39,8 @@
   },
   "last_1d": {
     "days": 1,
-    "visitors": 0,
-    "pageviews": 0,
-    "tool_users": 0,
-    "tool_runs": 0,
-    "pricing_views": 0,
-    "signup_starts": 0,
-    "checkout_starts": 0,
-    "new_accounts": 0,
-    "events": {},
-    "top_pages": [],
-    "sources_available": true,
-    "visits": 0,
-    "bot_pageviews": 0,
-    "bot_share": null,
-    "mobile_share": null,
-    "top_referrers": [],
-    "top_countries": [],
-    "top_landing_pages": [],
-    "utm_campaigns": []
-  },
-  "last_7d": {
-    "days": 7,
-    "visitors": 11,
-    "pageviews": 11,
+    "visitors": 1,
+    "pageviews": 1,
     "tool_users": 0,
     "tool_runs": 0,
     "pricing_views": 0,
@@ -71,15 +49,71 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 11,
-        "visitors": 11
+        "count": 1,
+        "visitors": 1
+      }
+    },
+    "top_pages": [
+      {
+        "path": "/guides/verify-github-webhook-signatures",
+        "views": 1,
+        "visitors": 1
+      }
+    ],
+    "sources_available": true,
+    "visits": 1,
+    "bot_pageviews": 0,
+    "bot_share": 0,
+    "mobile_share": 0,
+    "top_referrers": [
+      {
+        "host": "(direct or hidden)",
+        "visits": 1,
+        "visitors": 1
+      }
+    ],
+    "top_countries": [
+      {
+        "country": "CN",
+        "visitors": 1
+      }
+    ],
+    "top_landing_pages": [
+      {
+        "path": "/guides/verify-github-webhook-signatures",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      }
+    ],
+    "utm_campaigns": []
+  },
+  "last_7d": {
+    "days": 7,
+    "visitors": 10,
+    "pageviews": 10,
+    "tool_users": 0,
+    "tool_runs": 0,
+    "pricing_views": 0,
+    "signup_starts": 0,
+    "checkout_starts": 0,
+    "new_accounts": 0,
+    "events": {
+      "pageview": {
+        "count": 10,
+        "visitors": 10
       }
     },
     "top_pages": [
       {
         "path": "/",
-        "views": 5,
-        "visitors": 5
+        "views": 3,
+        "visitors": 3
+      },
+      {
+        "path": "/guides/verify-github-webhook-signatures",
+        "views": 1,
+        "visitors": 1
       },
       {
         "path": "/login",
@@ -113,15 +147,15 @@
       }
     ],
     "sources_available": true,
-    "visits": 11,
+    "visits": 10,
     "bot_pageviews": 63,
-    "bot_share": 0.851,
-    "mobile_share": 0.182,
+    "bot_share": 0.863,
+    "mobile_share": 0.2,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 8,
-        "visitors": 8
+        "visits": 7,
+        "visitors": 7
       },
       {
         "host": "google.com",
@@ -140,12 +174,12 @@
         "visitors": 2
       },
       {
-        "country": "DE",
+        "country": "NL",
         "visitors": 2
       },
       {
-        "country": "NL",
-        "visitors": 2
+        "country": "FR",
+        "visitors": 1
       },
       {
         "country": "HK",
@@ -164,15 +198,21 @@
         "visitors": 1
       },
       {
-        "country": "FR",
+        "country": "CN",
         "visitors": 1
       }
     ],
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 5,
-        "visitors": 5,
+        "visits": 3,
+        "visitors": 3,
+        "top_referrer": null
+      },
+      {
+        "path": "/guides/verify-github-webhook-signatures",
+        "visits": 1,
+        "visitors": 1,
         "top_referrer": null
       },
       {
@@ -216,8 +256,8 @@
   },
   "last_30d": {
     "days": 30,
-    "visitors": 34,
-    "pageviews": 44,
+    "visitors": 35,
+    "pageviews": 45,
     "tool_users": 1,
     "tool_runs": 1,
     "pricing_views": 0,
@@ -226,8 +266,8 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 44,
-        "visitors": 34
+        "count": 45,
+        "visitors": 35
       },
       "pass_checkout_started": {
         "count": 1,
@@ -251,6 +291,11 @@
       {
         "path": "/tools/replay-webhook",
         "views": 3,
+        "visitors": 1
+      },
+      {
+        "path": "/guides/verify-github-webhook-signatures",
+        "views": 1,
         "visitors": 1
       },
       {
@@ -295,15 +340,15 @@
       }
     ],
     "sources_available": true,
-    "visits": 38,
+    "visits": 39,
     "bot_pageviews": 76,
-    "bot_share": 0.633,
-    "mobile_share": 0.355,
+    "bot_share": 0.628,
+    "mobile_share": 0.344,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 35,
-        "visitors": 28
+        "visits": 36,
+        "visitors": 29
       },
       {
         "host": "google.com",
@@ -334,11 +379,11 @@
         "visitors": 2
       },
       {
-        "country": "IE",
+        "country": "DE",
         "visitors": 2
       },
       {
-        "country": "DE",
+        "country": "IE",
         "visitors": 2
       },
       {
@@ -347,6 +392,10 @@
       },
       {
         "country": "PK",
+        "visitors": 1
+      },
+      {
+        "country": "CN",
         "visitors": 1
       },
       {
@@ -376,6 +425,12 @@
       {
         "path": "/tools/replay-webhook",
         "visits": 2,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/login",
+        "visits": 1,
         "visitors": 1,
         "top_referrer": null
       },
@@ -416,7 +471,7 @@
         "top_referrer": "google.com"
       },
       {
-        "path": "/login",
+        "path": "/guides/verify-github-webhook-signatures",
         "visits": 1,
         "visitors": 1,
         "top_referrer": null
