@@ -1,15 +1,15 @@
-# WebhookTrail focus — 2026-12-17
-Data: 2026-12-16T21:51Z; visitors 7 d 11; visits 7 d 11; paid 0.
+# WebhookTrail focus — 2026-12-18
+Data: 2026-12-17T18:32Z; visitors 7 d 11; visits 7 d 11; paid 0.
 
 ## Diagnosis
-Money focus. 7 d: 11 visitors, 85% of pageviews are bots; the human search visits (google.com 2, duckduckgo.com 1) landed directly on /tools/request-bin, /tools/send-test-webhook and /tools/paypal-webhook-tester, but 0 tool users. Sample too small; the intent is real, the first step is not being taken.
+Money focus. 7 d: 11 visitors, 85.1% of pageviews are bots; the human search visits (google.com 2, duckduckgo.com 1) landed on /tools/request-bin, /tools/send-test-webhook and /tools/paypal-webhook-tester, and 0 tool users. Sample too small to conclude. The example-capture and Create-button work on those pages shipped yesterday and today and has not yet had time to show; try a different lever: say what the click gives.
 
 ## pages
-- A new narrow page cloning the /tools/request-bin intent (e.g. a neighbouring "webhook catcher"-style search), with the Create endpoint button first.
+- One more provider tester page (a provider not covered yet, e.g. one more payments/e-commerce sender) with the first screen reading: Create endpoint, you get a test URL, no signup; linked from /tools and the homepage provider list.
 ## guides
-- Link the newest two guides to /tools/request-bin and /tools/send-test-webhook with "create a test URL" link text.
+- One guide for the provider page the pages crew ships today (signature or timeout failure for that sender), linking its tester and /tools/replay-webhook with "create a test URL" link text.
 ## convert
-- On /tools/request-bin and /tools/send-test-webhook put the Create endpoint button and a captured-request example above everything else (copy/layout on own pages only; no pricing/paywall edits).
+- Homepage and provider pages: add one plain line directly beside the Create endpoint button stating what happens on click (a test URL appears immediately, no signup) and that captures are visible right on the page (copy on own pages only; no pricing/paywall edits).
 
 ## Don't
-No more provider-clone pages beyond one per day; do not count the 63 bot pageviews as demand.
+No more request-bin look-alikes (webhook-catcher shipped yesterday); do not count the bot pageviews as demand; the `/pricing%23plan-pass` visit is an encoded link from outside, not a code fault.
