@@ -1016,7 +1016,7 @@ export const GUIDES: Guide[] = [
         <h2>2. Trim stray spaces first</h2>
         <p>
           Customer-typed fields like names, addresses and notes often carry leading or trailing spaces, or non-breaking spaces copied from other apps. Use the{" "}
-          <Link href="/tools/trim-spaces-csv">trim spaces tool</Link> so that matching and lookups work.
+          <Link href="/tools/trim-spaces-csv">trim spaces tool</Link> so that matching and lookups work. Shipping addresses with a line break inside the cell can split one order across broken rows; see how to <Link href="/tools/remove-line-breaks-csv">remove line breaks inside CSV cells</Link>.
         </p>
         <h2>3. Remove duplicates carefully</h2>
         <ul>
@@ -1140,6 +1140,10 @@ export const GUIDES: Guide[] = [
         <p>
           You can clean customer lists, bank exports and other sensitive files without handing them to a third party. Closing the tab clears the file from memory; nothing is
           kept. See the <Link href="/privacy">privacy policy</Link> for the full details.
+        </p>
+        <p>
+          Two cleanups that suit sensitive files and need no account: <Link href="/tools/remove-columns-csv">remove the columns you do not need from a CSV</Link> before you share it,
+          and <Link href="/tools/remove-duplicate-emails-csv">remove duplicate email addresses from a contact list</Link>. Both run in your browser, so the file is not uploaded.
         </p>
       </>
     ),
