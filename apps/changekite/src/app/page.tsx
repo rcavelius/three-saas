@@ -84,6 +84,9 @@ export default function HomePage() {
             .
           </p>
           <p className="mt-2 text-sm font-semibold">
+            A result shows your score, each issue by severity and how to fix it. Paid plans from {price(plans[0]!)}/month add scheduled re-scans (every {plans[0]!.limits.scanFrequencyHours} h on {plans[0]!.name}) and an email when something changes.
+          </p>
+          <p className="mt-2 text-sm font-semibold">
             We check: {CHECK_DOCS.map((d) => d.title).join(", ")}.
           </p>
         </section>

@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-11-28",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Homepage: one-line 'We check: <12 check titles from CHECK_DOCS>. You get a score and a list of issues, each with how to fix it.' under the scan form; copy only"
-      ],
-      "metrics": {
-        "visitors_7d": 20,
-        "tool_users_7d": 2,
-        "pricing_views_7d": 1,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-11-29",
       "agent": "pages",
       "generation": 1,
@@ -1080,6 +1062,24 @@
       "focus_followed": true,
       "did": [
         "New guide /guides/internal-links-that-redirect (scan + sample-report line first, links /tools/internal-links-redirect-checker and /guides/redirect-chains; claims checked against internal-link-redirect in checks/links.ts); checker now links back to the guide. Tests 166 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Homepage hero: one plain sentence under the scan form on what a result shows and what paid monitoring adds (Solo price and 24 h re-scan from the catalog, email on changes). Sample-report link already beside the form; 390x844 not browser-checked. Tests 166 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 7,
