@@ -823,6 +823,38 @@ export const TOOLS: ToolPage[] = [
     links: [GUIDE_SIG_MISMATCH, HELP_START, HELP_MASKING, DOCS_CAPTURE],
   },
   {
+    slug: "woocommerce-webhook-tester",
+    title: "WooCommerce webhook tester: inspect order and customer events",
+    h1: "WooCommerce webhook tester",
+    description:
+      "See what WooCommerce sends: set a WebhookTrail URL as a WooCommerce webhook delivery URL and read each order, product or customer event's JSON body and headers.",
+    intro:
+      "WooCommerce can send webhooks to a delivery URL you choose as an HTTP POST with a JSON body when a topic such as an order, product or customer is created, updated or deleted, and its public documentation describes a secret used to sign each delivery. Use a WebhookTrail URL as the delivery URL to see exactly what arrives before you write your handler.",
+    feature: "inspector",
+    featureName: "Capture URL and live inspector",
+    howTo: [
+      "Click Create endpoint and copy the capture URL.",
+      "In your store's WooCommerce webhook settings (a staging store is a good place to start), add a webhook, choose a topic such as order created, paste the capture URL as the delivery URL and set a secret.",
+      "Place a test order or edit one, then open the request in the inspector to read the headers and the JSON body.",
+    ],
+    faq: [
+      {
+        q: "Does WebhookTrail verify WooCommerce signatures?",
+        a: FAQ_NO_SIGNATURE_CHECK,
+      },
+      {
+        q: "Can I see the exact JSON WooCommerce sent?",
+        a: "Yes. The JSON body is shown formatted, and the Raw tab shows the exact bytes as received.",
+      },
+      {
+        q: "Is there a WooCommerce integration?",
+        a: "No. WebhookTrail treats WooCommerce like any webhook sender: it records the request as received and does not connect to your store.",
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [GUIDE_SIG_MISMATCH, HELP_START, HELP_MASKING, DOCS_CAPTURE],
+  },
+  {
     slug: "replay-webhook",
     title: "Replay a webhook to your server, once or with retries",
     h1: "Replay a captured webhook",
