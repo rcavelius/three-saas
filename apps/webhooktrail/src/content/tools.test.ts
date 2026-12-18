@@ -408,7 +408,8 @@ describe("tool landing pages", () => {
     const page = src("../app/tools/[slug]/page.tsx");
     expect(page).toContain('data-testid="sample-capture"');
     expect(page).toContain("Example only, not a real request");
-    expect(page).toContain("providerTester && (\n              <div data-testid=\"sample-capture\"");
+    expect(page).toContain("captureExample && (\n              <div data-testid=\"sample-capture\"");
+    for (const slug of ["request-bin", "send-test-webhook", "webhook-catcher"]) expect(page).toContain(`"${slug}"`);
   });
 
   it("provider tester example capture uses the real inspector fields, directly under the intro and create button", () => {

@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-11-28",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Homepage: line under the curl block now says what the next screen shows after Create endpoint (capture URL with copy button, ready curl command, live wait for the first request, then method/headers/body). Copy only."
-      ],
-      "metrics": {
-        "visitors_7d": 14,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-28",
       "agent": "pages",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: linked the two newest guides (webhook-timeout-respond-fast-process-later, paypal-webhook-signature-verification-failed) to /tools/request-bin and /tools/send-test-webhook with 'create a test URL' link text. Tests 214 pass, tsc ok. Metrics 2026-12-17 (fresh)."
+      ],
+      "metrics": {
+        "visitors_7d": 11,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: /tools/request-bin, /tools/send-test-webhook and /tools/webhook-catcher now show the labelled example capture (real inspector fields) directly under the Create endpoint button, as the provider tester pages do. Copy/layout only; test pinned. Tests 214 pass, tsc ok. Metrics 2026-12-17 (fresh)."
       ],
       "metrics": {
         "visitors_7d": 11,

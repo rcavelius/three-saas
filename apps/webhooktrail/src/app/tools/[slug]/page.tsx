@@ -35,6 +35,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
   const url = `${base}/tools/${t.slug}`;
   const paidOnly = t.feature === "replay";
   const providerTester = t.slug.endsWith("-webhook-tester") && t.feature === "inspector";
+  const captureExample = providerTester || ["request-bin", "send-test-webhook", "webhook-catcher"].includes(t.slug);
 
   return (
     <div className="g-frame">
@@ -87,7 +88,7 @@ content-type: application/json
                 <p className="mt-2 text-fg-dim">The inspector also shows who replayed it, when, and how many milliseconds each attempt took. Retries stop at the first 2xx.</p>
               </div>
             )}
-            {providerTester && (
+            {captureExample && (
               <div data-testid="sample-capture" className="mt-4 border border-line p-3 font-mono text-[12px] leading-[18px]">
                 <p className="text-fg-dim">Example only, not a real request: what the inspector shows for each request sent to your URL</p>
                 <p className="mt-2 break-all font-semibold">
