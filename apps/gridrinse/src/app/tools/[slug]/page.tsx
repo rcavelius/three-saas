@@ -101,6 +101,9 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
   const introFirst = cut === -1 ? t.intro : t.intro.slice(0, cut + 1);
   const introRest = cut === -1 ? "" : t.intro.slice(cut + 1).trim();
   const pro = offers.find((o) => o.planId === "pro");
+  const flTop = freeProcessingLimits();
+  const freeNote = [flTop.downloadRows > 0 ? `up to ${flTop.downloadRows.toLocaleString("en-US")} rows` : "", flTop.downloadsPerDay > 0 ? `${flTop.downloadsPerDay} cleaned download${flTop.downloadsPerDay === 1 ? "" : "s"} a day` : ""].filter(Boolean).join(", ");
+  const freeNoteText = freeNote ? ` and cleaned downloads are free for ${freeNote}` : "";
 
   return (
     <article>
@@ -108,7 +111,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
         <p className="mt-4 max-w-2xl text-[17px] leading-relaxed text-ink-2">{introFirst}</p>
       </PageHero>
 
-      <ToolSampleBox files={sample.files.map((f) => f.name)} xlsxName={sample.xlsx ? sample.files[0]!.name.replace(/\.csv$/, ".xlsx") : undefined}
+      <ToolSampleBox note={`Free, no account. Your file stays in your browser; the preview is free${freeNoteText}.`} files={sample.files.map((f) => f.name)} xlsxName={sample.xlsx ? sample.files[0]!.name.replace(/\.csv$/, ".xlsx") : undefined}
         {...(isMerge ? { chooseLabel: "Choose two or more files", sampleLabel: "Combine the 2 sample files now" } : {})}
       />
 

@@ -4,7 +4,7 @@ import { track } from "@/lib/analytics";
 import { CLEANER_EVENTS } from "@/lib/cleaner-events";
 
 /** "No file handy?" on a /tools page: load the page's messy sample into the cleaner, or download it to look at first. */
-export function ToolSampleBox({ files, xlsxName, chooseLabel = "Choose CSV or Excel files", sampleLabel = "Clean the sample now" }: { files: string[]; xlsxName?: string; chooseLabel?: string; sampleLabel?: string }) {
+export function ToolSampleBox({ files, xlsxName, chooseLabel = "Choose CSV or Excel files", sampleLabel = "Clean the sample now", note }: { files: string[]; xlsxName?: string; chooseLabel?: string; sampleLabel?: string; note?: string }) {
   const link = "text-[16px] font-extrabold underline decoration-2 underline-offset-4";
   return (
     <div className="relative mx-auto -mt-7 flex max-w-[1400px] flex-col gap-3 px-4 sm:px-8">
@@ -42,6 +42,11 @@ export function ToolSampleBox({ files, xlsxName, chooseLabel = "Choose CSV or Ex
           )}
         </div>
       </div>
+      {note && (
+        <p className="text-[15px] text-ink-2" data-testid="tool-free-note">
+          {note}
+        </p>
+      )}
     </div>
   );
 }
