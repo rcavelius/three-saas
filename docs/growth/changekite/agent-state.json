@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-11-28",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added guide /guides/meta-description-warnings (missing/empty/short/long/multiple/duplicate), linking to /tools/title-and-meta-description-checker, /tools/duplicate-meta-descriptions-checker and /guides/duplicate-page-titles; thresholds and severities checked against checks/content.ts"
-      ],
-      "metrics": {
-        "visitors_7d": 18,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 1,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-28",
       "agent": "convert",
       "generation": 1,
       "sales": 0,
@@ -1080,6 +1062,24 @@
       "focus_followed": true,
       "did": [
         "Added /tools/internal-links-redirect-checker (redirect family; claims pinned in tools.test.ts against checks/links.ts); linked from /tools/redirect-chain-checker"
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New guide /guides/internal-links-that-redirect (scan + sample-report line first, links /tools/internal-links-redirect-checker and /guides/redirect-chains; claims checked against internal-link-redirect in checks/links.ts); checker now links back to the guide. Tests 166 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 7,

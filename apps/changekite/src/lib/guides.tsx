@@ -922,6 +922,50 @@ export const GUIDES: Guide[] = [
       </>
     ),
   },
+  {
+    slug: "internal-links-that-redirect",
+    title: "Why do my internal links point at redirecting URLs? How to find and fix them",
+    description: "Links to http:// addresses, missing trailing slashes or old slugs work, but every click takes a redirect. What the ChangeKite notice lists and how to update each link.",
+    updated: "2026-12-18",
+    steps: [
+      { name: "Scan your site", text: "Enter your homepage in the free scan, no account needed, and open Internal links in the report." },
+      { name: "Read the notice", text: "Look for the notice saying how many internal link targets redirect. It lists up to five as the linked URL followed by an arrow and the address it redirects to." },
+      { name: "Link to the final URL", text: "Change those links in your navigation, content or templates to the address shown after the arrow." },
+      { name: "Scan again", text: "Run the scan again and confirm the notice is gone." },
+    ],
+    body: (
+      <>
+        <p>
+          Start with the <Link href="/#scan">free scan</Link> (no account needed) or look at the <Link href="/sample-report">sample report</Link> first.
+          A ChangeKite report can say that some &ldquo;internal link targets redirect&rdquo;.
+        </p>
+        <h2>Why it happens</h2>
+        <p>
+          The link works, but the address it points at only answers with a redirect to the real page. Typical causes are an{" "}
+          <code>http://</code> link on an https:// site, a link without the trailing slash that the server redirects to the version with it, and
+          a link to an old slug after a page was moved.
+        </p>
+        <h2>What ChangeKite does and does not do</h2>
+        <ul>
+          <li>It checks the target of every internal link it finds, without following redirects, and lists the ones that answer with a redirect.</li>
+          <li>Each entry shows the linked URL, an arrow and the address it redirects to; the notice shows up to five and a count of the rest.</li>
+          <li>It is reported as a notice, not a warning: the pages still load.</li>
+          <li>Broken links (4xx and 5xx) are reported separately, and a page that needs two or more redirects is reported as a redirect chain.</li>
+        </ul>
+        <h2>How to fix it</h2>
+        <ul>
+          <li>Change each link to the final URL shown after the arrow.</li>
+          <li>Fix the source, such as the menu, footer, template or editor content, so the same link is not published again.</li>
+          <li>Keep the redirect in place for visitors and search engines that still use the old address.</li>
+        </ul>
+        <p>
+          To run step 1 now, scan with the <Link href="/tools/internal-links-redirect-checker">redirecting links checker</Link>, then scan again
+          after the fix (step 4). For pages that need two or more hops, see{" "}
+          <Link href="/guides/redirect-chains">redirect chains</Link>.
+        </p>
+      </>
+    ),
+  },
 ];
 
 export function getGuide(slug: string): Guide | undefined {

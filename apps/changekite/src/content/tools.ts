@@ -777,7 +777,7 @@ export const TOOLS: ToolPage[] = [
       { q: "What usually causes it?", a: "Often an http:// link on an https:// site, or a link without the trailing slash that the server redirects to the version with it." },
       { q: "Is this the same as a redirect chain?", a: "No. A chain is a page that needs two or more redirects to load. This check is about links whose target redirects at all. Both are covered by the redirect chain checker." },
     ],
-    guide: { href: "/tools/redirect-chain-checker", label: "Also check for redirect chains of two or more hops" },
+    guide: { href: "/guides/internal-links-that-redirect", label: "Guide: why internal links point at redirecting URLs" },
   },
   {
     slug: "robots-txt-disallow-all-checker",

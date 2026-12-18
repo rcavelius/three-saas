@@ -442,3 +442,18 @@ describe("images-loaded-over-http guide", () => {
     expect(TOOLS.some((t) => t.slug === "images-loaded-over-http-checker")).toBe(true);
   });
 });
+
+describe("internal-links-that-redirect guide", () => {
+  it("exists, matches the check and is linked from its checker", async () => {
+    const { GUIDES } = await import("@/lib/guides");
+    expect(GUIDES.some((x) => x.slug === "internal-links-that-redirect")).toBe(true);
+    const { readFileSync } = await import("node:fs");
+    const file = readFileSync(new URL("../lib/guides.tsx", import.meta.url), "utf8");
+    const src = file.slice(file.indexOf('slug: "internal-links-that-redirect"'));
+    expect(src).toContain("/tools/internal-links-redirect-checker");
+    expect(src).toContain("/guides/redirect-chains");
+    const links = readFileSync(new URL("../lib/scanner/checks/links.ts", import.meta.url), "utf8");
+    expect(links).toMatch(/id: "internal-link-redirect",\s+check: "internal-links",\s+severity: "notice"/);
+    expect(TOOLS.find((t) => t.slug === "internal-links-redirect-checker")?.guide?.href).toBe("/guides/internal-links-that-redirect");
+  });
+});
