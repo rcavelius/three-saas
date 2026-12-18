@@ -108,6 +108,7 @@ export const TOOLS: ToolPage[] = [
     },
     faq: [
       { q: "What are invisible characters?", a: "Non-breaking spaces and zero-width spaces often come along when you copy from websites or PDFs. They look like normal spaces (or nothing) but break matching." },
+      { q: "What about line breaks inside a cell?", a: "Trim does not touch them. Replace them with a space using Find & replace; see the page on removing line breaks (/tools/remove-line-breaks-csv)." },
       { q: "Does it change spaces inside a value?", a: "Only repeated ones: two or more spaces in a row become one. Single spaces between words stay." },
     ],
     guide: { href: "/guides/csv-cleanup-checklist", label: "Guide: a practical CSV cleanup checklist" },
@@ -383,6 +384,7 @@ export const TOOLS: ToolPage[] = [
     },
     faq: [
       { q: "Does it support regular expressions?", a: "Yes, switch on regex in the step." },
+      { q: "Can I remove line breaks inside cells?", a: "Yes. Turn on regex and find \\r?\\n+ to replace it with a space. See the page on removing line breaks (/tools/remove-line-breaks-csv)." },
       { q: "Can I limit it to one column?", a: "Yes, pick the columns it should apply to; by default it applies to all." },
     ],
   },
@@ -984,6 +986,32 @@ export const TOOLS: ToolPage[] = [
       { q: "What happens to values it cannot read?", a: "They are left unchanged and the review warns how many there were, with up to three examples, so nothing is silently altered." },
       { q: "My numbers use a decimal comma.", a: "Turn on the decimal comma option in the same step, or see the page on converting European numbers (/tools/convert-european-numbers-csv)." },
       { q: "Can I also remove $ signs and thousands separators?", a: "The same step does that. See the page on removing $ signs and commas (/tools/clean-numbers-csv)." },
+    ],
+  },
+  {
+    slug: "remove-line-breaks-csv",
+    title: "Remove line breaks from cells in a CSV or Excel file (free)",
+    h1: "Remove line breaks inside CSV and Excel cells",
+    description:
+      "Free, no account: replace the line breaks inside cells with a space so each record sits on one row. Works on CSV and Excel files in your browser, no upload.",
+    intro:
+      "Free, no account. Addresses, notes and descriptions often contain line breaks inside a cell, and many importers then read one record as two or three broken rows. GridRinse's Find & replace step with a regular expression turns every line break into a space (or nothing), and shows each changed cell before you download.",
+    stepName: "Find & replace",
+    howTo: [
+      "Choose your CSV or Excel file above.",
+      "Add the step \"Find & replace\", switch on regex, type \\r?\\n+ in Find and a single space in Replace. Leave the columns empty to apply it to every column, or pick the note and address columns.",
+      "Check the highlighted cells in the review, then download.",
+    ],
+    example: {
+      input: { columns: ["Customer", "Address"], rows: [["Maria Lopez", "12 Main St\nApt 4\nAustin"], ["Ethan Clark", "9 Oak Ave\r\nDenver"], ["Ava Chen", "5 Pine Rd"]] },
+      steps: [makeStep({ type: "findReplace", find: "[\\r\\n]+", replace: " ", regex: true })],
+      note: "Each address now sits on one line: the line breaks became single spaces. Cells without a line break are untouched.",
+    },
+    faq: [
+      { q: "Why do line breaks break an import?", a: "A line break inside a cell is valid when the cell is in quotes, but some importers and older tools split it into a new row. Replacing it with a space keeps one record per row." },
+      { q: "Can I replace them with a comma instead of a space?", a: "Yes. Type a comma and a space in the Replace box instead of one space." },
+      { q: "Does it also clean extra spaces?", a: "Add \"Trim whitespace\" afterwards to remove doubled and invisible spaces (/tools/trim-spaces-csv)." },
+      { q: "Can I do other replacements in the same file?", a: "Yes, add more Find & replace steps. See the page on find and replace (/tools/find-replace-csv)." },
     ],
   },
 ];

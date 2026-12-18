@@ -18,24 +18,6 @@
   "log": [
     {
       "date": "2026-11-28",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "/for/* pages: hero button and 'Free tool pages for this' line link to matching /tools pages; /templates intro links to /tools and /tools/remove-duplicates-csv (links and copy only). Long-tail neighbour skipped to stay within one unit."
-      ],
-      "metrics": {
-        "visitors_7d": 39,
-        "tool_users_7d": 3,
-        "pricing_views_7d": 7,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-28",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1088,6 +1070,24 @@
       "focus_followed": true,
       "did": [
         "Tool pages: after a successful run (before download) the result now shows 'Next, also free, no account' links; /tools/clean-numbers-csv and /tools/rename-columns-csv get hand-picked next steps (parentheses negatives, rename/reorder columns, remove duplicates). Links and copy only; no pricing edits."
+      ],
+      "metrics": {
+        "visitors_7d": 18,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New /tools/remove-line-breaks-csv page (Find & replace regex, pinned test); linked from trim-spaces-csv and find-replace-csv FAQs."
       ],
       "metrics": {
         "visitors_7d": 18,

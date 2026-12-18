@@ -280,3 +280,13 @@ describe("accounting negatives page", () => {
     ]);
   });
 });
+
+describe("remove line breaks page", () => {
+  it("replaces line breaks inside cells with spaces", () => {
+    expect(toolExample(TOOLS.find((t) => t.slug === "remove-line-breaks-csv")!).after.rows).toEqual([
+      ["Maria Lopez", "12 Main St Apt 4 Austin"],
+      ["Ethan Clark", "9 Oak Ave Denver"],
+      ["Ava Chen", "5 Pine Rd"],
+    ]);
+  });
+});
