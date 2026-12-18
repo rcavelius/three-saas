@@ -126,4 +126,10 @@ export const GUIDES: Guide[] = [
     description: "The usual reasons PayPal webhook verification fails (wrong webhook ID, changed body, missing headers, sandbox vs live) and how to tell which with a captured real event.",
     updated: "2026-12-16",
   },
+  {
+    slug: "verify-woocommerce-webhook-signatures",
+    title: "Verify WooCommerce webhook signatures (X-WC-Webhook-Signature and the raw body)",
+    description: "How WooCommerce can sign webhook deliveries with a base64 HMAC-SHA256 of the raw body using your webhook secret, and how to debug mismatches by capturing a real delivery.",
+    updated: "2026-12-18",
+  },
 ];
