@@ -350,6 +350,30 @@ export const TOOLS: ToolPage[] = [
       { q: "Are hidden images checked?", a: "Images marked aria-hidden=\"true\" are skipped." },
       { q: "Is this a full accessibility audit?", a: "No. It checks one thing, alt attributes on images, in the HTML your server sends." },
     ],
+    guide: { href: "/tools/decorative-images-empty-alt-checker", label: "Unsure whether an image needs a description or alt=\"\"? Decorative images and alt text" },
+  },
+  {
+    slug: "decorative-images-empty-alt-checker",
+    title: "Decorative images and alt text: find <img> tags with no alt at all",
+    h1: "Find images that need alt text or an empty alt=\"\"",
+    description:
+      "Free scan: lists every <img> with no alt attribute so you can decide per image: describe it, or mark it decorative with alt=\"\". Empty alt is not flagged.",
+    intro:
+      "Every image needs a decision: if it carries meaning, give it a short description; if it is only decoration, give it an empty alt=\"\" so screen readers skip it. The images that fall through are the ones with no alt attribute at all. ChangeKite lists exactly those, page by page, with the image URLs, and leaves images that already have alt=\"\" alone.",
+    checks: ["images"],
+    rules: ["img-alt-missing"],
+    howTo: [
+      "Enter your homepage above and run the free scan.",
+      "Open Image alt text in the report: each finding names the page and the image URLs that have no alt attribute.",
+      "For each image, decide: informative or a link or button means a short description; pure decoration means alt=\"\".",
+      "Scan again to confirm the warning for that page is gone.",
+    ],
+    faq: [
+      { q: "Does ChangeKite tell me which images are decorative?", a: "No. It cannot judge what an image means. It lists the images with no alt attribute; you decide whether each one gets a description or alt=\"\"." },
+      { q: "Are images that already have alt=\"\" reported?", a: "No. An empty alt is valid markup for decoration, so only a missing alt attribute is reported, as a warning." },
+      { q: "Are lazy-loaded images checked?", a: "Images written with a data-src attribute are listed by that URL when they have no src. Images that scripts add after the page loads are not seen, because ChangeKite reads the HTML your server sends." },
+    ],
+    guide: { href: "/guides/images-missing-alt-text", label: "Read: images missing alt text, what it means and how to fix it" },
   },
   {
     slug: "http-to-https-redirect-checker",

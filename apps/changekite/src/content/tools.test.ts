@@ -349,6 +349,21 @@ describe("tool landing pages", () => {
     expect(copy(t)).toContain("as a warning");
   });
 
+  it("decorative-images page matches the image alt check", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/content.ts"), "utf8");
+    expect(c).toMatch(/id: "img-alt-missing",\s+check: "images",\s+severity: "warning"/);
+    expect(c).toContain("i.alt === null");
+    const h = readFileSync(join(src, "lib/scanner/html.ts"), "utf8");
+    expect(h).toContain('$el.attr("data-src")');
+    expect(h).toContain('"aria-hidden"');
+    const t = TOOLS.find((x) => x.slug === "decorative-images-empty-alt-checker")!;
+    expect(t.checks).toEqual(["images"]);
+    expect(t.rules).toEqual(["img-alt-missing"]);
+    expect(t.guide?.href).toBe("/guides/images-missing-alt-text");
+    expect(TOOLS.find((x) => x.slug === "image-alt-text-checker")?.guide?.href).toBe("/tools/decorative-images-empty-alt-checker");
+    expect(copy(t)).toContain("as a warning");
+  });
+
   it("sitemap size page matches the sitemap check", () => {
     const c = readFileSync(join(src, "lib/scanner/checks/site.ts"), "utf8");
     expect(c).toMatch(/id: "sitemap-empty",\s+check: "sitemap",\s+severity: "warning"/);
