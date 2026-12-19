@@ -651,8 +651,8 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/remove-blank-rows-csv">remove blank rows from a CSV</Link> or{" "}
-          <Link href="/tools/remove-columns-csv">remove columns you do not need</Link>. Both run in your browser and show every change before you download.
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/remove-blank-rows-csv">remove empty rows from a CSV or Excel export</Link> or{" "}
+          <Link href="/tools/remove-columns-csv">delete the columns you do not need</Link>. Both run in your browser, your file is never uploaded, and every change is shown before you download.
         </p>
         <p>
           Reports and exports often leave empty rows between sections, at the end of the sheet, or where a filtered row used to be. Importers then stop early, count rows that are
