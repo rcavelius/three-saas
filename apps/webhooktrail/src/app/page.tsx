@@ -111,7 +111,7 @@ export default function Home() {
                   </p>
                 </div>
                 <div className="order-1 lg:order-2">
-                  <p data-testid="home-no-account" className="mb-2.5 font-mono text-[13px] leading-[20px] text-fg">No account needed: one click gives you a test URL.</p>
+                  <p data-testid="home-no-account" className="mb-2.5 font-mono text-[13px] leading-[20px] text-fg">No account needed: one click gives you a test URL right away, and every request sent to it shows up live on that page.</p>
                   <CreateEndpointButton full />
                   <p className="mt-2.5 font-mono text-[12px] leading-[18px] text-fg-dim">No signup. curl command ready to paste. {freePlanFacts}</p>
                   <div data-testid="home-sample-capture" className="mt-4 border border-line p-3 font-mono text-[12px] leading-[18px]">

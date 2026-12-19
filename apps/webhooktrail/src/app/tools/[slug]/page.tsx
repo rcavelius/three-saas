@@ -50,7 +50,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
               <p className="text-[13px] leading-[20px] text-fg-dim">
                 {paidOnly
                   ? "One click, no account needed, to capture a request: the next screen shows your capture URL. Replaying it later needs an account."
-                  : "One click, no account needed: the next screen shows your capture URL, and each request sent to it appears live in the inspector."}
+                  : "One click, no account needed: your test URL appears right away, and each request sent to it shows up live on that same page in the inspector."}
               </p>
             </div>
             <p>{t.intro}</p>

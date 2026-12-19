@@ -131,7 +131,7 @@ describe("tool landing pages", () => {
     const page = src("../app/tools/[slug]/page.tsx");
     expect(page).toContain('providerTester = t.slug.endsWith("-webhook-tester")');
     expect(page.indexOf('data-testid="provider-cta"')).toBeLessThan(page.indexOf("<p>{t.intro}</p>"));
-    expect(page).toContain("One click, no account needed: the next screen shows your capture URL");
+    expect(page).toContain("One click, no account needed: your test URL appears right away, and each request sent to it shows up live on that same page");
     expect(page).toContain('"tool-cta"');
     expect(page).toContain("Replaying it later needs an account.");
     // The replay page shows an example of the replay history, using the real panel's columns and statuses.
@@ -444,7 +444,7 @@ describe("tool landing pages", () => {
     const at = (x: string) => page.indexOf(x);
     expect(at('data-testid="home-no-account"')).toBeGreaterThan(-1);
     expect(at('data-testid="home-no-account"')).toBeLessThan(at("<CreateEndpointButton full />"));
-    expect(page).toContain("No account needed: one click gives you a test URL.");
+    expect(page).toContain("No account needed: one click gives you a test URL right away, and every request sent to it shows up live on that page.");
   });
 
   it("webhook-405-method-not-allowed page states the real accepted methods and is listed", async () => {

@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-11-29",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Every guide now ends with a 'Try it on a real request' block: Create endpoint button (no account), links to /tools/send-test-webhook and /tools (via GuideShell). Homepage button at phone width was already first-screen."
-      ],
-      "metrics": {
-        "visitors_7d": 18,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 1,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-29",
       "agent": "pages",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: new guide /guides/verify-woocommerce-webhook-signatures for the WooCommerce tester page, linking /tools/woocommerce-webhook-tester and /tools/replay-webhook with 'create a test URL' link text; linked back from the WooCommerce tool page. Tests 216 pass, tsc ok. Metrics 2026-12-18 (fresh)."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: homepage and provider/tool pages: line beside Create endpoint now states a test URL appears right away and requests show live on that same page (copy only, tests pinned). Tests 216 pass, tsc ok. Metrics 2026-12-18 (fresh)."
       ],
       "metrics": {
         "visitors_7d": 10,
