@@ -530,4 +530,13 @@ describe("tool landing pages", () => {
     const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
     expect(urls).toContain("/tools/webhook-catcher");
   });
+  it("GitHub signature guide links to the send-test-webhook and replay-webhook pages near the top", () => {
+    const page = src("../app/guides/verify-github-webhook-signatures/page.tsx");
+    const top = page.slice(0, page.indexOf("<h2>Steps</h2>"));
+    expect(top).toContain("Create a test URL");
+    expect(top).toContain("/tools/send-test-webhook");
+    expect(top).toContain("/tools/replay-webhook");
+    expect(TOOLS.map((t) => t.slug)).toContain("send-test-webhook");
+    expect(TOOLS.map((t) => t.slug)).toContain("replay-webhook");
+  });
 });

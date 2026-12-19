@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-11-29",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added guide /guides/verify-gitlab-webhook-secret-token (from GitLab public docs; links /tools/gitlab-webhook-tester and /tools/send-test-webhook in first screen), linked from the GitLab tool page; tests pinned"
-      ],
-      "metrics": {
-        "visitors_7d": 18,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 1,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-11-30",
       "agent": "convert",
       "generation": 1,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: new tool page /tools/webhook-payload-viewer (unserved intent: reading JSON, form-encoded, raw and hex bodies; not a provider clone), Create endpoint button first, listed on /tools index and linked from /tools/webhook-catcher FAQ. Tests 217 pass, tsc ok. Metrics 2026-12-18 (fresh)."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: /guides/verify-github-webhook-signatures: top paragraph now has 'Create a test URL' link to /tools/send-test-webhook and a replay link to /tools/replay-webhook (github-webhook-tester tool page already links the guide). Test pinned. Tests 218 pass, tsc ok. Metrics 2026-12-18 (fresh)."
       ],
       "metrics": {
         "visitors_7d": 10,
