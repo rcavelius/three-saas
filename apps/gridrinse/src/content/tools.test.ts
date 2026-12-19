@@ -290,3 +290,13 @@ describe("remove line breaks page", () => {
     ]);
   });
 });
+
+describe("two-digit year dates page", () => {
+  it("expands two-digit years around the 50 pivot", () => {
+    expect(toolExample(TOOLS.find((t) => t.slug === "convert-two-digit-year-dates-csv")!).after.rows).toEqual([
+      ["1001", "2024-03-15"],
+      ["1002", "1999-12-31"],
+      ["1003", "2005-07-02"],
+    ]);
+  });
+});

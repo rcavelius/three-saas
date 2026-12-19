@@ -138,6 +138,7 @@ export const TOOLS: ToolPage[] = [
   { q: "My dates show as numbers like 45296. Can it fix those?", a: "Yes. Tick the column in the Standardize dates step and turn on the Excel date serials option; 45296 becomes 2024-01-05. See the page on Excel serial numbers to dates." },
       { q: "Can I get dotted dates like 05.01.2024?", a: "Yes, set the output format to DD.MM.YYYY. See the page on converting dates to DD.MM.YYYY." },
       { q: "Can I drop the time and keep only the date?", a: "Yes. Turn off the keep-time option in the Standardize dates step. See the page on removing the time from dates (/tools/remove-time-from-dates-csv)." },
+      { q: "My dates have two-digit years like 15/03/24.", a: "They are read as 20xx for 00 to 49 and 19xx for 50 to 99. See the page on two-digit year dates (/tools/convert-two-digit-year-dates-csv)." },
       { q: "Can I get US-style dates like 01/05/2024?", a: "Yes, set the output format to MM/DD/YYYY. See the page on converting dates to MM/DD/YYYY." },
     ],
     guide: { href: "/guides/fix-excel-dates", label: "Guide: fix dates Excel got wrong" },
@@ -987,6 +988,32 @@ export const TOOLS: ToolPage[] = [
       { q: "My numbers use a decimal comma.", a: "Turn on the decimal comma option in the same step, or see the page on converting European numbers (/tools/convert-european-numbers-csv)." },
       { q: "Can I also remove $ signs and thousands separators?", a: "The same step does that. See the page on removing $ signs and commas (/tools/clean-numbers-csv)." },
     ],
+  },
+  {
+    slug: "convert-two-digit-year-dates-csv",
+    title: "Convert two-digit year dates (05/01/24) to four digits in a CSV",
+    h1: "Turn two-digit year dates like 15/03/24 into full dates",
+    description:
+      "Free, no account: rewrite dates with a two-digit year, like 15/03/24 or 03/15/99, as full four-digit-year dates across a CSV or Excel column in your browser.",
+    intro:
+      "Free, no account. Dates written with a two-digit year (15/03/24) are easy to misread: is it 2024 or 1924, and is 03/04/24 March or April? GridRinse reads years 00 to 49 as 20xx and 50 to 99 as 19xx, rewrites the column in the format you choose, and asks instead of guessing when day and month could be swapped. Your file stays in your browser.",
+    stepName: "Standardize dates",
+    howTo: [
+      "Choose your CSV or Excel file above (or try the sample).",
+      "\"Standardize dates\" is on by default. If a yellow banner asks \"Day first or month first?\", pick the order your source uses.",
+      "Check the review of changed cells, then download the cleaned file.",
+    ],
+    example: {
+      input: { columns: ["Order", "Date"], rows: [["1001", "15/03/24"], ["1002", "31/12/99"], ["1003", "02/07/05"]] },
+      steps: [makeStep({ type: "formatDates", order: "DMY" })],
+      note: "Years 00 to 49 become 20xx and 50 to 99 become 19xx: 15/03/24 is 2024-03-15, 31/12/99 is 1999-12-31 and 02/07/05 is 2005-07-02.",
+    },
+    faq: [
+      { q: "How does it decide between 2024 and 1924?", a: "Two-digit years from 00 to 49 are read as 2000 to 2049, and 50 to 99 as 1950 to 1999. Check the review of changed cells if your file holds dates outside that range." },
+      { q: "What about 03/04/24?", a: "If no value in the column settles day against month (a day above 12), GridRinse flags the column and asks whether it is day-first or month-first. It never guesses." },
+      { q: "Can I keep a different output format?", a: "Yes, open the step and type the format you need using Y, M and D, for example DD/MM/YYYY. See the page on converting dates to one format (/tools/fix-dates-csv)." },
+    ],
+    guide: { href: "/guides/fix-excel-dates", label: "Guide: fix dates Excel got wrong" },
   },
   {
     slug: "remove-line-breaks-csv",

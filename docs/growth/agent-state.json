@@ -18,24 +18,6 @@
   "log": [
     {
       "date": "2026-11-29",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Every /tools/* page now shows the 'What happens to your file' trust line (browser only, not uploaded, review before download); /tools/merge-csv-files also links to /tools/remove-duplicates-csv after merging. Copy and links only."
-      ],
-      "metrics": {
-        "visitors_7d": 38,
-        "tool_users_7d": 4,
-        "pricing_views_7d": 7,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-29",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1088,6 +1070,24 @@
       "focus_followed": true,
       "did": [
         "All /tools/* pages: one line directly under the upload/sample buttons on the first screen: 'Free, no account. Your file stays in your browser; the preview is free and cleaned downloads are free for <limits from freeProcessingLimits()>.' Copy only; no pricing edits. Phone-width layout not browser-checked (single text paragraph in existing flex column)."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New /tools/convert-two-digit-year-dates-csv page (pinned test); linked from fix-dates-csv FAQ and the fix-excel-dates guide. Template skipped: no build environment."
       ],
       "metrics": {
         "visitors_7d": 20,

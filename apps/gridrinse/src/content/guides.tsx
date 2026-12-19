@@ -299,7 +299,8 @@ export const GUIDES: Guide[] = [
         <p>
           <strong>Try it on your file, free, no account:</strong> <Link href="/tools/fix-dates-csv">convert dates in a CSV to one format</Link> or, when the source writes day first,{" "}
           <Link href="/tools/convert-dd-mm-yyyy-to-yyyy-mm-dd-csv">convert DD/MM/YYYY to YYYY-MM-DD</Link>. Need the other direction? Write dates as{" "}
-          <Link href="/tools/convert-dates-to-mm-dd-yyyy-csv">US MM/DD/YYYY</Link> or <Link href="/tools/convert-dates-to-dd-mm-yyyy-dot-csv">European DD.MM.YYYY</Link>. All run in
+          <Link href="/tools/convert-dates-to-mm-dd-yyyy-csv">US MM/DD/YYYY</Link> or <Link href="/tools/convert-dates-to-dd-mm-yyyy-dot-csv">European DD.MM.YYYY</Link>. Years written as 15/03/24?{" "}
+          <Link href="/tools/convert-two-digit-year-dates-csv">Expand two-digit years to four digits</Link>. All run in
           your browser and show every changed cell before you download.
         </p>
         <p>
