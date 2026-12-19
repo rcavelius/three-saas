@@ -17,24 +17,6 @@
   ],
   "log": [
     {
-      "date": "2026-11-29",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "/tools/merge-csv-files: first-screen buttons now say 'Choose two or more files' and 'Combine the 2 sample files now' (labels only; other tool pages unchanged)"
-      ],
-      "metrics": {
-        "visitors_7d": 36,
-        "tool_users_7d": 4,
-        "pricing_views_7d": 6,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-11-30",
       "agent": "pages",
       "generation": 1,
@@ -1088,6 +1070,24 @@
       "focus_followed": true,
       "did": [
         "/guides/blank-rows-in-exports: top call now says 'free, no account' with task-named links (remove empty rows, delete columns) and 'never uploaded'; fix-excel-dates already links the two-digit-year date page"
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Homepage first screen: subhead now starts 'Free, no account:' and the main button reads 'Try it free: remove duplicates from a CSV'. Copy only; phone width not browser-checked."
       ],
       "metrics": {
         "visitors_7d": 20,

@@ -98,11 +98,11 @@ export default function Home() {
               Clean out.
             </h1>
             <p className="rise mt-4 max-w-[34rem] text-[18px] font-semibold leading-snug [animation-delay:80ms] sm:mt-5 sm:text-[21px]">
-              Clean CSV and Excel files in your browser. Your file never leaves your device.
+              Free, no account: clean CSV and Excel files in your browser. Your file never leaves your device.
             </p>
             <p className="rise mt-4 [animation-delay:120ms]">
               <Link href="/tools/remove-duplicates-csv" className="btn-pop inline-block">
-                Remove duplicates from a CSV
+                Try it free: remove duplicates from a CSV
               </Link>
             </p>
           </div>
