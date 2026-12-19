@@ -20,6 +20,18 @@ export default function SampleReportPage() {
       <div className="my-6">
         <ExampleReport />
       </div>
+      <section className="my-6" aria-labelledby="free-vs-paid">
+        <h2 id="free-vs-paid" className="display text-3xl">What the paid report adds</h2>
+        <ul className="mt-4 list-disc space-y-2 pl-6">
+          <li>The free scan covers up to {offer.freePages} pages and lists your top {offer.freeIssues} issues.</li>
+          <li>
+            The {offer.price} {offer.name} pass lists every issue with its fix, scans up to {offer.pagesPerScan} pages
+            {offer.pdf ? " and includes a PDF" : ""}, for {offer.duration}.
+          </li>
+          <li>Monitoring plans from {offer.soloPrice}/month re-scan on a schedule and email you when something changes.</li>
+        </ul>
+        <p className="mt-4"><Link href="/pricing" className="font-bold underline">See pricing and plans</Link></p>
+      </section>
       <section className="tile bg-yellow px-6 py-7" aria-labelledby="check-your-site">
         <h2 id="check-your-site" className="display text-3xl">Check your own website</h2>
         <p className="my-4">
