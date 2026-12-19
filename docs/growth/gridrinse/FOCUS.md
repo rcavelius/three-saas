@@ -1,15 +1,15 @@
-# GridRinse focus — 2026-12-18
-Data: 2026-12-17T18:32Z; visitors 7 d 18; visits 7 d 34; paid 0.
+# GridRinse focus — 2026-12-19
+Data: 2026-12-18T18:13Z; visitors 7 d 20; visits 7 d 36; paid 0.
 
 ## Diagnosis
-Money focus. 7 d: 18 visitors, 69.6% of pageviews are bots, every visit is "(direct or hidden)" (CN 7, US 4, HK 3); 0 tool users this week (30 d: 6). Landings are the homepage and tool/guide pages with no referrer; search has sent 2 visits in 30 d. Sample too small to conclude; the leak is no human traffic reaching a tool.
+Money focus. 7 d: 20 visitors, 68.4% of pageviews are bots, 35 of 36 visits "(direct or hidden)" (CN 7, US 5, HK 3), 0 tool users (30 d: 5). The only referrals: aocr.org to /guides/blank-rows-in-exports (1 visit) and google.com to /tools/fix-dates-csv and /templates (30 d). Sample too small to conclude; the leak is that visitors never start a tool.
 
 ## pages
-- One new narrow tool page for a different long-tail search than this week's (not another remove-duplicates or number variant): pick an unserved cleanup intent from the tools list (e.g. a date-, whitespace- or delimiter-specific fix), first line "free, no account", linked from two existing tool pages.
+- One new narrow tool page next to /tools/fix-dates-csv (the page Google sent a visit to): a different date-specific search (check the tools list first so it is not a duplicate), first line "free, no account", linked both ways with fix-dates-csv and from the fix-excel-dates guide's tool links.
 ## guides
-- Pick one existing guide that has the fewest tool links and give it two links to tool pages with the matching task named in the link text; link the page the pages crew ships today from the closest guide.
+- /guides/blank-rows-in-exports got a visit from aocr.org: make sure it links two tool pages with the task named in the link text (remove empty rows / the closest tool) and says "free, no account"; link /guides/fix-excel-dates to today's new date page.
 ## convert
-- On the tool pages that received visits this week (/tools/clean-numbers-csv, /tools/rename-columns-csv), make the first screen show the upload step and the sentence on what the free run covers; check it at phone width (copy and layout on own pages only; no pricing/paywall edits).
+- Homepage (the most-landed page, 5 visits in 7 d): make the first screen lead straight to a free tool or sample run with "free, no account", and check it at phone width. Copy and links on own pages only; no pricing/paywall edits.
 
 ## Don't
-No more number-format variants of clean-numbers or remove-duplicates pages (3 days of neighbours, 0 tool use); do not count bot or CN/HK traffic as demand.
+No more number-format, remove-duplicates or line-break pages (6 days of neighbours, 0 tool use in 7 d); do not count bot or CN/HK traffic as demand; do not repeat yesterday's "first-screen line on every /tools page".

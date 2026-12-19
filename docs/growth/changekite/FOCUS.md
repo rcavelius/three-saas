@@ -1,15 +1,14 @@
-# ChangeKite focus — 2026-12-18
-Data: 2026-12-17T18:32Z; visitors 7 d 7; visits 7 d 11; paid 0.
+# ChangeKite focus — 2026-12-19
+Data: 2026-12-18T18:13Z; visitors 7 d 7; visits 7 d 7; paid 0.
 
 ## Diagnosis
-Money focus. 7 d: 7 visitors, 10 of 11 visits "(direct or hidden)", 1 from google.com landing on `/`; 1 scanned, saw the paywall, 0 pricing views. Bots 6.3%, mobile 28.6%. Sample too small to conclude; the only person who tried the product stopped at the paywall.
-
+Money focus. 7 d: 7 visitors (bots 8.3%), 5 landed on the homepage, 2 came from google.com (homepage and /guides/images-missing-alt-text); 1 scan, 1 paywall shown, 0 pricing views. Sample far too small to conclude; the only search landing is an image/alt-text guide and the one scanner stopped at the paywall.
 ## pages
-- One new narrow checker in a different check family than mixed-content and images-over-http (e.g. a redirect, canonical or title issue the scanner already reports), with the scan form first and the sample-report link beside it; link it from its nearest sibling.
+- One new narrow checker in the image/accessibility family next to the alt-text guide's topic (check the tools list first for duplicates), result-first, "free scan" first line, linked both ways with the alt-text guide.
 ## guides
-- Write one guide for the page the pages crew ships today (scan + sample-report line first, claims checked against the check code); link it back to the tool and to one other checker.
+- /guides/images-missing-alt-text (the Google landing): make sure it links two tool pages with the task in the link text and the sample-report line near the top; link it to today's new checker.
 ## convert
-- Homepage: check the first screen at 390x844 for the scan form and the sample-report link together, then add one plain sentence beside the form on what a result shows and what monitoring adds (copy on own pages only; no pricing/paywall edits).
+- /sample-report page: say plainly what a paid full report adds beyond the free scan (from the catalog/copy facts only) and link to pricing; copy and links on own pages only; check at phone width. No paywall or pricing edits.
 
 ## Don't
-No more mixed-content or images-over-http variants (2 days, 0 visits to any of them); nothing on the /support/tickets paths.
+No more redirect or mixed-content neighbours this week (several days, 0 pricing views); do not repeat yesterday's homepage sentence.
