@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-11-29",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added /tools/gitlab-webhook-tester (new long-tail provider page), listed under Provider testing on /tools, tests pinned (tool cap 24). Example-capture block skipped: it would need new UI on tester pages and no verified sample payload; left for convert."
-      ],
-      "metrics": {
-        "visitors_7d": 18,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 1,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-29",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: homepage and provider/tool pages: line beside Create endpoint now states a test URL appears right away and requests show live on that same page (copy only, tests pinned). Tests 216 pass, tsc ok. Metrics 2026-12-18 (fresh)."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: new tool page /tools/webhook-payload-viewer (unserved intent: reading JSON, form-encoded, raw and hex bodies; not a provider clone), Create endpoint button first, listed on /tools index and linked from /tools/webhook-catcher FAQ. Tests 217 pass, tsc ok. Metrics 2026-12-18 (fresh)."
       ],
       "metrics": {
         "visitors_7d": 10,

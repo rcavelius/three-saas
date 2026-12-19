@@ -500,6 +500,22 @@ describe("tool landing pages", () => {
     expect(urls).toContain("/tools/webhook-404-not-found");
   });
 
+  it("webhook-payload-viewer page claims match the code and is listed", async () => {
+    const t = TOOLS.find((x) => x.slug === "webhook-payload-viewer")!;
+    expect(t).toBeTruthy();
+    const bv = src("../components/inspector/BodyViewer.tsx");
+    expect(bv).toContain("JSON tree");
+    expect(bv).toContain("Form fields");
+    expect(bv).toContain("hexDump");
+    expect(bv).toContain('label: "Raw"');
+    expect(src("../components/inspector/RequestDetail.tsx")).toContain("Copy as cURL");
+    expect(src("../app/tools/page.tsx")).toContain('"webhook-payload-viewer"');
+    expect(TOOLS.find((x) => x.slug === "webhook-catcher")!.faq.some((f) => f.a.includes("/tools/webhook-payload-viewer"))).toBe(true);
+    const { default: sitemap } = await import("@/app/sitemap");
+    const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
+    expect(urls).toContain("/tools/webhook-payload-viewer");
+  });
+
   it("webhook-catcher page claims match the code and is listed", async () => {
     const t = TOOLS.find((x) => x.slug === "webhook-catcher")!;
     expect(t).toBeTruthy();

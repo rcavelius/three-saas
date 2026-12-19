@@ -1153,6 +1153,42 @@ export const TOOLS: ToolPage[] = [
     links: [GUIDE_RETRYING, HELP_START, DOCS_CAPTURE, HELP_REPLAY],
   },
   {
+    slug: "webhook-payload-viewer",
+    title: "Webhook payload viewer: read JSON, form-encoded and raw webhook bodies",
+    h1: "Webhook payload viewer: read any webhook body as JSON, form fields or raw text",
+    description:
+      "Point a sender at a WebhookTrail URL and read the payload afterwards as a JSON tree, decoded form fields, raw text or a hex dump. No account needed.",
+    intro:
+      "A webhook body arrives once, as bytes. Some senders post JSON, others post form-encoded fields, and a few post something binary. Point the sender at a capture URL and the inspector shows the stored body in the view that fits its content type: a JSON tree, decoded form fields, plain text, or a hex dump, with the exact raw text one tab away.",
+    feature: "inspector",
+    featureName: "Body viewer: JSON tree, form fields, raw and hex",
+    howTo: [
+      "Click Create endpoint and copy the capture URL. No account is needed.",
+      "Paste it into the sender's webhook settings, or post to it yourself with curl, then trigger an event.",
+      "Open the captured request and read the body. Use the Raw tab to see the exact text that arrived, which is what signature checks are computed over.",
+    ],
+    faq: [
+      {
+        q: "Which body formats does the viewer understand?",
+        a: "JSON bodies show as a tree, form-encoded bodies (application/x-www-form-urlencoded) show as decoded key and value fields, and other text shows as text. A body that is not valid UTF-8 text is shown as a hex dump of its first bytes.",
+      },
+      {
+        q: "Can I see the exact bytes the sender posted?",
+        a: "Yes. The Raw tab shows the stored body text exactly as received, without re-formatting, which is what you need when a signature does not match.",
+      },
+      {
+        q: "What about very large bodies?",
+        a: `The inspector stores the body up to your plan's stored size (${plans.map((p) => `${formatBytesShort(p.lim.storedBodyBytes)} on ${p.def.name}`).join(", ")}). If a body is longer, it is flagged as truncated and shows the full received size next to the stored size.`,
+      },
+      {
+        q: "Can I copy the payload to reproduce it?",
+        a: "Yes. Use Copy as cURL on a captured request to send the same method, headers and body to another URL yourself.",
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [GUIDE_SIG_MISMATCH, HELP_MASKING, HELP_START, DOCS_CAPTURE],
+  },
+  {
     slug: "webhook-catcher",
     title: "Webhook catcher: get a URL that catches and records every webhook",
     h1: "Webhook catcher: a URL that records every request sent to it",
@@ -1179,6 +1215,10 @@ export const TOOLS: ToolPage[] = [
       {
         q: "Which HTTP methods are caught?",
         a: `${methods}. Other methods get 405.`,
+      },
+      {
+        q: "How do I read the body of a caught request?",
+        a: "Open it in the inspector: JSON shows as a tree, form-encoded bodies as fields, and the Raw tab shows the exact text. See /tools/webhook-payload-viewer.",
       },
       {
         q: "Can I send a caught request to my own server later?",
