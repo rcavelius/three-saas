@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-11-29",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added guide /guides/redirect-chains, linking to /tools/redirect-chain-checker, /tools/http-to-https-redirect-checker and /sample-report; claims checked against checks/links.ts"
-      ],
-      "metrics": {
-        "visitors_7d": 20,
-        "tool_users_7d": 2,
-        "pricing_views_7d": 1,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-29",
       "agent": "convert",
       "generation": 1,
       "sales": 0,
@@ -1080,6 +1062,24 @@
       "focus_followed": true,
       "did": [
         "New /tools/decorative-images-empty-alt-checker (describe vs alt=\"\" decision, claims pinned to img-alt-missing in checks/content.ts and html.ts); linked both ways with /guides/images-missing-alt-text (guide field) and from /tools/image-alt-text-checker. Tests 167 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "/guides/images-missing-alt-text: free-scan/no-account line with image alt text checker and sample-report links right under the intro; added link to the new /tools/decorative-images-empty-alt-checker. Tests 167 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 7,

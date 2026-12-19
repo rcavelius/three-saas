@@ -430,6 +430,10 @@ export const GUIDES: Guide[] = [
           Screen-reader users hear an image’s alt text instead of seeing it. When an <code>&lt;img&gt;</code> has no <code>alt</code> attribute at
           all, many screen readers read out the file name instead, which is rarely helpful.
         </p>
+        <p>
+          <strong>Free scan, no account:</strong> use the <Link href="/tools/image-alt-text-checker">image alt text checker</Link> to list every
+          image missing alt, page by page. See a finished report in the <Link href="/sample-report">sample report</Link>.
+        </p>
         <h2>What a scan reports</h2>
         <ul>
           <li>
@@ -446,7 +450,9 @@ export const GUIDES: Guide[] = [
           empty <code>alt=""</code> so screen readers skip it. The check only looks at the HTML your server sends, and it is not a full accessibility audit.
         </p>
         <p>
-          Run the <Link href="/tools/image-alt-text-checker">image alt text checker</Link> on your homepage, or look at the{" "}
+          Not sure whether an image needs a description or an empty alt? Use the{" "}
+          <Link href="/tools/decorative-images-empty-alt-checker">decorative image and empty alt checker</Link> to list the images that still need that
+          decision. Or run the <Link href="/tools/image-alt-text-checker">image alt text checker</Link> on your homepage, or look at the{" "}
           <Link href="/sample-report">sample report</Link> to see what a finished report looks like.
         </p>
       </>
