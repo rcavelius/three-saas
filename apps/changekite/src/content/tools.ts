@@ -54,6 +54,29 @@ const freeScope = `A free scan reads up to ${L.maxPages} pages, ${L.maxDepth} cl
 
 export const TOOLS: ToolPage[] = [
   {
+    slug: "sitemap-xml-invalid-checker",
+    title: "Sitemap.xml could not be parsed? Free sitemap XML checker",
+    h1: "Sitemap that is not valid XML: HTML page, wrong root or missing <loc>",
+    description:
+      "Find a sitemap.xml that cannot be parsed: HTML served instead of XML, unbalanced tags, a wrong root element or entries without <loc>. Free scan, no account.",
+    intro:
+      "Search engines ignore a sitemap they cannot read. ChangeKite fetches your sitemap and parses it, and warns with \u201cThe sitemap could not be parsed\u201d plus the reason: the file is empty, an HTML page came back instead of XML, the XML is not well-formed (unbalanced tags), the root element is not <urlset> or <sitemapindex>, or some entries have no <loc>.",
+    checks: ["sitemap"],
+    rules: ["sitemap-invalid"],
+    howTo: [
+      "Enter your homepage above (not the sitemap URL) and run the scan.",
+      "Open XML sitemap in the report and read the warning \u201cThe sitemap could not be parsed\u201d: the detail line gives the reason.",
+      "Serve valid XML with a <urlset> (or <sitemapindex>) root using the sitemaps.org schema, with one <loc> per <url>.",
+      "Scan again to confirm the warning is gone.",
+    ],
+    faq: [
+      { q: "Why would /sitemap.xml return HTML?", a: "Often a catch-all route or a CMS error page answers at that address. ChangeKite reports it as \u201cAn HTML page was returned instead of XML\u201d." },
+      { q: "How serious is it?", a: "It is reported as a warning." },
+      { q: "Does it also check what the sitemap lists?", a: "Yes. The same XML sitemap check reports an empty sitemap, one over 50,000 URLs and URLs on another host. See the sitemap checker." },
+    ],
+    guide: { href: "/tools/sitemap-checker", label: "Run the full XML sitemap check" },
+  },
+  {
     slug: "sitemap-wrong-host-checker",
     title: "Sitemap lists www or http URLs? Free sitemap host checker",
     h1: "Sitemap URLs on the wrong host (www, non-www or http)",

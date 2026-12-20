@@ -22,7 +22,7 @@ const copy = (t: (typeof TOOLS)[number]) => [t.title, t.h1, t.description, t.int
 describe("tool landing pages", () => {
   it("have 8-20 pages with unique slugs and search-sized titles and descriptions", () => {
     expect(TOOLS.length).toBeGreaterThanOrEqual(8);
-    expect(TOOLS.length).toBeLessThanOrEqual(40);
+    expect(TOOLS.length).toBeLessThanOrEqual(45);
     expect(new Set(TOOLS.map((t) => t.slug)).size).toBe(TOOLS.length);
     expect(new Set(TOOLS.map((t) => t.title)).size).toBe(TOOLS.length);
     for (const t of TOOLS) {
@@ -377,6 +377,21 @@ describe("tool landing pages", () => {
     expect(t.rules).toEqual(["sitemap-empty", "sitemap-too-many-urls"]);
     expect(copy(t)).toContain("50,000");
     expect(copy(t)).toContain("first three child sitemaps");
+  });
+
+  it("sitemap XML invalid page matches the sitemap parser", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/site.ts"), "utf8");
+    expect(c).toMatch(/id: "sitemap-invalid",\s+check: "sitemap",\s+severity: "warning"/);
+    expect(c).toContain("The sitemap could not be parsed");
+    const sm = readFileSync(join(src, "lib/scanner/sitemap.ts"), "utf8");
+    expect(sm).toContain("An HTML page was returned instead of XML.");
+    expect(sm).toContain("unbalanced tags");
+    expect(sm).toContain("expected <urlset> or <sitemapindex>");
+    expect(sm).toContain("no <loc>");
+    const t = TOOLS.find((x) => x.slug === "sitemap-xml-invalid-checker")!;
+    expect(t.checks).toEqual(["sitemap"]);
+    expect(t.rules).toEqual(["sitemap-invalid"]);
+    expect(copy(t)).toContain("reported as a warning");
   });
 
   it("robots.txt server error page matches the robots check", () => {
