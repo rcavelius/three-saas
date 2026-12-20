@@ -19,6 +19,16 @@ export default function ToolsIndex() {
         </p>
       </PageHero>
       <div className="mx-auto max-w-[1400px] px-4 py-14 sm:px-8 sm:py-20">
+        <div className="card-pop mb-10 bg-surface px-5 py-5 sm:px-6">
+          <p className="display text-[1.6rem] leading-[1] sm:text-[2rem]">Free, no account: pick a job, drop in your file.</p>
+          <p className="mt-2 text-[16px] font-medium leading-snug text-ink-2">
+            Most-used jobs:{" "}
+            <Link href="/tools/remove-duplicates-csv" className="underline">remove duplicates</Link>,{" "}
+            <Link href="/tools/remove-blank-rows-csv" className="underline">remove blank rows</Link>,{" "}
+            <Link href="/tools/trim-spaces-csv" className="underline">trim spaces</Link>,{" "}
+            <Link href="/tools/fix-dates-csv" className="underline">fix dates</Link>. Or choose any tool below.
+          </p>
+        </div>
         <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {TOOLS.map((t, i) => (
             <li key={t.slug}>
