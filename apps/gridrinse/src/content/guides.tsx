@@ -26,7 +26,7 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/round-numbers-csv">round the numbers in a CSV to 2 decimal places</Link> or{" "}
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/round-numbers-csv">round the numbers in a CSV to 2 decimal places</Link> or{" "}
           <Link href="/tools/clean-numbers-csv">clean currency and number formats in a CSV</Link>. Both run in your browser and show every change before you download.
         </p>
         <p>
@@ -68,7 +68,7 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/convert-european-numbers-csv">convert decimal-comma numbers (1.234,50) to 1234.50</Link> or{" "}
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/convert-european-numbers-csv">convert decimal-comma numbers (1.234,50) to 1234.50</Link> or{" "}
           <Link href="/tools/clean-numbers-csv">clean currency and number formats in a CSV</Link>. Both run in your browser and show every change before you download.
         </p>
         <p>
@@ -110,7 +110,7 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/convert-percentages-to-numbers-csv">convert percentages like 12.5% to numbers or decimals</Link> or{" "}
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/convert-percentages-to-numbers-csv">convert percentages like 12.5% to numbers or decimals</Link> or{" "}
           <Link href="/tools/clean-numbers-csv">clean currency and number formats in a CSV</Link>. Both run in your browser and show every change before you download.
         </p>
         <p>
@@ -154,7 +154,7 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/clean-numbers-csv">clean currency and number formats in a CSV</Link> or, for bank negatives like <code>(45.00)</code> only,{" "}
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/clean-numbers-csv">clean currency and number formats in a CSV</Link> or, for bank negatives like <code>(45.00)</code> only,{" "}
           <Link href="/tools/convert-parentheses-negative-numbers-csv">convert parentheses negatives to real negatives</Link>, then paste the result into a
           ready-made layout from the <Link href="/templates">budget spreadsheet templates</Link>. The cleaner runs in your browser and shows every change before you download.
         </p>
@@ -199,7 +199,7 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/trim-spaces-csv">remove extra spaces from CSV and Excel cells</Link> and{" "}
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/trim-spaces-csv">remove extra spaces from CSV and Excel cells</Link> and{" "}
           <Link href="/tools/csv-to-excel">convert a CSV to Excel</Link>. Both run in your browser and show every change before you download. Need a ready layout for the
           cleaned data? See the <Link href="/templates">spreadsheet templates</Link>.
         </p>
@@ -370,7 +370,7 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/fix-dates-csv">convert dates in a CSV to one format</Link>, or, for day-first columns,{" "}
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/fix-dates-csv">convert dates in a CSV to one format</Link>, or, for day-first columns,{" "}
           <Link href="/tools/convert-dd-mm-yyyy-to-yyyy-mm-dd-csv">convert DD/MM/YYYY to YYYY-MM-DD</Link>. To write the dates as{" "}
           <Link href="/tools/convert-dates-to-mm-dd-yyyy-csv">US MM/DD/YYYY</Link> or <Link href="/tools/convert-dates-to-dd-mm-yyyy-dot-csv">European DD.MM.YYYY</Link> instead, use those
           tools. All run in your browser and show every changed cell before you download. Need a ready layout for the result? See the <Link href="/templates">spreadsheet templates</Link>.
@@ -432,7 +432,7 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/remove-time-from-dates-csv">remove the time from a date column</Link>. To also change the
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/remove-time-from-dates-csv">remove the time from a date column</Link>. To also change the
           date style at the same time, use <Link href="/tools/fix-dates-csv">convert dates in a CSV to one format</Link>. Both run in your browser and show every changed
           cell before you download.
         </p>
@@ -555,7 +555,7 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/remove-duplicates-ignore-case-csv">remove duplicates ignoring case and spaces</Link> or{" "}
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/remove-duplicates-ignore-case-csv">remove duplicates ignoring case and spaces</Link> or{" "}
           <Link href="/tools/remove-duplicates-multiple-columns-csv">remove duplicates on several columns</Link>. Both run in your browser and list every removed row before you download.
         </p>
         <p>
@@ -605,7 +605,7 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/split-column-csv">split a column in a CSV</Link> or{" "}
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/split-column-csv">split a column in a CSV</Link> or{" "}
           <Link href="/tools/combine-columns-csv">combine columns into one</Link>. Both run in your browser and show every change before you download.
         </p>
         <p>
@@ -700,7 +700,7 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/clean-numbers-csv">clean currency and number formats in a CSV</Link> or <Link href="/tools/find-replace-csv">find and replace text in a CSV</Link>. Both run in your browser and show every change before you download.
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/clean-numbers-csv">clean currency and number formats in a CSV</Link> or <Link href="/tools/find-replace-csv">find and replace text in a CSV</Link>. Both run in your browser and show every change before you download.
         </p>
         <p>
           Numbers exported from accounting tools, shops and banks are formatted for people, not for formulas. A cell that shows <code>$1,234.50</code> is text to most
@@ -756,7 +756,7 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/merge-csv-files">merge CSV files into one table</Link> or <Link href="/tools/trim-spaces-csv">remove extra spaces from CSV cells</Link>. Both run in your browser and show every change before you download.
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/merge-csv-files">merge CSV files into one table</Link> or <Link href="/tools/trim-spaces-csv">remove extra spaces from CSV cells</Link>. Both run in your browser and show every change before you download.
         </p>
         <p>
           Twelve monthly exports rarely have identical columns. Someone renamed <code>Email</code> to <code>E-mail</code> in March, a new <code>Region</code> column
@@ -796,7 +796,7 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/merge-excel-files">merge Excel files into one sheet</Link> or <Link href="/tools/merge-csv-files">merge CSV files</Link>. Both run in your browser and show every change before you download.
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/merge-excel-files">merge Excel files into one sheet</Link> or <Link href="/tools/merge-csv-files">merge CSV files</Link>. Both run in your browser and show every change before you download.
         </p>
         <p>
           Merging workbooks goes wrong in two quiet ways: the file has several sheets and you grabbed the wrong one, or a column was renamed and its data ends up in a
@@ -899,7 +899,7 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/trim-spaces-csv">remove extra spaces from CSV and Excel cells</Link> or <Link href="/tools/remove-blank-rows-csv">remove blank rows from a CSV</Link>. Both run in your browser and show every change before you download.
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/trim-spaces-csv">remove extra spaces from CSV and Excel cells</Link> or <Link href="/tools/remove-blank-rows-csv">remove blank rows from a CSV</Link>. Both run in your browser and show every change before you download.
         </p>
         <p>
           Monthly exports from the same system usually have the same problems: stray spaces, a blank line at the end, dates in a local format. Fixing each file by hand is
@@ -945,7 +945,7 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/trim-spaces-csv">remove extra spaces from CSV cells</Link> or <Link href="/tools/remove-duplicates-csv">remove duplicate rows from a CSV</Link>. Both run in your browser and show every change before you download.
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/trim-spaces-csv">remove extra spaces from CSV cells</Link> or <Link href="/tools/remove-duplicates-csv">remove duplicate rows from a CSV</Link>. Both run in your browser and show every change before you download.
         </p>
         <p>
           Most broken imports and wrong totals come from the same short list of problems. Run through these checks in order on any CSV or Excel export before it goes
@@ -1002,7 +1002,7 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/trim-spaces-csv">remove extra spaces from a CSV</Link> or <Link href="/tools/clean-numbers-csv">clean currency and number formats</Link>. Both run in your browser and show every change before you download.
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/trim-spaces-csv">remove extra spaces from a CSV</Link> or <Link href="/tools/clean-numbers-csv">clean currency and number formats</Link>. Both run in your browser and show every change before you download.
         </p>
         <p>
           A Shopify orders export opens fine, but it is not ready for totals or an import. The most common surprise: an order with three products appears on three rows, so
@@ -1060,7 +1060,7 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/remove-duplicate-emails-csv">remove duplicate emails from a CSV</Link> or{" "}
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/remove-duplicate-emails-csv">remove duplicate emails from a CSV</Link> or{" "}
           <Link href="/tools/rename-columns-csv">rename columns to match your import template</Link>. Both run in your browser, so the list is never uploaded.
         </p>
         <p>
@@ -1108,7 +1108,7 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file:</strong> <Link href="/tools/csv-to-excel">convert a CSV to Excel</Link> or <Link href="/tools/trim-spaces-csv">remove extra spaces from CSV cells</Link>. Both run in your browser and show every change before you download.
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/csv-to-excel">convert a CSV to Excel</Link> or <Link href="/tools/trim-spaces-csv">remove extra spaces from CSV cells</Link>. Both run in your browser and show every change before you download.
         </p>
         <p>
           Most online file tools upload your file to their server, process it there, and send a result back. GridRinse works differently: the cleaning code is downloaded to

@@ -18,24 +18,6 @@
   "log": [
     {
       "date": "2026-11-30",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "New guide /guides/vlookup-not-matching-spaces (hidden/non-breaking/zero-width spaces break lookups) linking trim-spaces-csv, remove-duplicates-csv and /templates; cross-linked from blank-rows-in-exports"
-      ],
-      "metrics": {
-        "visitors_7d": 36,
-        "tool_users_7d": 4,
-        "pricing_views_7d": 6,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-30",
       "agent": "convert",
       "generation": 1,
       "sales": 0,
@@ -1088,6 +1070,24 @@
       "focus_followed": true,
       "did": [
         "New tool page /tools/replace-na-null-with-blank-csv (N/A, #N/A, NULL, NaN to blank cells; 'free, no account' first line), linked from the FAQs of find-replace-csv and remove-line-breaks-csv; test added."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Guides FOCUS: the 'Try it on your file' line on the 17 guides that lacked it now reads 'Try it on your file, free, no account:' next to their existing task-named tool links (copy only)."
       ],
       "metrics": {
         "visitors_7d": 20,
