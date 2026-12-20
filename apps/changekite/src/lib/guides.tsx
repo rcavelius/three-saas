@@ -73,6 +73,11 @@ export const GUIDES: Guide[] = [
           When the certificate expires, browsers show a full-page security warning instead of your site. Most visitors leave, and API clients
           simply fail. Nothing on your server needs to break for this to happen: the date passes and the warning starts.
         </p>
+        <p>
+          <strong>Free scan, no account:</strong> the <Link href="/tools/ssl-certificate-checker">SSL certificate checker</Link> shows how many days
+          your certificate has left, and the <Link href="/tools/hsts-header-checker">HSTS header checker</Link> covers the Strict-Transport-Security
+          header. See a finished report in the <Link href="/sample-report">sample report</Link>.
+        </p>
         <h2>Lifetimes are getting shorter</h2>
         <p>
           Publicly trusted certificates already have a maximum lifetime set by the CA/Browser Forum, and a 2025 decision shortens it in steps:
