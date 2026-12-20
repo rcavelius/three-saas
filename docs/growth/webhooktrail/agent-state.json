@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-11-30",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added /tools/bitbucket-webhook-tester (listed under Provider testing, tests pinned, tool cap 25); homepage line under Create endpoint now states free-plan facts from the catalog (no account, limits, retention, endpoint expiry)"
-      ],
-      "metrics": {
-        "visitors_7d": 18,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 1,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-11-30",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: end-of-guide call (GuideShell footer) now says free, no account, and what appears next (capture URL, copy button, curl command, live request); new Create endpoint call at the bottom of /tools index. Copy only, tests pinned. Tests 220 pass, tsc ok. Metrics 2026-12-18 (fresh)."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: new tool page /tools/webhook-source-ip (unserved intent: which IP a webhook comes from; claims pinned to sourceIp capture and inspector), Create endpoint button first, listed on /tools index and linked from /tools/webhook-catcher and /tools/webhook-405-method-not-allowed FAQs. Tests 221 pass, tsc ok. Metrics 2026-12-18 (stale, ~46h)."
       ],
       "metrics": {
         "visitors_7d": 10,

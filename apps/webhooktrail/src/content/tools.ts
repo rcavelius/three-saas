@@ -1037,6 +1037,10 @@ export const TOOLS: ToolPage[] = [
         a: "Some senders check that a URL is reachable before they save it. Whatever it sends is captured as its own request, so you can see it and make your route answer it.",
       },
       {
+        q: "Can I see which IP address the sender uses?",
+        a: "Yes. Every captured request shows its source IP next to the headers. See /tools/webhook-source-ip.",
+      },
+      {
         q: "Can I make the capture URL answer with a specific status?",
         a: `Yes. Set a custom response in the endpoint settings (status, body and one of ${responseTypes}) to see how the sender reacts to it.`,
       },
@@ -1221,12 +1225,52 @@ export const TOOLS: ToolPage[] = [
         a: "Open it in the inspector: JSON shows as a tree, form-encoded bodies as fields, and the Raw tab shows the exact text. See /tools/webhook-payload-viewer.",
       },
       {
+        q: "Can I see where a request came from?",
+        a: "Yes. The source IP and all headers are shown for each request. See /tools/webhook-source-ip.",
+      },
+      {
         q: "Can I send a caught request to my own server later?",
         a: `Yes, on plans with replay (${replayPlanNames}) or with ${replayPassNote || "the one-time pass"}, to a destination you have verified. See /tools/replay-webhook.`,
       },
       { q: "What are the limits?", a: freePlanFacts },
     ],
     links: [HELP_START, DOCS_CAPTURE, DOCS_CUSTOM, GUIDE_RETRYING],
+  },
+  {
+    slug: "webhook-source-ip",
+    title: "Webhook source IP: see which IP address a webhook is sent from",
+    h1: "Which IP address does a webhook come from? Capture one and see its source IP",
+    description:
+      "Need to allowlist a webhook sender? Point it at a WebhookTrail URL, trigger an event and read the source IP and headers of each request it sends. No account needed.",
+    intro:
+      "Firewalls and allowlists need the address a webhook actually arrives from. Point the sender at a capture URL, trigger an event, and the inspector lists each request with the source IP WebhookTrail saw next to its method, headers and body. Check it against the sender's own published IP list before you allowlist anything.",
+    feature: "inspector",
+    featureName: "Source IP, headers and body of each captured request",
+    howTo: [
+      "Click Create endpoint and copy the capture URL. No account is needed.",
+      "Paste it into the sender's webhook settings and trigger an event (several, if the sender may use more than one server).",
+      "Read the source IP shown for each request in the list and in the request detail, then compare it with the sender's documentation before you add it to a firewall or allowlist.",
+    ],
+    faq: [
+      {
+        q: "Does it show the sender's IP address?",
+        a: "Yes. Each captured request is stored with the source IP address WebhookTrail saw for it, shown in the request list and as source ip in the request detail. It is empty if no address could be determined.",
+      },
+      {
+        q: "Can I trust it for an allowlist?",
+        a: "Treat it as a sample, not a full list. A sender may use many servers and change them over time, so use the IP ranges the sender publishes in its documentation, and use captured addresses to check what a real delivery looked like.",
+      },
+      {
+        q: "Can I see which proxy headers came with the request?",
+        a: "Yes. All headers are stored and shown in the request detail, so you can read headers such as user-agent or any forwarding headers the sender includes. WebhookTrail's own cookies are removed.",
+      },
+      {
+        q: "Does a request from my own machine show my IP?",
+        a: "Yes, for example when you send a test with curl. See /tools/send-test-webhook to create a capture URL and a curl command to try it.",
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [HELP_START, DOCS_CAPTURE, GUIDE_RETRYING, HELP_MASKING],
   },
 ];
 

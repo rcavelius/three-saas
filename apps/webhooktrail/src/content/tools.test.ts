@@ -530,6 +530,20 @@ describe("tool landing pages", () => {
     const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
     expect(urls).toContain("/tools/webhook-catcher");
   });
+  it("webhook-source-ip page claims match the code, is linked and listed", async () => {
+    const t = TOOLS.find((x) => x.slug === "webhook-source-ip")!;
+    expect(t).toBeTruthy();
+    expect(src("../lib/capture.ts")).toContain("sourceIp: ip");
+    expect(src("../components/inspector/RequestList.tsx")).toContain("r.sourceIp");
+    expect(src("../components/inspector/RequestDetail.tsx")).toContain("source ip");
+    expect(t.faq.map((f) => f.a).join(" ")).toContain("/tools/send-test-webhook");
+    expect(TOOLS.find((x) => x.slug === "webhook-catcher")!.faq.some((f) => f.a.includes("/tools/webhook-source-ip"))).toBe(true);
+    expect(TOOLS.find((x) => x.slug === "webhook-405-method-not-allowed")!.faq.some((f) => f.a.includes("/tools/webhook-source-ip"))).toBe(true);
+    expect(src("../app/tools/page.tsx")).toContain('"webhook-source-ip"');
+    const { default: sitemap } = await import("@/app/sitemap");
+    const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
+    expect(urls).toContain("/tools/webhook-source-ip");
+  });
   it("GitHub signature guide links to the send-test-webhook and replay-webhook pages near the top", () => {
     const page = src("../app/guides/verify-github-webhook-signatures/page.tsx");
     const top = page.slice(0, page.indexOf("<h2>Steps</h2>"));
