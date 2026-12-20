@@ -1,14 +1,15 @@
-# ChangeKite focus — 2026-12-19
-Data: 2026-12-18T18:13Z; visitors 7 d 7; visits 7 d 7; paid 0.
+# ChangeKite focus — 2026-12-20
+Data: 2026-12-18T18:13Z (stale, ~44 h old); visitors 7 d 7; visits 7 d 7; paid 0.
 
 ## Diagnosis
-Money focus. 7 d: 7 visitors (bots 8.3%), 5 landed on the homepage, 2 came from google.com (homepage and /guides/images-missing-alt-text); 1 scan, 1 paywall shown, 0 pricing views. Sample far too small to conclude; the only search landing is an image/alt-text guide and the one scanner stopped at the paywall.
+Money focus. Metrics not refreshed since 2026-12-18, so no new conclusions. Last known: 7 visitors in 7 d, 2 from google.com, 1 scan then paywall, 0 pricing views.
+
 ## pages
-- One new narrow checker in the image/accessibility family next to the alt-text guide's topic (check the tools list first for duplicates), result-first, "free scan" first line, linked both ways with the alt-text guide.
+- One new checker in a family not yet covered (check /tools first), result-first, "free scan" first line, linked both ways with the closest guide.
 ## guides
-- /guides/images-missing-alt-text (the Google landing): make sure it links two tool pages with the task in the link text and the sample-report line near the top; link it to today's new checker.
+- A guide that has no tool links yet: add two task-named links to checkers and the sample-report link near the top.
 ## convert
-- /sample-report page: say plainly what a paid full report adds beyond the free scan (from the catalog/copy facts only) and link to pricing; copy and links on own pages only; check at phone width. No paywall or pricing edits.
+- /tools index: say plainly what a free scan shows and where the sample report is; own pages, copy and links only, phone width. No paywall/pricing edits.
 
 ## Don't
-No more redirect or mixed-content neighbours this week (several days, 0 pricing views); do not repeat yesterday's homepage sentence.
+No more alt-text or redirect neighbours this week; do not repeat yesterday's /sample-report change.

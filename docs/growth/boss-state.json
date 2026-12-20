@@ -2,7 +2,7 @@
   "name": "Traffic boss",
   "born": "2026-11-23",
   "rulebook": "docs/growth/BOSS.md",
-  "last_run": "2026-12-19T14:10:00Z",
+  "last_run": "2026-12-20T14:10:00Z",
   "log": [
     {
       "date": "2026-11-23",
@@ -883,6 +883,37 @@
       },
       "checkout": "ok=false: test_mode webhooktrail Developer monthly (hCaptcha at Stripe), run 2026-12-15T04:01Z; live smoke ok 2026-12-19T12:56Z",
       "note": "metrics generated 2026-12-18T18:13Z (~20h old, not stale)"
+    },
+    {
+      "date": "2026-12-20",
+      "visitors_24h": {
+        "gridrinse": 2,
+        "changekite": 1,
+        "webhooktrail": 1
+      },
+      "visits_7d": {
+        "gridrinse": 36,
+        "changekite": 7,
+        "webhooktrail": 10
+      },
+      "paid": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "focus": {
+        "gridrinse": "new narrow page + guide free/no-account links + /tools index call",
+        "changekite": "new-family checker + guide links + /tools index free-vs-paid wording",
+        "webhooktrail": "new tool page + guide links + example line on search-landing tool pages"
+      },
+      "fixed": [],
+      "indexnow": {
+        "gridrinse": "accepted (HTTP 200, 70 URLs) on 2026-12-18; not refreshed",
+        "changekite": "accepted (HTTP 200, 56 URLs) on 2026-12-18; not refreshed",
+        "webhooktrail": "accepted (HTTP 200, 53 URLs) on 2026-12-18; not refreshed"
+      },
+      "checkout": "ok=false: webhooktrail Developer monthly test (hCaptcha) 2026-12-15; live smoke crashed 2026-12-20T13:20Z",
+      "note": "metrics 2026-12-18T18:13Z are ~44h old (stale); sandbox cannot reach sites; no code fixes"
     }
   ],
   "money_log": [
@@ -1509,6 +1540,30 @@
         "gridrinse": "date-fix neighbour + aocr.org-landing guide tool links + homepage first screen (prev: new narrow page + guide links + first-screen line on tool pages)",
         "changekite": "alt-text-family checker + guide links + sample-report page paid-report copy (prev: redirect checker + guide + homepage sentence)",
         "webhooktrail": "new sender tester + guide/tools-index CTA to Create endpoint (prev: provider tester + line beside Create endpoint)"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "making_money": {
+        "gridrinse": false,
+        "changekite": false,
+        "webhooktrail": false
+      },
+      "sales_24h": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "revenue_7d": 0,
+      "leak": {
+        "gridrinse": "unchanged (stale data): 0 tool users, bots 68.4%",
+        "changekite": "unchanged (stale): paywall, 0 pricing views",
+        "webhooktrail": "unchanged (stale): no endpoint created"
+      },
+      "tactic": {
+        "gridrinse": "new narrow page + guide links + /tools index call",
+        "changekite": "new-family checker + guide links + /tools index wording",
+        "webhooktrail": "new tool page + guide links + example line on landing tool pages"
       }
     }
   ]
