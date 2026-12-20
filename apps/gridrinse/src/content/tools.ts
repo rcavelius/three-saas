@@ -387,6 +387,7 @@ export const TOOLS: ToolPage[] = [
       { q: "Does it support regular expressions?", a: "Yes, switch on regex in the step." },
       { q: "Can I remove line breaks inside cells?", a: "Yes. Turn on regex and find \\r?\\n+ to replace it with a space. See the page on removing line breaks (/tools/remove-line-breaks-csv)." },
       { q: "Can I limit it to one column?", a: "Yes, pick the columns it should apply to; by default it applies to all." },
+      { q: "Can I turn N/A, #N/A and NULL into blank cells?", a: "Yes, free and with no account. See the page on replacing N/A and NULL with blanks (/tools/replace-na-null-with-blank-csv)." },
     ],
   },
   {
@@ -1038,7 +1039,34 @@ export const TOOLS: ToolPage[] = [
       { q: "Why do line breaks break an import?", a: "A line break inside a cell is valid when the cell is in quotes, but some importers and older tools split it into a new row. Replacing it with a space keeps one record per row." },
       { q: "Can I replace them with a comma instead of a space?", a: "Yes. Type a comma and a space in the Replace box instead of one space." },
       { q: "Does it also clean extra spaces?", a: "Add \"Trim whitespace\" afterwards to remove doubled and invisible spaces (/tools/trim-spaces-csv)." },
+      { q: "What about placeholder text like N/A or NULL?", a: "Free, no account: turn those cells into blanks with the page on replacing N/A and NULL (/tools/replace-na-null-with-blank-csv)." },
       { q: "Can I do other replacements in the same file?", a: "Yes, add more Find & replace steps. See the page on find and replace (/tools/find-replace-csv)." },
+    ],
+  },
+  {
+    slug: "replace-na-null-with-blank-csv",
+    title: "Replace N/A, #N/A and NULL with blank cells in a CSV (free)",
+    h1: "Replace N/A, #N/A, NULL and NaN with blank cells",
+    description:
+      "Free, no account: turn placeholder text such as N/A, #N/A, NULL and NaN into truly empty cells in a CSV or Excel file. Runs in your browser, no upload.",
+    intro:
+      "Free, no account. Database exports and formulas leave placeholder text like N/A, #N/A, NULL or NaN in cells that should be empty, and importers then read that text as real data. GridRinse's Find & replace step with a regular expression and \"whole cell only\" turns exactly those cells into blanks, and shows every changed cell before you download.",
+    stepName: "Find & replace",
+    howTo: [
+      "Choose your CSV or Excel file above.",
+      "Add the step \"Find & replace\", switch on regex and whole cell, type #?N/A|NULL|NaN in Find and leave Replace empty. Leave the columns empty for every column, or pick some.",
+      "Check the highlighted cells in the review, then download.",
+    ],
+    example: {
+      input: { columns: ["Customer", "Phone", "Region"], rows: [["Maria Lopez", "N/A", "West"], ["Ethan Clark", "555-0142", "NULL"], ["Ava Chen", "#N/A", "North"], ["Noah Park", "NaN", "N/A Coast"]] },
+      steps: [makeStep({ type: "findReplace", find: "#?N/A|NULL|NaN", replace: "", regex: true, wholeCell: true })],
+      note: "Cells that are exactly N/A, #N/A, NULL or NaN (any capitalization) become blank. A real value such as \"N/A Coast\" is left alone because only whole cells match.",
+    },
+    faq: [
+      { q: "Why only whole cells?", a: "With \"whole cell only\" on, a cell is changed only when the entire cell is the placeholder, so a value that merely contains N/A, like \"N/A Coast\", is kept." },
+      { q: "Can I use another placeholder, like a dash or TBD?", a: "Yes. Add it to the pattern with a bar, for example #?N/A|NULL|NaN|TBD. For a single placeholder just type it and switch on whole cell. See the page on find and replace (/tools/find-replace-csv)." },
+      { q: "Can I fill the blanks with 0 instead?", a: "Yes, type 0 in Replace instead of leaving it empty." },
+      { q: "Does it also remove empty rows?", a: "Add \"Remove blank rows\" afterwards to drop rows where every cell is now empty (/tools/remove-blank-rows-csv)." },
     ],
   },
 ];

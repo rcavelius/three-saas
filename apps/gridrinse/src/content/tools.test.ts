@@ -300,3 +300,14 @@ describe("two-digit year dates page", () => {
     ]);
   });
 });
+
+describe("replace N/A and NULL with blank page", () => {
+  it("blanks whole-cell placeholders and keeps real values", () => {
+    expect(toolExample(TOOLS.find((t) => t.slug === "replace-na-null-with-blank-csv")!).after.rows).toEqual([
+      ["Maria Lopez", "", "West"],
+      ["Ethan Clark", "555-0142", ""],
+      ["Ava Chen", "", "North"],
+      ["Noah Park", "", "N/A Coast"],
+    ]);
+  });
+});
