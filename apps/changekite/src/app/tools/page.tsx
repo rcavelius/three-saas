@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero } from "@/components/ui";
 import { TOOLS } from "@/content/tools";
+import { reportOffer } from "@/lib/offer";
 
 export const metadata: Metadata = {
   title: "Free website checkers: broken links, sitemap, robots.txt, SSL",
@@ -27,6 +28,7 @@ function ToolRow({ slug, h1, description, i }: { slug: string; h1: string; descr
 export default function ToolsIndex() {
   const free = TOOLS.filter((t) => !t.paid);
   const paid = TOOLS.filter((t) => t.paid);
+  const offer = reportOffer();
   return (
     <>
       <PageHero
@@ -42,7 +44,23 @@ export default function ToolsIndex() {
         }
       />
       <div className="mx-auto max-w-[1360px] px-5 md:px-8 lg:px-12">
-        <section aria-labelledby="free" className="pt-20 lg:pt-28">
+        <section aria-labelledby="shows" className="pt-12 lg:pt-16">
+          <h2 id="shows" className="display text-[1.75rem] sm:text-[2.25rem]">
+            What a free scan shows
+          </h2>
+          <p className="mt-3 max-w-[48rem] text-lg leading-relaxed text-ink-soft">
+            Paste your address, no account needed. We read up to {offer.freePages} pages and give you a score, plus your top {offer.freeIssues} fixes with how to fix each one. The full issue list is on the paid plans.{" "}
+            <Link href="/sample-report" className="font-bold text-accent underline">
+              See a sample report
+            </Link>{" "}
+            first, or{" "}
+            <Link href="/#scan" className="font-bold text-accent underline">
+              scan your site free
+            </Link>
+            .
+          </p>
+        </section>
+        <section aria-labelledby="free" className="pt-12 lg:pt-16">
           <h2 id="free" className="display text-[2.25rem] sm:text-[3rem]">
             Free checks
           </h2>
