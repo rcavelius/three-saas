@@ -132,4 +132,10 @@ export const GUIDES: Guide[] = [
     description: "How WooCommerce can sign webhook deliveries with a base64 HMAC-SHA256 of the raw body using your webhook secret, and how to debug mismatches by capturing a real delivery.",
     updated: "2026-12-18",
   },
+  {
+    slug: "handle-duplicate-webhook-events-idempotency",
+    title: "Handle duplicate webhook events: make your receiver idempotent",
+    description: "Why the same webhook can arrive twice, how to dedupe by event id with a unique constraint, and how to check it by replaying a captured request.",
+    updated: "2026-12-20",
+  },
 ];

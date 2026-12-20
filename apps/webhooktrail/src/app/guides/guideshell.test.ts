@@ -97,3 +97,12 @@ describe("end-of-guide and tools index calls say what happens next", () => {
     expect(src.slice(bottom)).toContain("<CreateEndpointButton");
   });
 });
+
+describe("duplicate-events guide", () => {
+  const src = readFileSync(join(__dirname, "handle-duplicate-webhook-events-idempotency", "page.tsx"), "utf8");
+  it("links a create-a-test-URL tool and the replay tool page before the first h2", () => {
+    const top = src.slice(src.indexOf("<GuideShell"), src.indexOf("<h2"));
+    expect(top).toMatch(/\/tools\/request-bin">[^<]*[Cc]reate a test URL/);
+    expect(top).toContain("/tools/replay-webhook");
+  });
+});
