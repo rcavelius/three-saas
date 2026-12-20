@@ -45,7 +45,7 @@ export function GuideShell({ guide, steps, children }: { guide: Guide; steps?: s
           <aside className="mt-10 border-t border-line pt-6">
             <h2 className="text-[18px] font-semibold">Try it on a real request</h2>
             <p className="mt-2 max-w-xl text-[15px] text-fg-dim">
-              Create a capture URL with no account, point the sender at it, and read the exact method, headers and raw body it sent.
+              Free, no account. Click Create endpoint and the next screen shows your capture URL with a copy button and a ready-to-copy curl command. Point the sender at it and the exact method, headers and raw body appear live.
             </p>
             <div className="mt-4">
               <CreateEndpointButton full />

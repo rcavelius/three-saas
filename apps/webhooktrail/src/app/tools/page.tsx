@@ -91,6 +91,16 @@ export default function ToolsIndex() {
           </ul>
         </section>
       ))}
+
+      <section data-testid="tools-bottom-call" className="mt-12 border-t border-line px-4 py-8 md:mt-16 md:px-5">
+        <h2 className="text-[18px] font-semibold">Not sure which tool? Start with a capture URL.</h2>
+        <p className="mt-2 max-w-[60ch] text-[14px] leading-[22px] text-fg-dim">
+          Free, no account. One click gives you a real URL with a copy button and a curl command. Send any request to it and see its method, headers and body appear live.
+        </p>
+        <div className="mt-4">
+          <CreateEndpointButton />
+        </div>
+      </section>
     </div>
   );
 }

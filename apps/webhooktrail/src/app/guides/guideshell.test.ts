@@ -81,3 +81,19 @@ describe("older guides link the replay tool page", () => {
     expect(src).toContain("/tools/replay-webhook");
   });
 });
+
+describe("end-of-guide and tools index calls say what happens next", () => {
+  it("guide footer states free, no account and the capture URL + curl screen", () => {
+    const src = readFileSync(join(__dirname, "GuideShell.tsx"), "utf8");
+    const aside = src.slice(src.indexOf("<aside"));
+    expect(aside).toContain("Free, no account");
+    expect(aside).toContain("curl command");
+    expect(aside).toContain("<CreateEndpointButton");
+  });
+  it("tools index has a Create endpoint call after the last group", () => {
+    const src = readFileSync(join(__dirname, "..", "tools", "page.tsx"), "utf8");
+    const bottom = src.indexOf('data-testid="tools-bottom-call"');
+    expect(bottom).toBeGreaterThan(src.indexOf("</section>"));
+    expect(src.slice(bottom)).toContain("<CreateEndpointButton");
+  });
+});
