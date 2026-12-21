@@ -274,6 +274,11 @@ export default function HomePage() {
               </li>
             ))}
             <li>
+              <Link href="/tools/mixed-content-checker" className="inline-flex min-h-11 items-center rounded-full bg-paper-deep px-4 font-extrabold transition-colors hover:bg-yellow">
+                Mixed content checker
+              </Link>
+            </li>
+            <li>
               <Link href="/tools" className="inline-flex min-h-11 items-center rounded-full bg-ink px-4 font-extrabold text-white">
                 All tools →
               </Link>

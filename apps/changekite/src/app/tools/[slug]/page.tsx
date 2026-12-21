@@ -246,6 +246,19 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
           <h2 id="more" className="text-2xl font-extrabold tracking-[-0.025em]">
             More checks
           </h2>
+          {t.slug !== "mixed-content-checker" && (
+            <p className="mt-3 font-semibold">
+              Browser says “not secure” after moving to HTTPS? Try the{" "}
+              <Link href="/tools/mixed-content-checker" className="text-accent underline underline-offset-4">
+                mixed content checker
+              </Link>
+              , or{" "}
+              <Link href="/#scan" className="text-accent underline underline-offset-4">
+                scan your site for free
+              </Link>
+              .
+            </p>
+          )}
           <ul className="mt-4 grid gap-x-8 gap-y-2 sm:grid-cols-2">
             {others.map((o) => (
               <li key={o.slug}>
