@@ -414,6 +414,16 @@ describe("tool landing pages", () => {
     for (const slug of ["request-bin", "send-test-webhook", "webhook-catcher"]) expect(page).toContain(`"${slug}"`);
   });
 
+  it("capture pages say what appears right after the Create endpoint click, matching the inspector's empty state", () => {
+    const page = src("../app/tools/[slug]/page.tsx");
+    const insp = src("../components/inspector/Inspector.tsx");
+    for (const w of ["Any method and any sub-path work", "Copy curl command", "within about two"]) expect(insp.replace(/\s+/g, " ")).toContain(w);
+    expect(page).toContain('data-testid="after-click"');
+    expect(page).toContain("Right after the click: your capture URL (any method and sub-path work), a copy button and a ready curl command.");
+    expect(page.indexOf('data-testid="after-click"')).toBeLessThan(page.indexOf("<p>{t.intro}</p>"));
+    expect(page.indexOf("<CreateEndpointButton />")).toBeLessThan(page.indexOf('data-testid="after-click"'));
+  });
+
   it("provider tester example capture uses the real inspector fields, directly under the intro and create button", () => {
     const page = src("../app/tools/[slug]/page.tsx");
     const detail = src("../components/inspector/RequestDetail.tsx");

@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-01",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Homepage 'Testing a provider?' row now links all 12 provider testers (added Typeform, GitLab, Bitbucket). Links only; FOCUS phone-width check: Create endpoint is already first in the first screen."
-      ],
-      "metrics": {
-        "visitors_7d": 18,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 1,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-01",
       "agent": "pages",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: new non-provider guide /guides/handle-duplicate-webhook-events-idempotency (dedupe by event id, replay to check); create-a-test-URL link to /tools/request-bin and link to /tools/replay-webhook before first h2, test pinned. Tests 224 pass, tsc ok. Metrics 2026-12-18 (stale ~50h)."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: request-bin, send-test-webhook, paypal-webhook-tester (and other capture/provider tester pages): 'Right after the click' line beside Create endpoint (capture URL, copy button, curl command, request within ~2s), matching the inspector empty state. Copy only, test pinned. Tests 225 pass, tsc ok. Metrics 2026-12-18 (stale ~78h, treated as unknown)."
       ],
       "metrics": {
         "visitors_7d": 10,

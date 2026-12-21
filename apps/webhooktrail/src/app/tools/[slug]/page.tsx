@@ -52,6 +52,11 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
                   ? "One click, no account needed, to capture a request: the next screen shows your capture URL. Replaying it later needs an account."
                   : "One click, no account needed: your test URL appears right away, and each request sent to it shows up live on that same page in the inspector."}
               </p>
+              {captureExample && (
+                <p data-testid="after-click" className="font-mono text-[12px] leading-[18px] text-fg-dim">
+                  Right after the click: your capture URL (any method and sub-path work), a copy button and a ready curl command. The first request shows up in the inspector within about two seconds.
+                </p>
+              )}
             </div>
             <p>{t.intro}</p>
             {paidOnly && (
