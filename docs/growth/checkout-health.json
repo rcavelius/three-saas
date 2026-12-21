@@ -1,11 +1,11 @@
 {
   "about": "Checkout health. test_mode = weekly real-browser purchase of every pass and one monthly plan per app with Stripe TEST cards (free limit → paywall → Stripe Checkout → webhook → unlock cookie/link → paid limits). live_smoke = daily live Checkout sessions opened through the live sites and expired unpaid. Written by .github/workflows/checkout-e2e.yml.",
-  "updated_at": "2026-12-21T16:54:58.502Z",
+  "updated_at": "2026-12-21T17:06:13.498Z",
   "ok": false,
-  "last_run": "https://github.com/rcavelius/three-saas/actions/runs/50847447243",
+  "last_run": "https://github.com/rcavelius/three-saas/actions/runs/50853048698",
   "test_mode": {
-    "run_at": "2026-12-15T04:01:30.543Z",
-    "ok": false,
+    "run_at": "2026-12-21T17:06:13.498Z",
+    "ok": true,
     "flows": [
       {
         "app": "gridrinse",
@@ -46,10 +46,8 @@
       {
         "app": "webhooktrail",
         "flow": "webhooktrail Developer monthly $9",
-        "ok": false,
-        "failed_steps": [
-          "stopped: Stripe did not return to the app after Pay (session open/unpaid, hCaptcha challenge visible)"
-        ]
+        "ok": true,
+        "failed_steps": []
       }
     ]
   },
