@@ -111,7 +111,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
         <p className="mt-4 max-w-2xl text-[17px] leading-relaxed text-ink-2">{introFirst}</p>
       </PageHero>
 
-      <ToolSampleBox note={`Free, no account. Your file stays in your browser; the preview is free${freeNoteText}.`} files={sample.files.map((f) => f.name)} xlsxName={sample.xlsx ? sample.files[0]!.name.replace(/\.csv$/, ".xlsx") : undefined}
+      <ToolSampleBox note={`Free, no account. Your file stays in your browser. You see the changes first, then download the cleaned copy (your original is never changed); the preview is free${freeNoteText}.`} files={sample.files.map((f) => f.name)} xlsxName={sample.xlsx ? sample.files[0]!.name.replace(/\.csv$/, ".xlsx") : undefined}
         {...(isMerge ? { chooseLabel: "Choose two or more files", sampleLabel: "Combine the 2 sample files now" } : {})}
       />
 

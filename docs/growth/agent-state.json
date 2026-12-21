@@ -17,24 +17,6 @@
   ],
   "log": [
     {
-      "date": "2026-12-01",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Homepage at phone width: 'Clean a messy sample file' is now the first, full-width button in the hero card (above the drop box); 'Choose a file' becomes the secondary button on phones. Desktop layout unchanged. Layout only."
-      ],
-      "metrics": {
-        "visitors_7d": 10,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 1,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-02",
       "agent": "pages",
       "generation": 1,
@@ -1088,6 +1070,24 @@
       "focus_followed": true,
       "did": [
         "/guides/blank-rows-in-exports: placeholder tip now links /tools/replace-na-null-with-blank-csv (plus find-replace), added a link to /guides/csv-cleanup-checklist; page already linked /tools/remove-blank-rows-csv and /tools/remove-columns-csv."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Tool pages: the note above the upload area now says you review the changes, then download the cleaned copy and the original is never changed (copy only, no pricing/paywall edits)."
       ],
       "metrics": {
         "visitors_7d": 20,
