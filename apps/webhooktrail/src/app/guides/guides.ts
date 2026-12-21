@@ -138,4 +138,10 @@ export const GUIDES: Guide[] = [
     description: "Why the same webhook can arrive twice, how to dedupe by event id with a unique constraint, and how to check it by replaying a captured request.",
     updated: "2026-12-20",
   },
+  {
+    slug: "test-webhooks-locally-without-a-tunnel",
+    title: "Test webhooks locally without a tunnel: capture once, re-send with curl",
+    description: "Capture a real webhook on a public test URL, then re-send the exact request to your localhost server with curl as often as you need.",
+    updated: "2026-12-21",
+  },
 ];

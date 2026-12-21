@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-12-01",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added guide /guides/why-webhook-sender-keeps-retrying (generic, no provider claims; top call links /tools/test-webhook-retries and /tools/send-test-webhook), linked from the retries tool page; test pinned"
-      ],
-      "metrics": {
-        "visitors_7d": 7,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 1,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-02",
       "agent": "convert",
       "generation": 1,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: cross-linked request-bin, send-test-webhook, webhook-catcher and replay-webhook tool pages to each other (links lists, each page has Create endpoint button); link test now accepts /tools/ slugs, cross-link test pinned. No new tool page. Tests 226 pass, tsc ok. Metrics 2026-12-18 (stale ~72h, treated as unknown)."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: new guide /guides/test-webhooks-locally-without-a-tunnel (capture once, re-send with copy-as-curl to localhost; links /tools/request-bin create-a-test-URL and /tools/replay-webhook before first h2), test pinned. Tests 229 pass, tsc ok. Metrics 2026-12-18 (stale ~74h, treated as unknown)."
       ],
       "metrics": {
         "visitors_7d": 10,

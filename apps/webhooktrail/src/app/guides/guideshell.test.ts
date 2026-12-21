@@ -106,3 +106,12 @@ describe("duplicate-events guide", () => {
     expect(top).toContain("/tools/replay-webhook");
   });
 });
+
+describe("test-locally guide", () => {
+  const src = readFileSync(join(__dirname, "test-webhooks-locally-without-a-tunnel", "page.tsx"), "utf8");
+  it("links a create-a-test-URL tool and the replay tool page before the first h2", () => {
+    const top = src.slice(src.indexOf("<GuideShell"), src.indexOf("<h2"));
+    expect(top).toMatch(/\/tools\/request-bin">[^<]*[Cc]reate a test URL/);
+    expect(top).toContain("/tools/replay-webhook");
+  });
+});
