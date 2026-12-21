@@ -1,8 +1,8 @@
 {
   "about": "Checkout health. test_mode = weekly real-browser purchase of every pass and one monthly plan per app with Stripe TEST cards (free limit → paywall → Stripe Checkout → webhook → unlock cookie/link → paid limits). live_smoke = daily live Checkout sessions opened through the live sites and expired unpaid. Written by .github/workflows/checkout-e2e.yml.",
-  "updated_at": "2026-12-20T13:20:45.185Z",
+  "updated_at": "2026-12-21T16:54:58.502Z",
   "ok": false,
-  "last_run": "https://github.com/rcavelius/three-saas/actions/runs/50628338152",
+  "last_run": "https://github.com/rcavelius/three-saas/actions/runs/50847447243",
   "test_mode": {
     "run_at": "2026-12-15T04:01:30.543Z",
     "ok": false,
@@ -54,7 +54,7 @@
     ]
   },
   "live_smoke": {
-    "run_at": "2026-12-20T13:20:45.185Z",
+    "run_at": "2026-12-21T16:54:58.502Z",
     "ok": false,
     "checks": [
       {
