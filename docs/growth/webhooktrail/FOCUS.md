@@ -1,15 +1,15 @@
-# WebhookTrail focus — 2026-12-20
-Data: 2026-12-18T18:13Z (stale, ~44 h old); visitors 7 d 10; visits 7 d 10; paid 0.
+# WebhookTrail focus — 2026-12-21
+Data: 2026-12-18T18:13Z (stale, ~68 h old, no new conclusions); visitors 7 d 10; visits 7 d 10; paid 0.
 
 ## Diagnosis
-Money focus. Metrics not refreshed since 2026-12-18, so no new conclusions. Last known: 10 visitors in 7 d, bots 86.3%, 0 tool users; search visits landed on request-bin, send-test-webhook and paypal-webhook-tester without creating an endpoint.
+Money focus. stale: 10 visitors/7d, bots 86.3%, 0 tool users, no endpoint created. Sandbox cannot reach the site and metrics/site-check were not refreshed since 2026-12-18, so the leak is last known, not re-measured.
 
 ## pages
-- One new tool page for an unserved intent (check /tools first), Create endpoint button first, linked from /tools and from two related tool pages.
+- No new tool page today. Cross-link existing tool pages (request-bin, send-test-webhook, webhook-catcher, replay-webhook) so each leads to Create endpoint.
 ## guides
-- A guide other than the GitHub one: add the 'create a test URL' link and a link to /tools/replay-webhook near the top.
+- One guide matching a search intent (e.g. test webhooks locally) with a 'create a test URL' link and a link to /tools/replay-webhook.
 ## convert
-- The three tool pages that got search visits (request-bin, send-test-webhook, paypal-webhook-tester): put a short 'what you get after the click' example beside Create endpoint; copy only, phone width. No pricing/paywall edits.
+- Homepage first screen: one line saying what happens after Create endpoint, button first (copy only; no pricing/paywall edits).
 
 ## Don't
-Do not repeat the end-of-guide or /tools-bottom calls shipped 12-20; no more provider clones; do not count bot traffic as demand.
+No more provider clones; do not repeat the 'Right after the click' line shipped 12-21; bot share is 86.3%, not demand. Note: the weekly checkout test for the Developer monthly plan failed at the Stripe/hCaptcha step (2026-12-15); billing is off limits, so only reported.

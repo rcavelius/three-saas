@@ -1,15 +1,15 @@
-# ChangeKite focus — 2026-12-20
-Data: 2026-12-18T18:13Z (stale, ~44 h old); visitors 7 d 7; visits 7 d 7; paid 0.
+# ChangeKite focus — 2026-12-21
+Data: 2026-12-18T18:13Z (stale, ~68 h old, no new conclusions); visitors 7 d 7; visits 7 d 7; paid 0.
 
 ## Diagnosis
-Money focus. Metrics not refreshed since 2026-12-18, so no new conclusions. Last known: 7 visitors in 7 d, 2 from google.com, 1 scan then paywall, 0 pricing views.
+Money focus. stale: 7 visitors/7d, 1 scan then paywall, 0 pricing views. Sandbox cannot reach the site and metrics/site-check were not refreshed since 2026-12-18, so the leak is last known, not re-measured.
 
 ## pages
-- One new checker in a family not yet covered (check /tools first), result-first, "free scan" first line, linked both ways with the closest guide.
+- No new checker today. Add links from the homepage and from the existing checker pages to /tools/mixed-content-checker and the scan box.
 ## guides
-- A guide that has no tool links yet: add two task-named links to checkers and the sample-report link near the top.
+- /guides/images-missing-alt-text got a Google visit: add a link from it to one more related checker and one related guide.
 ## convert
-- /tools index: say plainly what a free scan shows and where the sample report is; own pages, copy and links only, phone width. No paywall/pricing edits.
+- On checker pages, add a short line showing what the free scan result contains and linking /sample-report (copy and links only; pricing and paywall code are off limits). Check the first screen at phone width (28.6% mobile).
 
 ## Don't
-No more alt-text or redirect neighbours this week; do not repeat yesterday's /sample-report change.
+Do not repeat the /tools index wording or sample-report copy shipped 12-19/12-20.

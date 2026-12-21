@@ -2,7 +2,7 @@
   "name": "Traffic boss",
   "born": "2026-11-23",
   "rulebook": "docs/growth/BOSS.md",
-  "last_run": "2026-12-20T14:10:00Z",
+  "last_run": "2026-12-21T14:10:00Z",
   "log": [
     {
       "date": "2026-11-23",
@@ -914,6 +914,37 @@
       },
       "checkout": "ok=false: webhooktrail Developer monthly test (hCaptcha) 2026-12-15; live smoke crashed 2026-12-20T13:20Z",
       "note": "metrics 2026-12-18T18:13Z are ~44h old (stale); sandbox cannot reach sites; no code fixes"
+    },
+    {
+      "date": "2026-12-21",
+      "visitors_24h": {
+        "gridrinse": 2,
+        "changekite": 1,
+        "webhooktrail": 1
+      },
+      "visits_7d": {
+        "gridrinse": 36,
+        "changekite": 7,
+        "webhooktrail": 10
+      },
+      "paid": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "focus": {
+        "gridrinse": "internal links from /for/* and /templates/* pages into tool pages + guide near the aocr.org landing + 'what you get after a run' line on tool pages (prev: new narrow page + guide links + /tools index call)",
+        "changekite": "internal links from homepage and guides into scanner/checkers + one narrow guide + free-scan result preview on checker pages (prev: new-family checker + guide links + /tools index wording)",
+        "webhooktrail": "link existing tool pages to each other with Create endpoint CTA + one guide on search intent + homepage first-screen endpoint line (prev: new tool page + guide links + example line on tool pages)"
+      },
+      "fixed": [],
+      "indexnow": {
+        "gridrinse": "accepted (HTTP 200, 70 URLs) on 2026-12-18; not refreshed",
+        "changekite": "accepted (HTTP 200, 56 URLs) on 2026-12-18; not refreshed",
+        "webhooktrail": "accepted (HTTP 200, 53 URLs) on 2026-12-18; not refreshed"
+      },
+      "checkout": "ok=false: webhooktrail Developer monthly test (hCaptcha) 2026-12-15; live smoke crashed 2026-12-20T13:20Z",
+      "note": "metrics 2026-12-18T18:13Z ~68h old (stale); no code fixes"
     }
   ],
   "money_log": [
@@ -1564,6 +1595,30 @@
         "gridrinse": "new narrow page + guide links + /tools index call",
         "changekite": "new-family checker + guide links + /tools index wording",
         "webhooktrail": "new tool page + guide links + example line on landing tool pages"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "making_money": {
+        "gridrinse": false,
+        "changekite": false,
+        "webhooktrail": false
+      },
+      "sales_24h": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "revenue_7d": 0,
+      "leak": {
+        "gridrinse": "stale data (2026-12-18): 20 visitors/7d, bots 68.4%, 0 tool users in 7 d",
+        "changekite": "stale: 7 visitors/7d, 1 scan then paywall, 0 pricing views",
+        "webhooktrail": "stale: 10 visitors/7d, bots 86.3%, 0 tool users, no endpoint created"
+      },
+      "tactic": {
+        "gridrinse": "internal links from /for/* and /templates/* pages into tool pages + guide near the aocr.org landing + 'what you get after a run' line on tool pages (prev: new narrow page + guide links + /tools index call)",
+        "changekite": "internal links from homepage and guides into scanner/checkers + one narrow guide + free-scan result preview on checker pages (prev: new-family checker + guide links + /tools index wording)",
+        "webhooktrail": "link existing tool pages to each other with Create endpoint CTA + one guide on search intent + homepage first-screen endpoint line (prev: new tool page + guide links + example line on tool pages)"
       }
     }
   ]

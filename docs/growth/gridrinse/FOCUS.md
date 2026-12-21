@@ -1,15 +1,15 @@
-# GridRinse focus — 2026-12-20
-Data: 2026-12-18T18:13Z (stale, ~44 h old); visitors 7 d 20; visits 7 d 36; paid 0.
+# GridRinse focus — 2026-12-21
+Data: 2026-12-18T18:13Z (stale, ~68 h old, no new conclusions); visitors 7 d 20; visits 7 d 36; paid 0.
 
 ## Diagnosis
-Money focus. Metrics not refreshed since 2026-12-18, so no new conclusions. Last known: 20 visitors in 7 d, bots 68.4%, 35 of 36 visits direct, 0 tool users. The leak is that visitors never start a tool.
+Money focus. stale data (2026-12-18): 20 visitors/7d, bots 68.4%, 0 tool users in 7 d. Sandbox cannot reach the site and metrics/site-check were not refreshed since 2026-12-18, so the leak is last known, not re-measured.
 
 ## pages
-- One new narrow tool page of an intent not yet on /tools (check the list first), first line "free, no account", linked from two existing tool pages' FAQ.
+- Do not add another new page. On the /for/* and /templates/* pages, add task-named links into the matching /tools/* pages with 'free, no account'.
 ## guides
-- Pick the guide with the most 7 d views that does not yet say "free, no account" next to its tool links and add that line with task-named links.
+- /guides/blank-rows-in-exports got the aocr.org visit: make sure it links two tool pages and add one related guide link from it.
 ## convert
-- /tools index: put the free-tool call above the list with "free, no account"; copy and links only, no pricing/paywall edits; do not repeat the homepage change from 12-19.
+- On tool pages, add a short line above the upload area saying what the file does after the run (cleaned file download), copy only. No pricing/paywall edits.
 
 ## Don't
-No more date-fix neighbours (one shipped 12-19); do not count bot or CN/HK traffic as demand.
+No more pages of the same kind as 12-19/12-20 until a human visitor reaches a tool; do not count bot traffic (68.4%) as demand; do not repeat the /tools index call.
