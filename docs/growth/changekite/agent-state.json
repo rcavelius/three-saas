@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-01",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added guide /guides/internal-links-403-forbidden, linking to /tools/internal-links-403-forbidden-checker and /sample-report; claims checked against checks/links.ts"
-      ],
-      "metrics": {
-        "visitors_7d": 11,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-01",
       "agent": "convert",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "Linked /tools/mixed-content-checker and the scan box (/#scan) from every checker page ('More checks' lead line) and added a Mixed content checker chip to the homepage free-tools section. Metrics stale (2026-12-18)."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "/guides/images-missing-alt-text: added 'Related image checks' linking /tools/images-loaded-over-http-checker and /guides/images-loaded-over-http. Metrics stale (2026-12-18)."
       ],
       "metrics": {
         "visitors_7d": 7,

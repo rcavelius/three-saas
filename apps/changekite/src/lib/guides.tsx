@@ -460,6 +460,13 @@ export const GUIDES: Guide[] = [
           decision. Or run the <Link href="/tools/image-alt-text-checker">image alt text checker</Link> on your homepage, or look at the{" "}
           <Link href="/sample-report">sample report</Link> to see what a finished report looks like.
         </p>
+        <h2>Related image checks</h2>
+        <p>
+          While you are fixing image markup, also check that the images load securely: the{" "}
+          <Link href="/tools/images-loaded-over-http-checker">images loaded over HTTP checker</Link> lists images still requested over{" "}
+          <code>http://</code> on HTTPS pages, and the guide on <Link href="/guides/images-loaded-over-http">images loaded over HTTP</Link> explains
+          how to fix them.
+        </p>
       </>
     ),
   },
