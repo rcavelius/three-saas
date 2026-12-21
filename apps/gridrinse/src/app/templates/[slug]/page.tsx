@@ -245,7 +245,7 @@ export default async function TemplatePage({ params }: { params: Promise<{ slug:
             <h2 id="clean" className="display text-[2rem]">
               Getting data in? Clean it first, free
             </h2>
-            <p className="mt-2 text-[15.5px] text-ink-2">Bank, shop and booking exports often have messy dates, numbers or duplicates. These free tools fix them in your browser before you paste.</p>
+            <p className="mt-2 text-[15.5px] text-ink-2">Bank, shop and booking exports often have messy dates, numbers or duplicates. Pick the job below: each tool is free, no account, and runs in your browser (your file is not uploaded) before you paste.</p>
             <ul className="mt-3 flex flex-wrap gap-2">
               {tools.map((o) => (
                 <li key={o.slug}>

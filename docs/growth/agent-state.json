@@ -18,24 +18,6 @@
   "log": [
     {
       "date": "2026-12-01",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "/tools/merge-csv-files: labelled before/after example (two made-up monthly files with columns in different order merged by the real engine, with source_file column) above the cleaner, with pinned test. Copy only."
-      ],
-      "metrics": {
-        "visitors_7d": 10,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 1,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-01",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1088,6 +1070,24 @@
       "focus_followed": true,
       "did": [
         "/tools index: added a 'Free, no account: pick a job, drop in your file' call above the tool list with links to remove duplicates, blank rows, trim spaces and fix dates (copy and links only, no pricing/paywall edits)."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "/templates/<slug> pages: 'Getting data in?' line now says each linked tool is free, no account, runs in the browser, file not uploaded (copy only). /for/* pages already had task-named free links; no new page per FOCUS."
       ],
       "metrics": {
         "visitors_7d": 20,
