@@ -666,8 +666,8 @@ export const GUIDES: Guide[] = [
         <h2>2. Rows that look empty but are not</h2>
         <p>
           Some exports fill empty cells with non-breaking spaces or zero-width characters that you cannot see. These are treated as blank too, so the row is still removed. A row
-          that holds a visible dash or &ldquo;N/A&rdquo; is real data to the cleaner and stays; use <Link href="/tools/find-replace-csv">find and replace</Link> to turn those
-          placeholders into empty cells first if you want such rows to go.
+          that holds a visible dash or &ldquo;N/A&rdquo; is real data to the cleaner and stays; use <Link href="/tools/replace-na-null-with-blank-csv">replace N/A and NULL with blank</Link> (or{" "}
+          <Link href="/tools/find-replace-csv">find and replace</Link>) to turn those placeholders into empty cells first if you want such rows to go.
         </p>
         <h2>3. Check the removed rows</h2>
         <p>
@@ -682,8 +682,8 @@ export const GUIDES: Guide[] = [
         <p>
           After the spacers are gone, <Link href="/tools/trim-spaces-csv">trim stray spaces</Link> and look for repeated rows (see{" "}
           <Link href="/guides/duplicates-not-removed">why remove duplicates misses rows that look identical</Link>). For a contact list, the guide to{" "}
-          <Link href="/guides/split-full-name-column">splitting a full name column</Link> covers the next common fix.
-   For a lookup that still fails, see{" "}
+          <Link href="/guides/split-full-name-column">splitting a full name column</Link> covers the next common fix. For the whole routine in order, see the{" "}
+          <Link href="/guides/csv-cleanup-checklist">CSV cleanup checklist</Link>. For a lookup that still fails, see{" "}
           <Link href="/guides/vlookup-not-matching-spaces">hidden spaces that break VLOOKUP</Link>.
         </p>
         <p>

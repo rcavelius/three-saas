@@ -18,24 +18,6 @@
   "log": [
     {
       "date": "2026-12-01",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "New guide /guides/leading-zeros-disappear-csv (zip codes/IDs losing leading zeros when a CSV is opened in Excel; how GridRinse keeps them as text) with top call linking trim-spaces-csv, csv-to-excel and /templates; cross-linked to vlookup and number-format guides"
-      ],
-      "metrics": {
-        "visitors_7d": 10,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 1,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-01",
       "agent": "convert",
       "generation": 1,
       "sales": 0,
@@ -1088,6 +1070,24 @@
       "focus_followed": true,
       "did": [
         "/templates/<slug> pages: 'Getting data in?' line now says each linked tool is free, no account, runs in the browser, file not uploaded (copy only). /for/* pages already had task-named free links; no new page per FOCUS."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "/guides/blank-rows-in-exports: placeholder tip now links /tools/replace-na-null-with-blank-csv (plus find-replace), added a link to /guides/csv-cleanup-checklist; page already linked /tools/remove-blank-rows-csv and /tools/remove-columns-csv."
       ],
       "metrics": {
         "visitors_7d": 20,
