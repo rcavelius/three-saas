@@ -120,7 +120,8 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
             <p className="mt-3 text-sm font-semibold" data-testid="scan-preview">
               What a scan returns (illustrative example, {EXAMPLE_HOST}): {EXAMPLE_ISSUES.length} fixes, such as “{EXAMPLE_ISSUES[0]!.message}” ({EXAMPLE_ISSUES[0]!.severity}), each with how to fix it.
             </p>
-            <p className="mt-3 text-sm font-semibold">
+            <p className="mt-3 text-sm font-semibold" data-testid="free-result">
+              The free result: a score, every check&rsquo;s result and your top {offer.freeIssues} fixes from up to {offer.freePages} pages. No account needed.{" "}
               <Link href="/sample-report" className="underline underline-offset-4">
                 See a finished report
               </Link>{" "}

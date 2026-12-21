@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-12-01",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Homepage: added 'What a finding looks like' section showing the three example findings from /sample-report (from EXAMPLE_ISSUES, labelled illustrative) with #scan CTA and sample-report link; copy/layout only"
-      ],
-      "metrics": {
-        "visitors_7d": 11,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-02",
       "agent": "pages",
       "generation": 1,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "/guides/images-missing-alt-text: added 'Related image checks' linking /tools/images-loaded-over-http-checker and /guides/images-loaded-over-http. Metrics stale (2026-12-18)."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Checker pages (/tools/<slug>): added a 'free result' line above the sample-report link (score, every check's result, top N fixes from up to P pages, no account), numbers from the offer catalog. Metrics stale (2026-12-18); phone-width not re-measured (no site access)."
       ],
       "metrics": {
         "visitors_7d": 7,
