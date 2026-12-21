@@ -196,7 +196,7 @@ export const TOOLS: ToolPage[] = [
       },
       { q: "What are the limits?", a: freePlanFacts },
     ],
-    links: [DOCS_CAPTURE, DOCS_API, HELP_START],
+    links: [DOCS_CAPTURE, DOCS_API, HELP_START, { href: "/tools/send-test-webhook", label: "Tool: send a test payload to your own URL" }, { href: "/tools/webhook-catcher", label: "Tool: webhook catcher" }, { href: "/tools/replay-webhook", label: "Tool: replay a captured request" }],
   },
   {
     slug: "stripe-webhook-tester",
@@ -890,7 +890,7 @@ export const TOOLS: ToolPage[] = [
         a: "With more than one attempt (up to 5), the first is sent at once; if it does not get a 2xx, the next follow after about 10, 20, 40 and 80 seconds, stopping at the first 2xx.",
       },
     ],
-    links: [GUIDE_REPLAY, HELP_REPLAY, { href: "/docs#replay", label: "Docs: replay" }],
+    links: [GUIDE_REPLAY, HELP_REPLAY, { href: "/docs#replay", label: "Docs: replay" }, { href: "/tools/request-bin", label: "Tool: request bin, capture a request first" }, { href: "/tools/send-test-webhook", label: "Tool: send a test payload" }],
   },
   {
     slug: "mock-webhook-response",
@@ -1010,7 +1010,7 @@ export const TOOLS: ToolPage[] = [
         a: `It sends a body of about 1.1 MB. A request over your plan's maximum size (${plans.map((p) => `${formatBytesShort(p.lim.maxBodyBytes)} on ${p.def.name}`).join(", ")}) is rejected with 413 and nothing is stored; under it, the sample is captured normally.`,
       },
     ],
-    links: [HELP_START, DOCS_CAPTURE, { href: "/docs#responses", label: "Docs: capture response codes" }],
+    links: [HELP_START, DOCS_CAPTURE, { href: "/docs#responses", label: "Docs: capture response codes" }, { href: "/tools/request-bin", label: "Tool: request bin" }, { href: "/tools/webhook-catcher", label: "Tool: webhook catcher" }, { href: "/tools/replay-webhook", label: "Tool: replay a captured request" }],
   },
   {
     slug: "webhook-405-method-not-allowed",
@@ -1234,7 +1234,7 @@ export const TOOLS: ToolPage[] = [
       },
       { q: "What are the limits?", a: freePlanFacts },
     ],
-    links: [HELP_START, DOCS_CAPTURE, DOCS_CUSTOM, GUIDE_RETRYING],
+    links: [HELP_START, DOCS_CAPTURE, DOCS_CUSTOM, GUIDE_RETRYING, { href: "/tools/request-bin", label: "Tool: request bin" }, { href: "/tools/send-test-webhook", label: "Tool: send a test payload" }, { href: "/tools/replay-webhook", label: "Tool: replay a captured request" }],
   },
   {
     slug: "webhook-source-ip",

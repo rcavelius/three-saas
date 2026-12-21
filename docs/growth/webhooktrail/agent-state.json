@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-01",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added /tools/jira-webhook-tester (long-tail provider page, create-endpoint button, listed under Provider testing on /tools and in homepage provider row, tests pinned, tool cap 26). Title/meta review of home, /tools, replay skipped: one unit per run."
-      ],
-      "metrics": {
-        "visitors_7d": 7,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 1,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-01",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: request-bin, send-test-webhook, paypal-webhook-tester (and other capture/provider tester pages): 'Right after the click' line beside Create endpoint (capture URL, copy button, curl command, request within ~2s), matching the inspector empty state. Copy only, test pinned. Tests 225 pass, tsc ok. Metrics 2026-12-18 (stale ~78h, treated as unknown)."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: cross-linked request-bin, send-test-webhook, webhook-catcher and replay-webhook tool pages to each other (links lists, each page has Create endpoint button); link test now accepts /tools/ slugs, cross-link test pinned. No new tool page. Tests 226 pass, tsc ok. Metrics 2026-12-18 (stale ~72h, treated as unknown)."
       ],
       "metrics": {
         "visitors_7d": 10,

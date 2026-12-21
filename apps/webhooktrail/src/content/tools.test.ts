@@ -181,7 +181,8 @@ describe("tool landing pages", () => {
         else if (l.href.startsWith("/help/")) {
           const slug = l.href.slice("/help/".length);
           expect(existsSync(fileURLToPath(new URL(`../../content/help/${slug}.md`, import.meta.url))), l.href).toBe(true);
-        } else if (l.href.startsWith("/docs#")) expect(docs, l.href).toContain(`id="${l.href.slice("/docs#".length)}"`);
+        } else if (l.href.startsWith("/tools/")) expect(TOOLS.map((o) => `/tools/${o.slug}`), l.href).toContain(l.href);
+        else if (l.href.startsWith("/docs#")) expect(docs, l.href).toContain(`id="${l.href.slice("/docs#".length)}"`);
         else throw new Error(`unexpected link ${l.href}`);
       }
     }
@@ -562,5 +563,12 @@ describe("tool landing pages", () => {
     expect(top).toContain("/tools/replay-webhook");
     expect(TOOLS.map((t) => t.slug)).toContain("send-test-webhook");
     expect(TOOLS.map((t) => t.slug)).toContain("replay-webhook");
+  });
+  it("request-bin, send-test-webhook, webhook-catcher and replay-webhook cross-link each other with real tool slugs", () => {
+    const hrefs = (slug: string) => TOOLS.find((x) => x.slug === slug)!.links.map((l) => l.href);
+    expect(hrefs("request-bin")).toEqual(expect.arrayContaining(["/tools/send-test-webhook", "/tools/webhook-catcher", "/tools/replay-webhook"]));
+    expect(hrefs("send-test-webhook")).toEqual(expect.arrayContaining(["/tools/request-bin", "/tools/webhook-catcher", "/tools/replay-webhook"]));
+    expect(hrefs("webhook-catcher")).toEqual(expect.arrayContaining(["/tools/request-bin", "/tools/send-test-webhook", "/tools/replay-webhook"]));
+    expect(hrefs("replay-webhook")).toEqual(expect.arrayContaining(["/tools/request-bin", "/tools/send-test-webhook"]));
   });
 });
