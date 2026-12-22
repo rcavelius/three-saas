@@ -17,24 +17,6 @@
   ],
   "log": [
     {
-      "date": "2026-12-02",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Every /tools/<slug> page (incl. fix-dates-csv) now shows the before/after example directly under the sample button, before the visitor must pick a file; removed the duplicate lower Example section."
-      ],
-      "metrics": {
-        "visitors_7d": 10,
-        "tool_users_7d": 2,
-        "pricing_views_7d": 1,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-03",
       "agent": "pages",
       "generation": 1,
@@ -1088,6 +1070,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS asked for a 'try it on your file' tool link before the first h2 of csv-encoding-excel, dedupe-strategies and fix-excel-dates: verified all three already have it (free, no account, links to matching /tools/ pages). No code change; no new guide, since there is no human tool use yet."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Tool pages: line next to the upload area now opens with 'Drop a file, see the result in seconds. No file handy? Use \"Clean the sample now\"' (merge page names its 2-file sample), then free/no-account/browser-only. Copy only, no pricing/paywall edits; the sample button is the page's existing example. Box is a stacked flex column on phones."
       ],
       "metrics": {
         "visitors_7d": 20,
