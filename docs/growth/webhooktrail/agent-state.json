@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-02",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "/tools/replay-webhook: line above Create endpoint says replay needs a captured request and capturing takes one click (page copy only, test pinned). Metrics 2026-12-01 (fresh)."
-      ],
-      "metrics": {
-        "visitors_7d": 7,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 1,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-02",
       "agent": "pages",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: new guide /guides/test-webhooks-locally-without-a-tunnel (capture once, re-send with copy-as-curl to localhost; links /tools/request-bin create-a-test-URL and /tools/replay-webhook before first h2), test pinned. Tests 229 pass, tsc ok. Metrics 2026-12-18 (stale ~74h, treated as unknown)."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": false,
+      "did": [
+        "Homepage first screen already had no-account line + button first (shipped earlier), so not repeated; added a 'Need longer history or replay? See plans' link to /pricing right under the create button (home had no pricing link above the Plans section), test pinned to catalog (paid plans have replay and >1 day history). Tests 230 pass, tsc ok. Metrics 2026-12-18 (stale >3d, treated as unknown)."
       ],
       "metrics": {
         "visitors_7d": 10,

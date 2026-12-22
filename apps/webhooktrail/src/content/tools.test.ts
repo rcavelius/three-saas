@@ -450,6 +450,16 @@ describe("tool landing pages", () => {
     for (const f of ["received", "size", "content-type", "source ip"]) expect(page).toContain(`>${f}</dt>`);
   });
 
+  it("homepage links to pricing right under the create action, naming only paid-plan features that exist", () => {
+    const page = src("../app/page.tsx");
+    const at = (x: string) => page.indexOf(x);
+    expect(at("<CreateEndpointButton full />")).toBeLessThan(at('data-testid="home-plans-link"'));
+    expect(at('data-testid="home-plans-link"')).toBeLessThan(at('data-testid="home-sample-capture"'));
+    expect(page).toContain("Need longer history or replay?");
+    const paid = WEBHOOKTRAIL_CATALOG.plans.filter((p) => p.id !== WEBHOOKTRAIL_CATALOG.freePlanId);
+    expect(paid.every((p) => p.features.replay && (p.limits.historyDays ?? 0) > 1)).toBe(true);
+  });
+
   it("homepage says no account is needed above the create action (true: endpoints are created without signup)", () => {
     const page = src("../app/page.tsx");
     const at = (x: string) => page.indexOf(x);
