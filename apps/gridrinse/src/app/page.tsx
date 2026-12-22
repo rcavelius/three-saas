@@ -45,7 +45,7 @@ const FIXES = [
   "Ambiguous dates flagged, never guessed",
 ];
 
-const QUICK_JOBS = ["remove-duplicates-csv", "trim-spaces-csv", "fix-dates-csv", "split-column-csv", "merge-csv-files"];
+const QUICK_JOBS = ["remove-duplicates-csv", "remove-blank-rows-csv", "fix-dates-csv", "trim-spaces-csv", "merge-csv-files"];
 
 function ExampleTable({ table, label }: { table: { columns: string[]; rows: string[][] }; label: "Before" | "After" }) {
   return (
@@ -109,7 +109,7 @@ export default function Home() {
           <div className="rise relative mt-[4.2rem] min-w-0 [animation-delay:160ms] sm:mt-0">
             <HeroDrop limitText={`.csv, .xlsx, .xls, .ods · free up to ${mb(free.maxFileBytes)} and ${free.maxRows.toLocaleString("en-US")} rows · no account`} />
             <div className="mt-4">
-              <p className="text-[15px] font-extrabold uppercase tracking-[0.08em]">No file handy? Try a free sample:</p>
+              <p className="text-[15px] font-extrabold uppercase tracking-[0.08em]">Top jobs, free, no account. No file handy? Try a sample:</p>
               <ul className="mt-2 grid gap-2 sm:grid-cols-2">
                 {QUICK_JOBS.map((slug) => {
                   const t = TOOLS.find((x) => x.slug === slug);

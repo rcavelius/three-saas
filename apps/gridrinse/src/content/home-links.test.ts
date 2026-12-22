@@ -16,4 +16,9 @@ describe("home page first screen", () => {
     expect(slugs.length).toBeGreaterThanOrEqual(3);
     for (const s of slugs) expect(TOOLS.some((t) => t.slug === s)).toBe(true);
   });
+  it("leads the sample links with the top 3 jobs: duplicates, blank rows, dates", () => {
+    const m = src.match(/const QUICK_JOBS = \[([^\]]+)\]/);
+    const slugs = [...(m?.[1] ?? "").matchAll(/"([a-z0-9-]+)"/g)].map((x) => x[1]!);
+    expect(slugs.slice(0, 3)).toEqual(["remove-duplicates-csv", "remove-blank-rows-csv", "fix-dates-csv"]);
+  });
 });
