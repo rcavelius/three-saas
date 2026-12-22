@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-02",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added /tools/calendly-webhook-tester (long-tail provider page, create-endpoint button, listed under Provider testing on /tools and in homepage provider row, tests pinned, tool cap 27)"
-      ],
-      "metrics": {
-        "visitors_7d": 7,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 1,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-02",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": false,
       "did": [
         "Homepage first screen already had no-account line + button first (shipped earlier), so not repeated; added a 'Need longer history or replay? See plans' link to /pricing right under the create button (home had no pricing link above the Plans section), test pinned to catalog (paid plans have replay and >1 day history). Tests 230 pass, tsc ok. Metrics 2026-12-18 (stale >3d, treated as unknown)."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: new /tools/razorpay-webhook-tester (payment-provider neighbour of paypal-webhook-tester, linked from it and listed on /tools and home); Create endpoint button already first on request-bin, send-test-webhook and paypal pages, so no layout change. Claims from Razorpay public docs, test pinned. Tests 231 pass, tsc ok. Metrics 2026-12-18 (stale >3d, treated as unknown)."
       ],
       "metrics": {
         "visitors_7d": 10,

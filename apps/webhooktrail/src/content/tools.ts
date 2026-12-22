@@ -372,7 +372,7 @@ export const TOOLS: ToolPage[] = [
       },
       { q: "What are the limits?", a: freePlanFacts },
     ],
-    links: [HELP_START, HELP_MASKING, DOCS_CUSTOM],
+    links: [{ href: "/tools/razorpay-webhook-tester", label: "Tool: Razorpay webhook tester" }, { href: "/tools/paddle-webhook-tester", label: "Tool: Paddle webhook tester" }, HELP_START, HELP_MASKING, DOCS_CUSTOM],
   },
   {
     slug: "sendgrid-webhook-tester",
@@ -817,6 +817,38 @@ export const TOOLS: ToolPage[] = [
       {
         q: "Is there a Lemon Squeezy integration?",
         a: "No. WebhookTrail treats Lemon Squeezy like any webhook sender: it records the request as received and does not connect to your Lemon Squeezy account.",
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [GUIDE_SIG_MISMATCH, HELP_START, HELP_MASKING, DOCS_CAPTURE],
+  },
+  {
+    slug: "razorpay-webhook-tester",
+    title: "Razorpay webhook tester: inspect payment and order events",
+    h1: "Razorpay webhook tester",
+    description:
+      "See what Razorpay sends: set a WebhookTrail URL as a Razorpay webhook URL and read each payment or order event's JSON body and headers.",
+    intro:
+      "Razorpay can send webhooks to a URL you choose as an HTTP POST with a JSON body when events such as payments or orders change, and its public documentation describes an X-Razorpay-Signature header on each request. Use a WebhookTrail URL as the webhook URL to see exactly what arrives before you write your handler.",
+    feature: "inspector",
+    featureName: "Capture URL and live inspector",
+    howTo: [
+      "Click Create endpoint and copy the capture URL.",
+      "In your Razorpay dashboard's webhook settings (test mode is a good place to start), add a webhook, paste the capture URL as the webhook URL, enter a secret and choose the events you want.",
+      "Make a test payment, then open the request in the inspector to read the headers and the JSON body.",
+    ],
+    faq: [
+      {
+        q: "Does WebhookTrail verify Razorpay signatures?",
+        a: FAQ_NO_SIGNATURE_CHECK,
+      },
+      {
+        q: "Can I see the exact JSON Razorpay sent?",
+        a: "Yes. The JSON body is shown formatted, and the Raw tab shows the exact bytes as received.",
+      },
+      {
+        q: "Is there a Razorpay integration?",
+        a: "No. WebhookTrail treats Razorpay like any webhook sender: it records the request as received and does not connect to your Razorpay account.",
       },
       { q: "What are the limits?", a: freePlanFacts },
     ],

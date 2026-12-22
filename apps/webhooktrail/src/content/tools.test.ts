@@ -117,7 +117,7 @@ describe("tool landing pages", () => {
   });
 
   it("PayPal, SendGrid and Mailgun pages stay honest about signatures and integrations", () => {
-    for (const slug of ["paypal-webhook-tester", "sendgrid-webhook-tester", "mailgun-webhook-tester", "zapier-webhook-tester", "typeform-webhook-tester", "gitlab-webhook-tester", "bitbucket-webhook-tester", "jira-webhook-tester", "calendly-webhook-tester", "hubspot-webhook-tester", "linear-webhook-tester", "intercom-webhook-tester", "postmark-webhook-tester", "paddle-webhook-tester", "lemon-squeezy-webhook-tester", "woocommerce-webhook-tester"]) {
+    for (const slug of ["paypal-webhook-tester", "sendgrid-webhook-tester", "mailgun-webhook-tester", "zapier-webhook-tester", "typeform-webhook-tester", "gitlab-webhook-tester", "bitbucket-webhook-tester", "jira-webhook-tester", "calendly-webhook-tester", "hubspot-webhook-tester", "linear-webhook-tester", "intercom-webhook-tester", "postmark-webhook-tester", "paddle-webhook-tester", "lemon-squeezy-webhook-tester", "woocommerce-webhook-tester", "razorpay-webhook-tester"]) {
       const t = TOOLS.find((x) => x.slug === slug)!;
       expect(t.faq.some((f) => f.a.includes("does not check signatures")), slug).toBe(true);
       expect(t.faq.some((f) => f.a.includes("No. WebhookTrail treats")), slug).toBe(true);
@@ -580,5 +580,13 @@ describe("tool landing pages", () => {
     expect(hrefs("send-test-webhook")).toEqual(expect.arrayContaining(["/tools/request-bin", "/tools/webhook-catcher", "/tools/replay-webhook"]));
     expect(hrefs("webhook-catcher")).toEqual(expect.arrayContaining(["/tools/request-bin", "/tools/send-test-webhook", "/tools/replay-webhook"]));
     expect(hrefs("replay-webhook")).toEqual(expect.arrayContaining(["/tools/request-bin", "/tools/send-test-webhook"]));
+  });
+  it("Razorpay tester page exists, is listed on the tools index and home, and PayPal links to it", () => {
+    const rz = TOOLS.find((x) => x.slug === "razorpay-webhook-tester")!;
+    expect(rz.feature).toBe("inspector");
+    expect(pageText(rz)).toContain("X-Razorpay-Signature");
+    expect(src("../app/tools/page.tsx")).toContain('"razorpay-webhook-tester"');
+    expect(src("../app/page.tsx")).toContain('"razorpay-webhook-tester"');
+    expect(TOOLS.find((x) => x.slug === "paypal-webhook-tester")!.links.map((l) => l.href)).toContain("/tools/razorpay-webhook-tester");
   });
 });

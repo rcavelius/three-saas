@@ -41,6 +41,7 @@ const PROVIDER_LABELS: Record<string, string> = {
   "paddle-webhook-tester": "Paddle",
   "lemon-squeezy-webhook-tester": "Lemon Squeezy",
   "woocommerce-webhook-tester": "WooCommerce",
+  "razorpay-webhook-tester": "Razorpay",
 };
 const PROVIDER_SLUGS = Object.keys(PROVIDER_LABELS);
 
