@@ -437,7 +437,8 @@ export const GUIDES: Guide[] = [
         </p>
         <p>
           <strong>Free scan, no account:</strong> use the <Link href="/tools/image-alt-text-checker">image alt text checker</Link> to list every
-          image missing alt, page by page. See a finished report in the <Link href="/sample-report">sample report</Link>.
+          image missing alt, page by page, or <Link href="/#scan">scan your own site free</Link> from the homepage. See a finished report in the{" "}
+          <Link href="/sample-report">sample report</Link>.
         </p>
         <h2>What a scan reports</h2>
         <ul>
