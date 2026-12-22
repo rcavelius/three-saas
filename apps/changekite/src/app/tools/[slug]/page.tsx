@@ -125,7 +125,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
               <Link href="/sample-report" className="underline underline-offset-4">
                 See a finished report
               </Link>{" "}
-              before you scan.
+              before you scan, or <Link href="/pricing" className="underline underline-offset-4">see what the paid full report adds</Link>.
             </p>
             {docs.length > 0 && (
               <p className="mt-3 text-sm font-semibold">

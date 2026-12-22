@@ -5,6 +5,7 @@ import { DocPage } from "@/components/DocPage";
 import { JsonLd } from "@/components/JsonLd";
 import { GUIDES, getGuide } from "@/lib/guides";
 import { env } from "@/lib/env";
+import { reportOffer } from "@/lib/offer";
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const g = getGuide((await params).slug);
@@ -41,6 +42,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         step: g.steps.map((s, i) => ({ "@type": "HowToStep", position: i + 1, name: s.name, text: s.text })),
       }
     : null;
+  const offer = reportOffer();
   const others = GUIDES.filter((x) => x.slug !== g.slug);
   return (
     <>
@@ -67,6 +69,10 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         <p>
           <Link href="/">Run a free inspection</Link> to see these problems on your own site, or <Link href="/pricing">monitor it</Link> to be told when
           they appear.
+        </p>
+        <p>
+          The free scan shows a score, every check&rsquo;s result and your top {offer.freeIssues} fixes. <Link href="/pricing">See what the full report adds</Link>{" "}
+          ({offer.price} one-time pass, or monthly plans from {offer.soloPrice}).
         </p>
         <p className="text-sm">
           More guides: {others.map((o, i) => (
