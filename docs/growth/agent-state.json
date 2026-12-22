@@ -18,24 +18,6 @@
   "log": [
     {
       "date": "2026-12-02",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "New guide /guides/excel-date-shows-number-45296 (Excel date serials like 45296 back to real dates; links /tools/fix-dates-csv, /tools/convert-dd-mm-yyyy-to-yyyy-mm-dd-csv, /templates, /guides/fix-excel-dates) with pinned test"
-      ],
-      "metrics": {
-        "visitors_7d": 10,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 1,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-02",
       "agent": "convert",
       "generation": 1,
       "sales": 0,
@@ -1088,6 +1070,24 @@
       "focus_followed": true,
       "did": [
         "Homepage first screen: sample links now lead with the top 3 jobs (remove duplicates, remove blank rows, fix dates), heading says 'free, no account'; test pins the order. clean-numbers-csv and rename-columns-csv already link each other via NEXT map, no change needed. No new page, per FOCUS."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 0,
+      "focus_followed": true,
+      "did": [
+        "FOCUS asked for a 'try it on your file' tool link before the first h2 of csv-encoding-excel, dedupe-strategies and fix-excel-dates: verified all three already have it (free, no account, links to matching /tools/ pages). No code change; no new guide, since there is no human tool use yet."
       ],
       "metrics": {
         "visitors_7d": 20,
