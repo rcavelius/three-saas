@@ -349,6 +349,19 @@ describe("tool landing pages", () => {
     expect(copy(t)).toContain("as a warning");
   });
 
+  it("lazy-loaded images page matches the image parser and alt check", () => {
+    const h = readFileSync(join(src, "lib/scanner/html.ts"), "utf8");
+    expect(h).toContain('$el.attr("src") ?? $el.attr("data-src") ?? ""');
+    const c = readFileSync(join(src, "lib/scanner/checks/content.ts"), "utf8");
+    expect(c).toContain('i.src || "(no src)"');
+    expect(c).toContain("i.alt === null");
+    const t = TOOLS.find((x) => x.slug === "lazy-loaded-images-alt-text-checker")!;
+    expect(t.checks).toEqual(["images"]);
+    expect(t.rules).toEqual(["img-alt-missing"]);
+    expect(copy(t)).toContain("(no src)");
+    expect(copy(t)).toContain("as a warning");
+  });
+
   it("decorative-images page matches the image alt check", () => {
     const c = readFileSync(join(src, "lib/scanner/checks/content.ts"), "utf8");
     expect(c).toMatch(/id: "img-alt-missing",\s+check: "images",\s+severity: "warning"/);

@@ -988,6 +988,29 @@ export const TOOLS: ToolPage[] = [
     guide: { href: "/tools/external-links-certificate-error-checker", label: "Also find outbound links to sites with a certificate problem" },
   },
   {
+    slug: "lazy-loaded-images-alt-text-checker",
+    title: "Lazy-loaded images with no alt text: free checker for data-src",
+    h1: "Check lazy-loaded images for missing alt text",
+    description:
+      "Lazy-loaded <img> tags that use data-src still need alt text. Free scan lists the ones with no alt attribute, by page, with the image URL. No account needed.",
+    intro:
+      "Lazy-loading plugins and themes often write images as <img data-src=\"...\"> and swap in the real source later, and the alt attribute is easy to lose on the way. ChangeKite reads the HTML your server sends, takes the image address from src or, when there is no src, from data-src, and lists every image with no alt attribute, page by page.",
+    checks: ["images"],
+    rules: ["img-alt-missing"],
+    howTo: [
+      "Enter your homepage above and run the free scan.",
+      "Open Image alt text in the report: each finding names the page and lists image URLs, including ones taken from data-src.",
+      "In your theme, plugin or template, make sure the lazy-loading markup keeps the alt attribute: a description, or alt=\"\" for decoration.",
+      "Scan again to confirm the warning for that page is gone.",
+    ],
+    faq: [
+      { q: "Does ChangeKite see images that scripts add after the page loads?", a: "No. It reads the HTML your server sends. An <img> tag in that HTML is checked, even if it uses data-src; images a script creates later are not seen." },
+      { q: "Which address is shown for a lazy-loaded image?", a: "The src when there is one, otherwise the data-src. If neither exists the report shows (no src)." },
+      { q: "Is alt=\"\" flagged?", a: "No. An empty alt is valid for decorative images, so only a missing alt attribute is reported, as a warning." },
+    ],
+    guide: { href: "/guides/images-missing-alt-text", label: "Read: images missing alt text, what it means and how to fix it" },
+  },
+  {
     slug: "monitor-website-for-broken-links",
     title: "Monitor your website for broken links, with email alerts",
     h1: "Monitor your website for broken links",

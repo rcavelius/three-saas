@@ -465,7 +465,8 @@ export const GUIDES: Guide[] = [
           While you are fixing image markup, also check that the images load securely: the{" "}
           <Link href="/tools/images-loaded-over-http-checker">images loaded over HTTP checker</Link> lists images still requested over{" "}
           <code>http://</code> on HTTPS pages, and the guide on <Link href="/guides/images-loaded-over-http">images loaded over HTTP</Link> explains
-          how to fix them.
+          how to fix them. If your images are lazy-loaded with <code>data-src</code>, the{" "}
+          <Link href="/tools/lazy-loaded-images-alt-text-checker">lazy-loaded images alt text checker</Link> covers that case.
         </p>
       </>
     ),
