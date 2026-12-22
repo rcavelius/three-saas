@@ -23,7 +23,7 @@ export default function Page() {
   return (
     <GuideShell guide={guide} steps={STEPS}>
       <p>
-        Want to see a real delivery first? <Link href="/tools/send-test-webhook">Create a test URL</Link> (free, no signup), add it as the payload URL of a GitHub webhook, and open the request in the inspector. You can later <Link href="/tools/replay-webhook">replay a captured delivery</Link> to your own staging server. Or start from the <Link href="/tools/github-webhook-tester">GitHub webhook tester</Link>.
+        Want to see a real delivery first? <Link href="/tools/send-test-webhook">Create a test URL</Link> (free, no signup), add it as the payload URL of a GitHub webhook, and open the request in the inspector. You can later <Link href="/tools/replay-webhook">replay a captured delivery</Link> to your own staging server. Or start from the <Link href="/tools/github-webhook-tester">GitHub webhook tester</Link>. Prefer a request bin? <Link href="/tools/request-bin">Capture a real GitHub delivery</Link> with no signup. Not sure how to receive it on localhost? See <Link href="/guides/test-webhooks-locally-without-a-tunnel">testing webhooks locally without a tunnel</Link>.
       </p>
       <p>
         When a GitHub webhook has a secret, every delivery carries an <code>X-Hub-Signature-256</code> header:{" "}

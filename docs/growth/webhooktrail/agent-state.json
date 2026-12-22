@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-12-02",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added guide /guides/verify-calendly-webhook-signatures (from Calendly public docs; top call links /tools/calendly-webhook-tester and /tools/send-test-webhook), linked from the Calendly tool page; test pinned"
-      ],
-      "metrics": {
-        "visitors_7d": 7,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 1,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-03",
       "agent": "convert",
       "generation": 1,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: new /tools/razorpay-webhook-tester (payment-provider neighbour of paypal-webhook-tester, linked from it and listed on /tools and home); Create endpoint button already first on request-bin, send-test-webhook and paypal pages, so no layout change. Claims from Razorpay public docs, test pinned. Tests 231 pass, tsc ok. Metrics 2026-12-18 (stale >3d, treated as unknown)."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: /guides/verify-github-webhook-signatures (the page that got a visit) now links near the top to /tools/request-bin ('Capture a real GitHub delivery', no signup) and to the local-testing guide. Existing pinned test kept. Tests 231 pass, tsc ok. Metrics 2026-12-18 (stale >3d, treated as unknown)."
       ],
       "metrics": {
         "visitors_7d": 10,
