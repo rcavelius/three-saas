@@ -29,6 +29,12 @@ export default function Page() {
         address, then re-send that captured request to your local server yourself. Once your local handler works, you can{" "}
         <Link href="/tools/replay-webhook">replay the captured webhook</Link> to your staging receiver on the plans that include replay.
       </p>
+      <p>
+        Testing a specific sender? Start from its tester page: <Link href="/tools/stripe-webhook-tester">Stripe</Link>,{" "}
+        <Link href="/tools/github-webhook-tester">GitHub</Link>, <Link href="/tools/shopify-webhook-tester">Shopify</Link>,{" "}
+        <Link href="/tools/slack-webhook-tester">Slack</Link>, <Link href="/tools/twilio-webhook-tester">Twilio</Link> or{" "}
+        <Link href="/tools/paypal-webhook-tester">PayPal</Link>.
+      </p>
       <h2>Steps</h2>
       <ol>
         {STEPS.map((s) => (

@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-12-03",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added guide /guides/verify-hubspot-webhook-signatures (from HubSpot public docs; links /tools/hubspot-webhook-tester and /tools/send-test-webhook, create-endpoint call at top via GuideShell), linked from the HubSpot tool page; tests pinned"
-      ],
-      "metrics": {
-        "visitors_7d": 7,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-04",
       "agent": "convert",
       "generation": 1,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: /tools/paypal-webhook-tester and /tools/razorpay-webhook-tester now show an abbreviated example event body (shape from each provider's public docs, placeholder values, labelled 'not a real event') above the explanation sections, with a 'capture a real request' link to /tools/request-bin; both pages also list request-bin in their links. New optional samplePayload field on ToolPage, test pinned. Tests 232 pass, tsc ok. Metrics 2026-12-18 (stale >4d, treated as unknown)."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: /guides/test-webhooks-locally-without-a-tunnel now links the Stripe, GitHub, Shopify, Slack, Twilio and PayPal tester pages above the steps; GitHub signature guide already linked /tools/github-webhook-tester at top and in Related, no change. Test pinned. Tests 233 pass, tsc ok. Metrics 2026-12-18 (stale >4d, treated as unknown)."
       ],
       "metrics": {
         "visitors_7d": 10,

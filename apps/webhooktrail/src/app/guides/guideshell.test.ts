@@ -115,3 +115,12 @@ describe("test-locally guide", () => {
     expect(top).toContain("/tools/replay-webhook");
   });
 });
+
+describe("test-locally guide provider links", () => {
+  it("links provider tester pages that exist", () => {
+    const src = readFileSync(join(__dirname, "test-webhooks-locally-without-a-tunnel", "page.tsx"), "utf8");
+    for (const slug of ["stripe", "github", "shopify", "slack", "twilio", "paypal"]) {
+      expect(src).toContain(`/tools/${slug}-webhook-tester`);
+    }
+  });
+});
