@@ -450,6 +450,27 @@ export const GUIDES: Guide[] = [
             <code>aria-hidden="true"</code>.
           </li>
         </ul>
+        <h2>A worked example</h2>
+        <p>
+          Say one page has three <code>&lt;img&gt;</code> tags with no <code>alt</code> attribute. The scan reports one warning for that page, worded
+          like this (the file names are illustrative):
+        </p>
+        <ul>
+          <li>
+            <strong>Finding:</strong> 3 images without an alt attribute
+          </li>
+          <li>
+            <strong>Detail:</strong> Images: /img/hero.jpg, /img/team.jpg, /img/badge.svg
+          </li>
+          <li>
+            <strong>Suggested fix:</strong> add alt text that describes what the image shows or does; for purely decorative images use an empty{" "}
+            <code>alt=""</code>.
+          </li>
+        </ul>
+        <p>
+          After you fix the markup and scan again, that page drops out of the findings. The detail line names up to four images and says how many
+          more there are. Ready to try it on your own pages? Use the <Link href="/#scan">scan box on the homepage</Link>.
+        </p>
         <h2>How to fix it</h2>
         <p>
           For an image that shows something or works as a link, describe what it shows or does in a few words. For a purely decorative image, set an
