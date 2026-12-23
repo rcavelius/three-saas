@@ -1447,6 +1447,12 @@ export function Cleaner({ nextTools = [], freeLimits, loadEntitlements = fetchEn
                     ))}
                   </p>
                 )}
+                {ready && !downloaded && (
+                  <p className="text-[15px] text-ink-2" data-testid="cleaner-what-next">
+                    <strong>What to do with the result:</strong> download the cleaned copy as CSV or Excel, then open it in Excel or Google Sheets. Your original file is never changed. Need a ready-made workbook to put it in?{" "}
+                    <Link href="/templates" className="font-bold text-ink underline decoration-2 underline-offset-4">Browse the templates</Link>
+                  </p>
+                )}
                 {downloaded && source !== "sample" && limits.downloadRows > 0 && (
                   <p className="text-[15px] font-medium text-ink-2">
                     The free run covers downloads of up to {limits.downloadRows.toLocaleString("en-US")} rows, one file a day. A paid plan or the 24-hour pass lifts that to unlimited downloads and bigger files.{" "}

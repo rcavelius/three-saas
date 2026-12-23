@@ -17,24 +17,6 @@
   ],
   "log": [
     {
-      "date": "2026-12-03",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "/templates hero: added a 'Try the cleaner on a sample file, free' button linking to /tools/clean-numbers-csv (copy and link only; no pricing or paywall code)."
-      ],
-      "metrics": {
-        "visitors_7d": 9,
-        "tool_users_7d": 2,
-        "pricing_views_7d": 1,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-04",
       "agent": "pages",
       "generation": 1,
@@ -1088,6 +1070,24 @@
       "focus_followed": true,
       "did": [
         "/guides index: every guide card (featured, essentials, more guides) now has a 'Try it on your file, free' button to the guide's matching /tools/ page, placed before 'Read guide'; tool slug derived from the guide's own first /tools/ link, pinned by test. Guides themselves already open with their tool link. No new guide (FOCUS). Metrics stale (2026-12-18)."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Cleaner result area (every /tools/* page): once a result is ready, a 'What to do with the result' line says to download the cleaned copy as CSV or Excel, open it in Excel or Google Sheets, original unchanged, with a link to /templates; pinned by test. No pricing/paywall edits (FOCUS). Metrics stale (2026-12-18)."
       ],
       "metrics": {
         "visitors_7d": 20,

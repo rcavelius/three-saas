@@ -104,6 +104,18 @@ describe("Cleaner (main flow)", () => {
   });
 });
 
+describe("Cleaner (what to do next)", () => {
+  it("tells the visitor what to do with the cleaned file before and not after the download", async () => {
+    render(<Cleaner freeLimits={freeLimits} loadEntitlements={anonymous} />);
+    expect(screen.queryByTestId("cleaner-what-next")).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "Try a sample file" }));
+    await waitFor(() => expect(status()).toMatch(/Cleaned:/), { timeout: 5000 });
+    const line = await screen.findByTestId("cleaner-what-next");
+    expect(line.textContent).toMatch(/CSV or Excel/);
+    expect(within(line).getByRole("link", { name: "Browse the templates" })).toHaveProperty("href", expect.stringMatching(/\/templates$/));
+  });
+});
+
 describe("Cleaner (upgrade prompts and funnel events)", () => {
   const offers = upgradeOffers();
   const events = () => sent.map((s) => JSON.parse(s.body) as { name: string; props: Record<string, unknown> });
