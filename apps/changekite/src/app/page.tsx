@@ -279,6 +279,11 @@ export default function HomePage() {
               </Link>
             </li>
             <li>
+              <Link href="/tools/lazy-loaded-images-alt-text-checker" className="inline-flex min-h-11 items-center rounded-full bg-paper-deep px-4 font-extrabold transition-colors hover:bg-yellow">
+                Lazy-loaded images alt text
+              </Link>
+            </li>
+            <li>
               <Link href="/tools" className="inline-flex min-h-11 items-center rounded-full bg-ink px-4 font-extrabold text-white">
                 All tools →
               </Link>
