@@ -2,7 +2,7 @@
   "name": "Traffic boss",
   "born": "2026-11-23",
   "rulebook": "docs/growth/BOSS.md",
-  "last_run": "2026-12-22T14:10:00Z",
+  "last_run": "2026-12-23T14:10:00Z",
   "log": [
     {
       "date": "2026-11-23",
@@ -976,6 +976,37 @@
       },
       "checkout": "ok=false: live smoke crashed 2026-12-21T16:54Z (no result); test mode 2026-12-21 all flows ok",
       "note": "metrics and site-check 2026-12-18 (~92h old, stale); no code fixes"
+    },
+    {
+      "date": "2026-12-23",
+      "visitors_24h": {
+        "gridrinse": 2,
+        "changekite": 1,
+        "webhooktrail": 1
+      },
+      "visits_7d": {
+        "gridrinse": 36,
+        "changekite": 7,
+        "webhooktrail": 10
+      },
+      "paid": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "focus": {
+        "gridrinse": "worked before/after example + neighbour links on visited tool pages; guide index/aocr guide first link to tool; next-step line under result (prev: homepage top3, try-it, drop-a-file)",
+        "changekite": "link new lazy-load checker from homepage/tools; worked scan-result example in images-alt guide; homepage 'what paid report adds' line (prev: scan link, /pricing links on guides)",
+        "webhooktrail": "sample payload snippet on payment-provider testers; guides link to testers; homepage/tools lead with request-bin (prev: Create endpoint button first, cross-links, plans link)"
+      },
+      "fixed": [],
+      "indexnow": {
+        "gridrinse": "accepted (HTTP 200, 70 URLs) on 2026-12-18; not refreshed",
+        "changekite": "accepted (HTTP 200, 56 URLs) on 2026-12-18; not refreshed",
+        "webhooktrail": "accepted (HTTP 200, 53 URLs) on 2026-12-18; not refreshed"
+      },
+      "checkout": "ok=false: live smoke crashed (run 2026-12-22T15:06Z, no result); test mode 2026-12-21 all flows ok",
+      "note": "metrics and site-check 2026-12-18 (~116h old, stale); no code fixes"
     }
   ],
   "money_log": [
@@ -1674,6 +1705,30 @@
         "gridrinse": "homepage first screen -> top 3 tool links; guides with visits -> try-it link; tool pages 'drop a file' line + phone width (prev: /for,/templates links + guide + after-run line)",
         "changekite": "homepage scan box + free line above fold; images-alt guide -> scan link + neighbour checker; guides -> full-report explainer link (prev: homepage/guide links + checker free-result line)",
         "webhooktrail": "Create endpoint button to top of 3 search-landing tool pages; neighbour provider tester page; github-signature guide -> request-bin (prev: tool cross-links + 'Right after the click' + homepage plans link)"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "making_money": {
+        "gridrinse": false,
+        "changekite": false,
+        "webhooktrail": false
+      },
+      "sales_24h": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "revenue_7d": 0,
+      "leak": {
+        "gridrinse": "stale (2026-12-18): 20 visitors/7d, bots 68.4%, 0 tool users",
+        "changekite": "stale: 7 visitors/7d, 1 scan, 0 pricing views",
+        "webhooktrail": "stale: 10 visitors/7d, bots 86.3%, 0 tool users, no endpoint created"
+      },
+      "tactic": {
+        "gridrinse": "worked example + neighbour links on visited tool pages; guide first link to tool; next-step line (prev: homepage top3 + try-it + drop-a-file)",
+        "changekite": "new checker linked from homepage; worked scan example in guide; homepage paid-report line (prev: scan link + /pricing links)",
+        "webhooktrail": "sample payload on provider testers; guides to testers; request-bin first on homepage/tools (prev: button-first, cross-links, plans link)"
       }
     }
   ]

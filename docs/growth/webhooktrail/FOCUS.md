@@ -1,16 +1,15 @@
-# WebhookTrail focus — 2026-12-22
-Data: 2026-12-18T18:13Z (stale, ~92 h old, no new conclusions); visitors 7 d 10; visits 7 d 10; paid 0.
+# WebhookTrail focus — 2026-12-23
+Data: 2026-12-18T18:13Z (stale, ~116 h old, no new conclusions); visitors 7 d 10; visits 7 d 10; paid 0.
 
 ## Diagnosis
-Money focus. Last known (metrics 2026-12-18T18:13Z, stale): 10 visitors/7 d, 10 visits, bots 86.3%, 0 tool users; google.com and duckduckgo.com sent 3 visits to request-bin, send-test-webhook and paypal-webhook-tester. 1 checkout start in 30 d. Leak: search visitors reach tool pages but nobody creates an endpoint.
+Money focus. Last known: 10 visitors/7 d, bots 86.3%, 0 tool users; google.com and duckduckgo.com sent 3 visits to request-bin, send-test-webhook and paypal-webhook-tester. Leak: search visitors reach tool pages but nobody creates an endpoint. Create-endpoint-first buttons, cross-links and phone-width check already shipped; try a different fix.
 
 ## pages
-- On /tools/request-bin, /tools/send-test-webhook and /tools/paypal-webhook-tester (the pages search visitors landed on): move the Create endpoint button and the 'no account' line to the very top of the page, before any explanation. Copy/layout of the page only.
-- Add one narrow tool page for a neighbour search of paypal-webhook-tester (another payment provider), linked from it.
+- /tools/razorpay-webhook-tester and /tools/paypal-webhook-tester: add a sample payload snippet (real provider event shape, no invented customers) above the explanation, and link both to /tools/request-bin.
 ## guides
-- /guides/verify-github-webhook-signatures got a visit: link it to /tools/request-bin ('capture a real GitHub delivery') near the top and to the new local-testing guide.
+- /guides/test-webhooks-locally-without-a-tunnel and the GitHub-signature guide: link each to the provider tester pages relevant to them.
 ## convert
-- Check the first screen of the 3 landing tool pages at phone width and make the endpoint button reachable without scrolling. Link only to /pricing; no pricing edits.
+- Homepage and /tools index: lead the tool list with request-bin and one line saying what you get without an account (copy and links only; no pricing edits).
 
 ## Don't
-Do not repeat yesterday's 'Right after the click' line, tool-page cross-links or homepage plans link; bot share 86.3%, do not count it as demand.
+Do not repeat the Create-endpoint button move, tool-page cross-links, 'Right after the click' or the homepage plans link. Bot share 86.3%: not demand.
