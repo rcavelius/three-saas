@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-03",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "/tools/replay-webhook: line next to Create endpoint now says what appears after one click (request live in the inspector with method, headers, body). Page copy only. Homepage already had its after-click line."
-      ],
-      "metrics": {
-        "visitors_7d": 7,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 1,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-03",
       "agent": "pages",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: /guides/verify-github-webhook-signatures (the page that got a visit) now links near the top to /tools/request-bin ('Capture a real GitHub delivery', no signup) and to the local-testing guide. Existing pinned test kept. Tests 231 pass, tsc ok. Metrics 2026-12-18 (stale >3d, treated as unknown)."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 0,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: checked /tools/request-bin, /tools/send-test-webhook and /tools/paypal-webhook-tester at 390x667: Create endpoint button sits at y 241-319 (fully above the fold, first action under the headline). Nothing to fix; no code changed, no pricing edits. Metrics 2026-12-18 (stale >4d, treated as unknown)."
       ],
       "metrics": {
         "visitors_7d": 10,
