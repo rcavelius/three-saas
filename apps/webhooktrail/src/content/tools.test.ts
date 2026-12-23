@@ -590,3 +590,16 @@ describe("tool landing pages", () => {
     expect(TOOLS.find((x) => x.slug === "paypal-webhook-tester")!.links.map((l) => l.href)).toContain("/tools/razorpay-webhook-tester");
   });
 });
+
+describe("sample payloads on provider pages", () => {
+  it("paypal and razorpay carry valid JSON examples and link to request-bin", () => {
+    for (const slug of ["paypal-webhook-tester", "razorpay-webhook-tester"]) {
+      const t = TOOLS.find((x) => x.slug === slug)!;
+      expect(t.samplePayload).toBeTruthy();
+      expect(() => JSON.parse(t.samplePayload!.body)).not.toThrow();
+      expect(t.samplePayload!.caption).toMatch(/not a real event/);
+      expect(t.links.map((l) => l.href)).toContain("/tools/request-bin");
+    }
+    expect(src("../app/tools/[slug]/page.tsx")).toContain("sample-payload");
+  });
+});

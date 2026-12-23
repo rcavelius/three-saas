@@ -111,6 +111,15 @@ content-type: application/json
                 <p className="mt-2 text-fg-dim">Then: copy as cURL, or replay it to a URL you verified (replay needs a paid plan or pass).</p>
               </div>
             )}
+            {t.samplePayload && (
+              <div data-testid="sample-payload" className="mt-4 border border-line p-3 font-mono text-[12px] leading-[18px]">
+                <p className="text-fg-dim">{t.samplePayload.caption}</p>
+                <pre className="mt-2 overflow-x-auto whitespace-pre-wrap break-words">{t.samplePayload.body}</pre>
+                <p className="mt-2 text-fg-dim">
+                  Want the real one? <Link href="/tools/request-bin" className="underline">Capture a real request</Link>, no account needed.
+                </p>
+              </div>
+            )}
             {providerTester && passAddsNote && (
               <p data-testid="pass-adds" className="mt-3 text-[13px] leading-[20px] text-fg-dim">
                 {passAddsNote} <Link href="/pricing" className="underline">See pricing</Link>.

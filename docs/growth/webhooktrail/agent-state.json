@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-03",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added /tools/hubspot-webhook-tester (long-tail provider page, create-endpoint button, listed under Provider testing on /tools and in homepage provider row, tests pinned, tool cap 28)"
-      ],
-      "metrics": {
-        "visitors_7d": 7,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 1,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-03",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: checked /tools/request-bin, /tools/send-test-webhook and /tools/paypal-webhook-tester at 390x667: Create endpoint button sits at y 241-319 (fully above the fold, first action under the headline). Nothing to fix; no code changed, no pricing edits. Metrics 2026-12-18 (stale >4d, treated as unknown)."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: /tools/paypal-webhook-tester and /tools/razorpay-webhook-tester now show an abbreviated example event body (shape from each provider's public docs, placeholder values, labelled 'not a real event') above the explanation sections, with a 'capture a real request' link to /tools/request-bin; both pages also list request-bin in their links. New optional samplePayload field on ToolPage, test pinned. Tests 232 pass, tsc ok. Metrics 2026-12-18 (stale >4d, treated as unknown)."
       ],
       "metrics": {
         "visitors_7d": 10,

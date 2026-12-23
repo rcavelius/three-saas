@@ -23,6 +23,8 @@ export interface ToolPage {
   featureName: string;
   howTo: string[];
   faq: { q: string; a: string }[];
+  /** Optional abbreviated example of the provider's event body (shape from its public docs; placeholder values only). */
+  samplePayload?: { caption: string; body: string };
   /** Existing guides, help articles and docs sections that go deeper. */
   links: { href: string; label: string }[];
 }
@@ -372,7 +374,19 @@ export const TOOLS: ToolPage[] = [
       },
       { q: "What are the limits?", a: freePlanFacts },
     ],
-    links: [{ href: "/tools/razorpay-webhook-tester", label: "Tool: Razorpay webhook tester" }, { href: "/tools/paddle-webhook-tester", label: "Tool: Paddle webhook tester" }, HELP_START, HELP_MASKING, DOCS_CUSTOM],
+    samplePayload: {
+      caption: "Example only, not a real event: the general shape of a PayPal webhook event body as described in PayPal's public documentation (abbreviated, placeholder values)",
+      body: `{
+  "id": "WH-EXAMPLE-ID",
+  "event_version": "1.0",
+  "create_time": "2026-01-01T00:00:00.000Z",
+  "resource_type": "sale",
+  "event_type": "PAYMENT.SALE.COMPLETED",
+  "summary": "Payment completed",
+  "resource": { "id": "EXAMPLE-RESOURCE-ID", "state": "completed" }
+}`,
+    },
+    links: [{ href: "/tools/request-bin", label: "Tool: request bin, capture a request first" }, { href: "/tools/razorpay-webhook-tester", label: "Tool: Razorpay webhook tester" }, { href: "/tools/paddle-webhook-tester", label: "Tool: Paddle webhook tester" }, HELP_START, HELP_MASKING, DOCS_CUSTOM],
   },
   {
     slug: "sendgrid-webhook-tester",
@@ -852,7 +866,19 @@ export const TOOLS: ToolPage[] = [
       },
       { q: "What are the limits?", a: freePlanFacts },
     ],
-    links: [GUIDE_SIG_MISMATCH, HELP_START, HELP_MASKING, DOCS_CAPTURE],
+    samplePayload: {
+      caption: "Example only, not a real event: the general shape of a Razorpay webhook event body as described in Razorpay's public documentation (abbreviated, placeholder values)",
+      body: `{
+  "entity": "event",
+  "event": "payment.captured",
+  "contains": ["payment"],
+  "payload": {
+    "payment": { "entity": { "id": "pay_EXAMPLE", "amount": 50000, "currency": "INR", "status": "captured" } }
+  },
+  "created_at": 1767225600
+}`,
+    },
+    links: [{ href: "/tools/request-bin", label: "Tool: request bin, capture a request first" }, GUIDE_SIG_MISMATCH, HELP_START, HELP_MASKING, DOCS_CAPTURE],
   },
   {
     slug: "woocommerce-webhook-tester",
