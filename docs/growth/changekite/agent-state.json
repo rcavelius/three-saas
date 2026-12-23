@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-12-03",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added a one-line illustrative scan preview (from EXAMPLE_ISSUES, labelled example) under the scan form on every /tools/* page. metrics.json ~26h old."
-      ],
-      "metrics": {
-        "visitors_7d": 7,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-04",
       "agent": "pages",
       "generation": 1,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "/guides/images-missing-alt-text: added 'A worked example' section (finding wording, detail line, fix from img-alt-missing in checks/content.ts; file names marked illustrative) ending with a link to the homepage scan box. Metrics stale (2026-12-18). Tests 169 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Homepage hero: one line on what the paid full report adds (every issue with its fix, up to N pages, one-time price from the offer catalog) linking to /pricing. Link and copy only. Metrics stale (2026-12-18). Tests 169 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 7,
