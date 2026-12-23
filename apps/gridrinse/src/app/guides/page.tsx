@@ -4,7 +4,8 @@ import Link from "next/link";
 import { Art } from "@/components/Art";
 import { GuideBrowser } from "@/components/GuideBrowser";
 import { AUDIENCES } from "@/content/audiences";
-import { GUIDE_CATEGORIES, GUIDES } from "@/content/guides";
+import { GUIDE_CATEGORIES, GUIDES, guideToolSlug } from "@/content/guides";
+import { TOOLS } from "@/content/tools";
 
 export const metadata: Metadata = pageMeta({
   title: "Resources",
@@ -85,7 +86,11 @@ function LaptopArt() {
 }
 
 export default function GuidesIndex() {
-  const guides = GUIDES.map(({ slug, title, summary, category }) => ({ slug, title, summary, category }));
+  const guides = GUIDES.map((g) => {
+    const toolSlug = guideToolSlug(g);
+    const tool = TOOLS.find((x) => x.slug === toolSlug);
+    return { slug: g.slug, title: g.title, summary: g.summary, category: g.category, tool: tool ? { slug: tool.slug, h1: tool.h1 } : undefined };
+  });
   return (
     <>
       <section className="mint-grid overflow-hidden">

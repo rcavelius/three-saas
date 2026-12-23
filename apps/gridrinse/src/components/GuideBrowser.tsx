@@ -8,6 +8,16 @@ export interface GuideCard {
   title: string;
   summary: string;
   category: string;
+  tool?: { slug: string; h1: string };
+}
+
+function TryTool({ tool }: { tool?: { slug: string; h1: string } }) {
+  if (!tool) return null;
+  return (
+    <Link href={`/tools/${tool.slug}`} className="btn-pop mt-4 w-fit !px-4 !py-2 text-[16px]" aria-label={`Try the free tool: ${tool.h1}`}>
+      Try it on your file, free
+    </Link>
+  );
 }
 
 function ReadGuide({ slug, title }: { slug: string; title: string }) {
@@ -67,6 +77,7 @@ export function GuideBrowser({
           <p className="w-fit rounded-full bg-pink px-3 py-0.5 text-[14px] font-extrabold">{catLabel(g.category)}</p>
           <h3 className="mt-3 text-[22px] font-extrabold leading-snug tracking-[-0.015em]">{g.title}</h3>
           <p className="mt-1.5 text-[16px] font-medium leading-snug text-ink-2">{g.summary}</p>
+          <TryTool tool={g.tool} />
           <ReadGuide slug={g.slug} title={g.title} />
         </li>
       ))}
@@ -119,6 +130,7 @@ export function GuideBrowser({
               <p className="w-fit rounded-md bg-lemon px-3 py-1 text-[14px] font-extrabold uppercase tracking-[0.03em]">{catLabel(feat.category)}</p>
               <h2 className="display mt-3 text-[2rem] sm:text-[2.6rem]">{feat.title}</h2>
               <p className="mt-3 text-[18px] font-medium leading-snug">{feat.summary}</p>
+              <TryTool tool={feat.tool} />
               <ReadGuide slug={feat.slug} title={feat.title} />
             </div>
           </article>
@@ -134,6 +146,7 @@ export function GuideBrowser({
                   <div className="flex flex-1 flex-col p-5">
                     <h3 className="text-[21px] font-extrabold leading-snug tracking-[-0.01em]">{g.title}</h3>
                     <p className="mt-1.5 text-[16px] font-medium leading-snug text-ink-2">{g.summary}</p>
+                    <TryTool tool={g.tool} />
                     <ReadGuide slug={g.slug} title={g.title} />
                   </div>
                 </li>

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { ReactNode } from "react";
+import { isValidElement, type ReactNode } from "react";
 
 export type GuideCategory = "cleaning" | "dates-numbers" | "privacy";
 
@@ -1150,6 +1150,24 @@ export const GUIDES: Guide[] = [
     ),
   },
 ];
+
+/** Slug of the first /tools/ page a guide links to (the page its "Try it on your file" line points at). */
+export function guideToolSlug(g: Guide): string | undefined {
+  const walk = (n: ReactNode): string | undefined => {
+    if (Array.isArray(n)) {
+      for (const c of n) {
+        const r = walk(c);
+        if (r) return r;
+      }
+      return undefined;
+    }
+    if (!isValidElement(n)) return undefined;
+    const props = n.props as { href?: unknown; children?: ReactNode };
+    if (typeof props.href === "string" && props.href.startsWith("/tools/")) return props.href.slice("/tools/".length).split(/[?#]/)[0];
+    return walk(props.children);
+  };
+  return walk(g.body);
+}
 
 export function getGuide(slug: string): Guide | undefined {
   return GUIDES.find((g) => g.slug === slug);
