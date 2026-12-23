@@ -21,6 +21,8 @@ export interface ToolPage {
   howTo: string[];
   example: { input: Table; steps: Parameters<typeof runPipeline>[1]; note: string };
   faq: { q: string; a: string }[];
+  /** Optional row-by-row reading of the example; "(/tools/slug)" turns into a link. */
+  walkthrough?: string[];
   guide?: { href: string; label: string };
 }
 
@@ -214,6 +216,11 @@ export const TOOLS: ToolPage[] = [
       steps: [makeStep({ type: "formatNumbers", columns: ["Amount"], decimals: 2 })],
       note: "Symbols and separators are removed and negatives in parentheses get a minus sign.",
     },
+    walkthrough: [
+      "\"$1,234.50\" becomes 1234.50: the dollar sign and the comma are dropped, so a spreadsheet can add it.",
+      "\"(45.00)\" becomes -45.00: accounting brackets turn into a minus sign (details: /tools/convert-parentheses-negative-numbers-csv).",
+      "\"$7\" becomes 7.00 because the example asks for two decimals (details: /tools/round-numbers-csv). Description stays untouched.",
+    ],
     faq: [
       { q: "Does it handle European formats like 1.234,50?", a: "Yes. Open the step and turn on the decimal comma option; it is not guessed silently. See the page on converting European numbers (/tools/convert-european-numbers-csv)." },
       { q: "Can I fix the number of decimals?", a: "Yes, the step can round to a fixed number of decimal places. See the page on rounding numbers (/tools/round-numbers-csv)." },
@@ -459,6 +466,11 @@ export const TOOLS: ToolPage[] = [
       steps: [makeStep({ type: "renameColumns", map: { "E-mail": "Email", "Full Name": "Name" } }), makeStep({ type: "reorderColumns", order: ["Name", "Email"] })],
       note: "E-mail becomes Email, Full Name becomes Name, and both move in front of Phone.",
     },
+    walkthrough: [
+      "Rename: E-mail becomes Email and Full Name becomes Name. Phone is not listed, so it keeps its name.",
+      "Reorder: Name and Email are listed, so they move to the front and Phone follows. Only the header row and the column order change; every cell stays as it was.",
+      "Need only the order, or tidier header text? See /tools/reorder-columns-csv and /tools/clean-csv-headers.",
+    ],
     faq: [
       { q: "What if the new name already exists?", a: "The renamed column gets a _2 suffix so every column name stays unique, and you see a warning in the review." },
       { q: "What happens to columns I don't list when reordering?", a: "They follow the listed columns in their current order. Nothing is removed; use \"Drop columns\" for that." },

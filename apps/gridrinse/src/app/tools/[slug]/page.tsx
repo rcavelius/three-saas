@@ -124,6 +124,13 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
             <Table table={ex.before} label="Before" />
             <Table table={ex.after} label="After" />
           </div>
+          {t.walkthrough && (
+            <ol className="mt-3 list-decimal space-y-1 pl-5 text-[15px] text-ink-2" data-testid="tool-walkthrough">
+              {t.walkthrough.map((w) => (
+                <li key={w}><FaqAnswer text={w.replace(/ (\/(?:tools|guides)\/[a-z0-9-]+)/g, " ($1)")} /></li>
+              ))}
+            </ol>
+          )}
         </section>
       )}
 

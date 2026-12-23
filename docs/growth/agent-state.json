@@ -18,24 +18,6 @@
   "log": [
     {
       "date": "2026-12-03",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "New tool page /tools/convert-mm-dd-yyyy-to-dd-mm-yyyy-csv (US month-first dates to DD/MM/YYYY, date neighbour of fix-dates-csv, shown in its next-tools links) with bespoke sample and pinned test. Templates first-screen idea left to the convert agent."
-      ],
-      "metrics": {
-        "visitors_7d": 10,
-        "tool_users_7d": 2,
-        "pricing_views_7d": 1,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-03",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1088,6 +1070,24 @@
       "focus_followed": true,
       "did": [
         "Tool pages: line next to the upload area now opens with 'Drop a file, see the result in seconds. No file handy? Use \"Clean the sample now\"' (merge page names its 2-file sample), then free/no-account/browser-only. Copy only, no pricing/paywall edits; the sample button is the page's existing example. Box is a stacked flex column on phones."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Row-by-row worked walkthrough under the before/after example on /tools/clean-numbers-csv and /tools/rename-columns-csv (copy from the pinned engine output), with links to neighbour tool pages; pinned test. No new page: FOCUS says none until a human reaches a tool. Metrics are stale (2026-12-18)."
       ],
       "metrics": {
         "visitors_7d": 20,

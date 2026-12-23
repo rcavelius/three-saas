@@ -311,3 +311,14 @@ describe("replace N/A and NULL with blank page", () => {
     ]);
   });
 });
+
+describe("worked walkthroughs", () => {
+  it("clean-numbers and rename-columns explain their pinned example and link to real pages", () => {
+    for (const slug of ["clean-numbers-csv", "rename-columns-csv"]) {
+      const t = TOOLS.find((x) => x.slug === slug)!;
+      expect(t.walkthrough!.length).toBeGreaterThanOrEqual(3);
+      for (const w of t.walkthrough!) for (const m of w.matchAll(/\/tools\/([a-z0-9-]+)/g)) expect(TOOLS.some((x) => x.slug === m[1])).toBe(true);
+    }
+    expect(TOOLS.find((x) => x.slug === "clean-numbers-csv")!.walkthrough![0]).toContain("1234.50");
+  });
+});
