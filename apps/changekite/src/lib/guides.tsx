@@ -433,7 +433,10 @@ export const GUIDES: Guide[] = [
       <>
         <p>
           Screen-reader users hear an image’s alt text instead of seeing it. When an <code>&lt;img&gt;</code> has no <code>alt</code> attribute at
-          all, many screen readers read out the file name instead, which is rarely helpful.
+          all, many screen readers read out the file name instead, which is rarely helpful.{" "}
+          <Link href="/#scan">Scan your site free, no account needed</Link> to see which images are missing alt, or jump to the{" "}
+          <Link href="/tools/decorative-images-empty-alt-checker">decorative image checker</Link> or the{" "}
+          <Link href="/tools/images-loaded-over-http-checker">images loaded over HTTP checker</Link>.
         </p>
         <p>
           <strong>Free scan, no account:</strong> use the <Link href="/tools/image-alt-text-checker">image alt text checker</Link> to list every
