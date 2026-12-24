@@ -146,6 +146,14 @@ describe("tool landing pages", () => {
     }
   });
 
+  it("request-bin explains what happens after creating the endpoint, with catalog limits", () => {
+    const t = TOOLS.find((x) => x.slug === "request-bin")!;
+    const f = t.faq.find((x) => x.q === "What happens after I create the endpoint?")!;
+    expect(f.a).toContain(freePlanFacts);
+    expect(f.a).toContain("no account");
+    expect(f.a).toContain("Copy as cURL".toLowerCase() === "" ? "" : "cURL");
+  });
+
   it("tools index leads with request-bin and states the no-account limits from the catalog", () => {
     const page = src("../app/tools/page.tsx");
     expect(page).toContain('slugs: ["request-bin", "webhook-tester"');

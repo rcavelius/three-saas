@@ -196,6 +196,10 @@ export const TOOLS: ToolPage[] = [
         q: "Can I read requests from a script?",
         a: "Yes, through the inspection API, scoped to your workspace or, for an endpoint created without an account, to your browser's owner cookie.",
       },
+      {
+        q: "What happens after I create the endpoint?",
+        a: `You get a capture URL straight away, with no account. Send a request to it and the request appears in the inspector with its method, path, query, headers and body, and you can copy it as cURL. ${freePlanFacts}`,
+      },
       { q: "What are the limits?", a: freePlanFacts },
     ],
     links: [DOCS_CAPTURE, DOCS_API, HELP_START, { href: "/tools/send-test-webhook", label: "Tool: send a test payload to your own URL" }, { href: "/tools/webhook-catcher", label: "Tool: webhook catcher" }, { href: "/tools/replay-webhook", label: "Tool: replay a captured request" }],
