@@ -124,3 +124,13 @@ describe("test-locally guide provider links", () => {
     }
   });
 });
+
+describe("github signature guide try-it-now step", () => {
+  const src = readFileSync(join(__dirname, "verify-github-webhook-signatures", "page.tsx"), "utf8");
+  it("has a try-it-now block linking request-bin and the GitHub tester before the signature explanation", () => {
+    const top = src.slice(src.indexOf("Try it now"), src.indexOf("When a GitHub webhook has a secret"));
+    expect(top).toContain("Try it now");
+    expect(top).toContain("/tools/request-bin");
+    expect(top).toContain("/tools/github-webhook-tester");
+  });
+});

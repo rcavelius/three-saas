@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-04",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added /tools/linear-webhook-tester (from Linear public docs; no integration/signature claims), listed on /tools and homepage provider row; honesty test extended. Metrics 2026-12-03 (fresh)."
-      ],
-      "metrics": {
-        "visitors_7d": 7,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-04",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: /tools now lists request-bin first and has a 'Start here' block linking /tools/request-bin with what you get without an account (limits taken from freePlanFacts / catalog); homepage provider list now begins with a 'Request bin (any sender)' link. Copy and links only, no pricing edits. Test pinned. Tests 234 pass, tsc ok. Metrics 2026-12-18 (stale >5d, treated as unknown)."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: /guides/verify-github-webhook-signatures now has a 'Try it now' 3-step block (request bin or GitHub tester -> paste as payload URL -> inspect and replay) above the signature explanation; links to /tools/request-bin, /tools/github-webhook-tester, /tools/replay-webhook. No new tester pages (per FOCUS). Test pinned. Tests 235 pass, tsc ok. Metrics 2026-12-18 (stale >5d, treated as unknown)."
       ],
       "metrics": {
         "visitors_7d": 10,

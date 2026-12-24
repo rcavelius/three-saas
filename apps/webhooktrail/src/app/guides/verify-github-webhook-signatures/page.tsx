@@ -23,7 +23,24 @@ export default function Page() {
   return (
     <GuideShell guide={guide} steps={STEPS}>
       <p>
-        Want to see a real delivery first? <Link href="/tools/send-test-webhook">Create a test URL</Link> (free, no signup), add it as the payload URL of a GitHub webhook, and open the request in the inspector. You can later <Link href="/tools/replay-webhook">replay a captured delivery</Link> to your own staging server. Or start from the <Link href="/tools/github-webhook-tester">GitHub webhook tester</Link>. Prefer a request bin? <Link href="/tools/request-bin">Capture a real GitHub delivery</Link> with no signup. Not sure how to receive it on localhost? See <Link href="/guides/test-webhooks-locally-without-a-tunnel">testing webhooks locally without a tunnel</Link>.
+        Want to see a real delivery first? <Link href="/tools/request-bin">Create a test URL</Link> (free, no signup) or open the{" "}
+        <Link href="/tools/github-webhook-tester">GitHub webhook tester</Link>.
+      </p>
+      <h2>Try it now: capture a real GitHub delivery</h2>
+      <ol>
+        <li>
+          <Link href="/tools/request-bin">Create a test URL (a request bin)</Link>. It is free and needs no signup. Or start from the{" "}
+          <Link href="/tools/github-webhook-tester">GitHub webhook tester</Link>.
+        </li>
+        <li>Paste that URL as the payload URL of a GitHub webhook, set a secret, and trigger a delivery.</li>
+        <li>
+          Open the request in the inspector to see the <code>X-Hub-Signature-256</code> header and the raw body, then{" "}
+          <Link href="/tools/replay-webhook">replay the captured delivery</Link> to your own staging server.
+        </li>
+      </ol>
+      <p>
+        Also see <Link href="/tools/send-test-webhook">sending a test webhook</Link> and{" "}
+        <Link href="/guides/test-webhooks-locally-without-a-tunnel">testing webhooks locally without a tunnel</Link>.
       </p>
       <p>
         When a GitHub webhook has a secret, every delivery carries an <code>X-Hub-Signature-256</code> header:{" "}
