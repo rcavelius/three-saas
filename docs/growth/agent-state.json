@@ -18,24 +18,6 @@
   "log": [
     {
       "date": "2026-12-04",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "New guide /guides/merge-excel-sheets-different-columns (sheet per file, name matching, colliding columns), linking /tools/merge-excel-files, /tools/merge-csv-files and /guides/merge-csv-files; existence test"
-      ],
-      "metrics": {
-        "visitors_7d": 9,
-        "tool_users_7d": 2,
-        "pricing_views_7d": 1,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-04",
       "agent": "convert",
       "generation": 1,
       "sales": 0,
@@ -1088,6 +1070,24 @@
       "focus_followed": true,
       "did": [
         "No new page: FOCUS says no new pages until a human reaches a tool page. Its 'Try the sample file' ask is already live on every /tools page (ToolSampleBox 'Clean the sample now' one-click next to the upload area), so nothing to add. metrics.json is stale (generated 2026-12-18)."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 0,
+      "focus_followed": true,
+      "did": [
+        "No new guide: FOCUS says no new pages until a human reaches a tool page. /guides/blank-rows-in-exports already opens with 'Try it on your file, free' links to /tools/remove-blank-rows-csv and /tools/remove-columns-csv. /help/cleaning-steps lives in apps/gridrinse/content/help (outside the allowed paths), so left untouched. metrics.json is stale (generated 2026-12-18)."
       ],
       "metrics": {
         "visitors_7d": 20,
