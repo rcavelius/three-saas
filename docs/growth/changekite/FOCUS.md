@@ -1,15 +1,15 @@
-# ChangeKite focus — 2026-12-23
-Data: 2026-12-18T18:13Z (stale, ~116 h old, no new conclusions); visitors 7 d 7; visits 7 d 7; paid 0.
+# ChangeKite focus — 2026-12-24
+Data: metrics generated_at 2026-12-18T18:13Z; visitors 7 d 7; visits 7 d 7; paid 0 (STALE, ~6 days old; last known); see diagnosis.
 
 ## Diagnosis
-Money focus. Last known: 7 visitors/7 d, 1 scan, 0 pricing views; google.com sent 2 visits (homepage and the images-alt guide). Sample far too small to conclude. Leak: scans do not turn into pricing views. Yesterday's scan-box, guide-link and /pricing-link round shipped; try a different fix.
+Last known: 7 visitors in 7 d, 1 scan, paywall shown once, 0 pricing views. A google.com visit landed on /guides/images-missing-alt-text. Data is stale, so no new conclusions. Money focus: the leak is scan-to-paywall-to-pricing. Yesterday's tactic was homepage paid-report line and worked example, so today's is different: scan-before-read on guide landings.
 
 ## pages
-- Link the new /tools/lazy-loaded-images-alt-text-checker from the homepage free-tools section and from /tools index.
+- On /tools/mixed-content-checker and one other checker, show a one-line 'what the free scan shows vs the paid full report' under the scan box (numbers from the offer catalog only).
 ## guides
-- /guides/images-missing-alt-text: add a short worked example of what a scan result looks like for this issue (only what the scanner really reports), then a link to the scan box.
+- On /guides/images-missing-alt-text (the google.com landing), put the scan box link in the first paragraph, then link two neighbouring checkers.
 ## convert
-- Homepage: one line 'what the paid full report adds' linking to the page that explains it (link and copy only; no pricing, paywall or billing edits).
+- Improve copy on the pages that lead to /pricing so the next step after a scan is clear. Do not edit pricing or paywall components.
 
 ## Don't
-Do not repeat the 'scan your own site free' link, /pricing links on guides/checkers, or the mixed-content chip. No pricing/paywall edits.
+- No new checkers for now. Don't draw conclusions from the stale data.
