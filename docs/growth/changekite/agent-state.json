@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-04",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added /tools/pages-blocked-by-robots-txt-checker (claims pinned in tools.test.ts against checks/site.ts crawl-robots-skipped; page cap raised 24->25). metrics.json ~24h old."
-      ],
-      "metrics": {
-        "visitors_7d": 7,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-04",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "Homepage hero: one line on what the paid full report adds (every issue with its fix, up to N pages, one-time price from the offer catalog) linking to /pricing. Link and copy only. Metrics stale (2026-12-18). Tests 169 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "All /tools/* pages (incl. mixed-content-checker): one-line free vs full report under the scan box (free top N fixes/up to N pages; full report price, duration, pages, PDF), all numbers from reportOffer()/catalog, links to /pricing. Metrics stale (2026-12-18). Tests 169 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 7,

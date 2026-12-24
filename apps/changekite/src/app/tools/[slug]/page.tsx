@@ -127,6 +127,13 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
               </Link>{" "}
               before you scan, or <Link href="/pricing" className="underline underline-offset-4">see what the paid full report adds</Link>.
             </p>
+            <p className="mt-3 text-sm font-semibold" data-testid="free-vs-paid">
+              Free: your top {offer.freeIssues} fixes from up to {offer.freePages} pages. Full report ({offer.price} once, {offer.duration}): every issue with its fix, from up to {offer.pagesPerScan} pages
+              {offer.pdf ? ", plus a PDF" : ""}.{" "}
+              <Link href="/pricing" className="underline underline-offset-4">
+                Compare
+              </Link>
+            </p>
             {docs.length > 0 && (
               <p className="mt-3 text-sm font-semibold">
                 This scan checks: {docs.map((d) => d.title).join(", ")}.
