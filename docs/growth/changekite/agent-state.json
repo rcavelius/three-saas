@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-12-04",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "/sample-report: added 'No account needed. A scan takes about a minute.' above the 'Scan my site for free' CTA; copy only"
-      ],
-      "metrics": {
-        "visitors_7d": 5,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-05",
       "agent": "pages",
       "generation": 1,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "/guides/images-missing-alt-text: free-scan link ('Scan your site free, no account needed') moved into the first paragraph, plus links to two neighbouring checkers (decorative-images-empty-alt, images-loaded-over-http). Metrics stale (2026-12-18). Tests 169 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Scanner post-scan line (homepage + /tools/*): names the next step (fix issues, or see /pricing for the full report with price and pages from the offer catalog, and monitoring plans). Copy only; paywall untouched. Metrics stale (2026-12-18). Tests 169 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 7,
