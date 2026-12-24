@@ -146,6 +146,14 @@ describe("tool landing pages", () => {
     }
   });
 
+  it("tools index leads with request-bin and states the no-account limits from the catalog", () => {
+    const page = src("../app/tools/page.tsx");
+    expect(page).toContain('slugs: ["request-bin", "webhook-tester"');
+    expect(page).toContain("freePlanFacts");
+    expect(page).toContain('data-testid="tools-start-here"');
+    expect(src("../app/page.tsx")).toContain('href="/tools/request-bin"');
+  });
+
   it("webhook-not-received page is honest and listed", () => {
     const t = TOOLS.find((x) => x.slug === "webhook-not-received")!;
     expect(t.feature).toBe("capture");

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CreateEndpointButton } from "@/components/CreateEndpointButton";
-import { TOOLS, type ToolPage } from "@/content/tools";
+import { TOOLS, freePlanFacts, type ToolPage } from "@/content/tools";
 import { PageHead } from "@/components/grid/PageHead";
 
 export const metadata: Metadata = {
@@ -16,7 +16,7 @@ const GROUPS: { title: string; line: string; slugs: string[]; cols?: 2 }[] = [
   {
     title: "Capture & inspect",
     line: "Get a URL, send something to it, read exactly what arrived.",
-    slugs: ["webhook-tester", "request-bin", "webhook-catcher", "send-test-webhook", "webhook-not-received", "webhook-405-method-not-allowed", "webhook-413-payload-too-large", "webhook-401-unauthorized", "webhook-404-not-found", "webhook-payload-viewer", "webhook-source-ip"],
+    slugs: ["request-bin", "webhook-tester", "webhook-catcher", "send-test-webhook", "webhook-not-received", "webhook-405-method-not-allowed", "webhook-413-payload-too-large", "webhook-401-unauthorized", "webhook-404-not-found", "webhook-payload-viewer", "webhook-source-ip"],
   },
   {
     title: "Provider testing",
@@ -72,6 +72,14 @@ export default function ToolsIndex() {
           </>
         }
       />
+
+      <section data-testid="tools-start-here" className="mt-10 border-t border-line px-4 py-6 md:px-5">
+        <p className="g-cap text-fg-dim">Start here</p>
+        <p className="mt-2 max-w-[70ch] text-[14px] leading-[22px]">
+          <Link href="/tools/request-bin" className="font-semibold underline decoration-2 underline-offset-[5px] hover:text-signal">Request bin</Link>
+          {" "}is the plain version: one URL that records whatever is sent to it. What you get without an account: {freePlanFacts.replace(/^The Free plan needs no account: /, "")}
+        </p>
+      </section>
 
       {[...GROUPS, ...(rest.length ? [{ title: "More", line: "", slugs: rest.map((t) => t.slug) }] : [])].map((g) => (
         <section key={g.title} aria-labelledby={`grp-${g.slugs[0]}`} className="mt-12 border-t border-line md:mt-16">

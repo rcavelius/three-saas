@@ -148,6 +148,11 @@ export default function Home() {
                   <div className="mt-4">
                     <p className="g-cap text-fg-dim">Testing a provider?</p>
                     <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-1 font-mono text-[13px] leading-[26px]">
+                      <li>
+                        <Link href="/tools/request-bin" className="underline decoration-2 underline-offset-[5px] hover:text-signal">
+                          Request bin (any sender)
+                        </Link>
+                      </li>
                       {PROVIDER_SLUGS.map((slug) => {
                         const t = TOOLS.find((x) => x.slug === slug);
                         return t ? (
