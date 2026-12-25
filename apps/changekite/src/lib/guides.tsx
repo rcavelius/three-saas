@@ -180,7 +180,10 @@ export const GUIDES: Guide[] = [
         <p>
           You installed a certificate and the site loads over <code>https://</code>, yet the browser shows a warning or no padlock. The most common
           reason is <strong>mixed content</strong>: the page itself is delivered over HTTPS, but something on it is still requested over plain{" "}
-          <code>http://</code>.
+          <code>http://</code>.{" "}
+          <Link href="/#scan">Scan your site free, no account needed</Link> to list every http:// resource, or start with the{" "}
+          <Link href="/tools/mixed-content-checker">mixed content checker</Link> or the{" "}
+          <Link href="/tools/form-submits-to-http-checker">form submits to HTTP checker</Link>.
         </p>
         <h2>What the browser does</h2>
         <ul>
@@ -397,7 +400,10 @@ export const GUIDES: Guide[] = [
         <p>
           A redirect chain is a URL that sends the browser to a second URL, which sends it on to a third, before the page finally loads. Typical
           causes are stacked rules: <code>http://</code> to <code>https://</code>, then to <code>www</code>, then to a renamed page. One redirect is
-          normal; each extra hop adds a round-trip before the visitor sees anything.
+          normal; each extra hop adds a round-trip before the visitor sees anything.{" "}
+          <Link href="/#scan">Scan your site free, no account needed</Link> to find them, or use the{" "}
+          <Link href="/tools/redirect-chain-checker">redirect chain checker</Link> or the{" "}
+          <Link href="/tools/internal-links-redirect-checker">internal links that redirect checker</Link>.
         </p>
         <h2>What a scan reports</h2>
         <ul>

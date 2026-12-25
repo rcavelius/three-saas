@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-05",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "New guide /guides/robots-txt-no-sitemap-line (sample-report link near top, links /tools/robots-txt-sitemap-line-checker and /tools/sitemap-checker; claims match robots-no-sitemap and sitemap-missing in checks/site.ts). metrics.json ~22h old."
-      ],
-      "metrics": {
-        "visitors_7d": 5,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-05",
       "agent": "convert",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "Image checkers (image-alt-text, decorative-images-empty-alt, lazy-loaded-images-alt-text, images-loaded-over-http) now link to each other via a new 'also' list rendered on /tools/<slug>; no new page since the image topic is already covered. Metrics stale (2026-12-18). Tests 170 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "/guides/not-secure-after-moving-to-https and /guides/redirect-chains: free-scan link (no account) in the first paragraph plus two matching checkers each (mixed-content-checker, form-submits-to-http-checker; redirect-chain-checker, internal-links-redirect-checker). Copy and links only. Metrics stale (2026-12-18)."
       ],
       "metrics": {
         "visitors_7d": 7,
