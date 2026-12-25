@@ -17,24 +17,6 @@
   ],
   "log": [
     {
-      "date": "2026-12-05",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Cleaner result area: after a download of your own file, one line says what the free run covered (row cap and one file a day, from the plan limits) and what a paid plan or 24-hour pass adds, linking /pricing. No prices, pricing or paywall code touched."
-      ],
-      "metrics": {
-        "visitors_7d": 9,
-        "tool_users_7d": 2,
-        "pricing_views_7d": 1,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-06",
       "agent": "pages",
       "generation": 1,
@@ -1088,6 +1070,24 @@
       "focus_followed": true,
       "did": [
         "Verified the five landed guides (blank-rows-in-exports, csv-encoding-excel, dedupe-strategies, fix-excel-dates, vlookup-not-matching-spaces) already open with a 'Try it on your file, free' tool link; no change needed. No new pages per FOCUS. Metrics stale (2026-12-18)."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Home hero: one line under the main button says what the free run covers (preview up to 50,000 rows, one download a day up to 1,000 rows) and what the $5 day pass adds (24 hours of Pro limits, no account), linking /pricing. Numbers read from the catalog; no pricing/billing code touched. Metrics stale (2026-12-18)."
       ],
       "metrics": {
         "visitors_7d": 20,

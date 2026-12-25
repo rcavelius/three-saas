@@ -105,6 +105,12 @@ export default function Home() {
                 Try it free: remove duplicates from a CSV
               </Link>
             </p>
+            {pass && free.downloadsPerDay === 1 && free.downloadRows > 0 && (
+              <p className="rise mt-3 max-w-[34rem] text-[15px] font-semibold leading-snug [animation-delay:140ms]">
+                Free covers preview up to {free.maxRows.toLocaleString("en-US")} rows and one download a day of up to {free.downloadRows.toLocaleString("en-US")} rows. Need more? The ${pass.price} {pass.name} lifts that for {pass.durationHours} hours, no account.{" "}
+                <Link href="/pricing" className="underline decoration-2 underline-offset-4">See plans</Link>
+              </p>
+            )}
           </div>
           <div className="rise relative mt-[4.2rem] min-w-0 [animation-delay:160ms] sm:mt-0">
             <HeroDrop limitText={`.csv, .xlsx, .xls, .ods · free up to ${mb(free.maxFileBytes)} and ${free.maxRows.toLocaleString("en-US")} rows · no account`} />
