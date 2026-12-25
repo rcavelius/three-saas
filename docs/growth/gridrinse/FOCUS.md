@@ -1,15 +1,15 @@
-# GridRinse focus — 2026-12-24
-Data: metrics generated_at 2026-12-18T18:13Z; visitors 7 d 20; visits 7 d 36; paid 0 (STALE, ~6 days old; last known); see diagnosis.
+# GridRinse focus — 2026-12-25
+Data: metrics generated_at 2026-12-18T18:13Z (STALE, 7 days old; last known); visitors 7 d 20; visits 7 d 36; paid 0.
 
 ## Diagnosis
-Last known: 20 visitors in 7 d, 68.4% of pageviews are bots, 0 tool users, nearly all visits (direct or hidden); one referral from aocr.org to a guide. Data is stale, so no new conclusions. Money focus: the leak is that visitors never try the tool. Yesterday's tactic was worked example + next-step line, so today's is different: make trying the tool a one-click action.
+Last known: 20 visitors in 7 d, 68.4% of pageviews are bots, 0 tool users in 7 d (5 in 30 d), 35 of 36 visits (direct or hidden), one referral from aocr.org to a guide. Data and site-check are stale (the Growth metrics workflow has not refreshed them since 2026-12-18), so no new conclusions. Money focus: visitors do not try the tool. The sample-file one-click is live, so today's tactic differs: make the pages people actually land on lead to a tool in one click.
 
 ## pages
-- On the two visited tool pages (/tools/clean-numbers-csv, /tools/rename-columns-csv), put a 'Try the sample file' action next to the upload area if the engine supports it; otherwise make the first line say what to drop in.
+- On the most-landed pages (/, /tools/rename-columns-csv, /tools/clean-numbers-csv) check that a tool link or the sample button is visible without scrolling; fix links/copy only.
 ## guides
-- On /guides/blank-rows-in-exports (the aocr.org landing) and /help/cleaning-steps, add a short opening sentence with a link to the matching tool page.
+- On the five guides that had landings (blank-rows-in-exports, csv-encoding-excel, dedupe-strategies, fix-excel-dates, vlookup-not-matching-spaces) make sure each opens with a 'Try it on your file, free' link to its matching tool page.
 ## convert
-- Check the first screen at phone width on one tool page; copy and links only, no pricing or paywall files.
+- On / and /pricing-adjacent pages you own (copy and links only), state in one line what the free run gives and what a pass adds, numbers from the catalog only. No pricing, paywall or billing files.
 
 ## Don't
 - No new pages until a human reaches a tool page. Don't celebrate bot traffic. Don't touch pricing, paywall or billing.
