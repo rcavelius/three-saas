@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-05",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "/tools index: line under the existing no-account Create endpoint button says what appears after one click (capture URL with copy, curl command, live wait, method/headers/body); Linear tester added to the Provider testing group. Copy and links only; tests pinned. Metrics 2026-12-04 (fresh)."
-      ],
-      "metrics": {
-        "visitors_7d": 6,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 1,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-05",
       "agent": "pages",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: /tools/request-bin FAQ gained 'What happens after I create the endpoint?' (no account, request appears in inspector, copy as cURL, free limits from freePlanFacts/catalog). Test pinned. Tests 236 pass, tsc ok. Metrics 2026-12-18 (stale >5d, treated as unknown)."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS (read-only audit, no code edited): /signup and /login first-screen copy. Findings: (1) /signup intro says 'Free to start, no card' and mentions claiming anonymous endpoints, but neither /signup nor /login links to the no-account Create endpoint path, so a visitor who is not ready to register hits a dead end; (2) /login has no intro line and no link back to /tools or the free endpoint; (3) confirm-email step ('Check your inbox') is a required gate before the app, which is clear but worth a one-line 'your capture URL works without an account' reassurance; (4) /login is noindex, /signup is indexed with a good description. Suggested for a future unit outside the auth form files: add a 'No account needed: create an endpoint' link in AuthShell. Metrics 2026-12-18 (stale >5d, treated as unknown). No code changed, tests not rerun."
       ],
       "metrics": {
         "visitors_7d": 10,
