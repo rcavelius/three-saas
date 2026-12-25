@@ -29,6 +29,18 @@ export default function Page() {
         if you set a secret token, GitLab sends it back unchanged in the <code>X-Gitlab-Token</code> header, and your receiver checks that it
         matches.
       </p>
+      <h2>Try it now: capture a real GitLab request</h2>
+      <ol>
+        <li>
+          <Link href="/tools/request-bin">Create a test URL (a request bin)</Link>. It is free and needs no signup. Or start from the{" "}
+          <Link href="/tools/gitlab-webhook-tester">GitLab webhook tester</Link>.
+        </li>
+        <li>Paste that URL into a GitLab webhook and trigger a delivery.</li>
+        <li>
+          Open the request in the inspector to see the <code>X-Gitlab-Token</code> header and the raw body, then{" "}
+          <Link href="/tools/replay-webhook">replay the captured request</Link> to your own staging server.
+        </li>
+      </ol>
       <h2>Steps</h2>
       <ol>
         {STEPS.map((s) => (

@@ -25,6 +25,18 @@ export default function Page() {
       <p>
         <Link href="/tools/twilio-webhook-tester">Test a Twilio webhook</Link> or <Link href="/tools/send-test-webhook">send a test webhook</Link> first to see a real request.
       </p>
+      <h2>Try it now: capture a real Twilio request</h2>
+      <ol>
+        <li>
+          <Link href="/tools/request-bin">Create a test URL (a request bin)</Link>. It is free and needs no signup. Or start from the{" "}
+          <Link href="/tools/twilio-webhook-tester">Twilio webhook tester</Link>.
+        </li>
+        <li>Paste that URL into a Twilio webhook URL and trigger a request.</li>
+        <li>
+          Open the request in the inspector to see the <code>X-Twilio-Signature</code> header and the raw body, then{" "}
+          <Link href="/tools/replay-webhook">replay the captured request</Link> to your own staging server.
+        </li>
+      </ol>
       <p>
         This guide follows Twilio&apos;s public documentation on validating requests; check it for the current details, and prefer Twilio&apos;s own
         helper libraries in production. Twilio sends an <code>X-Twilio-Signature</code> header with its webhook requests. For a form-encoded POST it is

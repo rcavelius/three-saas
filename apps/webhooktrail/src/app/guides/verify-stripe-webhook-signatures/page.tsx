@@ -18,6 +18,18 @@ export default function Page() {
       <p>
         <Link href="/tools/stripe-webhook-tester">Test a Stripe webhook</Link> or <Link href="/tools/send-test-webhook">send a test webhook</Link> first to see a real request.
       </p>
+      <h2>Try it now: capture a real Stripe request</h2>
+      <ol>
+        <li>
+          <Link href="/tools/request-bin">Create a test URL (a request bin)</Link>. It is free and needs no signup. Or start from the{" "}
+          <Link href="/tools/stripe-webhook-tester">Stripe webhook tester</Link>.
+        </li>
+        <li>Paste that URL into an endpoint in the Stripe Dashboard and send a test event.</li>
+        <li>
+          Open the request in the inspector to see the <code>Stripe-Signature</code> header and the raw body, then{" "}
+          <Link href="/tools/replay-webhook">replay the captured request</Link> to your own staging server.
+        </li>
+      </ol>
       <p>
         Stripe signs every webhook it sends to an endpoint with that endpoint&apos;s signing secret (<code>whsec_…</code>). If your handler
         accepts unsigned or wrongly signed requests, anyone who learns the URL can fake events such as <code>invoice.paid</code>.

@@ -25,6 +25,18 @@ export default function Page() {
       <p>
         <Link href="/tools/slack-webhook-tester">Test a Slack webhook</Link> or <Link href="/tools/send-test-webhook">send a test webhook</Link> first to see a real request.
       </p>
+      <h2>Try it now: capture a real Slack request</h2>
+      <ol>
+        <li>
+          <Link href="/tools/request-bin">Create a test URL (a request bin)</Link>. It is free and needs no signup. Or start from the{" "}
+          <Link href="/tools/slack-webhook-tester">Slack webhook tester</Link>.
+        </li>
+        <li>Paste that URL into your Slack app&apos;s request URL and trigger a request.</li>
+        <li>
+          Open the request in the inspector to see the <code>X-Slack-Signature</code> header and the raw body, then{" "}
+          <Link href="/tools/replay-webhook">replay the captured request</Link> to your own staging server.
+        </li>
+      </ol>
       <p>
         This guide follows Slack&apos;s public documentation on verifying requests; check it for the current details. Slack sends two headers
         with Events API calls and slash commands: <code>X-Slack-Request-Timestamp</code> and <code>X-Slack-Signature</code>. The signature is{" "}

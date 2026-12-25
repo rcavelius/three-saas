@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-12-05",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added guide /guides/verify-intercom-webhook-signatures (from Intercom public docs; top call links /tools/intercom-webhook-tester and /tools/send-test-webhook), linked from the Intercom tool page; test pinned. /guides index Create endpoint pointer skipped: one unit per run."
-      ],
-      "metrics": {
-        "visitors_7d": 6,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 1,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-06",
       "agent": "convert",
       "generation": 1,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: all /tools/<slug> pages (incl. /tools/send-test-webhook, /tools/request-bin) now open with a signal-coloured 'Free, no account needed: create an endpoint now' line directly above the Create endpoint button (replay page: 'Capture step: free, no account needed'). Copy only. Test pinned. Tests 237 pass, tsc ok. Metrics 2026-12-18 (stale >5d, treated as unknown)."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: added the 3-step 'Try it now' block (free request bin, provider tester, replay) to 5 guides: verify-stripe, shopify, slack, twilio, gitlab. Copy only, tests pinned. Tests 242 pass, tsc ok. Metrics 2026-12-18 (stale >5d, treated as unknown)."
       ],
       "metrics": {
         "visitors_7d": 10,

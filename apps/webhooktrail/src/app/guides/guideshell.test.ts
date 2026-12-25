@@ -134,3 +134,23 @@ describe("github signature guide try-it-now step", () => {
     expect(top).toContain("/tools/github-webhook-tester");
   });
 });
+
+describe("provider signature guides try-it-now step", () => {
+  const cases: [string, string, string][] = [
+    ["verify-stripe-webhook-signatures", "stripe-webhook-tester", "Stripe-Signature"],
+    ["verify-shopify-webhook-signatures", "shopify-webhook-tester", "X-Shopify-Hmac-Sha256"],
+    ["verify-slack-request-signatures", "slack-webhook-tester", "X-Slack-Signature"],
+    ["verify-twilio-request-signatures", "twilio-webhook-tester", "X-Twilio-Signature"],
+    ["verify-gitlab-webhook-secret-token", "gitlab-webhook-tester", "X-Gitlab-Token"],
+  ];
+  for (const [slug, tester, header] of cases) {
+    it(`${slug} has a try-it-now block`, () => {
+      const src = readFileSync(join(__dirname, slug, "page.tsx"), "utf8");
+      const top = src.slice(src.indexOf("Try it now"), src.indexOf("Try it now") + 900);
+      expect(top).toContain("/tools/request-bin");
+      expect(top).toContain(`/tools/${tester}`);
+      expect(top).toContain("/tools/replay-webhook");
+      expect(top).toContain(header);
+    });
+  }
+});
