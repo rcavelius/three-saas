@@ -46,6 +46,9 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
         lead={
           <>
             <div data-testid={providerTester ? "provider-cta" : "tool-cta"} className="mb-5 grid gap-2">
+              <p data-testid="no-account-line" className="font-mono text-[12px] leading-[18px] text-signal">
+                {paidOnly ? "Capture step: free, no account needed" : "Free, no account needed: create an endpoint now"}
+              </p>
               <CreateEndpointButton />
               <p className="text-[13px] leading-[20px] text-fg-dim">
                 {paidOnly

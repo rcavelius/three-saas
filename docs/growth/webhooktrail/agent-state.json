@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-05",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added /tools/intercom-webhook-tester, listed on /tools and the homepage provider row, tests pinned. Homepage first screen already has the no-account Create endpoint action with a line on what appears after one click, so no change there."
-      ],
-      "metrics": {
-        "visitors_7d": 6,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 1,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-05",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS (read-only audit, no code edited): /signup and /login first-screen copy. Findings: (1) /signup intro says 'Free to start, no card' and mentions claiming anonymous endpoints, but neither /signup nor /login links to the no-account Create endpoint path, so a visitor who is not ready to register hits a dead end; (2) /login has no intro line and no link back to /tools or the free endpoint; (3) confirm-email step ('Check your inbox') is a required gate before the app, which is clear but worth a one-line 'your capture URL works without an account' reassurance; (4) /login is noindex, /signup is indexed with a good description. Suggested for a future unit outside the auth form files: add a 'No account needed: create an endpoint' link in AuthShell. Metrics 2026-12-18 (stale >5d, treated as unknown). No code changed, tests not rerun."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: all /tools/<slug> pages (incl. /tools/send-test-webhook, /tools/request-bin) now open with a signal-coloured 'Free, no account needed: create an endpoint now' line directly above the Create endpoint button (replay page: 'Capture step: free, no account needed'). Copy only. Test pinned. Tests 237 pass, tsc ok. Metrics 2026-12-18 (stale >5d, treated as unknown)."
       ],
       "metrics": {
         "visitors_7d": 10,

@@ -618,4 +618,10 @@ describe("sample payloads on provider pages", () => {
     }
     expect(src("../app/tools/[slug]/page.tsx")).toContain("sample-payload");
   });
+  it("tool pages lead with a no-account line above the Create endpoint button", () => {
+    const page = src("../app/tools/[slug]/page.tsx");
+    expect(page).toContain('data-testid="no-account-line"');
+    expect(page.indexOf('data-testid="no-account-line"')).toBeLessThan(page.indexOf("<CreateEndpointButton />"));
+    expect(page).toContain("Free, no account needed: create an endpoint now");
+  });
 });
