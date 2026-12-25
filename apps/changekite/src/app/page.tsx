@@ -76,12 +76,11 @@ export default function HomePage() {
           <p className="mt-3 text-base font-extrabold">
             Next step: press Scan free. Your score and top {offer.freeIssues} fixes appear right below this box.
           </p>
-          <p className="mt-2 text-sm font-semibold">
-            Not ready to scan?{" "}
-            <Link href="/sample-report" className="font-bold underline underline-offset-4">
-              See a sample report
+          <p className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-semibold">
+            <span>Not ready to scan?</span>
+            <Link href="/sample-report" className="btn-secondary inline-flex">
+              See a sample report <span aria-hidden="true">→</span>
             </Link>
-            .
           </p>
           <p className="mt-2 text-sm font-semibold">
             A result shows your score, each issue by severity and how to fix it. Paid plans from {price(plans[0]!)}/month add scheduled re-scans (every {plans[0]!.limits.scanFrequencyHours} h on {plans[0]!.name}) and an email when something changes.
