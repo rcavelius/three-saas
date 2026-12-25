@@ -27,6 +27,8 @@ export interface ToolPage {
   howTo: string[];
   faq: { q: string; a: string }[];
   guide?: { href: string; label: string };
+  /** Neighbouring checkers on the same topic, linked under the guide line. */
+  also?: { href: string; label: string }[];
 }
 
 const L = FREE_LIMITS;
@@ -374,6 +376,10 @@ export const TOOLS: ToolPage[] = [
       { q: "Is this a full accessibility audit?", a: "No. It checks one thing, alt attributes on images, in the HTML your server sends." },
     ],
     guide: { href: "/tools/decorative-images-empty-alt-checker", label: "Unsure whether an image needs a description or alt=\"\"? Decorative images and alt text" },
+    also: [
+      { href: "/tools/lazy-loaded-images-alt-text-checker", label: "Lazy-loaded images (data-src) with no alt text" },
+      { href: "/tools/images-loaded-over-http-checker", label: "Images loaded over http:// on https pages" },
+    ],
   },
   {
     slug: "decorative-images-empty-alt-checker",
@@ -397,6 +403,10 @@ export const TOOLS: ToolPage[] = [
       { q: "Are lazy-loaded images checked?", a: "Images written with a data-src attribute are listed by that URL when they have no src. Images that scripts add after the page loads are not seen, because ChangeKite reads the HTML your server sends." },
     ],
     guide: { href: "/guides/images-missing-alt-text", label: "Read: images missing alt text, what it means and how to fix it" },
+    also: [
+      { href: "/tools/lazy-loaded-images-alt-text-checker", label: "Lazy-loaded images (data-src) with no alt text" },
+      { href: "/tools/image-alt-text-checker", label: "Image alt text checker: every <img> with no alt attribute" },
+    ],
   },
   {
     slug: "http-to-https-redirect-checker",
@@ -917,6 +927,9 @@ export const TOOLS: ToolPage[] = [
       { q: "Does it find images added by JavaScript?", a: "No. ChangeKite reads the HTML your server sends and does not run JavaScript, so images injected later by scripts are not seen." },
     ],
     guide: { href: "/tools/mixed-content-checker", label: "Also check for scripts and forms loaded over http://" },
+    also: [
+      { href: "/tools/image-alt-text-checker", label: "Image alt text checker: every <img> with no alt attribute" },
+    ],
   },
   {
     slug: "sitemap-size-limit-checker",
@@ -1009,6 +1022,10 @@ export const TOOLS: ToolPage[] = [
       { q: "Is alt=\"\" flagged?", a: "No. An empty alt is valid for decorative images, so only a missing alt attribute is reported, as a warning." },
     ],
     guide: { href: "/guides/images-missing-alt-text", label: "Read: images missing alt text, what it means and how to fix it" },
+    also: [
+      { href: "/tools/image-alt-text-checker", label: "Image alt text checker: every <img> with no alt attribute" },
+      { href: "/tools/decorative-images-empty-alt-checker", label: "Decorative images: describe it or use alt=\"\"" },
+    ],
   },
   {
     slug: "monitor-website-for-broken-links",

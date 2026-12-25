@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-05",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added /tools/robots-txt-sitemap-line-checker (claims pinned in tools.test.ts against checks/site.ts robots-no-sitemap; page cap raised 25->26). Homepage first-screen item skipped: homepage is outside the pages role's allowed scope this run and already has scan form + example in hero. metrics.json ~18h old."
-      ],
-      "metrics": {
-        "visitors_7d": 5,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-05",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "Scanner post-scan line (homepage + /tools/*): names the next step (fix issues, or see /pricing for the full report with price and pages from the offer catalog, and monitoring plans). Copy only; paywall untouched. Metrics stale (2026-12-18). Tests 169 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Image checkers (image-alt-text, decorative-images-empty-alt, lazy-loaded-images-alt-text, images-loaded-over-http) now link to each other via a new 'also' list rendered on /tools/<slug>; no new page since the image topic is already covered. Metrics stale (2026-12-18). Tests 170 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 7,

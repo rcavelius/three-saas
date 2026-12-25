@@ -500,3 +500,13 @@ describe("internal-links-that-redirect guide", () => {
     expect(TOOLS.find((t) => t.slug === "internal-links-redirect-checker")?.guide?.href).toBe("/guides/internal-links-that-redirect");
   });
 });
+
+describe("neighbouring image checkers link to each other", () => {
+  it("also-links point at existing tool pages", () => {
+    for (const slug of ["image-alt-text-checker", "decorative-images-empty-alt-checker", "lazy-loaded-images-alt-text-checker", "images-loaded-over-http-checker"]) {
+      const t = TOOLS.find((x) => x.slug === slug)!;
+      expect(t.also?.length).toBeGreaterThan(0);
+      for (const a of t.also!) expect(TOOLS.some((x) => `/tools/${x.slug}` === a.href && x.slug !== slug)).toBe(true);
+    }
+  });
+});

@@ -283,6 +283,17 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
               </Link>
             </p>
           )}
+          {t.also && (
+            <ul className="mt-4 grid gap-x-8 gap-y-2 sm:grid-cols-2">
+              {t.also.map((a) => (
+                <li key={a.href}>
+                  <Link href={a.href} className="text-accent underline underline-offset-4">
+                    {a.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          )}
         </section>
       </div>
     </>
