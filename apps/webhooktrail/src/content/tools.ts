@@ -25,6 +25,8 @@ export interface ToolPage {
   faq: { q: string; a: string }[];
   /** Optional abbreviated example of the provider's event body (shape from its public docs; placeholder values only). */
   samplePayload?: { caption: string; body: string };
+  /** Optional short "send your first test event" steps shown at the top of the page (copy and links only). */
+  firstSteps?: string[];
   /** Existing guides, help articles and docs sections that go deeper. */
   links: { href: string; label: string }[];
 }
@@ -356,6 +358,11 @@ export const TOOLS: ToolPage[] = [
       "Use a WebhookTrail URL as a PayPal webhook listener and inspect each event notification: the JSON body and the PayPal transmission headers, live.",
     intro:
       "PayPal sends webhook event notifications to your listener URL as HTTPS POSTs with a JSON body (per PayPal's public documentation). Use a WebhookTrail URL as the listener to see each event's headers and exact body before you write your handler.",
+    firstSteps: [
+      "Click Create endpoint above (free, no account needed) and copy the capture URL.",
+      "In the PayPal developer dashboard, add that URL as a webhook listener and subscribe to an event, for example a sandbox payment.",
+      "Trigger the event, then read its headers and JSON body in the inspector. No PayPal event handy? Use the no-account request bin first to see how a captured request looks.",
+    ],
     feature: "inspector",
     featureName: "Capture URL and live inspector",
     howTo: [
@@ -784,6 +791,11 @@ export const TOOLS: ToolPage[] = [
       "See what Paddle sends: set a WebhookTrail URL as a Paddle notification destination and read each subscription or transaction event's JSON body and headers.",
     intro:
       "Paddle can send webhook notifications to a destination URL as an HTTP POST with a JSON body when events such as subscription or transaction changes occur (per Paddle's public developer documentation). Use a WebhookTrail URL as the destination to see exactly what arrives before you write your handler.",
+    firstSteps: [
+      "Click Create endpoint above (free, no account needed) and copy the capture URL.",
+      "In your Paddle dashboard, add that URL as a notification destination and choose the events to send.",
+      "Trigger an event, then read its headers and JSON body in the inspector. Want to see a captured request first? Try the no-account request bin.",
+    ],
     feature: "inspector",
     featureName: "Capture URL and live inspector",
     howTo: [

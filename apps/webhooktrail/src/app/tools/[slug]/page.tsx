@@ -61,6 +61,19 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
                 </p>
               )}
             </div>
+            {t.firstSteps && (
+              <div data-testid="first-steps" className="mb-4 border border-line p-3">
+                <p className="font-mono text-[12px] leading-[18px] text-signal">Send your first test event</p>
+                <ol className="mt-2 grid list-decimal gap-1 pl-5 text-[13.5px] leading-[20px]">
+                  {t.firstSteps.map((x) => (
+                    <li key={x}>{x}</li>
+                  ))}
+                </ol>
+                <p className="mt-2 text-[13px] text-fg-dim">
+                  Just want to see a capture first? <Link href="/tools/request-bin" className="underline">Open the no-account request bin</Link>.
+                </p>
+              </div>
+            )}
             <p>{t.intro}</p>
             {paidOnly && (
               <div data-testid="replay-example" className="mt-4 border border-line p-3 font-mono text-[12px] leading-[18px]">

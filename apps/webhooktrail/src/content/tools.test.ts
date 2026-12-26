@@ -635,3 +635,17 @@ describe("sample payloads on provider pages", () => {
     expect(page).toContain("Free, no account needed: create an endpoint now");
   });
 });
+
+describe("first test event steps on PayPal and Paddle tester pages", () => {
+  it("show three steps ahead of the intro and link to the no-account request bin", () => {
+    for (const slug of ["paypal-webhook-tester", "paddle-webhook-tester"]) {
+      const t = TOOLS.find((x) => x.slug === slug)!;
+      expect(t.firstSteps).toHaveLength(3);
+      expect(t.firstSteps![0]).toMatch(/no account/);
+    }
+    const page = src("../app/tools/[slug]/page.tsx");
+    expect(page).toContain('data-testid="first-steps"');
+    expect(page).toContain('href="/tools/request-bin"');
+    expect(page.indexOf('data-testid="first-steps"')).toBeLessThan(page.indexOf("<p>{t.intro}</p>"));
+  });
+});
