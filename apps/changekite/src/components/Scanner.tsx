@@ -321,7 +321,11 @@ export function Scanner({
               <a href="/pricing" className="text-accent underline">
                 see pricing
               </a>{" "}
-              for the {offer.price} full report ({offer.pagesPerScan} pages per scan) and for monitoring plans from {offer.soloPrice}/month, which rescan on a schedule and email you when something changes.
+              for the {offer.price} full report ({offer.pagesPerScan} pages per scan) and for monitoring plans from {offer.soloPrice}/month, which rescan on a schedule and email you when something changes. Want to see a finished report first? Open the{" "}
+              <a href="/sample-report" className="text-accent underline">
+                sample report
+              </a>
+              .
             </p>
           )}
         </div>
