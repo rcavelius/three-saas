@@ -510,3 +510,13 @@ describe("neighbouring image checkers link to each other", () => {
     }
   });
 });
+
+describe("HTTPS and redirect checkers link to each other", () => {
+  it("also-links point at existing tool pages", () => {
+    for (const slug of ["http-to-https-redirect-checker", "redirect-chain-checker", "internal-links-redirect-checker", "hsts-header-checker"]) {
+      const t = TOOLS.find((x) => x.slug === slug)!;
+      expect(t.also?.length).toBeGreaterThan(0);
+      for (const a of t.also!) expect(TOOLS.some((x) => `/tools/${x.slug}` === a.href && x.slug !== slug)).toBe(true);
+    }
+  });
+});

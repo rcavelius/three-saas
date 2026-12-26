@@ -186,6 +186,10 @@ export const TOOLS: ToolPage[] = [
       { q: "How serious is it?", a: "Redirect chains and redirecting links are notices: the pages still load, they are just slower and easy to tidy up." },
     ],
     guide: { href: "/tools/internal-links-redirect-checker", label: "Focus on internal links that point at redirecting URLs" },
+    also: [
+      { href: "/tools/http-to-https-redirect-checker", label: "HTTP to HTTPS redirect checker: does http:// go to https://?" },
+      { href: "/tools/internal-links-redirect-checker", label: "Internal links whose target redirects" },
+    ],
   },
   {
     slug: "mixed-content-checker",
@@ -429,6 +433,11 @@ export const TOOLS: ToolPage[] = [
       { q: "How serious is a missing redirect?", a: "It is a warning. A site with no HTTPS at all is critical." },
       { q: "Does it check every http:// URL?", a: "No. It tests the homepage address. Redirect chains that need two or more hops and internal links whose target redirects are reported separately from the pages it crawls." },
     ],
+    also: [
+      { href: "/tools/redirect-chain-checker", label: "Redirect chains: pages that need two or more hops" },
+      { href: "/tools/internal-links-redirect-checker", label: "Internal links whose target redirects" },
+      { href: "/tools/hsts-header-checker", label: "HSTS header: keep browsers on https://" },
+    ],
   },
   {
     slug: "hsts-header-checker",
@@ -449,6 +458,10 @@ export const TOOLS: ToolPage[] = [
       { q: "What counts as too short?", a: "A max-age below 15,552,000 seconds (six months) is flagged as a notice. A missing header is a warning." },
       { q: "Which page is checked?", a: "The header is read on your homepage response." },
       { q: "Is it safe to turn on?", a: "Only once https works on every page and subdomain you serve, because browsers will refuse plain http for the whole max-age. That is why the report suggests it as a fix once https works everywhere." },
+    ],
+    also: [
+      { href: "/tools/http-to-https-redirect-checker", label: "HTTP to HTTPS redirect checker: does http:// go to https://?" },
+      { href: "/tools/mixed-content-checker", label: "Mixed content: scripts and images loaded over http://" },
     ],
   },
   {
@@ -835,6 +848,10 @@ export const TOOLS: ToolPage[] = [
       { q: "Is this the same as a redirect chain?", a: "No. A chain is a page that needs two or more redirects to load. This check is about links whose target redirects at all. Both are covered by the redirect chain checker." },
     ],
     guide: { href: "/guides/internal-links-that-redirect", label: "Guide: why internal links point at redirecting URLs" },
+    also: [
+      { href: "/tools/redirect-chain-checker", label: "Redirect chain checker: pages that need two or more hops" },
+      { href: "/tools/http-to-https-redirect-checker", label: "HTTP to HTTPS redirect checker: does http:// go to https://?" },
+    ],
   },
   {
     slug: "robots-txt-disallow-all-checker",

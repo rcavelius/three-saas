@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-06",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added /tools/missing-page-title-checker (claims pinned in tools.test.ts against checks/content.ts; page cap raised 26->27). Scan form already sits at the top of every tool page, so no copy change needed. metrics.json ~18h old."
-      ],
-      "metrics": {
-        "visitors_7d": 3,
-        "tool_users_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-06",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "Homepage: the sample report link next to the scan box is now a visible secondary button (copy and link only; pricing/paywall untouched). Metrics stale (2026-12-18). Tests 170 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "HTTP to HTTPS, redirect chain, internal links redirect and HSTS checkers now link to each other via 'also' lists on /tools/<slug>; no new page since the topic is covered. Metrics stale (2026-12-18). Tests 171 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 7,
