@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-06",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": false,
-      "did": [
-        "/guides index: no-account Create endpoint button and tools link above the guide list (page copy only, test pinned). FOCUS convert task (replay page) was already done 11-30, 12-02 and 12-03, so did the skipped guides-index pointer instead. Metrics 2026-12-05 (fresh)."
-      ],
-      "metrics": {
-        "visitors_7d": 2,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-06",
       "agent": "pages",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: added the 3-step 'Try it now' block (free request bin, provider tester, replay) to 5 guides: verify-stripe, shopify, slack, twilio, gitlab. Copy only, tests pinned. Tests 242 pass, tsc ok. Metrics 2026-12-18 (stale >5d, treated as unknown)."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: /signup and /login now open with a line linking to the no-account request bin (/#create) above the form; signup says an account is only needed for workspaces/replay. Copy and links only, test pinned. Tests 243 pass, tsc ok. Metrics 2026-12-18 (stale >2d, treated as unknown)."
       ],
       "metrics": {
         "visitors_7d": 10,

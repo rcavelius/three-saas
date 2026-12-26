@@ -484,6 +484,16 @@ describe("tool landing pages", () => {
     expect(page).toContain("No account needed: one click gives you a test URL right away, and every request sent to it shows up live on that page.");
   });
 
+  it("signup and login pages point to the no-account request bin first (home has #create)", () => {
+    expect(src("../app/page.tsx")).toContain('id="create"');
+    for (const [f, id] of [["../app/signup/page.tsx", "signup-no-account"], ["../app/login/page.tsx", "login-no-account"]] as [string, string][]) {
+      const page = src(f);
+      expect(page).toContain(`data-testid="${id}"`);
+      expect(page).toContain('href="/#create"');
+      expect(page.indexOf(id)).toBeLessThan(page.indexOf("Form />"));
+    }
+  });
+
   it("webhook-405-method-not-allowed page states the real accepted methods and is listed", async () => {
     const t = TOOLS.find((x) => x.slug === "webhook-405-method-not-allowed")!;
     expect(t).toBeTruthy();
