@@ -91,6 +91,18 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
     "clean-numbers-csv": ["convert-parentheses-negative-numbers-csv", "rename-columns-csv", "remove-duplicates-csv"],
     "rename-columns-csv": ["clean-numbers-csv", "reorder-columns-csv", "remove-duplicates-csv"],
   };
+  const USE_WHEN: Record<string, [string, string][]> = {
+    "clean-numbers-csv": [
+      ["convert-parentheses-negative-numbers-csv", "use this when your amounts show negatives as (45.00)."],
+      ["convert-european-numbers-csv", "use this when numbers look like 1.234,50 with a decimal comma."],
+      ["round-numbers-csv", "use this when you need a fixed number of decimals."],
+    ],
+    "rename-columns-csv": [
+      ["reorder-columns-csv", "use this when only the column order is wrong."],
+      ["clean-csv-headers", "use this when the header text just needs tidying (spaces, case)."],
+      ["csv-headers-to-snake-case", "use this when a database import wants snake_case names."],
+    ],
+  };
   const picked = (NEXT[t.slug] ?? []).flatMap((s) => { const x = TOOLS.find((y) => y.slug === s); return x ? [{ slug: x.slug, label: x.h1 }] : []; });
   const nextTools = picked.length ? picked : [1, 2, 3].flatMap((n) => { const x = TOOLS[(at + n) % TOOLS.length]; return x ? [{ slug: x.slug, label: x.h1 }] : []; });
   const others = TOOLS.filter((o) => o.slug !== t.slug);
@@ -130,6 +142,18 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
                 <li key={w}><FaqAnswer text={w.replace(/ (\/(?:tools|guides)\/[a-z0-9-]+)/g, " ($1)")} /></li>
               ))}
             </ol>
+          )}
+          {USE_WHEN[t.slug] && (
+            <ul className="mt-3 space-y-1 text-[15px] text-ink-2" data-testid="tool-use-when">
+              {USE_WHEN[t.slug]!.map(([s, note]) => {
+                const x = TOOLS.find((y) => y.slug === s);
+                return x ? (
+                  <li key={s}>
+                    <Link href={`/tools/${s}`} className="font-semibold underline underline-offset-2">{x.h1}</Link>: {note}
+                  </li>
+                ) : null;
+              })}
+            </ul>
           )}
         </section>
       )}

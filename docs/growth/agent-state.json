@@ -18,24 +18,6 @@
   "log": [
     {
       "date": "2026-12-06",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "New tool page /tools/excel-serial-numbers-to-dates-csv (Excel serial numbers like 45296 to dates; neighbour of fix-dates-csv) with bespoke sample and pinned test; linked from /tools, fix-dates-csv FAQ and the fix-excel-dates guide."
-      ],
-      "metrics": {
-        "visitors_7d": 6,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-06",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1088,6 +1070,24 @@
       "focus_followed": true,
       "did": [
         "Home hero: one line under the main button says what the free run covers (preview up to 50,000 rows, one download a day up to 1,000 rows) and what the $5 day pass adds (24 hours of Pro limits, no account), linking /pricing. Numbers read from the catalog; no pricing/billing code touched. Metrics stale (2026-12-18)."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "No new page (FOCUS: no new pages until a human reaches a tool page). /tools/clean-numbers-csv and /tools/rename-columns-csv now show three visible sibling tool links each with a one-line 'use this when...' note under the example walkthrough. Copy and links only. Metrics stale (2026-12-18)."
       ],
       "metrics": {
         "visitors_7d": 20,
