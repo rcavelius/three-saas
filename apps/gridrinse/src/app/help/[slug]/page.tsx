@@ -53,6 +53,19 @@ export default async function HelpArticlePage({ params }: Props) {
       <article className="card-pop max-w-[70ch] px-5 py-6 text-[17px] leading-relaxed sm:px-8 sm:py-8">
         <HelpMarkdown markdown={a.body} />
       </article>
+      <aside className="card-pop mt-8 max-w-[70ch] px-5 py-5 text-[17px] leading-relaxed sm:px-8">
+        <p className="font-extrabold">See it on a file, free and with no account</p>
+        <p className="mt-1">
+          <Link href="/how-it-works?sample=1" className="text-accent underline">
+            Try a sample file
+          </Link>{" "}
+          to watch the cleaning steps change real rows before you download, or pick a one-task page from the{" "}
+          <Link href="/tools" className="text-accent underline">
+            free tools
+          </Link>
+          . Your files stay in your browser.
+        </p>
+      </aside>
       <p className="mt-10 text-[17px] font-medium">
         Still stuck?{" "}
         <Link href="/support" className="text-accent underline">

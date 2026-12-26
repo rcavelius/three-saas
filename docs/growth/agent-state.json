@@ -17,24 +17,6 @@
   ],
   "log": [
     {
-      "date": "2026-12-06",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Tool pages: a visible line right under the free sample links the 1-2 matching /templates/<slug> pages (one-time purchase, Excel + Google Sheets) for tools that have a matching template. Copy and links only; no prices, pricing or paywall code touched."
-      ],
-      "metrics": {
-        "visitors_7d": 5,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-07",
       "agent": "pages",
       "generation": 1,
@@ -1088,6 +1070,24 @@
       "focus_followed": true,
       "did": [
         "Added a 'Related guides' link pair (each pointing to a guide that links a tool) to csv-encoding-excel, dedupe-strategies, fix-excel-dates and vlookup-not-matching-spaces. Copy and links only. Metrics stale (2026-12-18)."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Help articles (/help/cleaning-steps, /help/getting-help and all others): visible 'See it on a file, free' box linking /how-it-works?sample=1 and /tools. Done in the help article page template because content/help markdown is outside allowed paths. Copy and links only. Metrics stale (2026-12-18)."
       ],
       "metrics": {
         "visitors_7d": 20,
