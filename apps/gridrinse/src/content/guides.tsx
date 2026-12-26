@@ -283,6 +283,15 @@ export const GUIDES: Guide[] = [
           Your original file is never changed; you download a new copy. If you build reports from the cleaned data, the{" "}
           <Link href="/templates">spreadsheet templates</Link> give you a ready layout to paste it into.
         </p>
+        <h2>Related guides</h2>
+        <ul>
+          <li>
+            <Link href="/guides/leading-zeros-disappear-csv">Leading zeros that disappear</Link>: another reason keys fail to match.
+          </li>
+          <li>
+            <Link href="/guides/dedupe-strategies">Removing duplicates without losing rows</Link>: repeated keys also make lookups return the wrong row.
+          </li>
+        </ul>
         <p>
           <Link href="/">Open the cleaner</Link>
         </p>
@@ -356,6 +365,15 @@ export const GUIDES: Guide[] = [
           <li>Check the warning count: values that could not be read are listed and left unchanged.</li>
           <li>Download as XLSX if the file will be opened in Excel.</li>
         </ol>
+        <h2>Related guides</h2>
+        <ul>
+          <li>
+            <Link href="/guides/excel-date-shows-number-45296">Why a date shows as 45296</Link>: the same problem seen from the Excel side.
+          </li>
+          <li>
+            <Link href="/guides/remove-time-from-date-column-csv">Removing the time from a date column</Link>: for dates that carry a stray time.
+          </li>
+        </ul>
         <p>
           <Link href="/">Open the cleaner</Link>
         </p>
@@ -541,6 +559,15 @@ export const GUIDES: Guide[] = [
           GridRinse lists every removed row in the <em>Removed rows</em> tab with its original row number and the step that removed it. Glance through it before
           downloading; if something there should stay, change the key columns or switch the step off.
         </p>
+        <h2>Related guides</h2>
+        <ul>
+          <li>
+            <Link href="/guides/clean-contacts-export-for-import">Cleaning a contacts export for import</Link>: deduping by email is the usual first step before an import.
+          </li>
+          <li>
+            <Link href="/guides/merge-csv-files">Merging CSV files</Link>: duplicates often appear right after files are combined.
+          </li>
+        </ul>
         <p>
           <Link href="/">Open the cleaner</Link>
         </p>
@@ -885,6 +912,15 @@ export const GUIDES: Guide[] = [
           <Link href="/tools/convert-european-numbers-csv">convert European numbers in a CSV</Link>) and{" "}
           <Link href="/guides/round-long-decimals-csv-export">rounding long decimals to 2 places</Link>.
         </p>
+        <h2>Related guides</h2>
+        <ul>
+          <li>
+            <Link href="/guides/leading-zeros-disappear-csv">IDs and zip codes that lose their leading zeros</Link>: a CSV opened in Excel is also where leading zeros vanish.
+          </li>
+          <li>
+            <Link href="/guides/blank-rows-in-exports">Blank rows in exports</Link>: empty lines often arrive in the same files.
+          </li>
+        </ul>
         <p>
           <Link href="/#start">Open the cleaner and drop your file</Link>: free, no account, never uploaded.
         </p>
