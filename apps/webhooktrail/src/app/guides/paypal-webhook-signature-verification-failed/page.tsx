@@ -69,6 +69,9 @@ export default function Page() {
         and the raw body, or <Link href="/tools/send-test-webhook">create a test URL and send a test webhook</Link> to it yourself.
       </p>
       <p>
+        More on what a capture URL can and cannot do for PayPal: <Link href="/tools/paypal-webhook-tester">the PayPal webhook tester</Link>.
+      </p>
+      <p>
         Related: <Link href="/guides/webhook-signature-mismatch-raw-body">webhook signature mismatch and the raw body</Link>,{" "}
         <Link href="/guides">all guides</Link> and <Link href="/tools">all webhook tools</Link>.
       </p>

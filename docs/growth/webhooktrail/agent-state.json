@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-12-06",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Every guide now links two /tools pages before its first h2: added provider tester + send-test-webhook (or replay/retries) lead lines to the Stripe, GitHub, Slack, Twilio, SendGrid and retries-with-replay guides; test pinned across all guides. Metrics 2026-12-05 (fresh)."
-      ],
-      "metrics": {
-        "visitors_7d": 2,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-07",
       "agent": "convert",
       "generation": 1,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: /tools/paypal-webhook-tester and /tools/paddle-webhook-tester now open with a 3-step 'Send your first test event' list (free, no account; link to the no-account request bin); test pinned. Metrics stale (2026-12-18), numbers unknown/last known."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Per FOCUS: added end-of-guide links to the provider tester page on the PayPal, Stripe no-signatures-found and WooCommerce guides (the only provider guides lacking one); test pins it. Metrics 2026-12-18 (STALE, 8 days old)."
       ],
       "metrics": {
         "visitors_7d": 10,

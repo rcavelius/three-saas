@@ -154,3 +154,17 @@ describe("provider signature guides try-it-now step", () => {
     });
   }
 });
+
+describe("provider guides end with a link to their tester page", () => {
+  const cases: [string, string][] = [
+    ["paypal-webhook-signature-verification-failed", "paypal"],
+    ["stripe-no-signatures-found-matching-expected-signature", "stripe"],
+    ["verify-woocommerce-webhook-signatures", "woocommerce"],
+  ];
+  for (const [slug, p] of cases) {
+    it(`${slug} links /tools/${p}-webhook-tester in its last section`, () => {
+      const src = readFileSync(join(__dirname, slug, "page.tsx"), "utf8");
+      expect(src.slice(-900)).toContain(`/tools/${p}-webhook-tester`);
+    });
+  }
+});

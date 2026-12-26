@@ -66,6 +66,10 @@ export default function Page() {
         </li>
         <li>Log the length of the body your handler sees and compare it with the captured request. A different length means a middleware changed it.</li>
       </ol>
+      <p>
+        Related: <Link href="/tools/stripe-webhook-tester">the Stripe webhook tester</Link> (what it can and cannot do),{" "}
+        <Link href="/guides/verify-stripe-webhook-signatures">verify Stripe webhook signatures</Link> and <Link href="/guides">all guides</Link>.
+      </p>
     </GuideShell>
   );
 }
