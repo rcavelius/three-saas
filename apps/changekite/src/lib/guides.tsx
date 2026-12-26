@@ -276,6 +276,12 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
+          <strong>Free scan, no account:</strong> the <Link href="/#scan">free scan</Link> checks your sitemap, and the{" "}
+          <Link href="/tools/sitemap-urls-redirect-or-404-checker">sitemap URLs redirect or 404 checker</Link> and{" "}
+          <Link href="/tools/sitemap-wrong-host-checker">sitemap wrong host checker</Link> cover the two most common problems. See a finished
+          report in the <Link href="/sample-report">sample report</Link>.
+        </p>
+        <p>
           A sitemap is a list of the URLs you want search engines to index. It works best when every entry is a final address that answers
           200. Entries that redirect, were deleted or sit on another host make the file less useful: crawlers spend requests on them and have less
           reason to trust the rest of the list.
@@ -397,6 +403,12 @@ export const GUIDES: Guide[] = [
     ],
     body: (
       <>
+        <p>
+          <strong>Free scan, no account:</strong> the <Link href="/#scan">free scan</Link> lists redirect chains with every hop, and the{" "}
+          <Link href="/tools/redirect-chain-checker">redirect chain checker</Link> and{" "}
+          <Link href="/tools/internal-links-redirect-checker">internal links that redirect checker</Link> explain what it looks for. See a
+          finished report in the <Link href="/sample-report">sample report</Link>.
+        </p>
         <p>
           A redirect chain is a URL that sends the browser to a second URL, which sends it on to a third, before the page finally loads. Typical
           causes are stacked rules: <code>http://</code> to <code>https://</code>, then to <code>www</code>, then to a renamed page. One redirect is

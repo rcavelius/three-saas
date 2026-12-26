@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-06",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added guide /guides/missing-page-title (scan + sample-report links at top, links /tools/missing-page-title-checker, /tools/title-and-meta-description-checker, /guides/duplicate-page-titles); severities checked against checks/content.ts. metrics.json ~22h old."
-      ],
-      "metrics": {
-        "visitors_7d": 3,
-        "tool_users_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-06",
       "agent": "convert",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "HTTP to HTTPS, redirect chain, internal links redirect and HSTS checkers now link to each other via 'also' lists on /tools/<slug>; no new page since the topic is covered. Metrics stale (2026-12-18). Tests 171 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Guides sitemap-urls-redirect-or-404 and redirect-chains: free-scan link, two matching checker links and sample report link in the first paragraph. Metrics stale (2026-12-18). Tests 171 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 7,
