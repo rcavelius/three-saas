@@ -2,7 +2,7 @@
   "name": "Traffic boss",
   "born": "2026-11-23",
   "rulebook": "docs/growth/BOSS.md",
-  "last_run": "2026-12-25T14:10:00Z",
+  "last_run": "2026-12-26T14:05:00Z",
   "log": [
     {
       "date": "2026-11-23",
@@ -1069,6 +1069,37 @@
         "webhooktrail": "last 2026-12-18: accepted (53 URLs), stale"
       },
       "note": "metrics and site-check stale since 2026-12-18; live checkout smoke crashed 2026-12-24"
+    },
+    {
+      "date": "2026-12-26",
+      "run": "14:05 UTC",
+      "visitors_24h": {
+        "gridrinse": 2,
+        "changekite": 1,
+        "webhooktrail": 1
+      },
+      "visits_7d": {
+        "gridrinse": 36,
+        "changekite": 7,
+        "webhooktrail": 10
+      },
+      "paid": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "focus": {
+        "gridrinse": "cross-link tool pages and guides",
+        "changekite": "guide landings to checkers; sample report next step",
+        "webhooktrail": "provider tester first-test steps; mobile check"
+      },
+      "fixed": [],
+      "indexnow": {
+        "gridrinse": "last 2026-12-18: accepted (70 URLs), stale",
+        "changekite": "last 2026-12-18: accepted (56 URLs), stale",
+        "webhooktrail": "last 2026-12-18: accepted (53 URLs), stale"
+      },
+      "note": "metrics and site-check stale since 2026-12-18 (8 days); live checkout smoke crashed 2026-12-24/25"
     }
   ],
   "money_log": [
@@ -1839,6 +1870,30 @@
         "gridrinse": "landing pages one-click to tool + guide try-it links (prev: sample-file one-click)",
         "changekite": "more Google-facing entry points + sample report link (prev: scan-before-read, free vs paid line)",
         "webhooktrail": "no-account endpoint first on Google-landing pages + try-it on more guides (prev: guide try-it step, endpoint-created line)"
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "making_money": {
+        "gridrinse": false,
+        "changekite": false,
+        "webhooktrail": false
+      },
+      "sales_24h": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "revenue_7d": 0,
+      "leak": {
+        "gridrinse": "stale (2026-12-18): 0 tool users",
+        "changekite": "stale: 1 scan, 0 pricing views",
+        "webhooktrail": "stale: 0 tool users"
+      },
+      "tactic": {
+        "gridrinse": "cross-links between tool pages/guides/help (prev: landing pages one-click)",
+        "changekite": "guide landings to checkers (prev: more entry points + sample link)",
+        "webhooktrail": "provider tester first-test steps (prev: no-account endpoint first)"
       }
     }
   ]

@@ -1,56 +1,55 @@
-# Daily traffic report — 2026-12-25 (generated 14:10 UTC by the traffic boss)
+# CHECKOUT BROKEN / STALE: live smoke check failed (app: all, flow: live smoke, step: script crashed, no result; see https://github.com/rcavelius/three-saas/actions/runs/51799816514) at 2026-12-25T14:49Z. Test-mode run is 2026-12-21 (ok, 5 days old).
 
-**CHECKOUT BROKEN / STALE: checkout-health.json has ok=false. The daily live smoke (2026-12-24T14:57Z) failed: "no result (script crashed; see the workflow run)", so live checkout is unverified. Weekly test-mode run (2026-12-21) passed all 7 flows.**
-**DATA STALE: all three metrics.json files and site-check results are from 2026-12-18 (about 7 days old). The Growth metrics workflow appears not to have refreshed them since. Everything below is "last known".**
+# Daily traffic report — 2026-12-26 (generated 14:05 UTC by the traffic boss)
 
-## ARE WE MAKING MONEY? NO
-- GridRinse: NO. Sales 24 h 0 / 7 d 0; pass revenue 30 d $0; MRR $0; 0 sales ever (last known 2026-12-18).
-- ChangeKite: NO. Sales 24 h 0 / 7 d 0; pass revenue 30 d $0; MRR $0; 0 sales ever.
-- WebhookTrail: NO. Sales 24 h 0 / 7 d 0; pass revenue 30 d $0; MRR $0; 0 sales ever.
-- Total last 7 days: $0.
-Why not: GridRinse, visitors do not try the tool (0 tool users in 7 d). ChangeKite, 1 scan in 7 d and 0 pricing views. WebhookTrail, 0 tool users in 7 d, no endpoint created (1 pass checkout start in 30 d). Also unknown: live checkout health (smoke crashed).
-Today's money move: GridRinse, tool link/sample button visible on landing pages; ChangeKite, widen Google-facing entry points and sample report link; WebhookTrail, no-account endpoint as first action.
+## ARE WE MAKING MONEY? NO (data stale, last known 2026-12-18)
+- GridRinse: NO. Sales 24 h 0 / 7 d 0; pass revenue 30 d $0; MRR $0.
+- ChangeKite: NO. Sales 24 h 0 / 7 d 0; pass revenue 30 d $0; MRR $0.
+- WebhookTrail: NO. Sales 24 h 0 / 7 d 0; pass revenue 30 d $0; MRR $0.
+- Total in the last 7 days: $0 (last known; live Stripe mode, 0 sales ever on all three).
+
+Why not: GridRinse: 0 tool users (visitors do not try the tool). ChangeKite: 1 scan, 1 paywall view, 0 pricing views. WebhookTrail: 0 tool users, no endpoint created. Also CHECKOUT: the live smoke check crashed, so we cannot confirm checkout works today.
+Today's money move: GridRinse cross-links between tool pages and guides; ChangeKite Google guide landings to checkers; WebhookTrail provider tester pages with a first-test step list.
 
 ## Summary
-Last known visitors (2026-12-18 data): 24 h 2 / 1 / 1 (GridRinse / ChangeKite / WebhookTrail) = 4; 7 d 20 / 7 / 10 = 37. Revenue $0. Biggest problems: the metrics pipeline and live checkout smoke are not producing fresh results, and almost nobody tries a tool. Samples are too small to conclude anything.
+All three metrics files and all site-check files are stale (generated 2026-12-18T18:13Z, 8 days old): the Growth metrics workflow has not refreshed them since. Numbers below are last known, not today's. Last known visitors: 24 h 2 / 1 / 1 (GridRinse / ChangeKite / WebhookTrail); 7 d 20 / 7 / 10. Revenue $0. Biggest problem: no fresh data, plus the live checkout smoke test crashed on 2026-12-25. Owner action: check the Growth metrics and checkout-e2e workflow runs in GitHub Actions.
 
 ## GridRinse
-- Visitors: 24 h 2 (visits 2) · 7 d 20 · 30 d 77; bots 68.4% of pageviews (7 d); mobile 5%
+- Visitors (last known 2026-12-18): 24 h 2 (visits 2) · 7 d 20 · 30 d unknown; bots 68.4% of pageviews; mobile 5%
 - Where they came from (7 d): (direct or hidden) 35 visits, aocr.org 1; countries CN 7, US 5, HK 3, SG 2; utm: none tagged
-- Where they landed (7 d): / 5, /tools/rename-columns-csv 2, /tools/clean-numbers-csv 2, many pages 1 each; /guides/blank-rows-in-exports came from aocr.org
-- What they did (7 d): tool users 0, runs 0, pricing views 0, signups 0, accounts 0, checkout starts 0. 30 d: 5 tool users, 6 runs, 8 pricing views
-- Funnel: 20 visitors, 0 tool users, 0 pricing views: the first screen is not getting people to try the tool (sample too small to conclude)
+- Where they landed (7 d): / 5, /tools/clean-numbers-csv 2, /tools/rename-columns-csv 2, one each on several guides (blank-rows-in-exports from aocr.org)
+- What they did (7 d): 0 tool users, 0 runs, 0 pricing views, 0 signup starts, 0 new accounts, 0 checkout starts
+- Funnel: 20 visitors → 0 tool users; the biggest drop is the first step (sample too small to conclude)
 - Revenue: active paid 0, MRR $0, subscriptions ever 0, pass sales 0 / 0 / 0, pass revenue $0
-- Crew shipped since last report: pages 2026-12-24 nothing new (no new page rule); guides 2026-12-24 nothing new; convert 2026-12-24 phone-width check, no change needed
-- Technical SEO: site-check 2026-12-18 (stale): sitemap 70 URLs all 200, 0 broken links, 0 page faults. Nothing fixed.
+- Crew shipped since last report: pages 2026-12-25 audit of most-landed pages (1 unit); guides verified five landed guides (0 units); convert added a hero line on free run vs pass (1 unit)
+- Technical SEO: site-check stale (2026-12-18: 70 sitemap URLs, no faults); nothing fixed
 
 ## ChangeKite
-- Visitors: 24 h 1 (visits 1) · 7 d 7 · 30 d 40; bots 8.3%; mobile 28.6%
+- Visitors (last known 2026-12-18): 24 h 1 (visits 1) · 7 d 7 · 30 d unknown; bots 8.3%; mobile 28.6%
 - Where they came from (7 d): (direct or hidden) 5, google.com 2; countries GB 2, US 2, AT, DE, KE 1 each; utm: none tagged
-- Where they landed (7 d): / 5, /guides/images-missing-alt-text 1 (google.com), a support ticket page 1
-- What they did (7 d): tool users 1, runs 1, paywall shown 1, pricing views 0, signups 0, accounts 0, checkout starts 0
-- Funnel: 7 visitors, 1 scan, 1 paywall view, 0 pricing views: biggest drop is after the paywall (sample too small)
+- Where they landed (7 d): / 5, /guides/images-missing-alt-text 1 (google.com), one support ticket page
+- What they did (7 d): 1 tool user / 1 run, 1 paywall shown, 0 pricing views, 0 signups, 0 checkout starts
+- Funnel: 7 visitors → 1 tool user → 0 pricing views; sample too small to conclude
 - Revenue: active paid 0, MRR $0, subscriptions ever 0, pass sales 0 / 0 / 0, pass revenue $0
-- Crew shipped since last report: pages 2026-12-24 free-vs-paid line on /tools/*; guides 2026-12-24 free-scan link in first paragraph of images-alt guide; convert 2026-12-24 post-scan next-step line
-- Technical SEO: site-check 2026-12-18 (stale): sitemap 56 URLs all 200, 0 broken links, 0 page faults. Nothing fixed.
+- Crew shipped: pages cross-linked the image checkers; guides added free-scan links to two guides; convert made the sample report link a visible button (all 2026-12-25)
+- Technical SEO: site-check stale (2026-12-18: 56 URLs, no faults); nothing fixed
 
 ## WebhookTrail
-- Visitors: 24 h 1 (visits 1) · 7 d 10 · 30 d 35; bots 86.3%; mobile 20%
-- Where they came from (7 d): (direct or hidden) 7, google.com 2, duckduckgo.com 1; countries US 2, NL 2, 6 others 1 each; utm: none tagged
-- Where they landed (7 d): / 3, /tools/request-bin 1 (google.com), /tools/send-test-webhook 1 (google.com), /tools/paypal-webhook-tester 1 (duckduckgo.com), others 1 each
-- What they did (7 d): tool users 0, runs 0, pricing views 0, signups 0, accounts 0, checkout starts 0. 30 d: 1 tool user, 1 paywall shown, 1 pass checkout start
-- Funnel: 10 visitors, 0 tool users: search visitors land on tester pages but no one creates an endpoint (sample too small)
+- Visitors (last known 2026-12-18): 24 h 1 (visits 1) · 7 d 10 · 30 d unknown; bots 86.3%; mobile 20%
+- Where they came from (7 d): (direct or hidden) 7, google.com 2, duckduckgo.com 1; countries US 2, NL 2, others 1 each; utm: none tagged
+- Where they landed (7 d): / 3, and one each on /tools/request-bin (google), /tools/send-test-webhook (google), /tools/paypal-webhook-tester (duckduckgo), a guide, /login, /signup, a pricing anchor
+- What they did (7 d): 0 tool users, 0 pricing views, 0 signups, 0 checkout starts
+- Funnel: 10 visitors → 0 tool users; sample too small to conclude
 - Revenue: active paid 0, MRR $0, subscriptions ever 0, pass sales 0 / 0 / 0, pass revenue $0
-- Crew shipped since last report: pages 2026-12-24 Try-it-now block on GitHub signature guide; guides 2026-12-24 request-bin FAQ; convert 2026-12-25 read-only /signup and /login copy audit (found no link to the no-account request bin)
-- Technical SEO: site-check 2026-12-18 (stale): sitemap 53 URLs all 200, 0 broken links, 0 page faults. Nothing fixed.
+- Crew shipped: pages added a no-account banner to tool pages; guides added a try-it block to 5 guides (2026-12-25); convert put a no-account request bin line on /signup and /login (2026-12-26)
+- Technical SEO: site-check stale (2026-12-18: 53 URLs, no faults); nothing fixed
 
-## IndexNow (last result, 2026-12-18, stale)
+## IndexNow (last result, 2026-12-18, stale; no new submission since)
 - gridrinse.com: 70 URLs, HTTP 200 accepted
 - changekite.com: 56 URLs, HTTP 200 accepted
 - webhooktrail.com: 53 URLs, HTTP 200 accepted
-No newer IndexNow lines exist; the daily workflow has not run since 2026-12-18.
 
 ## Today's focus
-- GridRinse: tool link or sample button visible on landing pages; guides open with a try-it link.
-- ChangeKite: widen Google-facing entry points; sample report link by the scan box.
-- WebhookTrail: no-account endpoint as first action on Google-landing tool pages; try-it block on more guides.
+- GridRinse: cross-link tool pages and guides so landers reach a tool.
+- ChangeKite: guide landings lead to checkers; sample report next step.
+- WebhookTrail: provider tester pages get a first-test step list; mobile check of request-bin.
