@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-07",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added guide /guides/missing-meta-description (scan + sample-report links at top, links /tools/missing-meta-description-checker, /tools/title-and-meta-description-checker, /guides/meta-description-warnings, /guides/missing-page-title); severities checked against checks/content.ts. metrics.json ~22h old."
-      ],
-      "metrics": {
-        "visitors_7d": 3,
-        "tool_users_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-07",
       "agent": "convert",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "Homepage 'Pick your problem' now links 'Images missing alt text' to /tools/image-alt-text-checker (the topic Google sends visitors to). Verified every /tools page already renders the scan form above the fold and /tools lists all checkers. No new page: no topic with traffic left uncovered. Metrics stale (2026-12-18). Tests 171 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "17 guides whose opening paragraph had no checker link now name their matching /tools/ checker (and the free scan where missing) in the first paragraph. images-missing-alt-text already did. Copy and links only. Metrics stale (2026-12-18). Tests 171 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 7,

@@ -72,6 +72,8 @@ export const GUIDES: Guide[] = [
         <p>
           When the certificate expires, browsers show a full-page security warning instead of your site. Most visitors leave, and API clients
           simply fail. Nothing on your server needs to break for this to happen: the date passes and the warning starts.
+        
+          Free checker, no account needed: <Link href="/tools/ssl-certificate-checker">SSL certificate checker</Link> or <Link href="/#scan">scan your whole site free</Link>.
         </p>
         <p>
           <strong>Free scan, no account:</strong> the <Link href="/tools/ssl-certificate-checker">SSL certificate checker</Link> shows how many days
@@ -131,6 +133,8 @@ export const GUIDES: Guide[] = [
         <p>
           Check your own site free, no account needed: the <Link href="/#scan">free scan</Link> reads your robots.txt and reports what it blocks, or look
           at the <Link href="/sample-report">sample report</Link> first.
+        
+          Free checker, no account needed: <Link href="/tools/robots-txt-checker">robots.txt checker</Link>.
         </p>
         <p>
           <code>robots.txt</code> tells crawlers which paths they may fetch. Two lines are enough to shut every search engine out of the whole site:
@@ -230,6 +234,8 @@ export const GUIDES: Guide[] = [
         <p>
           Scan your own site free, no account needed: the <Link href="/#scan">free scan</Link> checks the canonical tag on each page it crawls, or see the{" "}
           <Link href="/sample-report">sample report</Link> first.
+        
+          Free checker, no account needed: <Link href="/tools/canonical-tag-checker">canonical tag checker</Link>.
         </p>
         <p>
           A canonical tag, <code>&lt;link rel=&quot;canonical&quot; href=&quot;&hellip;&quot;&gt;</code> in the <code>&lt;head&gt;</code>, tells search
@@ -322,6 +328,8 @@ export const GUIDES: Guide[] = [
       <>
         <p>
           Start with the <Link href="/#scan">free scan</Link> (no account needed) or look at the <Link href="/sample-report">sample report</Link> first.
+        
+          Free checker, no account needed: <Link href="/tools/duplicate-page-titles-checker">duplicate page titles checker</Link>.
         </p>
         <p>
           The <code>&lt;title&gt;</code> of a page is the clickable headline in search results and the label on the browser tab. When two or more
@@ -367,6 +375,8 @@ export const GUIDES: Guide[] = [
         <p>
           The meta description is the short summary a search engine may show under your page title. It is not a ranking switch, but a clear one gives
           searchers a reason to click. Scans report five kinds of problem with it.
+        
+          Free checker, no account needed: <Link href="/tools/title-and-meta-description-checker">title and meta description checker</Link> or <Link href="/#scan">scan your whole site free</Link>.
         </p>
         <h2>What each warning means</h2>
         <ul>
@@ -530,6 +540,8 @@ export const GUIDES: Guide[] = [
         <p>
           A link that leads visitors to a <strong>403 Forbidden</strong> or <strong>401 Unauthorized</strong> page is not the same as a 404. The
           page exists, but the server refuses to show it. That is correct for an admin area and a bug for a public product page.
+        
+          Free checker, no account needed: <Link href="/tools/internal-links-403-forbidden-checker">403 links checker</Link> or <Link href="/#scan">scan your whole site free</Link>.
         </p>
         <h2>What a scan reports</h2>
         <ul>
@@ -574,6 +586,8 @@ export const GUIDES: Guide[] = [
         <p>
           Links to other sites rot without any change on your side. A partner lets a domain expire, a blog moves, or a certificate lapses and
           your visitors land on a browser warning.
+        
+          Free checker, no account needed: <Link href="/tools/external-links-dead-domain-checker">dead external links checker</Link> or <Link href="/#scan">scan your whole site free</Link>.
         </p>
         <h2>What a scan reports</h2>
         <ul>
@@ -624,6 +638,8 @@ export const GUIDES: Guide[] = [
           www.example.com and example.com are different hosts, and so are http:// and https:// addresses. A sitemap should list URLs on the same
           host it is served from. After a migration the generator often still writes the old one, so every entry points somewhere your site now
           redirects.
+        
+          Free checker, no account needed: <Link href="/tools/sitemap-wrong-host-checker">sitemap host checker</Link> or <Link href="/#scan">scan your whole site free</Link>.
         </p>
         <h2>What ChangeKite reports</h2>
         <p>
@@ -661,6 +677,8 @@ export const GUIDES: Guide[] = [
         <p>
           A ChangeKite report can include a notice such as &ldquo;3 linked URLs were not crawled because robots.txt disallows them&rdquo;. It is
           a notice, not an error: blocking some paths is often deliberate, so ChangeKite only reports it and lists up to five example URLs.
+        
+          Free checker, no account needed: <Link href="/tools/pages-blocked-by-robots-txt-checker">pages blocked by robots.txt checker</Link> or <Link href="/#scan">scan your whole site free</Link>.
         </p>
         <h2>What ChangeKite does</h2>
         <p>
@@ -705,6 +723,8 @@ export const GUIDES: Guide[] = [
           Start with the <Link href="/sample-report">sample report</Link> to see how notices look. A ChangeKite report can include the notice
           &ldquo;robots.txt does not reference a sitemap&rdquo;. It is a notice, not an error: nothing is broken, but your robots.txt could
           tell crawlers where the sitemap is and does not.
+        
+          Free checker, no account needed: <Link href="/tools/robots-txt-sitemap-line-checker">robots.txt sitemap line checker</Link> or <Link href="/#scan">scan your whole site free</Link>.
         </p>
         <h2>What ChangeKite does</h2>
         <p>
@@ -746,6 +766,8 @@ export const GUIDES: Guide[] = [
         <p>
           Start with the <Link href="/#scan">free scan</Link> (no account needed) or look at the <Link href="/sample-report">sample report</Link> first.
           A ChangeKite report can say a page has no &lt;title&gt; element, an empty one, or more than one.
+        
+          Free checker, no account needed: <Link href="/tools/missing-page-title-checker">missing page title checker</Link>.
         </p>
         <h2>How serious is it?</h2>
         <p>
@@ -784,6 +806,8 @@ export const GUIDES: Guide[] = [
         <p>
           Start with the <Link href="/#scan">free scan</Link> (no account needed) or look at the <Link href="/sample-report">sample report</Link> first.
           A ChangeKite report can say a page has no meta description, an empty one, or more than one.
+        
+          Free checker, no account needed: <Link href="/tools/missing-meta-description-checker">missing meta description checker</Link>.
         </p>
         <h2>How serious is it?</h2>
         <p>
@@ -822,6 +846,8 @@ export const GUIDES: Guide[] = [
         <p>
           Start with the <Link href="/#scan">free scan</Link> (no account needed) or look at the <Link href="/sample-report">sample report</Link> first.
           A ChangeKite report can warn that a page &ldquo;is noindex but also canonicalises to another URL&rdquo;.
+        
+          Free checker, no account needed: <Link href="/tools/noindex-canonical-conflict-checker">noindex and canonical conflict checker</Link>.
         </p>
         <h2>Why it is a problem</h2>
         <p>
@@ -866,6 +892,8 @@ export const GUIDES: Guide[] = [
         <p>
           Start with the <Link href="/#scan">free scan</Link> (no account needed) or look at the <Link href="/sample-report">sample report</Link> first.
           A ChangeKite report can say &ldquo;robots.txt returns a server error&rdquo; followed by a status code such as 500 or 503.
+        
+          Free checker, no account needed: <Link href="/tools/robots-txt-server-error-checker">robots.txt server error checker</Link>.
         </p>
         <h2>Why it is critical</h2>
         <p>
@@ -908,6 +936,8 @@ export const GUIDES: Guide[] = [
         <p>
           Start with the <Link href="/#scan">free scan</Link> (no account needed) or look at the <Link href="/sample-report">sample report</Link> first.
           A ChangeKite report can say that some links &ldquo;point to private, local or non-standard addresses&rdquo;.
+        
+          Free checker, no account needed: <Link href="/tools/links-to-localhost-checker">links-to-localhost checker</Link>.
         </p>
         <h2>Why it happens</h2>
         <p>
@@ -950,6 +980,8 @@ export const GUIDES: Guide[] = [
         <p>
           Start with the <Link href="/#scan">free scan</Link> (no account needed) or look at the <Link href="/sample-report">sample report</Link> first.
           A ChangeKite report can say that a page has &ldquo;image/media resources loaded over http://&rdquo;.
+        
+          Free checker, no account needed: <Link href="/tools/images-loaded-over-http-checker">images loaded over HTTP checker</Link>.
         </p>
         <h2>Why one image matters</h2>
         <p>
@@ -1000,6 +1032,8 @@ export const GUIDES: Guide[] = [
         <p>
           Start with the <Link href="/#scan">free scan</Link> (no account needed) or look at the <Link href="/sample-report">sample report</Link> first.
           A ChangeKite report can say that some &ldquo;internal link targets redirect&rdquo;.
+        
+          Free checker, no account needed: <Link href="/tools/internal-links-redirect-checker">internal links redirect checker</Link>.
         </p>
         <h2>Why it happens</h2>
         <p>
