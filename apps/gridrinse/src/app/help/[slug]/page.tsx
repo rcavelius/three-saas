@@ -50,6 +50,12 @@ export default async function HelpArticlePage({ params }: Props) {
         <p className="mt-2 text-[15px]">Updated {a.updated_on}</p>
       </PageHero>
       <div className="mx-auto max-w-[900px] px-4 py-10 sm:px-8 sm:py-14">
+      <div className="card-pop mb-8 flex max-w-[70ch] flex-col items-start gap-3 bg-mint-soft p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
+        <p className="text-[18px] font-extrabold">Want to see it on real rows? Free, no account, nothing uploaded.</p>
+        <Link href="/how-it-works?sample=1" className="btn-pop shrink-0">
+          Try a sample file
+        </Link>
+      </div>
       <article className="card-pop max-w-[70ch] px-5 py-6 text-[17px] leading-relaxed sm:px-8 sm:py-8">
         <HelpMarkdown markdown={a.body} />
       </article>

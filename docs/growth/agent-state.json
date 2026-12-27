@@ -17,24 +17,6 @@
   ],
   "log": [
     {
-      "date": "2026-12-07",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Tool pages with no matching template (18 of them) had no next step under the free sample; added a line linking /templates (one-time purchase, Excel + Google Sheets) and /tools. Tool pages with a matching template were already fine. Copy and links only; no pricing/paywall code touched."
-      ],
-      "metrics": {
-        "visitors_7d": 5,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-08",
       "agent": "pages",
       "generation": 1,
@@ -1088,6 +1070,24 @@
       "focus_followed": true,
       "did": [
         "Every guide page now opens with a prominent 'No file handy? Try the sample first' card with a button to its matching /tools/ page (which has a one-click sample), above the article body. Page template only; no new pages."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Help articles (/help/cleaning-steps, /help/getting-help and the rest): the 'Try a sample file' prompt is now a mint button card above the article instead of a text link below it (link to /how-it-works?sample=1 verified to autoload the sample). No pricing/billing files touched. Metrics stale (2026-12-18)."
       ],
       "metrics": {
         "visitors_7d": 20,
