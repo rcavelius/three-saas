@@ -1,15 +1,15 @@
-# ChangeKite focus — 2026-12-26
-Data: metrics generated_at 2026-12-18T18:13Z (STALE, 8 days old; last known); visitors 7 d 7; visits 7 d 7; paid 0.
+# ChangeKite focus — 2026-12-27
+Data: metrics generated_at 2026-12-18T18:13Z (STALE, 9 days old; last known); visitors 7 d 7; visits 7 d 7; paid 0.
 
 ## Diagnosis
-Last known (2026-12-18, stale): 7 visitors in 7 d, 1 scan, paywall shown once, 0 pricing views; google.com 2 visits (one to /guides/images-missing-alt-text). Metrics and site-check are stale, so no new conclusions. Money focus: scan to paywall to pricing. Sample report button and free-scan links in guides shipped yesterday; today's tactic differs: make Google guide landings lead to the checker pages.
+Last known: Google sent 2 of 7 visits (7 d), including one to /guides/images-missing-alt-text; 1 scan, 1 paywall_shown, 0 pricing views. Metrics and site-check have not refreshed since 2026-12-18 (the Growth metrics workflow fails at its Collect step with a database quota error), so no new conclusions. Money focus: the leak is visitors who do not try the tool; tactic differs from yesterday.
 
 ## pages
-- Where existing checkers overlap in intent, add links between them (e.g. HTTPS / redirect checkers to each other); only add a new long-tail page if no existing page covers the topic.
+- Keep the image-checker pages linked from the homepage and /tools index; check each has a visible 'scan your page free' button above the fold.
 ## guides
-- On two guides not yet touched, put the free-scan link in the first paragraph and link two matching checkers.
+- On the guide Google lands on (images-missing-alt-text) and its sibling guides: first paragraph links the matching checker and the free scan.
 ## convert
-- On the checker pages, make sure the line after a scan names the next step and links to /sample-report; copy and links only. Do not edit pricing or paywall components.
+- Check the free-scan result footer wording and the sample report link at phone width (29% mobile). No pricing, paywall or billing files.
 
 ## Don't
-- Don't draw conclusions from stale data. Don't touch pricing, paywall or billing.
+- No new pages on topics with 0 visits in 30 d. Don't touch pricing, paywall or billing.

@@ -1,15 +1,15 @@
-# GridRinse focus — 2026-12-26
-Data: metrics generated_at 2026-12-18T18:13Z (STALE, 8 days old; last known); visitors 7 d 20; visits 7 d 36; paid 0.
+# GridRinse focus — 2026-12-27
+Data: metrics generated_at 2026-12-18T18:13Z (STALE, 9 days old; last known); visitors 7 d 20; visits 7 d 36; paid 0.
 
 ## Diagnosis
-Last known (2026-12-18, stale): 20 visitors in 7 d, 68.4% of pageviews are bots, 0 tool users in 7 d, 35 of 36 visits (direct or hidden), one referral (aocr.org) to a guide. Metrics and site-check have not refreshed since 2026-12-18, so no new conclusions. Money focus: visitors do not try the tool. One-click landing links and guide try-it links shipped yesterday; today's tactic differs: cross-link the tool pages so a visitor who lands on one finds the right one.
+Last known: 35 of 36 visits (direct or hidden), one referral (aocr.org) to /guides/blank-rows-in-exports, 68.4% bots, 0 tool users in 7 d (30 d: 5 tool users, 8 pricing views, 0 checkout starts). Metrics and site-check have not refreshed since 2026-12-18 (the Growth metrics workflow fails at its Collect step with a database quota error), so no new conclusions. Money focus: the leak is visitors who do not try the tool; tactic differs from yesterday.
 
 ## pages
-- Make sure /tools/rename-columns-csv and /tools/clean-numbers-csv (landed, 2 visits each) each link to 2–3 sibling tool pages with a one-line "use this when..." note; copy and links only.
+- On /tools/* pages that had landings (clean-numbers-csv, rename-columns-csv, remove-duplicates-csv) make sure the first screen offers the sample file in one click; copy and links only.
 ## guides
-- On the guides that had landings (csv-encoding-excel, dedupe-strategies, fix-excel-dates, vlookup-not-matching-spaces) add a "related guides" link pair so a reader can reach a second guide that also points to a tool.
+- On /guides/blank-rows-in-exports and the other landed guides, put a try-it link to the matching tool above the fold.
 ## convert
-- Check the /help pages (cleaning-steps, getting-help) that had landings: add a visible link to the tool and sample from each; copy and links only. No pricing, paywall or billing files.
+- /help/cleaning-steps and /help/getting-help: check the tool and sample links work and are visible at phone width. No pricing, paywall or billing files.
 
 ## Don't
 - No new pages until a human reaches a tool page. Don't celebrate bot traffic. Don't touch pricing, paywall or billing.
