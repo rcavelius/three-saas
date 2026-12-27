@@ -316,17 +316,19 @@ export function Scanner({
             />
           </div>
           {!state.locked && (
-            <p className="no-print mt-4 text-sm text-muted">
-              This free scan reads up to {offer.freePages} pages and lists up to {offer.freeIssues} issues in full. It runs once. Next step: fix the issues above, or{" "}
-              <a href="/pricing" className="text-accent underline">
-                see pricing
-              </a>{" "}
-              for the {offer.price} full report ({offer.pagesPerScan} pages per scan) and for monitoring plans from {offer.soloPrice}/month, which rescan on a schedule and email you when something changes. Want to see a finished report first? Open the{" "}
-              <a href="/sample-report" className="text-accent underline">
-                sample report
-              </a>
-              .
-            </p>
+            <div className="no-print mt-4 space-y-3 text-sm text-muted">
+              <p>
+                This free scan reads up to {offer.freePages} pages and lists up to {offer.freeIssues} issues in full. It runs once. Next step: fix the issues above, or get the {offer.price} full report ({offer.pagesPerScan} pages per scan) or a monitoring plan from {offer.soloPrice}/month, which rescans on a schedule and emails you when something changes.
+              </p>
+              <div className="flex flex-wrap gap-2">
+                <a href="/pricing" className="btn-secondary !min-h-11 !px-4 text-sm">
+                  See pricing
+                </a>
+                <a href="/sample-report" className="btn-secondary !min-h-11 !px-4 text-sm">
+                  Open the sample report
+                </a>
+              </div>
+            </div>
           )}
         </div>
       )}

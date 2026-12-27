@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-12-07",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 0,
-      "focus_followed": true,
-      "did": [
-        "Reviewed /sample-report per FOCUS: headline, example report, then a yellow 'Check your own website' tile with free-scan copy and a full-width-capable 'Scan my site for free' button to /#scan; single-column max-w-3xl layout works at phone width. Already fine, shipped nothing. metrics.json ~22h old."
-      ],
-      "metrics": {
-        "visitors_7d": 3,
-        "tool_users_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-08",
       "agent": "pages",
       "generation": 1,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "17 guides whose opening paragraph had no checker link now name their matching /tools/ checker (and the free scan where missing) in the first paragraph. images-missing-alt-text already did. Copy and links only. Metrics stale (2026-12-18). Tests 171 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Free-scan result footer (Scanner, all /tools pages and homepage) restructured for phone width: short lead paragraph, then two 44px-tall buttons 'See pricing' and 'Open the sample report'. Copy/layout only, no billing files. Metrics stale (2026-12-18). Tests 171 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 7,
