@@ -18,24 +18,6 @@
   "log": [
     {
       "date": "2026-12-07",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added a 'Try it on your file' line with two /tools/ links before the first heading to the 7 guides that had none: currency-and-number-formats, merge-csv-files, merge-excel-sheets-different-columns, batch-clean-exports, csv-cleanup-checklist, clean-shopify-orders-export, browser-privacy. All guides now lead with tool links (FOCUS guides item 1)."
-      ],
-      "metrics": {
-        "visitors_7d": 5,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-07",
       "agent": "convert",
       "generation": 1,
       "sales": 0,
@@ -1088,6 +1070,24 @@
       "focus_followed": true,
       "did": [
         "Tool pages (/tools/*): 'Clean the sample now' is now a visible mint button in the first-screen box instead of an underlined link (styling only, one click loads the sample). No new pages, per FOCUS. Metrics stale (2026-12-18)."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Every guide page now opens with a prominent 'No file handy? Try the sample first' card with a button to its matching /tools/ page (which has a one-click sample), above the article body. Page template only; no new pages."
       ],
       "metrics": {
         "visitors_7d": 20,

@@ -4,7 +4,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
-import { GUIDES, getGuide } from "@/content/guides";
+import { GUIDES, getGuide, guideToolSlug } from "@/content/guides";
+import { getTool } from "@/content/tools";
 import { templatesForGuide } from "@/content/templates";
 import { TemplateStrip } from "@/components/templates/TemplateStrip";
 import { appUrl } from "@/lib/site";
@@ -25,6 +26,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   const { slug } = await params;
   const guide = getGuide(slug);
   if (!guide) notFound();
+  const tool = getTool(guideToolSlug(guide) ?? "");
   return (
     <article>
       <PageHero
@@ -39,6 +41,14 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         {guide.summary}
       </PageHero>
       <div className="mx-auto max-w-[900px] px-4 py-10 sm:px-8 sm:py-14">
+        {tool && (
+          <div className="card-pop mb-8 flex flex-col items-start gap-3 bg-mint-soft p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
+            <p className="text-[18px] font-extrabold">No file handy? Try the sample first: free, no account, nothing uploaded.</p>
+            <Link href={`/tools/${tool.slug}`} className="btn-pop">
+              Try it: {tool.h1}
+            </Link>
+          </div>
+        )}
         <div className="prose-doc card-pop px-5 py-4 text-[17px] sm:px-8 sm:py-6">{guide.body}</div>
         <div className="card-pop mt-10 flex flex-col items-start gap-4 bg-mint-soft p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
           <p className="text-[19px] font-extrabold">Fix it in your own file, free, in your browser.</p>
