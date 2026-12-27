@@ -142,6 +142,8 @@ describe("provider signature guides try-it-now step", () => {
     ["verify-slack-request-signatures", "slack-webhook-tester", "X-Slack-Signature"],
     ["verify-twilio-request-signatures", "twilio-webhook-tester", "X-Twilio-Signature"],
     ["verify-gitlab-webhook-secret-token", "gitlab-webhook-tester", "X-Gitlab-Token"],
+    ["verify-bitbucket-webhook-signatures", "bitbucket-webhook-tester", "X-Hub-Signature"],
+    ["verify-sendgrid-event-webhook-signatures", "sendgrid-webhook-tester", "X-Twilio-Email-Event-Webhook-Signature"],
   ];
   for (const [slug, tester, header] of cases) {
     it(`${slug} has a try-it-now block`, () => {

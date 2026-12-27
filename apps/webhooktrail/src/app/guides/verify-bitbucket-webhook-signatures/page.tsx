@@ -29,6 +29,18 @@ export default function Page() {
         webhook, requests carry an <code>X-Hub-Signature</code> header with an HMAC-SHA256 of the request body, written as{" "}
         <code>sha256=</code> followed by hex digits.
       </p>
+      <h2>Try it now: capture a real Bitbucket request</h2>
+      <ol>
+        <li>
+          <Link href="/tools/request-bin">Create a test URL (a request bin)</Link>. It is free and needs no signup. Or start from the{" "}
+          <Link href="/tools/bitbucket-webhook-tester">Bitbucket webhook tester</Link>.
+        </li>
+        <li>Paste that URL as the webhook URL in your Bitbucket settings and trigger an event.</li>
+        <li>
+          Open the request in the inspector to see the <code>X-Hub-Signature</code> header and the raw body, then{" "}
+          <Link href="/tools/replay-webhook">replay the captured request</Link> to your own staging server.
+        </li>
+      </ol>
       <h2>Steps</h2>
       <ol>
         {STEPS.map((s) => (
