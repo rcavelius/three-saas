@@ -18,24 +18,6 @@
   "log": [
     {
       "date": "2026-12-07",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "New tool page /tools/convert-dates-to-dd-mm-yyyy-dot-csv (dates to DD.MM.YYYY, German/European dotted format; different intent from the serial-numbers page) with bespoke sample and pinned test; linked from /tools (auto-listed) and the fix-dates-csv FAQ. FOCUS item 2 (homepage/tools first-action copy) not done this run."
-      ],
-      "metrics": {
-        "visitors_7d": 5,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-07",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1088,6 +1070,24 @@
       "focus_followed": true,
       "did": [
         "Help articles (/help/cleaning-steps, /help/getting-help and all others): visible 'See it on a file, free' box linking /how-it-works?sample=1 and /tools. Done in the help article page template because content/help markdown is outside allowed paths. Copy and links only. Metrics stale (2026-12-18)."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Tool pages (/tools/*): 'Clean the sample now' is now a visible mint button in the first-screen box instead of an underlined link (styling only, one click loads the sample). No new pages, per FOCUS. Metrics stale (2026-12-18)."
       ],
       "metrics": {
         "visitors_7d": 20,

@@ -22,7 +22,7 @@ export function ToolSampleBox({ files, xlsxName, chooseLabel = "Choose CSV or Ex
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
           <button
             type="button"
-            className={link}
+            className="lift inline-block rounded-full border-[3px] border-ink bg-mint px-4 py-2 text-[16px] font-extrabold shadow-[3px_3px_0_#0a0a0a]"
             onClick={() => {
               window.dispatchEvent(new Event(CLEANER_EVENTS.sample));
               document.getElementById("start")?.scrollIntoView({ behavior: "smooth", block: "start" });
