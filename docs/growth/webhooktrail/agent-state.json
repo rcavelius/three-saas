@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-07",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "New /tools/postmark-webhook-tester provider page (listed on /tools and the homepage provider row; tests pin it). FOCUS item 2 (homepage captured-request explainer) already present from an earlier run, no change. Metrics 2026-12-06 (fresh)."
-      ],
-      "metrics": {
-        "visitors_7d": 2,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-07",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "Phone-width check of /tools/request-bin per FOCUS (390x844): Create endpoint button at y~315, fully above the fold, no horizontal overflow. No fault found, no code change. Metrics generated 2026-12-18 are stale (>2 days), numbers unknown/last-known."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Checked FOCUS item on /tools/request-bin, /tools/send-test-webhook, /tools/paypal-webhook-tester: they share one template where the no-account Create endpoint button is already the first element of the lead (above first-steps, sample and intro); no change needed, no new pages per FOCUS. Tests 247 pass, tsc clean. Metrics stale (2026-12-18), numbers last-known."
       ],
       "metrics": {
         "visitors_7d": 10,
