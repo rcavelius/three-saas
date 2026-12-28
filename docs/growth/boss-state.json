@@ -2,7 +2,7 @@
   "name": "Traffic boss",
   "born": "2026-11-23",
   "rulebook": "docs/growth/BOSS.md",
-  "last_run": "2026-12-27T14:10:00Z",
+  "last_run": "2026-12-28T14:10:00Z",
   "log": [
     {
       "date": "2026-11-23",
@@ -1131,6 +1131,37 @@
         "webhooktrail": "last 2026-12-18: accepted, stale"
       },
       "note": "metrics and site-check stale since 2026-12-18 (9 days). Growth metrics workflow fails daily at Collect: database error 'account or project has exceeded the quota'. Live checkout smoke crashed 2026-12-26."
+    },
+    {
+      "date": "2026-12-28",
+      "run": "14:10 UTC",
+      "visitors_24h": {
+        "gridrinse": 2,
+        "changekite": 1,
+        "webhooktrail": 1
+      },
+      "visits_7d": {
+        "gridrinse": 36,
+        "changekite": 7,
+        "webhooktrail": 10
+      },
+      "paid": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "focus": {
+        "gridrinse": "stale data: long-tail neighbours of repeat-landing tools; guides end with two tool links (prev: guide/help landings to tool + sample)",
+        "changekite": "stale data: homepage to one free scan; long-tail checkers near alt-text topic (prev: Google guide landings to checker)",
+        "webhooktrail": "stale data: provider pages next to search-landed tools; curl snippet in guides (prev: no-account endpoint first)"
+      },
+      "fixed": [],
+      "indexnow": {
+        "gridrinse": "last 2026-12-18: accepted, stale",
+        "changekite": "last 2026-12-18: accepted, stale",
+        "webhooktrail": "last 2026-12-18: accepted, stale"
+      },
+      "note": "metrics and site-check stale since 2026-12-18 (10 days). Live checkout smoke ok=false 2026-12-27 (script crashed); test-mode run 2026-12-21 stale."
     }
   ],
   "money_log": [
@@ -1949,6 +1980,30 @@
         "gridrinse": "guide/help landings to tool + sample (prev: cross-links)",
         "changekite": "Google guide landings to matching checker + free scan (prev: guide landings to checkers)",
         "webhooktrail": "no-account endpoint first on search landings (prev: provider tester first-test steps)"
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "making_money": {
+        "gridrinse": false,
+        "changekite": false,
+        "webhooktrail": false
+      },
+      "sales_24h": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "revenue_7d": 0,
+      "leak": {
+        "gridrinse": "stale (2026-12-18): 0 tool users in 7d",
+        "changekite": "stale: 1 scan, 0 pricing views in 7d",
+        "webhooktrail": "stale: 0 tool users in 7d"
+      },
+      "tactic": {
+        "gridrinse": "long-tail neighbours of repeat-landing tools (prev: guide/help landings to tool + sample)",
+        "changekite": "homepage to one free scan + long-tail checkers (prev: Google guide landings to checker)",
+        "webhooktrail": "provider pages next to search-landed tools (prev: no-account endpoint first)"
       }
     }
   ]
