@@ -18,24 +18,6 @@
   "log": [
     {
       "date": "2026-12-08",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "New landing page /tools/convert-dates-to-mm-dd-yyyy-csv (ISO/English dates to US MM/DD/YYYY) with engine-pinned test; linked from /tools/fix-dates-csv FAQ."
-      ],
-      "metrics": {
-        "visitors_7d": 4,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-08",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1088,6 +1070,24 @@
       "focus_followed": true,
       "did": [
         "Help articles (/help/cleaning-steps, /help/getting-help and the rest): the 'Try a sample file' prompt is now a mint button card above the article instead of a text link below it (link to /how-it-works?sample=1 verified to autoload the sample). No pricing/billing files touched. Metrics stale (2026-12-18)."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New landing pages /tools/remove-currency-symbols-csv (neighbour of clean-numbers-csv) and /tools/prepare-csv-for-import-template (neighbour of rename-columns-csv), examples computed by the engine and pinned in tests; linked from both originals' FAQs. Pages use the shared first-screen sample button. Metrics stale (2026-12-18)."
       ],
       "metrics": {
         "visitors_7d": 20,
