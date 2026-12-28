@@ -17,24 +17,6 @@
   ],
   "log": [
     {
-      "date": "2026-12-08",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Every /tools/<slug> page (incl. /tools/fix-dates-csv) now shows a 'What you get' line under the cleaner: free preview/sample, free download limits and the day pass, with a /pricing link; numbers read from the catalog. Copy only; no pricing/paywall code touched."
-      ],
-      "metrics": {
-        "visitors_7d": 4,
-        "tool_users_7d": 1,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-09",
       "agent": "pages",
       "generation": 1,
@@ -1095,6 +1077,25 @@
         "pricing_views_7d": 0,
         "checkout_starts_7d": 0,
         "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Guides ('Run it on your own file' card) and help articles now state what the paid pass adds after the sample: free limits, the day pass (size, rows, files at once, unlimited downloads for 24h, no subscription) and Pro saved workflows, with a /pricing link. New PaidPassNote component reads every number from the billing catalog; copy and links only, no pricing/paywall code touched. Test added."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0,
+        "note": "metrics stale (2026-12-18)"
       }
     }
   ]

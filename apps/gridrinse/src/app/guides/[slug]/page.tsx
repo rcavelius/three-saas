@@ -9,6 +9,7 @@ import { getTool } from "@/content/tools";
 import { templatesForGuide } from "@/content/templates";
 import { TemplateStrip } from "@/components/templates/TemplateStrip";
 import { appUrl } from "@/lib/site";
+import { PaidPassNote } from "@/components/PaidPassNote";
 
 export function generateStaticParams() {
   return GUIDES.map((g) => ({ slug: g.slug }));
@@ -67,6 +68,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
                 </li>
               ))}
             </ul>
+            <PaidPassNote className="mt-4" />
           </div>
         )}
         <div className="card-pop mt-10 flex flex-col items-start gap-4 bg-mint-soft p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">

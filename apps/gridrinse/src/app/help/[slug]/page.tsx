@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
+import { PaidPassNote } from "@/components/PaidPassNote";
 import { PageHero } from "@/components/PageHero";
 import { notFound } from "next/navigation";
 import { HelpMarkdown } from "@repo/support/ui";
@@ -71,6 +72,7 @@ export default async function HelpArticlePage({ params }: Props) {
           </Link>
           . Your files stay in your browser.
         </p>
+        <PaidPassNote className="mt-3" />
       </aside>
       <p className="mt-10 text-[17px] font-medium">
         Still stuck?{" "}
