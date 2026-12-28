@@ -32,6 +32,16 @@ export default function SampleReportPage() {
         </ul>
         <p className="mt-4"><Link href="/pricing" className="font-bold underline">See pricing and plans</Link></p>
       </section>
+      <section className="my-6" aria-labelledby="one-check">
+        <h2 id="one-check" className="display text-3xl">Only need one check?</h2>
+        <p className="mt-3">
+          Each free checker runs the same scan and starts with the problem you are chasing:{" "}
+          <Link href="/tools/broken-link-checker" className="font-bold underline">broken links</Link>,{" "}
+          <Link href="/tools/mixed-content-checker" className="font-bold underline">mixed content</Link>,{" "}
+          <Link href="/tools/canonical-tag-checker" className="font-bold underline">canonical tags</Link> or{" "}
+          <Link href="/tools/image-alt-text-checker" className="font-bold underline">image alt text</Link>.
+        </p>
+      </section>
       <section className="tile bg-yellow px-6 py-7" aria-labelledby="check-your-site">
         <h2 id="check-your-site" className="display text-3xl">Check your own website</h2>
         <p className="my-4">
