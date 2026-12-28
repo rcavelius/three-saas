@@ -1205,6 +1205,26 @@ export function guideToolSlug(g: Guide): string | undefined {
   return walk(g.body);
 }
 
+/** Distinct /tools/ slugs a guide links to, in order of appearance. */
+export function guideToolSlugs(g: Guide): string[] {
+  const out: string[] = [];
+  const walk = (n: ReactNode): void => {
+    if (Array.isArray(n)) {
+      n.forEach(walk);
+      return;
+    }
+    if (!isValidElement(n)) return;
+    const props = n.props as { href?: unknown; children?: ReactNode };
+    if (typeof props.href === "string" && props.href.startsWith("/tools/")) {
+      const s = props.href.slice("/tools/".length).split(/[?#]/)[0] ?? "";
+      if (!out.includes(s)) out.push(s);
+    }
+    walk(props.children);
+  };
+  walk(g.body);
+  return out;
+}
+
 export function getGuide(slug: string): Guide | undefined {
   return GUIDES.find((g) => g.slug === slug);
 }

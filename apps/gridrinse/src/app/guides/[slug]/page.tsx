@@ -4,7 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
-import { GUIDES, getGuide, guideToolSlug } from "@/content/guides";
+import { GUIDES, getGuide, guideToolSlug, guideToolSlugs } from "@/content/guides";
 import { getTool } from "@/content/tools";
 import { templatesForGuide } from "@/content/templates";
 import { TemplateStrip } from "@/components/templates/TemplateStrip";
@@ -27,6 +27,10 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   const guide = getGuide(slug);
   if (!guide) notFound();
   const tool = getTool(guideToolSlug(guide) ?? "");
+  const endTools = guideToolSlugs(guide)
+    .map((s) => getTool(s))
+    .filter((t): t is NonNullable<typeof t> => !!t)
+    .slice(0, 2);
   return (
     <article>
       <PageHero
@@ -50,6 +54,21 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           </div>
         )}
         <div className="prose-doc card-pop px-5 py-4 text-[17px] sm:px-8 sm:py-6">{guide.body}</div>
+        {endTools.length > 0 && (
+          <div className="card-pop mt-10 bg-white p-5 sm:p-6">
+            <p className="text-[19px] font-extrabold">Run it on your own file</p>
+            <p className="mt-1 text-[16px]">Free, in your browser, nothing uploaded. You see every change before you download.</p>
+            <ul className="mt-3 flex flex-col gap-2">
+              {endTools.map((t) => (
+                <li key={t.slug}>
+                  <Link href={`/tools/${t.slug}`} className="font-bold underline">
+                    {t.h1}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
         <div className="card-pop mt-10 flex flex-col items-start gap-4 bg-mint-soft p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
           <p className="text-[19px] font-extrabold">Fix it in your own file, free, in your browser.</p>
           <Link href="/#start" className="btn-pop">
