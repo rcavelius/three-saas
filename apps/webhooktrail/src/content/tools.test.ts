@@ -649,3 +649,14 @@ describe("first test event steps on PayPal and Paddle tester pages", () => {
     expect(page.indexOf('data-testid="first-steps"')).toBeLessThan(page.indexOf("<p>{t.intro}</p>"));
   });
 });
+
+describe("free plan coverage is stated before the pricing links", () => {
+  it("tool pages and /pricing show freePlanFacts next to the pricing pitch", async () => {
+    const fs = await import("node:fs");
+    const tool = fs.readFileSync(new URL("../app/tools/[slug]/page.tsx", import.meta.url), "utf8");
+    expect(tool).toContain("free-covers");
+    expect(tool).toContain("freePlanFacts");
+    const pricing = fs.readFileSync(new URL("../app/pricing/page.tsx", import.meta.url), "utf8");
+    expect(pricing).toContain("freePlanFacts");
+  });
+});

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CheckoutButton } from "@/components/account/BillingActions";
 import { JsonLd } from "@/components/JsonLd";
+import { freePlanFacts } from "@/content/tools";
 import { PassBuyButton } from "@/components/pass/PassPaywall";
 import { passLimits, passOffer, weekPass } from "@/lib/pass";
 import { CATALOG, formatBytesShort, formatCount, limitsFromPlan, priceLabel } from "@/lib/plans";
@@ -120,7 +121,7 @@ export default async function PricingPage() {
         <div className="g-x flex flex-col justify-center gap-4 p-4 md:p-6">
           <p className="max-w-[46ch] text-[17px] leading-[27px] md:text-[20px] md:leading-[31px]">Start free. Pay for history, teams and replay.</p>
           <p className="g-read max-w-[60ch] text-[15px] leading-6 text-fg-muted">
-            Free works without an account. One integration to debug this week? The {offer.name} is one {offer.price} payment, no subscription.
+            Free works without an account: {freePlanFacts.replace(/^The Free plan needs no account: /, "")} One integration to debug this week? The {offer.name} is one {offer.price} payment, no subscription.
           </p>
         </div>
         <div className="g-x-r theme-console relative hidden items-center justify-center bg-black py-6 md:flex">

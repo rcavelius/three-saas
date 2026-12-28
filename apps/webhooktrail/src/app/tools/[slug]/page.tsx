@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { CreateEndpointButton } from "@/components/CreateEndpointButton";
 import { PassBuyButton } from "@/components/pass/PassPaywall";
 import { JsonLd } from "@/components/JsonLd";
-import { TOOLS, getTool, passAddsNote, replayFromPrice, replayPassNote, replayPlanNames } from "@/content/tools";
+import { TOOLS, freePlanFacts, getTool, passAddsNote, replayFromPrice, replayPassNote, replayPlanNames } from "@/content/tools";
 import { CATALOG } from "@/lib/plans";
 import { PageHead } from "@/components/grid/PageHead";
 
@@ -170,6 +170,11 @@ content-type: application/json
               </>
             )}
           </div>
+          {!paidOnly && (
+            <p data-testid="free-covers" className="mt-3 text-[13px] leading-[20px] text-fg-muted">
+              What free covers before you pay for anything: {freePlanFacts.replace(/^The Free plan needs no account: /, "")}
+            </p>
+          )}
           {paidOnly && (
             <div className="mt-4 grid gap-3">
               <p className="text-[13px] text-fg-muted">
