@@ -225,6 +225,7 @@ export const TOOLS: ToolPage[] = [
       { q: "Does it handle European formats like 1.234,50?", a: "Yes. Open the step and turn on the decimal comma option; it is not guessed silently. See the page on converting European numbers (/tools/convert-european-numbers-csv)." },
       { q: "Can I fix the number of decimals?", a: "Yes, the step can round to a fixed number of decimal places. See the page on rounding numbers (/tools/round-numbers-csv)." },
       { q: "How are negatives like (45.00) or 120.00- handled?", a: "Both become a normal negative number. See the page on converting negative numbers (/tools/convert-parentheses-negative-numbers-csv)." },
+      { q: "Do I only need to remove the $, € or £ sign?", a: "Then see the page on removing currency symbols (/tools/remove-currency-symbols-csv)." },
       { q: "What about percentages like 12.5%?", a: "The same step can drop the % sign or turn 12.5% into 0.125. See the page on converting percentages (/tools/convert-percentages-to-numbers-csv)." },
     ],
     guide: { href: "/guides/currency-and-number-formats", label: "Guide: currency and number formats" },
@@ -476,6 +477,7 @@ export const TOOLS: ToolPage[] = [
       { q: "What happens to columns I don't list when reordering?", a: "They follow the listed columns in their current order. Nothing is removed; use \"Drop columns\" for that." },
       { q: "Is my data changed?", a: "No. Only the header names and the column order change; the cells stay as they are." },
       { q: "Do I need snake_case names for a database?", a: "Then see the page on converting column names to snake_case (/tools/csv-headers-to-snake-case)." },
+      { q: "Do I also need to drop columns to match an import template?", a: "Then see the page on matching a CSV to an import template (/tools/prepare-csv-for-import-template)." },
       { q: "Do I only need to change the order?", a: "Then see the page on moving columns to the front (/tools/reorder-columns-csv). To tidy header text, see the page on cleaning headers (/tools/clean-csv-headers)." },
     ],
   },
@@ -1079,6 +1081,62 @@ export const TOOLS: ToolPage[] = [
       { q: "Can I use another placeholder, like a dash or TBD?", a: "Yes. Add it to the pattern with a bar, for example #?N/A|NULL|NaN|TBD. For a single placeholder just type it and switch on whole cell. See the page on find and replace (/tools/find-replace-csv)." },
       { q: "Can I fill the blanks with 0 instead?", a: "Yes, type 0 in Replace instead of leaving it empty." },
       { q: "Does it also remove empty rows?", a: "Add \"Remove blank rows\" afterwards to drop rows where every cell is now empty (/tools/remove-blank-rows-csv)." },
+    ],
+  },
+  {
+    slug: "remove-currency-symbols-csv",
+    title: "Remove currency symbols ($, €, £) from a CSV or Excel column (free)",
+    h1: "Remove $, € and £ signs from a column of prices",
+    description:
+      "Free, no account: strip $, €, £ and codes like USD from a price column in a CSV or Excel file so the cells become plain numbers. Runs in your browser, no upload.",
+    intro:
+      "Free, no account. A price column with $, € or £ in front of every value is text to most importers and to SUM, so totals show 0 or an error. GridRinse's Clean numbers step removes the currency symbols and thousands separators in the columns you pick, and shows every changed cell before you download.",
+    stepName: "Clean numbers",
+    howTo: [
+      "Choose your CSV or Excel file above (or try the sample).",
+      "Add the step \"Clean numbers\" and pick the price or amount columns.",
+      "Check the highlighted cells in the review, then download.",
+    ],
+    example: {
+      input: { columns: ["Item", "Price"], rows: [["Desk lamp", "$1,299.00"], ["Cable", "€8.50"], ["Chair", "£240"], ["Stand", "USD 40.00"]] },
+      steps: [makeStep({ type: "formatNumbers", columns: ["Price"] })],
+      note: "The symbols and the thousands comma are gone, so Price holds plain numbers. Item is not touched.",
+    },
+    faq: [
+      { q: "Which symbols are removed?", a: "Common currency symbols and three-letter codes such as USD or EUR are removed from the columns you pick, along with thousands separators." },
+      { q: "Are my values converted to another currency?", a: "No. Only the symbol is removed; the number stays exactly as it was. GridRinse does not convert currencies." },
+      { q: "What about European numbers like 1.234,50?", a: "Turn on the decimal comma option in the step. See the page on converting European numbers (/tools/convert-european-numbers-csv)." },
+      { q: "Can I also fix negatives like (45.00)?", a: "Yes, the same step turns them into -45.00. See the page on removing $ signs and commas (/tools/clean-numbers-csv) and the one on negative numbers (/tools/convert-parentheses-negative-numbers-csv)." },
+    ],
+    guide: { href: "/guides/currency-and-number-formats", label: "Guide: currency and number formats" },
+  },
+  {
+    slug: "prepare-csv-for-import-template",
+    title: "Match a CSV to an import template: rename, drop and reorder columns",
+    h1: "Make a CSV match an import template: rename, drop and reorder columns",
+    description:
+      "Free, no account: rename columns, drop the ones the template does not use and put the rest in its order, in a CSV or Excel file. Runs in your browser, no upload.",
+    intro:
+      "Free, no account. An import template wants exact column names in an exact order, and your export has extra columns it does not want. GridRinse renames, drops and reorders columns in one run and shows the new header row before you download.",
+    stepName: "Rename columns",
+    howTo: [
+      "Choose your file above (or try the sample).",
+      "Add \"Rename columns\" and type the template's name next to each column, then add \"Drop columns\" for the ones it does not use, then \"Reorder columns\" with the template's order.",
+      "Check the new header row in the review, then download.",
+    ],
+    example: {
+      input: { columns: ["Internal ID", "Full Name", "E-mail", "Notes"], rows: [["17", "Ann Lee", "ann@example.com", "vip"], ["18", "Sam Park", "sam@example.com", ""]] },
+      steps: [
+        makeStep({ type: "renameColumns", map: { "Full Name": "Name", "E-mail": "Email" } }),
+        makeStep({ type: "dropColumns", columns: ["Internal ID", "Notes"] }),
+        makeStep({ type: "reorderColumns", order: ["Email", "Name"] }),
+      ],
+      note: "Two columns are renamed, Internal ID and Notes are dropped, and Email now comes before Name. The cells themselves are unchanged.",
+    },
+    faq: [
+      { q: "Does the order of the steps matter?", a: "Yes. Rename first, then drop and reorder using the new names, as in the example." },
+      { q: "Is the data in the kept columns changed?", a: "No. Only header names, which columns remain and their order change." },
+      { q: "Can I do only one of the three?", a: "Yes. See the page on renaming columns (/tools/rename-columns-csv), on dropping columns (/tools/remove-columns-csv) and on reordering (/tools/reorder-columns-csv)." },
     ],
   },
 ];

@@ -322,3 +322,20 @@ describe("worked walkthroughs", () => {
     expect(TOOLS.find((x) => x.slug === "clean-numbers-csv")!.walkthrough![0]).toContain("1234.50");
   });
 });
+
+describe("currency symbol and import template pages", () => {
+  it("removes currency symbols and separators and leaves other columns alone", () => {
+    expect(toolExample(TOOLS.find((t) => t.slug === "remove-currency-symbols-csv")!).after.rows).toEqual([
+      ["Desk lamp", "1299.00"],
+      ["Cable", "8.50"],
+      ["Chair", "240"],
+      ["Stand", "40.00"],
+    ]);
+  });
+
+  it("renames, drops and reorders columns for an import template", () => {
+    const after = toolExample(TOOLS.find((t) => t.slug === "prepare-csv-for-import-template")!).after;
+    expect(after.columns).toEqual(["Email", "Name"]);
+    expect(after.rows).toEqual([["ann@example.com", "Ann Lee"], ["sam@example.com", "Sam Park"]]);
+  });
+});
