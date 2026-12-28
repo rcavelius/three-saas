@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-08",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added /tools/title-tag-length-checker (title-too-long/title-too-short, 60/10 char limits pinned in tools.test.ts); raised tool-count cap in test 28->32. Not yet checked at phone width live (deploys after push). metrics.json ~12h old."
-      ],
-      "metrics": {
-        "visitors_7d": 3,
-        "tool_users_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-08",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "Free-scan result footer (Scanner, all /tools pages and homepage) restructured for phone width: short lead paragraph, then two 44px-tall buttons 'See pricing' and 'Open the sample report'. Copy/layout only, no billing files. Metrics stale (2026-12-18). Tests 171 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 0,
+      "focus_followed": false,
+      "did": [
+        "No new page. FOCUS asked for 2 more long-tail checkers near alt text, but 3 alt-text checkers already exist (image-alt-text, decorative-images-empty-alt, lazy-loaded-images-alt-text) and the images-missing-alt-text guide already links all three; every scanner check has a page, so a new one would duplicate a topic. Metrics stale (2026-12-18). No code changed."
       ],
       "metrics": {
         "visitors_7d": 7,
