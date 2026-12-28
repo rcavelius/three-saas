@@ -27,6 +27,15 @@ export default function Page() {
         <Link href="/guides/verify-stripe-webhook-signatures">how the Stripe signature is built</Link> for the algorithm itself.
       </p>
 
+      <h2>Send a test request now</h2>
+      <p>
+        %s Create a free capture URL (<Link href="/tools/request-bin">no account needed</Link>), then run this with the slug it shows you:
+      </p>
+      <pre>
+        <code>{`curl -X POST 'https://webhooktrail.com/h/<your-slug>/hello' \\
+  -H 'Content-Type: application/json' \\
+  -d '{"event":"ping","ok":true}'`}</code>
+      </pre>
       <h2>1. The body is not the raw body</h2>
       <p>
         This is the most common cause. The signature covers the exact bytes Stripe sent. If a JSON parser ran first and you pass the parsed

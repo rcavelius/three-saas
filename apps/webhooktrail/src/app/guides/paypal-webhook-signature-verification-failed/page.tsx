@@ -29,6 +29,15 @@ export default function Page() {
         receiver while you fix it. This guide follows PayPal&apos;s public webhook documentation; WebhookTrail is not a PayPal integration and
         does not verify PayPal&apos;s signature for you. Check PayPal&apos;s own docs for the current details.
       </p>
+      <h2>Send a test request now</h2>
+      <p>
+        %s Create a free capture URL (<Link href="/tools/request-bin">no account needed</Link>), then run this with the slug it shows you:
+      </p>
+      <pre>
+        <code>{`curl -X POST 'https://webhooktrail.com/h/<your-slug>/hello' \\
+  -H 'Content-Type: application/json' \\
+  -d '{"event":"ping","ok":true}'`}</code>
+      </pre>
       <h2>Steps</h2>
       <ol>
         {STEPS.map((s) => (

@@ -28,6 +28,15 @@ export default function Page() {
         than a quick 2xx as a failed delivery and try again later; the exact rules differ per sender, so check the sender&apos;s own
         documentation for its schedule and limits.
       </p>
+      <h2>Send a test request now</h2>
+      <p>
+        %s Create a free capture URL (<Link href="/tools/request-bin">no account needed</Link>), then run this with the slug it shows you:
+      </p>
+      <pre>
+        <code>{`curl -X POST 'https://webhooktrail.com/h/<your-slug>/hello' \\
+  -H 'Content-Type: application/json' \\
+  -d '{"event":"ping","ok":true}'`}</code>
+      </pre>
       <h2>Steps</h2>
       <ol>
         {STEPS.map((s) => (

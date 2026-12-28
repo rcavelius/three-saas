@@ -170,3 +170,21 @@ describe("provider guides end with a link to their tester page", () => {
     });
   }
 });
+
+describe("guides with a send-a-test-request curl snippet near the top", () => {
+  for (const slug of [
+    "paypal-webhook-signature-verification-failed",
+    "stripe-no-signatures-found-matching-expected-signature",
+    "why-webhook-sender-keeps-retrying",
+  ]) {
+    it(`${slug} shows the no-account curl line before the main content`, () => {
+      const src = readFileSync(join(__dirname, slug, "page.tsx"), "utf8");
+      const i = src.indexOf("Send a test request now");
+      expect(i).toBeGreaterThan(0);
+      const block = src.slice(i, i + 700);
+      expect(block).toContain("no account needed");
+      expect(block).toContain("https://webhooktrail.com/h/<your-slug>/hello");
+      expect(block).toContain("/tools/request-bin");
+    });
+  }
+});
