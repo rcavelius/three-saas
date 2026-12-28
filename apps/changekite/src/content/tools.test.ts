@@ -520,3 +520,21 @@ describe("HTTPS and redirect checkers link to each other", () => {
     }
   });
 });
+
+describe("guide next-check blocks", () => {
+  it("every guide has two next checks that are real, free checker pages", async () => {
+    const { GUIDES } = await import("@/lib/guides");
+    const { GUIDE_NEXT_CHECKS } = await import("./guide-next-checks");
+    for (const g of GUIDES) {
+      const slugs = GUIDE_NEXT_CHECKS[g.slug];
+      if (!slugs) throw new Error(`no next checks for ${g.slug}`);
+      expect(slugs.length, g.slug).toBe(2);
+      for (const s of slugs) {
+        const t = TOOLS.find((x) => x.slug === s);
+        expect(t, `${g.slug} -> ${s}`).toBeTruthy();
+        expect(t?.paid, s).toBeFalsy();
+      }
+    }
+    for (const k of Object.keys(GUIDE_NEXT_CHECKS)) expect(GUIDES.some((g) => g.slug === k), k).toBe(true);
+  });
+});

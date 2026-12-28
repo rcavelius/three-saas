@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { DocPage } from "@/components/DocPage";
 import { JsonLd } from "@/components/JsonLd";
 import { GUIDES, getGuide } from "@/lib/guides";
+import { GUIDE_NEXT_CHECKS } from "@/content/guide-next-checks";
+import { getTool } from "@/content/tools";
 import { env } from "@/lib/env";
 import { reportOffer } from "@/lib/offer";
 
@@ -43,6 +45,10 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       }
     : null;
   const offer = reportOffer();
+  const nextChecks = (GUIDE_NEXT_CHECKS[g.slug] ?? []).flatMap((s) => {
+    const t = getTool(s);
+    return t ? [t] : [];
+  });
   const others = GUIDES.filter((x) => x.slug !== g.slug);
   return (
     <>
@@ -63,6 +69,19 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
                 </li>
               ))}
             </ol>
+          </>
+        )}
+        {nextChecks.length > 0 && (
+          <>
+            <h2>Next check</h2>
+            <p>Once this one is clean, these free checks look at neighbouring problems (no account needed):</p>
+            <ul className="mt-3 list-disc space-y-1 pl-5 text-ink-soft">
+              {nextChecks.map((t) => (
+                <li key={t.slug}>
+                  <Link href={`/tools/${t.slug}`}>{t.h1}</Link>
+                </li>
+              ))}
+            </ul>
           </>
         )}
         <h2>Check your site</h2>

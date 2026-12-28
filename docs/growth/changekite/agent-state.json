@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-08",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Linked /tools/title-tag-length-checker from guides duplicate-page-titles and missing-page-title; added a free-scan/sample-report line before the first heading of duplicate-page-titles. Tests 153 pass, tsc ok. metrics.json ~16h old."
-      ],
-      "metrics": {
-        "visitors_7d": 5,
-        "tool_users_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-08",
       "agent": "convert",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": false,
       "did": [
         "No new page. FOCUS asked for 2 more long-tail checkers near alt text, but 3 alt-text checkers already exist (image-alt-text, decorative-images-empty-alt, lazy-loaded-images-alt-text) and the images-missing-alt-text guide already links all three; every scanner check has a page, so a new one would duplicate a topic. Metrics stale (2026-12-18). No code changed."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Every guide now ends with a 'Next check' block linking two related free checkers (map in src/content/guide-next-checks.ts, rendered by the guide page template); test pins that all targets exist and are free. Metrics stale (2026-12-18). Tests 172 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 7,
