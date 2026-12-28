@@ -117,7 +117,7 @@ describe("tool landing pages", () => {
   });
 
   it("PayPal, SendGrid and Mailgun pages stay honest about signatures and integrations", () => {
-    for (const slug of ["paypal-webhook-tester", "sendgrid-webhook-tester", "mailgun-webhook-tester", "zapier-webhook-tester", "typeform-webhook-tester", "gitlab-webhook-tester", "bitbucket-webhook-tester", "jira-webhook-tester", "calendly-webhook-tester", "hubspot-webhook-tester", "linear-webhook-tester", "intercom-webhook-tester", "postmark-webhook-tester", "paddle-webhook-tester", "lemon-squeezy-webhook-tester", "woocommerce-webhook-tester", "razorpay-webhook-tester"]) {
+    for (const slug of ["paypal-webhook-tester", "sendgrid-webhook-tester", "mailgun-webhook-tester", "zapier-webhook-tester", "typeform-webhook-tester", "gitlab-webhook-tester", "bitbucket-webhook-tester", "jira-webhook-tester", "calendly-webhook-tester", "hubspot-webhook-tester", "linear-webhook-tester", "intercom-webhook-tester", "postmark-webhook-tester", "paddle-webhook-tester", "lemon-squeezy-webhook-tester", "woocommerce-webhook-tester", "razorpay-webhook-tester", "mollie-webhook-tester", "square-webhook-tester"]) {
       const t = TOOLS.find((x) => x.slug === slug)!;
       expect(t.faq.some((f) => f.a.includes("does not check signatures")), slug).toBe(true);
       expect(t.faq.some((f) => f.a.includes("No. WebhookTrail treats")), slug).toBe(true);
@@ -658,5 +658,25 @@ describe("free plan coverage is stated before the pricing links", () => {
     expect(tool).toContain("freePlanFacts");
     const pricing = fs.readFileSync(new URL("../app/pricing/page.tsx", import.meta.url), "utf8");
     expect(pricing).toContain("freePlanFacts");
+  });
+});
+
+describe("Mollie and Square tester pages", () => {
+  it("exist, are listed on the tools index and home, and are linked from PayPal, request bin and send-test-webhook", () => {
+    for (const slug of ["mollie-webhook-tester", "square-webhook-tester"]) {
+      const t = TOOLS.find((x) => x.slug === slug)!;
+      expect(t.feature).toBe("inspector");
+      expect(t.firstSteps).toHaveLength(3);
+      expect(t.samplePayload!.caption).toMatch(/not a real event/);
+      expect(t.links.map((l) => l.href)).toContain("/tools/request-bin");
+      expect(src("../app/tools/page.tsx")).toContain(`"${slug}"`);
+      expect(src("../app/page.tsx")).toContain(`"${slug}"`);
+      for (const from of ["paypal-webhook-tester", "request-bin", "send-test-webhook"]) {
+        expect(TOOLS.find((x) => x.slug === from)!.links.map((l) => l.href), from).toContain(`/tools/${slug}`);
+      }
+    }
+    expect(pageText(TOOLS.find((x) => x.slug === "square-webhook-tester")!)).toContain("x-square-hmacsha256-signature");
+    expect(() => JSON.parse(TOOLS.find((x) => x.slug === "square-webhook-tester")!.samplePayload!.body)).not.toThrow();
+    expect(src("../components/inspector/BodyViewer.tsx")).toContain('"Form fields"');
   });
 });

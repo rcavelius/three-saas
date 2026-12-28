@@ -204,7 +204,7 @@ export const TOOLS: ToolPage[] = [
       },
       { q: "What are the limits?", a: freePlanFacts },
     ],
-    links: [DOCS_CAPTURE, DOCS_API, HELP_START, { href: "/tools/send-test-webhook", label: "Tool: send a test payload to your own URL" }, { href: "/tools/webhook-catcher", label: "Tool: webhook catcher" }, { href: "/tools/replay-webhook", label: "Tool: replay a captured request" }],
+    links: [DOCS_CAPTURE, DOCS_API, HELP_START, { href: "/tools/send-test-webhook", label: "Tool: send a test payload to your own URL" }, { href: "/tools/webhook-catcher", label: "Tool: webhook catcher" }, { href: "/tools/replay-webhook", label: "Tool: replay a captured request" }, { href: "/tools/mollie-webhook-tester", label: "Tool: Mollie webhook tester" }, { href: "/tools/square-webhook-tester", label: "Tool: Square webhook tester" }],
   },
   {
     slug: "stripe-webhook-tester",
@@ -397,7 +397,7 @@ export const TOOLS: ToolPage[] = [
   "resource": { "id": "EXAMPLE-RESOURCE-ID", "state": "completed" }
 }`,
     },
-    links: [{ href: "/tools/request-bin", label: "Tool: request bin, capture a request first" }, { href: "/tools/razorpay-webhook-tester", label: "Tool: Razorpay webhook tester" }, { href: "/tools/paddle-webhook-tester", label: "Tool: Paddle webhook tester" }, HELP_START, HELP_MASKING, DOCS_CUSTOM],
+    links: [{ href: "/tools/request-bin", label: "Tool: request bin, capture a request first" }, { href: "/tools/razorpay-webhook-tester", label: "Tool: Razorpay webhook tester" }, { href: "/tools/paddle-webhook-tester", label: "Tool: Paddle webhook tester" }, HELP_START, HELP_MASKING, DOCS_CUSTOM, { href: "/tools/mollie-webhook-tester", label: "Tool: Mollie webhook tester" }, { href: "/tools/square-webhook-tester", label: "Tool: Square webhook tester" }],
   },
   {
     slug: "sendgrid-webhook-tester",
@@ -897,6 +897,94 @@ export const TOOLS: ToolPage[] = [
     links: [{ href: "/tools/request-bin", label: "Tool: request bin, capture a request first" }, GUIDE_SIG_MISMATCH, HELP_START, HELP_MASKING, DOCS_CAPTURE],
   },
   {
+    slug: "mollie-webhook-tester",
+    title: "Mollie webhook tester: see the payment id Mollie posts",
+    h1: "Mollie webhook tester",
+    description:
+      "See what Mollie sends: set a WebhookTrail URL as a Mollie webhook URL and read the form body and headers of each payment status notification.",
+    intro:
+      "Mollie can call a webhook URL you set on a payment when its status changes, as an HTTP POST with a form-encoded body that carries the payment id (per Mollie's public documentation); you then fetch the payment from Mollie's API yourself. Use a WebhookTrail URL as the webhook URL to see exactly what arrives before you write your handler.",
+    firstSteps: [
+      "Click Create endpoint above (free, no account needed) and copy the capture URL.",
+      "In Mollie, set that URL as the webhookUrl of a test payment (or in your test-mode integration), using a test API key.",
+      "Complete or cancel the test payment, then read the headers and form body in the inspector. Want to see a captured request first? Try the no-account request bin.",
+    ],
+    feature: "inspector",
+    featureName: "Capture URL and live inspector",
+    howTo: [
+      "Click Create endpoint and copy the capture URL.",
+      "In Mollie, set that URL as the webhookUrl of a test payment (or in your test-mode integration), using a test API key.",
+      "Complete or cancel the test payment, then read the headers and form body in the inspector.",
+    ],
+    faq: [
+      {
+        q: "Does WebhookTrail verify Mollie signatures?",
+        a: FAQ_NO_SIGNATURE_CHECK,
+      },
+      {
+        q: "Can I see the form fields Mollie sent?",
+        a: "Yes. A form-encoded body is shown as form fields in the inspector, and the Raw tab shows the exact bytes as received.",
+      },
+      {
+        q: "Is there a Mollie integration?",
+        a: "No. WebhookTrail treats Mollie like any webhook sender: it records the request as received and does not connect to your Mollie account.",
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    samplePayload: {
+      caption: "Example only, not a real event: the general shape of a Mollie webhook request as described in Mollie's public documentation (placeholder value)",
+      body: `id=tr_EXAMPLE`,
+    },
+    links: [{ href: "/tools/request-bin", label: "Tool: request bin, capture a request first" }, { href: "/tools/send-test-webhook", label: "Tool: send a test payload to your own URL" }, GUIDE_SIG_MISMATCH, HELP_START, HELP_MASKING, DOCS_CAPTURE],
+  },
+  {
+    slug: "square-webhook-tester",
+    title: "Square webhook tester: inspect payment and order events",
+    h1: "Square webhook tester",
+    description:
+      "See what Square sends: set a WebhookTrail URL as a Square webhook subscription and read each event's JSON body and signature header.",
+    intro:
+      "Square can send webhook notifications to a subscription URL you choose as an HTTP POST with a JSON body when events such as payments or orders change, and its public documentation describes an x-square-hmacsha256-signature header on each request. Use a WebhookTrail URL as the notification URL to see exactly what arrives before you write your handler.",
+    firstSteps: [
+      "Click Create endpoint above (free, no account needed) and copy the capture URL.",
+      "In the Square Developer Dashboard (sandbox is a good place to start), add a webhook subscription, paste the capture URL as the notification URL and choose the events you want.",
+      "Trigger an event in the sandbox, then read the headers and the JSON body in the inspector. Want to see a captured request first? Try the no-account request bin.",
+    ],
+    feature: "inspector",
+    featureName: "Capture URL and live inspector",
+    howTo: [
+      "Click Create endpoint and copy the capture URL.",
+      "In the Square Developer Dashboard (sandbox is a good place to start), add a webhook subscription, paste the capture URL as the notification URL and choose the events you want.",
+      "Trigger an event in the sandbox, then read the headers and the JSON body in the inspector.",
+    ],
+    faq: [
+      {
+        q: "Does WebhookTrail verify Square signatures?",
+        a: FAQ_NO_SIGNATURE_CHECK,
+      },
+      {
+        q: "Can I see the exact JSON Square sent?",
+        a: "Yes. The JSON body is shown formatted, and the Raw tab shows the exact bytes as received, which is what you need when you verify the signature.",
+      },
+      {
+        q: "Is there a Square integration?",
+        a: "No. WebhookTrail treats Square like any webhook sender: it records the request as received and does not connect to your Square account.",
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    samplePayload: {
+      caption: "Example only, not a real event: the general shape of a Square webhook event body as described in Square's public documentation (abbreviated, placeholder values)",
+      body: `{
+  "merchant_id": "MERCHANT_EXAMPLE",
+  "type": "payment.updated",
+  "event_id": "EVENT_EXAMPLE",
+  "created_at": "2026-01-01T00:00:00Z",
+  "data": { "type": "payment", "id": "PAYMENT_EXAMPLE", "object": { "payment": { "status": "COMPLETED" } } }
+}`,
+    },
+    links: [{ href: "/tools/request-bin", label: "Tool: request bin, capture a request first" }, { href: "/tools/send-test-webhook", label: "Tool: send a test payload to your own URL" }, GUIDE_SIG_MISMATCH, HELP_START, HELP_MASKING, DOCS_CAPTURE],
+  },
+  {
     slug: "woocommerce-webhook-tester",
     title: "WooCommerce webhook tester: inspect order and customer events",
     h1: "WooCommerce webhook tester",
@@ -1084,7 +1172,7 @@ export const TOOLS: ToolPage[] = [
         a: `It sends a body of about 1.1 MB. A request over your plan's maximum size (${plans.map((p) => `${formatBytesShort(p.lim.maxBodyBytes)} on ${p.def.name}`).join(", ")}) is rejected with 413 and nothing is stored; under it, the sample is captured normally.`,
       },
     ],
-    links: [HELP_START, DOCS_CAPTURE, { href: "/docs#responses", label: "Docs: capture response codes" }, { href: "/tools/request-bin", label: "Tool: request bin" }, { href: "/tools/webhook-catcher", label: "Tool: webhook catcher" }, { href: "/tools/replay-webhook", label: "Tool: replay a captured request" }],
+    links: [HELP_START, DOCS_CAPTURE, { href: "/docs#responses", label: "Docs: capture response codes" }, { href: "/tools/request-bin", label: "Tool: request bin" }, { href: "/tools/webhook-catcher", label: "Tool: webhook catcher" }, { href: "/tools/replay-webhook", label: "Tool: replay a captured request" }, { href: "/tools/mollie-webhook-tester", label: "Tool: Mollie webhook tester" }, { href: "/tools/square-webhook-tester", label: "Tool: Square webhook tester" }],
   },
   {
     slug: "webhook-405-method-not-allowed",

@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-08",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Rewrote meta descriptions of 9 provider tester pages (Typeform, GitLab, Bitbucket, Jira, Calendly, HubSpot, Linear, Intercom, Postmark) so each is unique and names the search; titles were already specific. Metrics 2026-12-08 (fresh)."
-      ],
-      "metrics": {
-        "visitors_7d": 0,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-08",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: /tools/<slug> pages (non-replay) and /pricing now state what the free plan covers (from freePlanFacts: endpoints, monthly requests, stored requests, expiry; no account) right by the pricing links, before the pass pitch. Copy only, test pinned. Tests 250 pass, tsc ok. Metrics 2026-12-18 stale, numbers last-known."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: added 2 narrower provider pages /tools/mollie-webhook-tester and /tools/square-webhook-tester (first steps, example payload, no-signature-check and no-integration FAQ, free-plan facts), listed on /tools and the home page and cross-linked from request-bin, send-test-webhook and paypal-webhook-tester. Tests 251 pass, tsc clean. Metrics 2026-12-18 stale, numbers last-known."
       ],
       "metrics": {
         "visitors_7d": 10,
