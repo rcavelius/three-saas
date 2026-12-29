@@ -318,7 +318,7 @@ export function Scanner({
           {!state.locked && (
             <div className="no-print mt-4 space-y-3 text-sm text-muted">
               <p>
-                This free scan reads up to {offer.freePages} pages and lists up to {offer.freeIssues} issues in full. It runs once. Next step: fix the issues above, or get the {offer.price} full report ({offer.pagesPerScan} pages per scan) or a monitoring plan from {offer.soloPrice}/month, which rescans on a schedule and emails you when something changes.
+                This free scan reads up to {offer.freePages} pages and lists up to {offer.freeIssues} issues in full. It runs once. Next step: fix the issues above. The {offer.price} full report adds the full issue list with fixes for {offer.duration}, rescans of up to {offer.pagesPerScan} pages{offer.pdf ? " and PDF export" : ""}, with no subscription. Or choose a monitoring plan from {offer.soloPrice}/month, which rescans on a schedule and emails you when something changes.
               </p>
               <div className="flex flex-wrap gap-2">
                 <a href="/pricing" className="btn-secondary !min-h-11 !px-4 text-sm">
