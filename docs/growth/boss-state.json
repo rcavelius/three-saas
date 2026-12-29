@@ -2,7 +2,7 @@
   "name": "Traffic boss",
   "born": "2026-11-23",
   "rulebook": "docs/growth/BOSS.md",
-  "last_run": "2026-12-28T14:10:00Z",
+  "last_run": "2026-12-29T14:05:00Z",
   "log": [
     {
       "date": "2026-11-23",
@@ -1162,6 +1162,37 @@
         "webhooktrail": "last 2026-12-18: accepted, stale"
       },
       "note": "metrics and site-check stale since 2026-12-18 (10 days). Live checkout smoke ok=false 2026-12-27 (script crashed); test-mode run 2026-12-21 stale."
+    },
+    {
+      "date": "2026-12-29",
+      "run": "14:05 UTC",
+      "visitors_24h": {
+        "gridrinse": 2,
+        "changekite": 1,
+        "webhooktrail": 1
+      },
+      "visits_7d": {
+        "gridrinse": 36,
+        "changekite": 7,
+        "webhooktrail": 10
+      },
+      "paid": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "focus": {
+        "gridrinse": "stale data: link new long-tail pages from parents/hub; mobile first screen (prev: long-tail neighbours)",
+        "changekite": "stale data: tools hub to checkers; title/description rewrite (prev: homepage to one free scan)",
+        "webhooktrail": "stale data: titles/descriptions of search-landed tools; guides to testers (prev: provider pages)"
+      },
+      "fixed": [],
+      "indexnow": {
+        "gridrinse": "last 2026-12-18: accepted, stale",
+        "changekite": "last 2026-12-18: accepted, stale",
+        "webhooktrail": "last 2026-12-18: accepted, stale"
+      },
+      "note": "metrics and site-check stale since 2026-12-18 (11 days). Checkout-health ok=false: live smoke script crashed 2026-12-28; test-mode all 7 flows ok."
     }
   ],
   "money_log": [
@@ -2004,6 +2035,30 @@
         "gridrinse": "long-tail neighbours of repeat-landing tools (prev: guide/help landings to tool + sample)",
         "changekite": "homepage to one free scan + long-tail checkers (prev: Google guide landings to checker)",
         "webhooktrail": "provider pages next to search-landed tools (prev: no-account endpoint first)"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "making_money": {
+        "gridrinse": false,
+        "changekite": false,
+        "webhooktrail": false
+      },
+      "sales_24h": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "revenue_7d": 0,
+      "leak": {
+        "gridrinse": "stale (2026-12-18): 0 tool users in 7d",
+        "changekite": "stale: 1 scan, 0 pricing views in 7d",
+        "webhooktrail": "stale: 0 tool users in 7d"
+      },
+      "tactic": {
+        "gridrinse": "link new pages from parents/hub + mobile first screen (prev: long-tail neighbours)",
+        "changekite": "tools hub to checkers + title/description rewrite (prev: homepage to one free scan)",
+        "webhooktrail": "search-landed tool titles/descriptions + guides to testers (prev: provider pages)"
       }
     }
   ]

@@ -1,15 +1,15 @@
-# WebhookTrail focus — 2026-12-28
-Data: 2026-12-18T18:13:34.024Z (STALE); visitors 7 d 10; visits 7 d 10; paid 0.
+# WebhookTrail focus — 2026-12-29
+Data: 2026-12-18T18:13:34Z (STALE); visitors 7 d 10; visits 7 d 10; paid 0.
 
 ## Diagnosis
-Stale data (generated 2026-12-18), so no new conclusions. Last known: 7 d 10 visitors, bot share 86% (few humans), 3 search visits (google.com to /tools/request-bin and /tools/send-test-webhook, duckduckgo.com to /tools/paypal-webhook-tester); 0 tool users in 7 d; 30 d 1 pass checkout start, 0 sales.
+Metrics are 11 days old; no new conclusions. Last known: bots 86%, 3 search visits (google.com 2, duckduckgo 1) landing on /tools/request-bin, /tools/send-test-webhook and /tools/paypal-webhook-tester, 0 tool users, 1 pass checkout start in 30 d with no payment.
 
 ## pages
-MONEY FOCUS (tactic rotated; yesterday was no-account endpoint first on search landings): add 2 narrower provider pages next to the tools that search sends people to (request-bin, send-test-webhook, paypal-webhook-tester) and cross-link them from those tools.
+MONEY FOCUS (rotated; yesterday was provider pages): rewrite the title and meta description of the three search-landed tool pages to match search wording (request bin, send test webhook, PayPal tester) and link each to two sibling provider testers.
 ## guides
-Add a 'send a test request now' snippet (curl line using the no-account endpoint) near the top of the 3 guides with the most search potential.
+Make each signature-verification guide link to its provider's tester page and /tools/request-bin in the first screen.
 ## convert
-Following the free-plan facts shipped today, add one line on the tool pages showing the step after the first capture (replay, share, keep history). Copy and links only; pricing code is off limits.
+On your own tool pages, move the 'create endpoint, no account' button above any explanatory text and show the paid pass benefit once after first capture. Pricing/paywall code is off limits.
 
 ## Don't
-No more phone-width or free-plan-fact passes on the tool template: done yesterday and today. Do not celebrate the bot traffic.
+No more provider pages until data shows provider pages get visits.

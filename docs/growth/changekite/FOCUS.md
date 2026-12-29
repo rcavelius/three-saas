@@ -1,15 +1,15 @@
-# ChangeKite focus — 2026-12-28
-Data: 2026-12-18T18:13:30.743Z (STALE); visitors 7 d 7; visits 7 d 7; paid 0.
+# ChangeKite focus — 2026-12-29
+Data: 2026-12-18T18:13:30Z (STALE); visitors 7 d 7; visits 7 d 7; paid 0.
 
 ## Diagnosis
-Stale data (generated 2026-12-18), so no new conclusions. Last known: 7 d 7 visitors, 2 from google.com (one landed on /guides/images-missing-alt-text), 1 tool use, 1 paywall shown, 0 pricing views, 0 checkout starts; 30 d 40 visitors, 1 of them via /pricing. Homepage is the main landing page; sample is tiny.
+Metrics are 11 days old; no new conclusions. Last known: 2 of 7 visits from google.com (one to /guides/images-missing-alt-text), 1 scan, 0 pricing views.
 
 ## pages
-MONEY FOCUS (tactic rotated; yesterday was Google guide landings to checker + free scan): make the homepage first screen lead to one free scan with a one-line 'what you see in the result'. Add 2 long-tail checker pages next to the alt-text topic Google sends people to, and link them from /guides/images-missing-alt-text.
+MONEY FOCUS (rotated; yesterday was homepage to one free scan): make /tools hub list every checker with a one-line benefit and link it from the homepage and each guide category. Do not add checkers: 3 alt-text ones already exist.
 ## guides
-Add a 'next check' block at the end of each guide linking a second related checker, so a Google landing has a second step.
+Rewrite titles and meta descriptions on the 5 guides closest to the Google-landing alt-text topic to match search wording; keep one claim per description.
 ## convert
-On the scan result and sample-report pages (copy and links only), make the full-report benefit clear and link to the sample report. Pricing/paywall code is off limits.
+On your own pages (/sample-report, tool pages), state right after a free scan what the paid full report adds, in copy and links only. Pricing/paywall code is off limits.
 
 ## Don't
-No new restructuring of the scan result footer: shipped yesterday, wait for fresh data.
+No more footer or button restyling for now; no new pages on topics with 0 visits.
