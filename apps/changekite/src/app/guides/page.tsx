@@ -32,6 +32,30 @@ export default function GuidesPage() {
             </li>
           ))}
         </ul>
+        <section aria-labelledby="guides-checkers" className="mt-12">
+          <h2 id="guides-checkers" className="display text-[1.75rem] sm:text-[2.25rem]">
+            Check your own site free
+          </h2>
+          <p className="mt-3 max-w-[48rem] text-lg leading-relaxed text-ink-soft">
+            Every guide has a matching free checker. See{" "}
+            <Link className="font-bold text-accent underline" href="/tools">
+              all website checkers
+            </Link>
+            , or start with{" "}
+            <Link className="font-bold text-accent underline" href="/tools/broken-link-checker">
+              broken links
+            </Link>
+            ,{" "}
+            <Link className="font-bold text-accent underline" href="/tools/mixed-content-checker">
+              mixed content
+            </Link>{" "}
+            or{" "}
+            <Link className="font-bold text-accent underline" href="/tools/canonical-tag-checker">
+              canonical tags
+            </Link>
+            . No account needed.
+          </p>
+        </section>
         <p className="mt-12 text-lg text-ink-soft">
           What each check measures and how the score works: <Link className="font-bold text-accent underline" href="/docs">what we check</Link>.
         </p>

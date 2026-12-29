@@ -538,3 +538,17 @@ describe("guide next-check blocks", () => {
     for (const k of Object.keys(GUIDE_NEXT_CHECKS)) expect(GUIDES.some((g) => g.slug === k), k).toBe(true);
   });
 });
+
+describe("guides index links to the free checkers", () => {
+  it("links the /tools hub and three checkers that exist and are free", async () => {
+    const { readFileSync } = await import("node:fs");
+    const src = readFileSync(new URL("../app/guides/page.tsx", import.meta.url), "utf8");
+    expect(src).toContain('href="/tools"');
+    for (const slug of ["broken-link-checker", "mixed-content-checker", "canonical-tag-checker"]) {
+      expect(src).toContain(`/tools/${slug}`);
+      const t = TOOLS.find((x) => x.slug === slug);
+      expect(t, slug).toBeTruthy();
+      expect(t!.paid, slug).toBeFalsy();
+    }
+  });
+});

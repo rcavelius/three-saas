@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-09",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "New /tools/meta-description-length-checker (over 160 / under 50 chars, with example finding wording), pinned in tools.test.ts. Tests 154 pass, tsc ok."
-      ],
-      "metrics": {
-        "visitors_7d": 9,
-        "tool_users_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-09",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "/sample-report: added 'Only need one check?' block linking four free checkers (broken links, mixed content, canonical, image alt text) before the scan CTA. Copy/links only. Metrics stale (2026-12-18). Tests 172 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "/tools hub already lists every checker with a one-line description and the homepage already links it; added a 'Check your own site free' block on /guides (all checkers + broken links, mixed content, canonical) linking /tools. Pinned in tools.test.ts. No new checkers. Metrics stale (2026-12-18). Tests 173 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 7,
