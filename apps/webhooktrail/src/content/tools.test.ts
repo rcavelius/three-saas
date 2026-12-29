@@ -162,6 +162,13 @@ describe("tool landing pages", () => {
     expect(src("../app/page.tsx")).toContain('href="/tools/request-bin"');
   });
 
+  it("tool pages show the step after the first capture, linking to pricing", () => {
+    const page = src("../app/tools/[slug]/page.tsx");
+    expect(page).toContain('data-testid="after-capture"');
+    expect(page).toContain("copy it as cURL");
+    expect(page).toContain("replay needs a paid plan or pass");
+  });
+
   it("webhook-not-received page is honest and listed", () => {
     const t = TOOLS.find((x) => x.slug === "webhook-not-received")!;
     expect(t.feature).toBe("capture");

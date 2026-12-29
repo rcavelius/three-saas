@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-09",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Provider tester pages: Create endpoint was already the first action under the headline; removed the duplicate Create endpoint button from the side panel so one clear CTA remains (See pricing stays). Test pinned. Metrics 2026-12-09 (fresh)."
-      ],
-      "metrics": {
-        "visitors_7d": 5,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-09",
       "agent": "pages",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: added a 'Send a test request now' block (no-account capture URL plus the curl line) near the top of the PayPal verification-failed, Stripe 'no signatures found' and 'why sender keeps retrying' guides; tests pin it (254 pass, tsc clean). Metrics 2026-12-18 stale, numbers last-known."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: /tools/<slug> pages (non-replay) now show an 'After your first capture' line (inspector, copy as cURL, replay to a verified destination needs a paid plan or pass, linked to /pricing). Copy and links only, test pinned. Tests 255 pass, tsc ok. Metrics 2026-12-18 stale, numbers last-known."
       ],
       "metrics": {
         "visitors_7d": 10,

@@ -175,6 +175,11 @@ content-type: application/json
               What free covers before you pay for anything: {freePlanFacts.replace(/^The Free plan needs no account: /, "")}
             </p>
           )}
+          {!paidOnly && (
+            <p data-testid="after-capture" className="mt-2 text-[13px] leading-[20px] text-fg-muted">
+              After your first capture: open it in the inspector, copy it as cURL, and when you want to send it again, <Link href="/pricing" className="underline">replay it to a destination you verified</Link> (replay needs a paid plan or pass).
+            </p>
+          )}
           {paidOnly && (
             <div className="mt-4 grid gap-3">
               <p className="text-[13px] text-fg-muted">
