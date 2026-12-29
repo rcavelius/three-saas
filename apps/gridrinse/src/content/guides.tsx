@@ -727,7 +727,7 @@ export const GUIDES: Guide[] = [
     body: (
       <>
         <p>
-          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/clean-numbers-csv">clean currency and number formats in a CSV</Link> or <Link href="/tools/find-replace-csv">find and replace text in a CSV</Link>. Both run in your browser and show every change before you download.
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/clean-numbers-csv">clean currency and number formats in a CSV</Link>, <Link href="/tools/find-replace-csv">find and replace text in a CSV</Link>, or just <Link href="/tools/remove-currency-symbols-csv">remove currency symbols from a CSV</Link>. They run in your browser and show every change before you download.
         </p>
         <p>
           Numbers exported from accounting tools, shops and banks are formatted for people, not for formulas. A cell that shows <code>$1,234.50</code> is text to most
@@ -1097,7 +1097,7 @@ export const GUIDES: Guide[] = [
       <>
         <p>
           <strong>Try it on your file, free, no account:</strong> <Link href="/tools/remove-duplicate-emails-csv">remove duplicate emails from a CSV</Link> or{" "}
-          <Link href="/tools/rename-columns-csv">rename columns to match your import template</Link>. Both run in your browser, so the list is never uploaded.
+          <Link href="/tools/rename-columns-csv">rename columns to match your import template</Link>, or <Link href="/tools/prepare-csv-for-import-template">prepare a CSV for an import template</Link>. They run in your browser, so the list is never uploaded.
         </p>
         <p>
           Before you import contacts into a CRM or email tool, the file usually needs a tidy-up: the same person appears twice, column names do not match the import
