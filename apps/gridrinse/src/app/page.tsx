@@ -101,7 +101,7 @@ export default function Home() {
               Free, no account: clean CSV and Excel files in your browser. Your file never leaves your device.
             </p>
             <p className="rise mt-4 [animation-delay:120ms]">
-              <Link href="/tools/remove-duplicates-csv" className="btn-pop inline-block">
+              <Link href="/tools/remove-duplicates-csv" className="btn-pop max-w-full !h-auto whitespace-normal py-2 text-center sm:inline-flex">
                 Try it free: remove duplicates from a CSV
               </Link>
             </p>
