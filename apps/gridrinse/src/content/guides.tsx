@@ -714,6 +714,10 @@ export const GUIDES: Guide[] = [
           <Link href="/guides/vlookup-not-matching-spaces">hidden spaces that break VLOOKUP</Link>.
         </p>
         <p>
+          <strong>Related fixes:</strong> <Link href="/guides/batch-clean-exports">clean several exports in one pass</Link> and{" "}
+          <Link href="/guides/clean-shopify-orders-export">clean a Shopify orders export</Link>.
+        </p>
+        <p>
           <Link href="/">Open the cleaner</Link>
         </p>
       </>
