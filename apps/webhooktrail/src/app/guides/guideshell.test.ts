@@ -188,3 +188,15 @@ describe("guides with a send-a-test-request curl snippet near the top", () => {
     });
   }
 });
+
+describe("verification guides link request-bin and their tester before the first h2", () => {
+  for (const d of readdirSync(__dirname, { withFileTypes: true })) {
+    if (!d.isDirectory() || !d.name.startsWith("verify-")) continue;
+    it(`${d.name} links /tools/request-bin and a provider tester in the first screen`, () => {
+      const src = readFileSync(join(__dirname, d.name, "page.tsx"), "utf8");
+      const head = src.slice(0, src.indexOf("<h2>"));
+      expect(head).toContain("/tools/request-bin");
+      expect(head).toMatch(/\/tools\/[a-z-]+-webhook-tester/);
+    });
+  }
+});

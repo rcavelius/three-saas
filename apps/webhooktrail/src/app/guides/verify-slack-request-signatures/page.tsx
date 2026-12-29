@@ -25,6 +25,10 @@ export default function Page() {
       <p>
         <Link href="/tools/slack-webhook-tester">Test a Slack webhook</Link> or <Link href="/tools/send-test-webhook">send a test webhook</Link> first to see a real request.
       </p>
+      <p data-testid="guide-first-screen-links">
+        No receiver yet? <Link href="/tools/request-bin">Create a free test URL (request bin)</Link>, no account, then point Slack at it. Or open the{" "}
+        <Link href="/tools/slack-webhook-tester">Slack webhook tester</Link> for a ready-made walkthrough.
+      </p>
       <h2>Try it now: capture a real Slack request</h2>
       <ol>
         <li>

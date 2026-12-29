@@ -30,6 +30,10 @@ export default function Page() {
         <code>Linear-Signature</code> header holding a hex HMAC-SHA256 of the raw body keyed with the webhook&apos;s signing secret, and the
         JSON body includes a <code>webhookTimestamp</code> you can compare with the current time to guard against replayed requests.
       </p>
+      <p data-testid="guide-first-screen-links">
+        No receiver yet? <Link href="/tools/request-bin">Create a free test URL (request bin)</Link>, no account, then point Linear at it. Or open the{" "}
+        <Link href="/tools/linear-webhook-tester">Linear webhook tester</Link> for a ready-made walkthrough.
+      </p>
       <h2>Steps</h2>
       <ol>
         {STEPS.map((s) => (

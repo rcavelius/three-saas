@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-12-09",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added a try-it line with four provider tester links (Stripe, GitHub, Shopify, Twilio) in the first screen of /guides/webhook-signature-mismatch-raw-body (the only guide lacking a provider tester link before its first h2; all others already had one plus the shell's Create endpoint call); test pinned. Metrics 2026-12-09 (fresh)."
-      ],
-      "metrics": {
-        "visitors_7d": 5,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-10",
       "agent": "convert",
       "generation": 1,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: rewrote title and meta description of /tools/request-bin, /tools/send-test-webhook and /tools/paypal-webhook-tester to match search wording (free, online, no account); each already links two sibling provider testers (Mollie, Square); test pinned. Tests 256 pass, tsc ok. Metrics 2026-12-18 stale, numbers last-known."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: every verify-* signature guide now links /tools/request-bin and its provider tester before the first h2 (14 guides edited; GitHub already did); test pinned across all verify guides. Tests 271 pass, tsc ok. Metrics 2026-12-18 stale, numbers last-known."
       ],
       "metrics": {
         "visitors_7d": 10,

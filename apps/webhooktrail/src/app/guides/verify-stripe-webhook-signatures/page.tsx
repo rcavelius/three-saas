@@ -18,6 +18,10 @@ export default function Page() {
       <p>
         <Link href="/tools/stripe-webhook-tester">Test a Stripe webhook</Link> or <Link href="/tools/send-test-webhook">send a test webhook</Link> first to see a real request.
       </p>
+      <p data-testid="guide-first-screen-links">
+        No receiver yet? <Link href="/tools/request-bin">Create a free test URL (request bin)</Link>, no account, then point Stripe at it. Or open the{" "}
+        <Link href="/tools/stripe-webhook-tester">Stripe webhook tester</Link> for a ready-made walkthrough.
+      </p>
       <h2>Try it now: capture a real Stripe request</h2>
       <ol>
         <li>

@@ -29,6 +29,10 @@ export default function Page() {
         you fix it. This guide follows WooCommerce&apos;s public webhook documentation; WebhookTrail is not a WooCommerce integration and
         does not verify the signature for you. Check WooCommerce&apos;s own docs for the current details.
       </p>
+      <p data-testid="guide-first-screen-links">
+        No receiver yet? <Link href="/tools/request-bin">Create a free test URL (request bin)</Link>, no account, then point WooCommerce at it. Or open the{" "}
+        <Link href="/tools/woocommerce-webhook-tester">WooCommerce webhook tester</Link> for a ready-made walkthrough.
+      </p>
       <h2>Steps</h2>
       <ol>
         {STEPS.map((s) => (

@@ -30,6 +30,10 @@ export default function Page() {
         <code>token</code> and <code>signature</code> fields, rather than in a request header. It is an HMAC-SHA256, keyed with your webhook signing
         key, over the timestamp followed directly by the token.
       </p>
+      <p data-testid="guide-first-screen-links">
+        No receiver yet? <Link href="/tools/request-bin">Create a free test URL (request bin)</Link>, no account, then point Mailgun at it. Or open the{" "}
+        <Link href="/tools/mailgun-webhook-tester">Mailgun webhook tester</Link> for a ready-made walkthrough.
+      </p>
       <h2>Steps</h2>
       <ol>
         {STEPS.map((s) => (

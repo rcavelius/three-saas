@@ -30,6 +30,10 @@ export default function Page() {
         <code>X-Hub-Signature</code> header holding an HMAC of the raw body keyed with your app&apos;s client secret, so your handler can
         confirm the request came from Intercom.
       </p>
+      <p data-testid="guide-first-screen-links">
+        No receiver yet? <Link href="/tools/request-bin">Create a free test URL (request bin)</Link>, no account, then point Intercom at it. Or open the{" "}
+        <Link href="/tools/intercom-webhook-tester">Intercom webhook tester</Link> for a ready-made walkthrough.
+      </p>
       <h2>Steps</h2>
       <ol>
         {STEPS.map((s) => (

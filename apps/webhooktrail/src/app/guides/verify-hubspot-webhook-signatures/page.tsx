@@ -31,6 +31,10 @@ export default function Page() {
         is a base64 HMAC-SHA256 of the method, URI, body and timestamp joined together, keyed with your app&apos;s client secret. Older
         <code>X-HubSpot-Signature</code> versions exist too; the documentation describes them.
       </p>
+      <p data-testid="guide-first-screen-links">
+        No receiver yet? <Link href="/tools/request-bin">Create a free test URL (request bin)</Link>, no account, then point HubSpot at it. Or open the{" "}
+        <Link href="/tools/hubspot-webhook-tester">HubSpot webhook tester</Link> for a ready-made walkthrough.
+      </p>
       <h2>Steps</h2>
       <ol>
         {STEPS.map((s) => (

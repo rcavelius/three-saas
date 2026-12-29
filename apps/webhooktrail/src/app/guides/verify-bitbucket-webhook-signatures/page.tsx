@@ -29,6 +29,10 @@ export default function Page() {
         webhook, requests carry an <code>X-Hub-Signature</code> header with an HMAC-SHA256 of the request body, written as{" "}
         <code>sha256=</code> followed by hex digits.
       </p>
+      <p data-testid="guide-first-screen-links">
+        No receiver yet? <Link href="/tools/request-bin">Create a free test URL (request bin)</Link>, no account, then point Bitbucket at it. Or open the{" "}
+        <Link href="/tools/bitbucket-webhook-tester">Bitbucket webhook tester</Link> for a ready-made walkthrough.
+      </p>
       <h2>Try it now: capture a real Bitbucket request</h2>
       <ol>
         <li>

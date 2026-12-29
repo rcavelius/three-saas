@@ -29,6 +29,10 @@ export default function Page() {
         signature in the <code>X-Shopify-Hmac-Sha256</code> header: a base64-encoded HMAC-SHA256 of the raw request body, keyed with your app&apos;s
         client secret.
       </p>
+      <p data-testid="guide-first-screen-links">
+        No receiver yet? <Link href="/tools/request-bin">Create a free test URL (request bin)</Link>, no account, then point Shopify at it. Or open the{" "}
+        <Link href="/tools/shopify-webhook-tester">Shopify webhook tester</Link> for a ready-made walkthrough.
+      </p>
       <h2>Try it now: capture a real Shopify request</h2>
       <ol>
         <li>

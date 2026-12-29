@@ -30,6 +30,10 @@ export default function Page() {
         <code>X-Twilio-Email-Event-Webhook-Timestamp</code>. The signature is an ECDSA signature, verified with the public key shown in your Event
         Webhook settings, over the timestamp concatenated with the raw request body.
       </p>
+      <p data-testid="guide-first-screen-links">
+        No receiver yet? <Link href="/tools/request-bin">Create a free test URL (request bin)</Link>, no account, then point SendGrid at it. Or open the{" "}
+        <Link href="/tools/sendgrid-webhook-tester">SendGrid webhook tester</Link> for a ready-made walkthrough.
+      </p>
       <h2>Try it now: capture a real SendGrid request</h2>
       <ol>
         <li>
