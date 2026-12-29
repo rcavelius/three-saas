@@ -172,10 +172,10 @@ export const TOOLS: ToolPage[] = [
   },
   {
     slug: "request-bin",
-    title: "Request bin: capture and inspect HTTP requests online",
+    title: "Free request bin online: capture and inspect HTTP requests",
     h1: "Request bin: capture and inspect HTTP requests",
     description:
-      "A request bin for any HTTP client: send GET, POST, PUT, PATCH or DELETE to a URL and read headers, query and body. Copy any request as cURL. Free.",
+      "A free online request bin, no account needed: create a URL, send GET, POST, PUT, PATCH or DELETE to it and read the headers, query and body. Copy any request as cURL.",
     intro:
       "Need to see what a client, script or browser actually sends? Create a bin, send requests to it, and read them back exactly as they arrived, then copy any of them as a cURL command to send again from your terminal.",
     feature: "capture",
@@ -352,10 +352,10 @@ export const TOOLS: ToolPage[] = [
   },
   {
     slug: "paypal-webhook-tester",
-    title: "PayPal webhook tester: inspect webhook event notifications",
+    title: "PayPal webhook tester: free listener URL to inspect PayPal events",
     h1: "PayPal webhook tester",
     description:
-      "Use a WebhookTrail URL as a PayPal webhook listener and inspect each event notification: the JSON body and the PayPal transmission headers, live.",
+      "Free PayPal webhook tester: use a WebhookTrail URL as your PayPal webhook listener URL and inspect each event notification, its JSON body and PayPal transmission headers.",
     intro:
       "PayPal sends webhook event notifications to your listener URL as HTTPS POSTs with a JSON body (per PayPal's public documentation). Use a WebhookTrail URL as the listener to see each event's headers and exact body before you write your handler.",
     firstSteps: [
@@ -1145,10 +1145,10 @@ export const TOOLS: ToolPage[] = [
   },
   {
     slug: "send-test-webhook",
-    title: "Send a test webhook: sample JSON, form and malformed payloads",
+    title: "Send a test webhook online: sample JSON, form and bad payloads",
     h1: "Send a test webhook payload",
     description:
-      "Send sample webhook payloads to your own capture URL from the browser: a JSON event with a signature header, a form post, plain text or malformed JSON.",
+      "Send a test webhook from your browser to your own capture URL, no account needed: a JSON event with a signature header, a form post, plain text or malformed JSON.",
     intro:
       "Want to see how a request looks before a real provider sends one? Every endpoint's console can send sample payloads to its own capture URL, as a real request from your browser.",
     feature: "testPayloads",

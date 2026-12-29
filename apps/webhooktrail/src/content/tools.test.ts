@@ -686,4 +686,16 @@ describe("Mollie and Square tester pages", () => {
     expect(() => JSON.parse(TOOLS.find((x) => x.slug === "square-webhook-tester")!.samplePayload!.body)).not.toThrow();
     expect(src("../components/inspector/BodyViewer.tsx")).toContain('"Form fields"');
   });
+
+  it("search-landed pages use the searched wording in title and description and keep two sibling testers", () => {
+    const get = (s: string) => TOOLS.find((x) => x.slug === s)!;
+    expect(get("request-bin").title.toLowerCase()).toContain("request bin");
+    expect(get("send-test-webhook").title.toLowerCase()).toContain("send a test webhook");
+    expect(get("paypal-webhook-tester").title.toLowerCase()).toContain("paypal webhook tester");
+    for (const s of ["request-bin", "send-test-webhook", "paypal-webhook-tester"]) {
+      const sib = get(s).links.map((l) => l.href).filter((h) => h.endsWith("-webhook-tester") && h !== `/tools/${s}`);
+      expect(sib.length).toBeGreaterThanOrEqual(2);
+      expect(get(s).description.length).toBeLessThanOrEqual(200);
+    }
+  });
 });
