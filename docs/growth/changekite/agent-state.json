@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-09",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added a 'scan your own site free' line with example finding wording (Broken internal link (404)) and links to /sample-report and /tools/broken-link-checker before the first heading of /guides/find-and-fix-broken-links. Tests 154 pass, tsc ok."
-      ],
-      "metrics": {
-        "visitors_7d": 9,
-        "tool_users_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-09",
       "agent": "convert",
       "generation": 1,
       "sales": 0,
@@ -1083,6 +1065,24 @@
       "metrics": {
         "visitors_7d": 7,
         "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Rewrote titles and meta descriptions (search wording, one claim each) on 5 guides: images-missing-alt-text, images-loaded-over-http, not-secure-after-moving-to-https, missing-page-title, missing-meta-description. Metrics stale (2026-12-18), sales treated as unknown/0. Tests 173 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": null,
         "pricing_views_7d": 0,
         "checkout_starts_7d": 0,
         "active_paid": 0

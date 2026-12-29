@@ -170,8 +170,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: "not-secure-after-moving-to-https",
-    title: "Why a page says “not secure” after moving to HTTPS",
-    description: "The usual cause is mixed content: an https page that still loads images, scripts or forms over http://. How to find each one and what the browser does with it.",
+    title: "Site says “not secure” after moving to HTTPS: how to fix it",
+    description: "The usual cause is mixed content: an https page still loading images, scripts or forms over http://. Find each one and fix it.",
     updated: "2026-11-23",
     steps: [
       { name: "Find the http:// resources", text: "Scan the site with a mixed content checker such as ChangeKite, or open the page source and search for src=\"http:// and href=\"http://." },
@@ -448,8 +448,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: "images-missing-alt-text",
-    title: "Images missing alt text: what it means and how to fix it",
-    description: "An <img> with no alt attribute is read out by file name in many screen readers. How to find images without alt text and when to use alt=\"\" instead.",
+    title: "How to fix images missing alt text (and when to use alt=\"\")",
+    description: "Find every <img> with no alt attribute, add useful alt text, and use empty alt=\"\" for decorative images so screen readers skip them.",
     updated: "2026-11-30",
     steps: [
       { name: "Find the images", text: "Scan the site with an image alt text checker such as ChangeKite, which lists the images without an alt attribute page by page." },
@@ -752,8 +752,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: "missing-page-title",
-    title: "Page has no <title> tag: how to find and fix missing, empty or doubled titles",
-    description: "What the missing, empty and multiple title findings in a ChangeKite report mean, how serious they are, and how to fix the page or template behind them.",
+    title: "Page has no title tag: how to find and fix it",
+    description: "Find pages with a missing, empty or doubled <title> and fix the page or template behind them.",
     updated: "2026-12-06",
     steps: [
       { name: "Scan your site", text: "Enter your homepage in the free scan, no account needed, and open the Page titles section of the report." },
@@ -792,8 +792,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: "missing-meta-description",
-    title: "Page has no meta description: how to find and add missing, empty or doubled descriptions",
-    description: "What the missing, empty and multiple meta description findings in a ChangeKite report mean, how serious they are, and how to add one to the page or template behind them.",
+    title: "Missing meta description: how to find and add one",
+    description: "Find pages with a missing, empty or doubled meta description and add one in the page or template behind them.",
     updated: "2026-12-07",
     steps: [
       { name: "Scan your site", text: "Enter your homepage in the free scan, no account needed, and open the Meta descriptions section of the report." },
@@ -966,8 +966,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: "images-loaded-over-http",
-    title: "Why an https page shows “not fully secure” because of images loaded over http://",
-    description: "One image served over http:// can keep a padlock from showing. Where those images hide, what ChangeKite reports for them and how to fix each one.",
+    title: "Images loading over http:// on an https page: fix “not secure”",
+    description: "Find the images on an https page that still load over http:// and change each one to https so the padlock can show.",
     updated: "2026-12-17",
     steps: [
       { name: "Scan your site", text: "Enter your https homepage in the free scan, no account needed, and open Mixed content in the report." },
