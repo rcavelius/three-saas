@@ -206,3 +206,15 @@ describe("verification guides link request-bin and their tester before the first
     });
   }
 });
+
+describe("Lemon Squeezy signature guide", () => {
+  const src = readFileSync(join(__dirname, "verify-lemon-squeezy-webhook-signatures", "page.tsx"), "utf8");
+  it("is listed, linked from its tester, and says WebhookTrail does not verify", () => {
+    expect(readFileSync(join(__dirname, "guides.ts"), "utf8")).toContain('slug: "verify-lemon-squeezy-webhook-signatures"');
+    expect(readFileSync(join(__dirname, "..", "..", "content", "tools.ts"), "utf8")).toContain("/guides/verify-lemon-squeezy-webhook-signatures");
+    expect(src).toContain("/tools/lemon-squeezy-webhook-tester");
+    expect(src).toContain("public");
+    expect(src).toContain("does");
+    expect(src).toContain("not check the Lemon Squeezy signature");
+  });
+});

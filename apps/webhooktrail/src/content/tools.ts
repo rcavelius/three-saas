@@ -850,7 +850,7 @@ export const TOOLS: ToolPage[] = [
       },
       { q: "What are the limits?", a: freePlanFacts },
     ],
-    links: [GUIDE_SIG_MISMATCH, HELP_START, HELP_MASKING, DOCS_CAPTURE],
+    links: [{ href: "/guides/verify-lemon-squeezy-webhook-signatures", label: "Guide: verify Lemon Squeezy webhook signatures" }, GUIDE_SIG_MISMATCH, HELP_START, HELP_MASKING, DOCS_CAPTURE],
   },
   {
     slug: "razorpay-webhook-tester",

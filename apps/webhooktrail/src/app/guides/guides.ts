@@ -144,4 +144,10 @@ export const GUIDES: Guide[] = [
     description: "Capture a real webhook on a public test URL, then re-send the exact request to your localhost server with curl as often as you need.",
     updated: "2026-12-21",
   },
+  {
+    slug: "verify-lemon-squeezy-webhook-signatures",
+    title: "Verify Lemon Squeezy webhook signatures (X-Signature and the raw body)",
+    description: "How Lemon Squeezy signs webhook requests with a hex HMAC-SHA256 of the raw body using your signing secret, and how to debug mismatches by capturing a real request.",
+    updated: "2026-12-30",
+  },
 ];
