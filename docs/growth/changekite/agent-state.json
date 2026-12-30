@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-12-10",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 0,
-      "focus_followed": true,
-      "did": [
-        "Checked homepage at 390x844 as FOCUS asked: scan input at y=386-596 and its submit button ends at y=512, inside the first screen, below only the chip, headline and one intro line. No change needed, nothing shipped."
-      ],
-      "metrics": {
-        "visitors_7d": 10,
-        "tool_users_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-11",
       "agent": "pages",
       "generation": 1,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "Free-scan form now sits at the top of every /guides/<slug> page (above the body, results inline, free-result line); images-missing-alt-text guide also gets an in-text link back to the scan after the first fix list. Metrics stale (2026-12-18), sales treated as 0. Tests 174 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": null,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Guides: one-line full-report offer (price, duration, pages, PDF, all from offer catalog) right under the free-scan form on every /guides/<slug>; checkers already had it. Copy and link only. Metrics stale (2026-12-18), sales treated as 0. Tests 174 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 7,

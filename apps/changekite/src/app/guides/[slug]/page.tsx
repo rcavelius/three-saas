@@ -65,6 +65,10 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           <p className="mt-2 text-sm">
             Free result: a score, every check&rsquo;s result and your top {offer.freeIssues} fixes from up to {offer.freePages} pages, no account needed.
           </p>
+          <p className="mt-1 text-sm" data-testid="guide-full-report">
+            Full report ({offer.price} once, {offer.duration}): every issue with its fix, from up to {offer.pagesPerScan} pages
+            {offer.pdf ? ", plus a PDF" : ""}. <Link href="/pricing">See pricing</Link>.
+          </p>
         </div>
         {g.body}
         {g.steps && (
