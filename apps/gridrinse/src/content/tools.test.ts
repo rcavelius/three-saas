@@ -338,4 +338,12 @@ describe("currency symbol and import template pages", () => {
     expect(after.columns).toEqual(["Email", "Name"]);
     expect(after.rows).toEqual([["ann@example.com", "Ann Lee"], ["sam@example.com", "Sam Park"]]);
   });
+
+  it("remove leading zeros strips padding but keeps a lone 0", () => {
+    expect(toolExample(TOOLS.find((t) => t.slug === "remove-leading-zeros-csv")!).after.rows).toEqual([
+      ["123", "7"],
+      ["45", "10"],
+      ["900", "0"],
+    ]);
+  });
 });

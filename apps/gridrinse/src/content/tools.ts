@@ -1111,6 +1111,33 @@ export const TOOLS: ToolPage[] = [
     guide: { href: "/guides/currency-and-number-formats", label: "Guide: currency and number formats" },
   },
   {
+    slug: "remove-leading-zeros-csv",
+    title: "Remove leading zeros from numbers in a CSV or Excel file (free)",
+    h1: "Remove leading zeros from CSV and Excel cells",
+    description:
+      "Free, no account: strip leading zeros such as 000123 down to 123 in the columns you choose. Works on CSV and Excel files in your browser, with no upload.",
+    intro:
+      "Free, no account. IDs, account numbers and order numbers often arrive padded with zeros (000123), and the system you import into wants 123. GridRinse's Find & replace step with a regular expression removes the leading zeros, keeps a lone 0 and values like 0.5 intact, and shows each changed cell before you download.",
+    stepName: "Find & replace",
+    howTo: [
+      "Choose your CSV or Excel file above.",
+      "Add the step \"Find & replace\", switch on regex, type ^0+(?=\\d) in Find and leave Replace empty. Pick only the ID or number columns so other text is not touched.",
+      "Check the highlighted cells in the review, then download.",
+    ],
+    example: {
+      input: { columns: ["Order", "Qty"], rows: [["000123", "007"], ["000045", "10"], ["000900", "0"]] },
+      steps: [makeStep({ type: "findReplace", find: "^0+(?=\\d)", replace: "", regex: true, columns: ["Order", "Qty"] })],
+      note: "000123 becomes 123, 007 becomes 7, and a single 0 stays 0. Values without leading zeros are untouched.",
+    },
+    faq: [
+      { q: "Does it turn a lone 0 into an empty cell?", a: "No. The pattern only removes zeros that are followed by another digit, so 0 stays 0 and 0.5 stays 0.5." },
+      { q: "Can I add leading zeros instead?", a: "No, this page only removes them. GridRinse has no step that pads values with zeros." },
+      { q: "Will opening the cleaned CSV in Excel bring the zeros back?", a: "No. Excel drops leading zeros itself when it reads a number, so the cleaned values show as plain numbers." },
+      { q: "Should I remove zeros from every column?", a: "Usually not. Pick only the ID or number columns, because the pattern also changes text that starts with zeros, such as 007 in a name." },
+      { q: "Do I need to clean $ signs or commas too?", a: "Then see the page on cleaning numbers (/tools/clean-numbers-csv)." },
+    ],
+  },
+  {
     slug: "prepare-csv-for-import-template",
     title: "Match a CSV to an import template: rename, drop and reorder columns",
     h1: "Make a CSV match an import template: rename, drop and reorder columns",

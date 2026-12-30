@@ -18,24 +18,6 @@
   "log": [
     {
       "date": "2026-12-10",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "FOCUS pages item 1: every /tools page already has the sample box (ToolSampleBox + sample in Cleaner), nothing to add. Item 2: new /tools/round-numbers-csv (round to fixed decimals, strips symbols), pinned by test, linked from /tools index and from the clean-numbers page FAQ."
-      ],
-      "metrics": {
-        "visitors_7d": 4,
-        "tool_users_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-10",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1091,6 +1073,25 @@
       "focus_followed": true,
       "did": [
         "FOCUS convert: checked / and /tools/* at 375px. No horizontal overflow, but the homepage primary CTA 'Try it free: remove duplicates from a CSV' was clipped off the right edge on phones. It now wraps inside the screen (apps/gridrinse/src/app/page.tsx). Tool pages' first screens are fine."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0,
+        "note": "metrics stale (2026-12-18)"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": false,
+      "did": [
+        "FOCUS pages: /tools/clean-numbers-csv and /tools/rename-columns-csv already show the sample button and the before/after table above the fold, so nothing to change there. Added new page /tools/remove-leading-zeros-csv (Find & replace regex, example computed by the engine, pinned in tools.test.ts). Metrics stale (2026-12-18)."
       ],
       "metrics": {
         "visitors_7d": 20,
