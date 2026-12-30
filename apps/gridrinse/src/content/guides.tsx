@@ -375,7 +375,7 @@ export const GUIDES: Guide[] = [
           </li>
         </ul>
         <p>
-          <Link href="/">Open the cleaner</Link>
+          <strong><Link href="/tools/fix-dates-csv">Try this fix on your file: convert the dates to one format</Link></strong> &mdash; free, no account, your file is never uploaded.
         </p>
       </>
     ),
@@ -569,7 +569,7 @@ export const GUIDES: Guide[] = [
           </li>
         </ul>
         <p>
-          <Link href="/">Open the cleaner</Link>
+          <strong><Link href="/tools/remove-duplicates-csv">Try this fix on your file: remove the duplicate rows</Link></strong> &mdash; free, no account, your file is never uploaded.
         </p>
       </>
     ),
@@ -718,7 +718,7 @@ export const GUIDES: Guide[] = [
           <Link href="/guides/clean-shopify-orders-export">clean a Shopify orders export</Link>.
         </p>
         <p>
-          <Link href="/">Open the cleaner</Link>
+          <strong><Link href="/tools/remove-blank-rows-csv">Try this fix on your file: remove the empty rows</Link></strong> &mdash; free, no account, your file is never uploaded.
         </p>
       </>
     ),
@@ -926,7 +926,7 @@ export const GUIDES: Guide[] = [
           </li>
         </ul>
         <p>
-          <Link href="/#start">Open the cleaner and drop your file</Link>: free, no account, never uploaded.
+          <strong><Link href="/#start">Try this fix on your file: drop it in and see the accents fixed</Link></strong> &mdash; free, no account, your file is never uploaded.
         </p>
       </>
     ),
