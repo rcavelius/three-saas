@@ -1323,7 +1323,7 @@ export const TOOLS: ToolPage[] = [
     title: "Webhook 500 Internal Server Error: capture the request that fails",
     h1: "Webhook returns 500? Capture the exact request your handler chokes on",
     description:
-      "When your webhook handler answers 500, capture the sender's real request in WebhookTrail, read the headers and raw body, then test how the sender retries on a 500. No account needed.",
+      "Webhook handler returning 500? Capture the sender's real request, read its headers and raw body, and test how the sender retries on a 500. No account needed.",
     intro:
       "A 500 from your webhook handler is usually caused by something in the request: a field that is missing, a body parsed as the wrong type, or a payload larger than your code expects. The sender's logs rarely show the full request. Point the sender at a capture URL and the inspector shows the method, sub-path, query, headers and exact body of what it sent, so you can reproduce the failure locally.",
     feature: "inspector",
