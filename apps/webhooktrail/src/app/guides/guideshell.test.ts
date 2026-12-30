@@ -96,6 +96,12 @@ describe("end-of-guide and tools index calls say what happens next", () => {
     expect(bottom).toBeGreaterThan(src.indexOf("</section>"));
     expect(src.slice(bottom)).toContain("<CreateEndpointButton");
   });
+  it("tools index bottom call links to /pricing without weakening free capture", () => {
+    const src = readFileSync(join(__dirname, "..", "tools", "page.tsx"), "utf8");
+    const line = src.slice(src.indexOf('data-testid="tools-pricing-line"'));
+    expect(line).toContain('href="/pricing"');
+    expect(line).toContain("Capturing stays free");
+  });
 });
 
 describe("duplicate-events guide", () => {

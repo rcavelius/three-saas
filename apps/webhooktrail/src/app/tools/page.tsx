@@ -108,6 +108,9 @@ export default function ToolsIndex() {
         <div className="mt-4">
           <CreateEndpointButton />
         </div>
+        <p data-testid="tools-pricing-line" className="mt-4 max-w-[60ch] text-[13px] leading-[20px] text-fg-dim">
+          Need longer history, more stored requests or replay to a verified destination? See the <Link href="/pricing" className="underline hover:text-signal">paid plans and the one-time pass</Link>. Capturing stays free.
+        </p>
       </section>
     </div>
   );
