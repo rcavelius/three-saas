@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-10",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "New /tools/canonical-points-to-http-checker (https pages whose canonical points to http://, with example finding wording), pinned in tools.test.ts. Focus item 1 already satisfied: every /tools/* page has the free scan form in the first screen above the explanation. Tests 155 pass, tsc ok."
-      ],
-      "metrics": {
-        "visitors_7d": 10,
-        "tool_users_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-10",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "Free-scan result paragraph (Scanner, homepage + /tools/*): now states what the paid full report adds (full issue list with fixes for the pass duration, rescans of up to N pages, PDF export, no subscription), all from the offer catalog; copy only, paywall untouched. Metrics stale (2026-12-18), sales treated as 0. Tests 173 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": null,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New /tools/missing-alt-text-seo-checker (narrow SEO-angle alt text checker, claims pinned in tools.test.ts), linked from the images-missing-alt-text guide. Only 1 unit at generation 1 (FOCUS asked for 2). Metrics stale (2026-12-18), sales treated as 0. Tests 174 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 7,

@@ -377,6 +377,20 @@ describe("tool landing pages", () => {
     expect(copy(t)).toContain("as a warning");
   });
 
+  it("missing-alt-text SEO page matches the image alt check", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/content.ts"), "utf8");
+    expect(c).toMatch(/id: "img-alt-missing",\s+check: "images",\s+severity: "warning"/);
+    expect(c).toContain("i.alt === null");
+    expect(c).toContain("without an alt attribute");
+    expect(c).toContain("listPages(srcs, 4)");
+    const t = TOOLS.find((x) => x.slug === "missing-alt-text-seo-checker")!;
+    expect(t.checks).toEqual(["images"]);
+    expect(t.rules).toEqual(["img-alt-missing"]);
+    expect(t.guide?.href).toBe("/guides/images-missing-alt-text");
+    expect(copy(t)).toContain("as a warning");
+    for (const a of t.also!) expect(TOOLS.some((x) => `/tools/${x.slug}` === a.href)).toBe(true);
+  });
+
   it("sitemap size page matches the sitemap check", () => {
     const c = readFileSync(join(src, "lib/scanner/checks/site.ts"), "utf8");
     expect(c).toMatch(/id: "sitemap-empty",\s+check: "sitemap",\s+severity: "warning"/);
@@ -503,7 +517,7 @@ describe("internal-links-that-redirect guide", () => {
 
 describe("neighbouring image checkers link to each other", () => {
   it("also-links point at existing tool pages", () => {
-    for (const slug of ["image-alt-text-checker", "decorative-images-empty-alt-checker", "lazy-loaded-images-alt-text-checker", "images-loaded-over-http-checker"]) {
+    for (const slug of ["missing-alt-text-seo-checker", "image-alt-text-checker", "decorative-images-empty-alt-checker", "lazy-loaded-images-alt-text-checker", "images-loaded-over-http-checker"]) {
       const t = TOOLS.find((x) => x.slug === slug)!;
       expect(t.also?.length).toBeGreaterThan(0);
       for (const a of t.also!) expect(TOOLS.some((x) => `/tools/${x.slug}` === a.href && x.slug !== slug)).toBe(true);

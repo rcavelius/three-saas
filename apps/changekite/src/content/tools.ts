@@ -413,6 +413,33 @@ export const TOOLS: ToolPage[] = [
     ],
   },
   {
+    slug: "missing-alt-text-seo-checker",
+    title: "Missing alt text checker for SEO: find images with no alt",
+    h1: "Find images missing alt text before it costs you in search",
+    description:
+      "Free scan for SEO: lists the pages on your site with images that have no alt attribute, with the image URLs, so you can add alt text where it matters. No account needed.",
+    intro:
+      "Search engines use alt text to understand what an image shows, and screen readers read it aloud. Images with no alt attribute give both nothing to work with. ChangeKite crawls your pages, reads every <img> in the HTML your server sends, and gives you one warning per page with the number of images that have no alt attribute and the first few image URLs, so you can fix the pages that matter most first.",
+    checks: ["images"],
+    rules: ["img-alt-missing"],
+    howTo: [
+      "Enter your homepage above and run the free scan.",
+      "Open Image alt text in the report: each warning names a page and says how many images on it have no alt attribute.",
+      "Start with the pages you most want to rank. Describe what each image shows in a short alt text; use alt=\"\" for pure decoration.",
+      "Scan again to confirm the warning for that page is gone.",
+    ],
+    faq: [
+      { q: "Does ChangeKite judge whether my alt text is good?", a: "No. It only finds images with no alt attribute at all. Writing a useful description is up to you." },
+      { q: "Are images with alt=\"\" reported?", a: "No. An empty alt is valid markup for decorative images, so only a missing alt attribute is reported, as a warning." },
+      { q: "Does it check every page of my site?", a: `The free scan reads up to ${L.maxPages} pages, ${L.maxDepth} clicks deep from the address you enter. The ${pass.name} pass (${PASS_PRICE} once) scans up to ${pass.limits.pagesPerScan} pages.` },
+    ],
+    guide: { href: "/guides/images-missing-alt-text", label: "Read: images missing alt text, what it means and how to fix it" },
+    also: [
+      { href: "/tools/image-alt-text-checker", label: "Image alt text checker: every <img> with no alt attribute" },
+      { href: "/tools/lazy-loaded-images-alt-text-checker", label: "Lazy-loaded images (data-src) with no alt text" },
+    ],
+  },
+  {
     slug: "http-to-https-redirect-checker",
     title: "HTTP to HTTPS redirect checker: does http:// go to https://?",
     h1: "HTTP to HTTPS redirect checker",

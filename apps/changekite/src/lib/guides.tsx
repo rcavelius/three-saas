@@ -510,7 +510,8 @@ export const GUIDES: Guide[] = [
         <p>
           Not sure whether an image needs a description or an empty alt? Use the{" "}
           <Link href="/tools/decorative-images-empty-alt-checker">decorative image and empty alt checker</Link> to list the images that still need that
-          decision. Or run the <Link href="/tools/image-alt-text-checker">image alt text checker</Link> on your homepage, or look at the{" "}
+          decision. Or run the <Link href="/tools/image-alt-text-checker">image alt text checker</Link> on your homepage, use the{" "}
+          <Link href="/tools/missing-alt-text-seo-checker">missing alt text checker for SEO</Link> to see which pages to fix first, or look at the{" "}
           <Link href="/sample-report">sample report</Link> to see what a finished report looks like.
         </p>
         <h2>Related image checks</h2>
