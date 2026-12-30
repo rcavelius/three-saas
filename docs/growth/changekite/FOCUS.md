@@ -1,15 +1,16 @@
-# ChangeKite focus — 2026-12-29
-Data: 2026-12-18T18:13:30Z (STALE); visitors 7 d 7; visits 7 d 7; paid 0.
+# ChangeKite focus — 2026-12-30
+Data: STALE, metrics generated_at 2026-12-18T18:13Z (12 days old); last known visitors 7 d 7; visits 7 d 7; paid 0.
 
 ## Diagnosis
-Metrics are 11 days old; no new conclusions. Last known: 2 of 7 visits from google.com (one to /guides/images-missing-alt-text), 1 scan, 0 pricing views.
+Last known (stale): 7 visits in 7 d, 1 scan, 0 pricing views; google.com sent 2 visits, one to /guides/images-missing-alt-text. Sample too small to conclude. Money leak: scans rarely happen, nobody reaches the paid report.
+Money move today (changed from yesterday's hub/title work): make the guide-to-scan step a single input on the guide page itself.
 
 ## pages
-MONEY FOCUS (rotated; yesterday was homepage to one free scan): make /tools hub list every checker with a one-line benefit and link it from the homepage and each guide category. Do not add checkers: 3 alt-text ones already exist.
+- Add 2 narrower long-tail checker pages next to the Google-landed alt-text topic and link them from that guide.
 ## guides
-Rewrite titles and meta descriptions on the 5 guides closest to the Google-landing alt-text topic to match search wording; keep one claim per description.
+- images-missing-alt-text guide: put the free-scan call at the top and again after the first fix list.
 ## convert
-On your own pages (/sample-report, tool pages), state right after a free scan what the paid full report adds, in copy and links only. Pricing/paywall code is off limits.
+- On guides and checkers, show what the full report adds right after the free-scan call (copy and links only).
 
 ## Don't
-No more footer or button restyling for now; no new pages on topics with 0 visits.
+- Don't draw conclusions or retire pages from the stale numbers; no pricing, billing, paywall or legal edits.

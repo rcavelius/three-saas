@@ -1,55 +1,51 @@
-**CHECKOUT BROKEN / STALE:** docs/growth/checkout-health.json has ok=false. Live smoke (run 2026-12-28T17:48Z) failed: "no result (script crashed; see the workflow run)". Test-mode purchase flows (run 2026-12-28T18:05Z) all passed for all 7 flows. The live smoke is a crashed script, not a proven checkout failure, but live checkout is unverified.
+**CHECKOUT BROKEN (live smoke): checkout-health.json ok=false. The live smoke script crashed ("no result", run_at 2026-12-29T15:56Z, under 26 h old). Test-mode run 2026-12-28T18:05Z is 2 days old, all 7 flows ok. See https://github.com/rcavelius/three-saas/actions/runs/52553956082**
 
-# Daily traffic report — 2026-12-29 (generated 14:05 UTC by the traffic boss)
+# Daily traffic report — 2026-12-30 (generated 14:05 UTC by the traffic boss)
 
-## ARE WE MAKING MONEY? NO (data stale)
-- GridRinse: NO. Sales 24 h 0 / 7 d 0, pass revenue 30 d $0, MRR $0. Last known (metrics from 2026-12-18).
-- ChangeKite: NO. Sales 24 h 0 / 7 d 0, pass revenue 30 d $0, MRR $0. Last known.
-- WebhookTrail: NO. Sales 24 h 0 / 7 d 0, pass revenue 30 d $0, MRR $0. Last known.
-- Total last 7 days (as of 2026-12-18): $0. Paying customers ever: 0 on all three sites.
-Why not: all three metrics files are 11 days old, so the current leak is unknown. Last known: GridRinse 0 tool users in 7 d; ChangeKite 1 scan, 0 pricing views; WebhookTrail 0 tool users (1 checkout start in 30 d, no payment).
-Today's money move: GridRinse pages/guides linking and a phone-width first screen; ChangeKite hub-to-checker links and tool-result-to-paid copy; WebhookTrail guide-to-tester links and title/description rewrite for Google landings. All rotated from yesterday's tactics.
+**STALE DATA: all three metrics.json files and site-check results are from 2026-12-18 (12 days old). Everything below is "last known"; no new conclusions drawn. The Growth metrics workflow appears not to be refreshing them.**
+
+## ARE WE MAKING MONEY? NO
+- GridRinse: NO. Sales 24 h 0 / 7 d 0, pass revenue 30 d $0, MRR $0.
+- ChangeKite: NO. Sales 24 h 0 / 7 d 0, pass revenue 30 d $0, MRR $0.
+- WebhookTrail: NO. Sales 24 h 0 / 7 d 0, pass revenue 30 d $0, MRR $0.
+- Total last 7 days: $0 (last known, 2026-12-18).
+Why not: GridRinse and WebhookTrail visitors do not try the tool (0 tool users in 7 d); ChangeKite had 1 scan and 0 pricing views. Samples are tiny.
+Today's money move: GridRinse try-it sample above the fold; ChangeKite guide-to-scan step; WebhookTrail capture URL first on search-landed tools.
 
 ## Summary
-- Metrics (generated 2026-12-18T18:13Z) and site-check (2026-12-18) are both over 26 hours old (about 11 days). Everything below is "last known"; no new conclusions drawn. The Growth metrics workflow appears to have stopped producing results after 2026-12-18 (boss-state noted a database quota error on 2026-12-28). It needs the owner's attention.
-- Last-known visitors, 24 h / 7 d: GridRinse 2 / 20, ChangeKite 1 / 7, WebhookTrail 1 / 10 (total 4 / 37). Samples are far too small to conclude anything.
-- Revenue: $0, 0 active subscriptions, 0 pass sales ever on all sites.
-- Biggest problem: no fresh data (metrics, site-check and IndexNow all stuck at 2026-12-18) and the live checkout smoke script crashed.
+Last known visitors (2026-12-18): 24 h 2 / 1 / 1 and 7 d 20 / 7 / 10 (GridRinse / ChangeKite / WebhookTrail). Revenue $0. Biggest problems: the metrics pipeline is 12 days stale and the live checkout smoke check crashed.
 
 ## GridRinse
-- Visitors (last known): 24 h 2 (visits 2) · 7 d 20 · 30 d 77; bots 68.4% of pageviews (7 d); mobile 5% (7 d)
-- Where they came from (7 d): (direct or hidden) 35 visits, aocr.org 1; countries CN 7, US 5, HK 3; utm campaigns: none tagged
-- Where they landed: 1 d: /guides/blank-rows-in-exports (from aocr.org), /help/cleaning-steps
-- What they did (7 d): 0 tool users, 0 runs, 0 pricing views, 0 signup starts, 0 checkout starts, 0 accounts (30 d: 5 tool users, 6 runs, 8 pricing views)
-- Funnel: 20 visitors, 0 tool users: nobody in the 7 d sample tried the tool. Too small to conclude.
-- Revenue: active paid 0, MRR $0, subscriptions ever 0, pass sales 1 d/7 d/30 d 0/0/0, pass revenue $0
-- Crew shipped since last report: pages 12-28: two new landing pages (/tools/remove-currency-symbols-csv, /tools/prepare-csv-for-import-template); guides: every guide ends with a 'Run it on your own file' card to two tool pages; convert: guides/help state what the paid pass adds.
-- Technical SEO: site-check 2026-12-18 (stale): sitemap 70 URLs, 0 non-200, 0 broken links, 0 missing from sitemap. Nothing fixed. Pages added since then are unchecked.
+- Visitors (last known): 24 h 2 (visits 2) · 7 d 20 · 30 d 77; bots 68% of pageviews (7 d); mobile 5%
+- Sources (7 d): (direct or hidden) 35 visits, aocr.org 1; countries CN 7, US 5, HK 3, SG 2; no utm campaigns
+- Landing (7 d): / 5, /tools/clean-numbers-csv 2, /tools/rename-columns-csv 2, rest 1 each (guides, help, templates)
+- Did (7 d): 0 tool users, 0 pricing views, 0 signups, 0 checkout starts
+- Revenue: 0 paid, MRR $0, 0 passes
+- Crew since last report: pages linked new tool pages from guides; guides added related-fix links on blank-rows-in-exports; convert checked 375px layout (homepage CTA fix)
+- Technical SEO: site-check stale (2026-12-18: 70 sitemap URLs, 0 faults); nothing fixed
 
 ## ChangeKite
-- Visitors (last known): 24 h 1 (visits 1) · 7 d 7 · 30 d 40; bots 8.3% (7 d); mobile 28.6% (7 d)
-- Where they came from (7 d): (direct or hidden) 5 visits, google.com 2; countries GB 2, US 2, AT 1; utm: none tagged
-- Where they landed: / 5, /guides/images-missing-alt-text 1 (google.com), one support ticket page 1
-- What they did (7 d): 1 tool user, 1 run, 0 pricing views, 0 signups, 0 checkout starts; 1 paywall shown
-- Funnel: 7 visitors, 1 scan, 0 pricing views. Too small to conclude.
-- Revenue: active paid 0, MRR $0, subscriptions ever 0, pass sales 0/0/0, pass revenue $0
-- Crew shipped: pages 12-27 homepage link to the alt-text checker (12-28: no new page, 3 alt-text checkers already exist); guides: every guide ends with a 'Next check' block; convert: /sample-report 'Only need one check?' block, phone-width scan footer.
-- Technical SEO: site-check 2026-12-18 (stale): sitemap 56 URLs, 0 faults. Nothing fixed.
+- Visitors (last known): 24 h 1 · 7 d 7 · 30 d 40; bots 8%; mobile 29%
+- Sources (7 d): (direct or hidden) 5, google.com 2; countries GB 2, US 2, AT, DE, KE 1 each
+- Landing (7 d): / 5, /guides/images-missing-alt-text 1 (google.com)
+- Did (7 d): 1 tool user, 0 pricing views, 0 signups, 0 checkout starts
+- Revenue: 0 paid, MRR $0, 0 passes
+- Crew since last report: pages added free-scan block; guides rewrote titles/descriptions on 5 guides; convert states what the full report adds after a free scan
+- Technical SEO: site-check stale (2026-12-18: 56 URLs, 0 faults); nothing fixed
 
 ## WebhookTrail
-- Visitors (last known): 24 h 1 (visits 1) · 7 d 10 · 30 d 35; bots 86.3% (7 d); mobile 20% (7 d)
-- Where they came from (7 d): (direct or hidden) 7 visits, google.com 2, duckduckgo.com 1; countries US 2, NL 2, FR 1; utm: none tagged
-- Where they landed: / 3, /tools/request-bin (google.com), /tools/send-test-webhook (google.com), /tools/paypal-webhook-tester (duckduckgo.com), /guides/verify-github-webhook-signatures
-- What they did (7 d): 0 tool users, 0 pricing views, 0 signups, 0 checkout starts (30 d: 1 tool user, 1 pass checkout start, 0 payments)
-- Funnel: 10 visitors, 0 tool users. Too small to conclude.
-- Revenue: active paid 0, MRR $0, subscriptions ever 0, pass sales 0/0/0, pass revenue $0
-- Crew shipped: pages: /tools/mollie-webhook-tester and /tools/square-webhook-tester; guides: 'Send a test request now' blocks; convert: free-plan facts and 'After your first capture' line on tool pages.
-- Technical SEO: site-check 2026-12-18 (stale): sitemap 53 URLs, 0 faults. Nothing fixed.
+- Visitors (last known): 24 h 1 · 7 d 10 · 30 d 35; bots 86%; mobile 20%
+- Sources (7 d): (direct or hidden) 7, google.com 2, duckduckgo.com 1; countries US 2, NL 2, others 1 each
+- Landing (7 d): / 3; request-bin, send-test-webhook (google.com), paypal-webhook-tester (duckduckgo.com), 1 each
+- Did (7 d): 0 tool users, 0 pricing views, 0 signups, 0 checkout starts (30 d: 1 checkout start)
+- Revenue: 0 paid, MRR $0, 0 passes
+- Crew since last report: convert added 'After your first capture' line and linked /pricing from /tools bottom call; pages rewrote titles on 3 tools; guides linked tester tools from 14 verify-* guides
+- Technical SEO: site-check stale (2026-12-18: 53 URLs, 0 faults); nothing fixed
 
 ## IndexNow
-All lines from 2026-12-18 (stale, no newer submissions): gridrinse 70 URLs accepted (HTTP 200); changekite 56 URLs accepted; webhooktrail 53 URLs accepted. New pages added since are not yet submitted.
+Last results are from 2026-12-18 (stale): gridrinse 70 URLs accepted (200), changekite 56 accepted, webhooktrail 53 accepted. No new submission since.
 
 ## Today's focus
-- GridRinse: link the new long-tail tool pages from their parents and the /tools hub; phone-width first screen check.
-- ChangeKite: link /tools hub and guides to the checkers Google lands on; tool-result copy on what paid adds.
-- WebhookTrail: guide-to-provider-tester links; title/description rewrite for the pages Google lands on.
+- GridRinse: try-it sample and result above the fold on landed tool pages
+- ChangeKite: guide-to-scan step in one input; long-tail checkers near the alt-text guide
+- WebhookTrail: capture URL first on search-landed tool pages
