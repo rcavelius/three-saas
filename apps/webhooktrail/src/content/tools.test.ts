@@ -554,6 +554,21 @@ describe("tool landing pages", () => {
     expect(urls).toContain("/tools/webhook-404-not-found");
   });
 
+  it("webhook-500-internal-server-error page claims match the code and is listed", async () => {
+    const t = TOOLS.find((x) => x.slug === "webhook-500-internal-server-error")!;
+    expect(t).toBeTruthy();
+    const faq = t.faq.map((f) => f.a).join(" ");
+    expect(faq).toContain("200 to 599");
+    expect(faq).toContain("/tools/mock-webhook-response");
+    expect(faq).toContain("/tools/replay-webhook");
+    expect(src("../components/inspector/RequestDetail.tsx")).toContain("Copy as cURL");
+    expect(src("../components/inspector/BodyViewer.tsx")).toContain('label: "Raw"');
+    expect(src("../app/tools/page.tsx")).toContain('"webhook-500-internal-server-error"');
+    const { default: sitemap } = await import("@/app/sitemap");
+    const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
+    expect(urls).toContain("/tools/webhook-500-internal-server-error");
+  });
+
   it("webhook-payload-viewer page claims match the code and is listed", async () => {
     const t = TOOLS.find((x) => x.slug === "webhook-payload-viewer")!;
     expect(t).toBeTruthy();

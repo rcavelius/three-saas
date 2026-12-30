@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-10",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Added a labelled 'Example only, not a real request' sample capture (method, headers, JSON body) right under the intro on all 19 provider tester pages (/tools/*-webhook-tester); test pinned. Tests 176 pass, tsc ok. Metrics 2026-12-10 (fresh)."
-      ],
-      "metrics": {
-        "visitors_7d": 3,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-10",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "/tools index bottom call now links to /pricing (longer history, more stored requests, replay, one-time pass) and says capturing stays free. Copy only, test pinned. Tests 272 pass, tsc ok. Metrics 2026-12-18 stale, numbers last-known."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": false,
+      "did": [
+        "FOCUS item (capture-URL action in first screen of request-bin, send-test-webhook, paypal-webhook-tester) already satisfied by the shared tool page header, so no change. Instead added /tools/webhook-500-internal-server-error (capture the failing request, test a 500 response, replay on paid plans), listed on /tools, test pinned. Tests 273 pass, tsc ok. Metrics 2026-12-18 stale, numbers last-known."
       ],
       "metrics": {
         "visitors_7d": 10,

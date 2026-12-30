@@ -1319,6 +1319,43 @@ export const TOOLS: ToolPage[] = [
     links: [GUIDE_RETRYING, HELP_START, DOCS_CAPTURE, HELP_REPLAY],
   },
   {
+    slug: "webhook-500-internal-server-error",
+    title: "Webhook 500 Internal Server Error: capture the request that fails",
+    h1: "Webhook returns 500? Capture the exact request your handler chokes on",
+    description:
+      "When your webhook handler answers 500, capture the sender's real request in WebhookTrail, read the headers and raw body, then test how the sender retries on a 500. No account needed.",
+    intro:
+      "A 500 from your webhook handler is usually caused by something in the request: a field that is missing, a body parsed as the wrong type, or a payload larger than your code expects. The sender's logs rarely show the full request. Point the sender at a capture URL and the inspector shows the method, sub-path, query, headers and exact body of what it sent, so you can reproduce the failure locally.",
+    feature: "inspector",
+    featureName: "Headers, query and raw body in the inspector",
+    howTo: [
+      "Click Create endpoint and copy the capture URL.",
+      "Set the sender's webhook URL to the capture URL and trigger the event that makes your handler fail.",
+      "Open the captured request, read the Raw body and headers, and use Copy as cURL to send the same request to your handler locally and find the line that throws.",
+      "To see how the sender behaves when your handler fails, open the endpoint settings, set the response status to 500 and trigger the event again; the sender gets that response while each request is still captured.",
+    ],
+    faq: [
+      {
+        q: "Does WebhookTrail show why my server returned 500?",
+        a: "No. WebhookTrail records the requests that arrive at the capture URL; it does not see your server's logs. It shows you exactly what the sender sent so you can reproduce the failure yourself.",
+      },
+      {
+        q: "Can I make the capture URL answer 500 to test the sender?",
+        a: "Yes. Custom responses accept any status from 200 to 599, so you can set 500 and watch whether and when the sender retries. Retry timing is the sender's own behaviour. See /tools/mock-webhook-response and /tools/test-webhook-retries.",
+      },
+      {
+        q: "Can I resend the delivery after I fix the bug?",
+        a: `Yes, on plans with replay (${replayPlanNames}) or with ${replayPassNote || "the one-time pass"}. A captured request can be replayed to a verified destination you own. See /tools/replay-webhook. On the free plan you can still copy the request as cURL.`,
+      },
+      {
+        q: "What if the sender gets 404 or 405 instead?",
+        a: "Those are routing problems, not handler errors. See /tools/webhook-404-not-found and /tools/webhook-405-method-not-allowed.",
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [GUIDE_RETRYING, HELP_START, DOCS_CAPTURE, DOCS_CUSTOM],
+  },
+  {
     slug: "webhook-payload-viewer",
     title: "Webhook payload viewer: read JSON, form-encoded and raw webhook bodies",
     h1: "Webhook payload viewer: read any webhook body as JSON, form fields or raw text",
