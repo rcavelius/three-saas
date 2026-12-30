@@ -17,24 +17,6 @@
   ],
   "log": [
     {
-      "date": "2026-12-10",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "FOCUS convert: after a free sample download the page had no pricing link. Added a line to the 'That was the sample' box: free download limit (rows, one file/day), bigger files or the pass, with a 'See pricing' link to /pricing. Copy/link only; test added in Cleaner.test.tsx."
-      ],
-      "metrics": {
-        "visitors_7d": 4,
-        "tool_users_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-11",
       "agent": "pages",
       "generation": 1,
@@ -1093,6 +1075,25 @@
       "focus_followed": true,
       "did": [
         "FOCUS guides: the four landed guides (fix-excel-dates, dedupe-strategies, blank-rows-in-exports, csv-encoding-excel) now end with one clear 'Try this fix on your file' link to the matching tool (/tools/fix-dates-csv, /tools/remove-duplicates-csv, /tools/remove-blank-rows-csv, /#start). Metrics stale (2026-12-18)."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0,
+        "note": "metrics stale (2026-12-18)"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS convert: at 375x667 the homepage 'Clean a messy sample file' button sat at y=647, cut off below the fold. Hid the plan-limits note under the hero on mobile (shown after the sample list instead; unchanged on desktop), so the sample button now sits at y=552, fully visible. Metrics stale (2026-12-18)."
       ],
       "metrics": {
         "visitors_7d": 20,

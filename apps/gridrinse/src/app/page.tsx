@@ -106,7 +106,7 @@ export default function Home() {
               </Link>
             </p>
             {pass && free.downloadsPerDay === 1 && free.downloadRows > 0 && (
-              <p className="rise mt-3 max-w-[34rem] text-[15px] font-semibold leading-snug [animation-delay:140ms]">
+              <p className="rise mt-3 hidden max-w-[34rem] text-[15px] font-semibold leading-snug [animation-delay:140ms] sm:block">
                 Free covers preview up to {free.maxRows.toLocaleString("en-US")} rows and one download a day of up to {free.downloadRows.toLocaleString("en-US")} rows. Need more? The ${pass.price} {pass.name} lifts that for {pass.durationHours} hours, no account.{" "}
                 <Link href="/pricing" className="underline decoration-2 underline-offset-4">See plans</Link>
               </p>
@@ -130,6 +130,12 @@ export default function Home() {
                 })}
               </ul>
             </div>
+            {pass && free.downloadsPerDay === 1 && free.downloadRows > 0 && (
+              <p className="mt-4 max-w-[34rem] text-[15px] font-semibold leading-snug sm:hidden">
+                Free covers preview up to {free.maxRows.toLocaleString("en-US")} rows and one download a day of up to {free.downloadRows.toLocaleString("en-US")} rows. Need more? The ${pass.price} {pass.name} lifts that for {pass.durationHours} hours, no account.{" "}
+                <Link href="/pricing" className="underline decoration-2 underline-offset-4">See plans</Link>
+              </p>
+            )}
             <Art name="mascot-sm" eager className="float pointer-events-none absolute -top-[5.6rem] right-2 h-auto w-[120px] sm:hidden" />
           </div>
           <div className="rise min-w-0 [animation-delay:240ms] lg:col-span-2">
