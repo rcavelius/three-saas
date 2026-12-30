@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { DocPage } from "@/components/DocPage";
 import { JsonLd } from "@/components/JsonLd";
+import { Scanner } from "@/components/Scanner";
 import { GUIDES, getGuide } from "@/lib/guides";
 import { GUIDE_NEXT_CHECKS } from "@/content/guide-next-checks";
 import { getTool } from "@/content/tools";
@@ -58,6 +59,13 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         <p className="text-sm">
           <Link href="/">Scan your site free</Link> (no account needed) or <Link href="/sample-report">see a sample report</Link>.
         </p>
+        <div className="my-6" data-testid="guide-scan" id="scan">
+          <p className="font-semibold">Check your own site now: enter your address and see which of these problems it has.</p>
+          <Scanner layout="block" offer={offer} />
+          <p className="mt-2 text-sm">
+            Free result: a score, every check&rsquo;s result and your top {offer.freeIssues} fixes from up to {offer.freePages} pages, no account needed.
+          </p>
+        </div>
         {g.body}
         {g.steps && (
           <>

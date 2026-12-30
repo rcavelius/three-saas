@@ -508,6 +508,10 @@ export const GUIDES: Guide[] = [
           empty <code>alt=""</code> so screen readers skip it. The check only looks at the HTML your server sends, and it is not a full accessibility audit.
         </p>
         <p>
+          Want to know how many images on your own pages still need this? <a href="#scan">Scan your site free at the top of this page</a>: it lists
+          the images without an alt attribute, page by page, and you can fix them with this list in hand.
+        </p>
+        <p>
           Not sure whether an image needs a description or an empty alt? Use the{" "}
           <Link href="/tools/decorative-images-empty-alt-checker">decorative image and empty alt checker</Link> to list the images that still need that
           decision. Or run the <Link href="/tools/image-alt-text-checker">image alt text checker</Link> on your homepage, use the{" "}
