@@ -21,7 +21,7 @@ const free = WEBHOOKTRAIL_CATALOG.plans.find((p) => p.id === WEBHOOKTRAIL_CATALO
 describe("tool landing pages", () => {
   it("have unique slugs and search-sized titles and descriptions", () => {
     expect(TOOLS.length).toBeGreaterThanOrEqual(8);
-    expect(TOOLS.length).toBeLessThanOrEqual(40);
+    expect(TOOLS.length).toBeLessThanOrEqual(50);
     expect(new Set(TOOLS.map((t) => t.slug)).size).toBe(TOOLS.length);
     expect(new Set(TOOLS.map((t) => t.title)).size).toBe(TOOLS.length);
     for (const t of TOOLS) {
@@ -561,6 +561,19 @@ describe("tool landing pages", () => {
     const { default: sitemap } = await import("@/app/sitemap");
     const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
     expect(urls).toContain("/tools/webhook-404-not-found");
+  });
+
+  it("webhook-400-bad-request page claims match the code and is listed", async () => {
+    const t = TOOLS.find((x) => x.slug === "webhook-400-bad-request")!;
+    expect(t).toBeTruthy();
+    expect(t.faq.map((f) => f.a).join(" ")).toContain("200 to 599");
+    expect(src("../lib/validation.ts")).toContain("max(599)");
+    expect(src("../components/inspector/BodyViewer.tsx")).toContain('label: "Raw"');
+    expect(src("../app/tools/page.tsx")).toContain('"webhook-400-bad-request"');
+    expect(TOOLS.find((x) => x.slug === "webhook-500-internal-server-error")!.faq.some((f) => f.a.includes("/tools/webhook-400-bad-request"))).toBe(true);
+    const { default: sitemap } = await import("@/app/sitemap");
+    const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
+    expect(urls).toContain("/tools/webhook-400-bad-request");
   });
 
   it("webhook-500-internal-server-error page claims match the code and is listed", async () => {

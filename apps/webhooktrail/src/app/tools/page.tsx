@@ -16,7 +16,7 @@ const GROUPS: { title: string; line: string; slugs: string[]; cols?: 2 }[] = [
   {
     title: "Capture & inspect",
     line: "Get a URL, send something to it, read exactly what arrived.",
-    slugs: ["request-bin", "webhook-tester", "webhook-catcher", "send-test-webhook", "webhook-not-received", "webhook-405-method-not-allowed", "webhook-413-payload-too-large", "webhook-401-unauthorized", "webhook-404-not-found", "webhook-500-internal-server-error", "webhook-payload-viewer", "webhook-source-ip"],
+    slugs: ["request-bin", "webhook-tester", "webhook-catcher", "send-test-webhook", "webhook-not-received", "webhook-405-method-not-allowed", "webhook-413-payload-too-large", "webhook-401-unauthorized", "webhook-404-not-found", "webhook-500-internal-server-error", "webhook-400-bad-request", "webhook-payload-viewer", "webhook-source-ip"],
   },
   {
     title: "Provider testing",

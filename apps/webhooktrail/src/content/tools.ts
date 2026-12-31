@@ -1349,11 +1349,48 @@ export const TOOLS: ToolPage[] = [
       },
       {
         q: "What if the sender gets 404 or 405 instead?",
-        a: "Those are routing problems, not handler errors. See /tools/webhook-404-not-found and /tools/webhook-405-method-not-allowed.",
+        a: "Those are routing problems, not handler errors. See /tools/webhook-404-not-found and /tools/webhook-405-method-not-allowed. If your handler rejects the body with 400, see /tools/webhook-400-bad-request.",
       },
       { q: "What are the limits?", a: freePlanFacts },
     ],
     links: [GUIDE_RETRYING, HELP_START, DOCS_CAPTURE, DOCS_CUSTOM],
+  },
+  {
+    slug: "webhook-400-bad-request",
+    title: "Webhook 400 Bad Request: see the body and Content-Type sent",
+    h1: "Webhook returns 400 Bad Request? See the exact body and Content-Type the sender posts",
+    description:
+      "Webhook handler answering 400? Point the sender at a WebhookTrail URL to read the exact body, Content-Type and headers it posts, then fix your parser.",
+    intro:
+      "A 400 from your webhook route usually means your parser rejected what arrived: JSON expected but the sender posted form-encoded fields, a missing required field, a body that is not valid JSON, or a Content-Type your framework does not parse. Point the sender at a capture URL and the inspector shows the Content-Type header and the body as received, as a JSON tree, decoded form fields, plain text or the Raw tab.",
+    feature: "inspector",
+    featureName: "Content-Type header and body viewer (JSON, form fields, raw)",
+    howTo: [
+      "Click Create endpoint and copy the capture URL.",
+      "Set the sender's webhook URL to the capture URL and trigger the event your handler rejects.",
+      "Open the captured request. Read the Content-Type header, then the body in the viewer and in the Raw tab: is it JSON or form-encoded, is a field you require missing, is the text valid?",
+      "Use Copy as cURL to send the same request to your handler locally, change your parser or validation until it accepts it, and retest.",
+    ],
+    faq: [
+      {
+        q: "Does WebhookTrail show why my server returned 400?",
+        a: "No. WebhookTrail records the requests that arrive at the capture URL; it does not see your server's responses or logs. It shows you exactly what the sender sent so you can find the mismatch yourself.",
+      },
+      {
+        q: "How do I tell JSON from form-encoded bodies?",
+        a: "Check the Content-Type header in the request. JSON bodies show as a tree, application/x-www-form-urlencoded bodies show as decoded key and value fields, and the Raw tab always shows the stored text exactly as received.",
+      },
+      {
+        q: "Can I make the capture URL answer 400 to test the sender?",
+        a: `Yes. Custom responses accept any status from 200 to 599, a body and one of ${responseTypes}, so you can set 400 and watch how the sender reacts. See /tools/mock-webhook-response.`,
+      },
+      {
+        q: "What if the sender gets 401 or 500 instead?",
+        a: "A 401 is about credentials, see /tools/webhook-401-unauthorized. A 500 is a handler error, see /tools/webhook-500-internal-server-error.",
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [GUIDE_SIG_MISMATCH, GUIDE_RETRYING, HELP_START, DOCS_CAPTURE, DOCS_CUSTOM],
   },
   {
     slug: "webhook-payload-viewer",
