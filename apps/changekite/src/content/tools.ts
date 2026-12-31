@@ -760,6 +760,7 @@ export const TOOLS: ToolPage[] = [
       { q: "Does it also check title length and duplicates?", a: "Yes. The same check flags titles that are too long or too short and titles shared by several pages." },
     ],
     guide: { href: "/guides/missing-page-title", label: "Guide: page has no title tag, how to fix it" },
+    also: [{ href: "/tools/multiple-title-tags-checker", label: "Two <title> tags on one page" }],
   },
   {
     slug: "missing-meta-description-checker",
@@ -1069,6 +1070,33 @@ export const TOOLS: ToolPage[] = [
     also: [
       { href: "/tools/image-alt-text-checker", label: "Image alt text checker: every <img> with no alt attribute" },
       { href: "/tools/decorative-images-empty-alt-checker", label: "Decorative images: describe it or use alt=\"\"" },
+    ],
+  },
+  {
+    slug: "multiple-title-tags-checker",
+    title: "Page with two <title> tags? Free multiple title tag checker",
+    h1: "Find pages with more than one <title> tag",
+    description:
+      "Find pages that have two or more <title> elements in the HTML. Free scan, no account needed; each finding names the page and how many titles it has.",
+    intro:
+      "Two <title> tags on one page usually come from a theme and an SEO plugin each adding their own. Browsers and search engines use only the first, so the one you edited may not be the one that shows. ChangeKite counts the <title> elements in the HTML of every page it crawls and lists each page that has more than one, with the count.",
+    checks: ["titles"],
+    rules: ["title-multiple"],
+    howTo: [
+      "Enter your homepage above and run the free scan.",
+      "Open Page titles in the report and look for \u201cPage has 2 <title> elements\u201d (or more): each finding names the page.",
+      "Find where the extra title is added, often the theme header and an SEO plugin, and turn one of them off so exactly one <title> is left in <head>.",
+      "Scan again to confirm the warning is gone.",
+    ],
+    faq: [
+      { q: "Which title is used?", a: "Browsers and search engines use only the first <title>; the rest are usually left over from a template or plugin." },
+      { q: "How serious is it?", a: "More than one <title> is reported as a warning. A page with no title, or an empty one, is reported separately as critical." },
+      { q: "Does it see titles that JavaScript adds?", a: "No. ChangeKite reads the HTML your server sends and does not run JavaScript, so a title set by a script afterwards is not counted." },
+    ],
+    guide: { href: "/guides/missing-page-title", label: "Guide: page has no title tag, how to fix it" },
+    also: [
+      { href: "/tools/missing-page-title-checker", label: "Missing, empty or doubled title tags" },
+      { href: "/tools/duplicate-page-titles-checker", label: "Different pages sharing the same title" },
     ],
   },
   {

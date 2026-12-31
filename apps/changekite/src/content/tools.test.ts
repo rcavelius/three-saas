@@ -255,6 +255,17 @@ describe("tool landing pages", () => {
     expect(copy(t)).toContain("reported as critical");
   });
 
+  it("multiple title tags page matches the titles check", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/content.ts"), "utf8");
+    expect(c).toMatch(/id: "title-multiple",\s+check: "titles",\s+severity: "warning"/);
+    expect(c).toContain("Page has ${p.parsed!.titleCount} <title> elements");
+    expect(c).toContain("Browsers and search engines use only the first");
+    const t = TOOLS.find((x) => x.slug === "multiple-title-tags-checker")!;
+    expect(t.checks).toEqual(["titles"]);
+    expect(t.rules).toEqual(["title-multiple"]);
+    expect(copy(t)).toContain("reported as a warning");
+  });
+
   it("missing meta description page matches the meta-description check", () => {
     const c = readFileSync(join(src, "lib/scanner/checks/content.ts"), "utf8");
     expect(c).toMatch(/id: "description-missing",\s+check: "meta-description",\s+severity: "warning"/);

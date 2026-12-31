@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-11",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "New /tools/robots-txt-disallow-all-checker (robots.txt Disallow: / blocking the whole site, critical finding), pinned in tools.test.ts. FOCUS item 1 already satisfied (homepage has 'What a finding looks like' with sample-report link); item 2: newest checker titles/descriptions already carry the search phrase, no change. Tests 156 pass, tsc ok."
-      ],
-      "metrics": {
-        "visitors_7d": 11,
-        "tool_users_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-11",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1083,6 +1065,24 @@
       "metrics": {
         "visitors_7d": 7,
         "tool_users_7d": null,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "New /tools/multiple-title-tags-checker (pages with 2+ <title> tags, title-multiple warning; claims pinned in tools.test.ts), linked from /tools/missing-page-title-checker. Metrics stale (2026-12-18), sales treated as 0. Tests 175 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
         "pricing_views_7d": 0,
         "checkout_starts_7d": 0,
         "active_paid": 0
