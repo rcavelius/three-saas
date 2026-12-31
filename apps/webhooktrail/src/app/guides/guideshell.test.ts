@@ -218,3 +218,15 @@ describe("Lemon Squeezy signature guide", () => {
     expect(src).toContain("not check the Lemon Squeezy signature");
   });
 });
+
+describe("Lemon Squeezy guide cross-links", () => {
+  it("is linked from the Shopify and WooCommerce guides and links them back plus its tester", () => {
+    const read = (n: string) => readFileSync(join(__dirname, n, "page.tsx"), "utf8");
+    const ls = read("verify-lemon-squeezy-webhook-signatures");
+    expect(read("verify-shopify-webhook-signatures")).toContain("/guides/verify-lemon-squeezy-webhook-signatures");
+    expect(read("verify-woocommerce-webhook-signatures")).toContain("/guides/verify-lemon-squeezy-webhook-signatures");
+    expect(ls).toContain("/guides/verify-shopify-webhook-signatures");
+    expect(ls).toContain("/guides/verify-woocommerce-webhook-signatures");
+    expect(ls).toContain("/tools/lemon-squeezy-webhook-tester");
+  });
+});

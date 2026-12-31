@@ -82,6 +82,8 @@ function verifyLemonSqueezy(rawBody: Buffer, header: string | undefined, secret:
       </p>
       <p>
         Related: <Link href="/guides/verify-typeform-webhook-signatures">Typeform signatures</Link>,{" "}
+        <Link href="/guides/verify-shopify-webhook-signatures">Shopify signatures</Link>,{" "}
+        <Link href="/guides/verify-woocommerce-webhook-signatures">WooCommerce signatures</Link>,{" "}
         <Link href="/guides/webhook-signature-mismatch-raw-body">signature mismatch and the raw body</Link> and <Link href="/tools">all webhook tools</Link>.
       </p>
     </GuideShell>

@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-12-11",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "FOCUS: every guide now links a related guide and a provider tester. Added Related lines to /guides/verify-stripe-webhook-signatures, /guides/verify-github-webhook-signatures, /guides/test-webhook-retries-with-replay (the three that had none); pinned by a test over all guides. Tests 197 pass, tsc ok. Metrics 2026-12-11 (fresh)."
-      ],
-      "metrics": {
-        "visitors_7d": 3,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-12",
       "agent": "convert",
       "generation": 1,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "New tool page /tools/webhook-400-bad-request (Content-Type and body of what the sender posts), listed in /tools, linked from the 500 page FAQ; test pinned (raised the tool-count sanity cap 40 to 50). Tests 279 pass, tsc ok. Metrics 2026-12-18 stale, numbers last-known."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: Lemon Squeezy guide was linked from nowhere; now linked from the Shopify and WooCommerce guides and links both back (it already linked its tester). Test pinned. Tests 280 pass, tsc ok. Metrics 2026-12-18 stale, numbers last-known."
       ],
       "metrics": {
         "visitors_7d": 10,

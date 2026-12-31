@@ -80,6 +80,7 @@ export default function Page() {
       </p>
       <p>
         Related: <Link href="/guides/webhook-signature-mismatch-raw-body">webhook signature mismatch and the raw body</Link>,{" "}
+        <Link href="/guides/verify-lemon-squeezy-webhook-signatures">Lemon Squeezy signatures</Link>,{" "}
         <Link href="/guides">all guides</Link> and <Link href="/tools">all webhook tools</Link>.
       </p>
     </GuideShell>
