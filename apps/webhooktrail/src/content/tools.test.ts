@@ -162,6 +162,15 @@ describe("tool landing pages", () => {
     expect(src("../app/page.tsx")).toContain('href="/tools/request-bin"');
   });
 
+  it("tools index and homepage put the create-endpoint action before any list of pages", () => {
+    const idx = src("../app/tools/page.tsx");
+    const btn = idx.indexOf("<CreateEndpointButton />");
+    expect(btn).toBeGreaterThan(-1);
+    expect(btn).toBeLessThan(idx.indexOf('data-testid="tools-start-here"'));
+    const home = src("../app/page.tsx");
+    expect(home.indexOf("<CreateEndpointButton full />")).toBeLessThan(home.indexOf('href="/tools/request-bin"'));
+  });
+
   it("tool pages show the step after the first capture, linking to pricing", () => {
     const page = src("../app/tools/[slug]/page.tsx");
     expect(page).toContain('data-testid="after-capture"');

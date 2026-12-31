@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-11",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Homepage: added a labelled 'Example only, not a real request' sample capture (method, headers, JSON body) below the Create endpoint action and curl hint, above the provider links, so it stays below the action at 390px; test pinned. Tests 179 pass, tsc ok. Metrics 2026-12-10 (fresh)."
-      ],
-      "metrics": {
-        "visitors_7d": 3,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-11",
       "agent": "pages",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": false,
       "did": [
         "FOCUS item (try-it-now capture link under the intro of guides) already satisfied: every guide has a capture call-to-action at the top and a request-bin link before its first h2. Instead added guide /guides/verify-lemon-squeezy-webhook-signatures (from Lemon Squeezy's public docs, no integration claim), linked from /tools/lemon-squeezy-webhook-tester; test pinned. Tests 277 pass, tsc ok. Metrics 2026-12-18 stale, numbers last-known."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS item (tools index and homepage lead to a capture in one click) already satisfied: both show the Create endpoint button in the first screen, above any page list, no sign-up needed. No copy change; added a test pinning that order. Tests 278 pass, tsc ok. Metrics 2026-12-18 stale, numbers last-known."
       ],
       "metrics": {
         "visitors_7d": 10,
