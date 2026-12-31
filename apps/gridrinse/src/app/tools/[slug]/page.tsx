@@ -102,6 +102,11 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
       ["clean-csv-headers", "use this when the header text just needs tidying (spaces, case)."],
       ["csv-headers-to-snake-case", "use this when a database import wants snake_case names."],
     ],
+    "remove-leading-zeros-csv": [
+      ["find-replace-csv", "use this when you need a different find-and-replace, not just stripping zeros."],
+      ["remove-duplicates-by-column-csv", "use this after the IDs match, to keep one row per ID."],
+      ["clean-numbers-csv", "use this when amounts also carry $ signs or commas."],
+    ],
   };
   const picked = (NEXT[t.slug] ?? []).flatMap((s) => { const x = TOOLS.find((y) => y.slug === s); return x ? [{ slug: x.slug, label: x.h1 }] : []; });
   const nextTools = picked.length ? picked : [1, 2, 3].flatMap((n) => { const x = TOOLS[(at + n) % TOOLS.length]; return x ? [{ slug: x.slug, label: x.h1 }] : []; });

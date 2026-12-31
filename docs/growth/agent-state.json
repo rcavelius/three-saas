@@ -18,24 +18,6 @@
   "log": [
     {
       "date": "2026-12-11",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "FOCUS pages item 2: new /tools/remove-duplicate-skus-csv (keep one row per SKU/product ID, ignore case, keep last), pinned by test, linked from /tools/remove-duplicates-csv. Item 1: newest titles already lead with the search phrase and are within limits; no change."
-      ],
-      "metrics": {
-        "visitors_7d": 4,
-        "tool_users_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-11",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1102,6 +1084,24 @@
         "checkout_starts_7d": 0,
         "active_paid": 0,
         "note": "metrics stale (2026-12-18)"
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS pages item 1: clean-numbers-csv and rename-columns-csv already had a 3-link related-fixes block; added one to /tools/remove-leading-zeros-csv (find-replace, remove-duplicates-by-column, clean-numbers). Metrics are 13 days stale; no new page."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
       }
     }
   ]
