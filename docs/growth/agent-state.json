@@ -17,24 +17,6 @@
   ],
   "log": [
     {
-      "date": "2026-12-11",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "FOCUS convert: homepage already shows the free try-it path (drop zone + sample links), no change. /guides/csv-encoding-excel: first line now says 'Free, no account' and links straight to the drop zone (/#start); the 'Open the file in GridRinse' fix step and the closing link now link to /#start too. Copy/links only."
-      ],
-      "metrics": {
-        "visitors_7d": 4,
-        "tool_users_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-12",
       "agent": "pages",
       "generation": 1,
@@ -1095,6 +1077,25 @@
       "focus_followed": true,
       "did": [
         "FOCUS guides item 1: every guide already had 2+ tool links; added neighbouring tool links to the two thinnest, /guides/merge-excel-sheets-different-columns (remove-duplicates-csv, rename-columns-csv) and /guides/batch-clean-exports (remove-duplicates-csv, fix-dates-csv, cleanup checklist guide, /templates). Metrics 13 days stale."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0,
+        "note": "metrics stale (2026-12-18)"
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS convert: template pages (all /templates/<slug>, incl. annual-budget-planner, etsy-seller-profit-tracker) now show a first-screen line under the buy button linking to the template's matching free tool (no account, runs in browser). Previously the tool path sat below the FAQ. Copy/link only."
       ],
       "metrics": {
         "visitors_7d": 20,

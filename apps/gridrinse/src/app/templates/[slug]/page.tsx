@@ -90,6 +90,15 @@ export default async function TemplatePage({ params }: { params: Promise<{ slug:
               <span className="rounded-lg border-[3px] border-ink bg-surface px-3 py-1.5 text-[15px] font-bold">One-time · no subscription</span>
             </div>
             <p className="mt-4 text-[15px] font-semibold">Secure checkout by Stripe. Download link emailed and valid {ACCESS_DAYS} days.</p>
+            {tools[0] && (
+              <p className="mt-3 text-[15px] font-semibold">
+                Importing a bank or shop export?{" "}
+                <Link href={`/tools/${tools[0].slug}`} className="underline decoration-2 underline-offset-4 hover:text-mint">
+                  Clean it first with the free tool: {tools[0].h1}
+                </Link>{" "}
+                (no account, runs in your browser).
+              </p>
+            )}
           </div>
           <figure className="card-pop overflow-hidden">
             {/* eslint-disable-next-line @next/next/no-img-element */}
