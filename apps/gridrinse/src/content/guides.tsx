@@ -861,6 +861,10 @@ export const GUIDES: Guide[] = [
           <Link href="/tools/merge-excel-files">Merge Excel files</Link> &middot; <Link href="/tools/merge-csv-files">Merge CSV files</Link> &middot;{" "}
           <Link href="/guides/merge-csv-files">Guide: merging monthly exports</Link>
         </p>
+        <p>
+          After merging, tidy the combined table: <Link href="/tools/remove-duplicates-csv">remove duplicate rows</Link> that appear in more than one file, or{" "}
+          <Link href="/tools/rename-columns-csv">rename columns</Link> so mismatched headers line up next time.
+        </p>
       </>
     ),
   },
@@ -973,6 +977,10 @@ export const GUIDES: Guide[] = [
         </p>
         <p>
           <Link href="/">Open the cleaner</Link>
+        </p>
+        <p>
+          Good first steps to save in a workflow: <Link href="/tools/remove-duplicates-csv">remove duplicate rows</Link>, <Link href="/tools/fix-dates-csv">fix dates</Link> and the{" "}
+          <Link href="/guides/csv-cleanup-checklist">CSV cleanup checklist</Link>. For the numbers afterwards, see the <Link href="/templates">spreadsheet templates</Link>.
         </p>
       </>
     ),
