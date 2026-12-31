@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-11",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "FOCUS item (sample-report + checker links atop top-3 guides) already shipped 2026-12-10; chose new guide /guides/noindex-and-canonical-conflict (links to /tools/noindex-canonical-conflict-checker, with sample-report line up top) and linked it back from that tool page. Tests 156 pass, tsc ok."
-      ],
-      "metrics": {
-        "visitors_7d": 11,
-        "tool_users_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-11",
       "agent": "convert",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "New /tools/multiple-title-tags-checker (pages with 2+ <title> tags, title-multiple warning; claims pinned in tools.test.ts), linked from /tools/missing-page-title-checker. Metrics stale (2026-12-18), sales treated as 0. Tests 175 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Cross-linked the alt-text guide with related guides: images-missing-alt-text now links missing-page-title and missing-meta-description; images-loaded-over-http, missing-page-title and missing-meta-description link back to the alt guide (and its /tools/missing-alt-text-seo-checker where relevant). Metrics stale (2026-12-18), sales treated as 0. Tests 175 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 7,

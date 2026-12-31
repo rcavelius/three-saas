@@ -526,6 +526,11 @@ export const GUIDES: Guide[] = [
           how to fix them. If your images are lazy-loaded with <code>data-src</code>, the{" "}
           <Link href="/tools/lazy-loaded-images-alt-text-checker">lazy-loaded images alt text checker</Link> covers that case.
         </p>
+        <p>
+          Alt text is one of several on-page basics that search engines read from your HTML. The same scan also reports pages with no title, see{" "}
+          <Link href="/guides/missing-page-title">page has no title tag</Link>, and pages with no description, see{" "}
+          <Link href="/guides/missing-meta-description">missing meta description</Link>.
+        </p>
       </>
     ),
   },
@@ -790,7 +795,8 @@ export const GUIDES: Guide[] = [
           <Link href="/guides/duplicate-page-titles">duplicate page titles</Link>, or check lengths with the{" "}
           <Link href="/tools/title-tag-length-checker">title tag length checker</Link>. Try the{" "}
           <Link href="/tools/missing-page-title-checker">missing page title checker</Link> or the{" "}
-          <Link href="/tools/title-and-meta-description-checker">title and meta description checker</Link>.
+          <Link href="/tools/title-and-meta-description-checker">title and meta description checker</Link>. Images with no alt attribute
+          are reported by the same scan: see <Link href="/guides/images-missing-alt-text">images missing alt text</Link>.
         </p>
       </>
     ),
@@ -830,7 +836,9 @@ export const GUIDES: Guide[] = [
           <Link href="/guides/meta-description-warnings">meta description warnings</Link>. To run step 1 now, scan with the{" "}
           <Link href="/tools/missing-meta-description-checker">missing meta description checker</Link> or the{" "}
           <Link href="/tools/title-and-meta-description-checker">title and meta description checker</Link>, then scan again after the fix (step 4). Missing titles have their own guide:{" "}
-          <Link href="/guides/missing-page-title">page has no title tag</Link>.
+          <Link href="/guides/missing-page-title">page has no title tag</Link>. Images are checked too: see{" "}
+          <Link href="/guides/images-missing-alt-text">images missing alt text</Link> and the{" "}
+          <Link href="/tools/missing-alt-text-seo-checker">missing alt text checker for SEO</Link>.
         </p>
       </>
     ),
@@ -1016,7 +1024,10 @@ export const GUIDES: Guide[] = [
         <p>
           To run step 1 now, use the <Link href="/tools/images-loaded-over-http-checker">images over http:// checker</Link>. For scripts, stylesheets
           and forms over http://, use the <Link href="/tools/mixed-content-checker">mixed content checker</Link>, and see the wider{" "}
-          <Link href="/guides/not-secure-after-moving-to-https">&ldquo;not secure&rdquo; after moving to HTTPS</Link> guide.
+          <Link href="/guides/not-secure-after-moving-to-https">&ldquo;not secure&rdquo; after moving to HTTPS</Link> guide. While you are
+          in the image markup, also check for images with no alt attribute: see{" "}
+          <Link href="/guides/images-missing-alt-text">how to fix images missing alt text</Link> or run the{" "}
+          <Link href="/tools/missing-alt-text-seo-checker">missing alt text checker for SEO</Link>.
         </p>
       </>
     ),
