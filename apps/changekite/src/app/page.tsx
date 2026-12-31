@@ -33,6 +33,7 @@ const PROBLEMS = [
   { label: "Not secure after HTTPS", slug: "mixed-content-checker" },
   { label: "Sitemap errors", slug: "sitemap-urls-redirect-or-404-checker" },
   { label: "Images missing alt text", slug: "image-alt-text-checker" },
+  { label: "Two title tags on a page", slug: "multiple-title-tags-checker" },
 ] as const;
 
 const GRADE_LABEL = { good: "In good order", fair: "Needs attention", poor: "Serious problems" } as const;
