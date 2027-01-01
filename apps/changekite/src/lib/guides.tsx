@@ -213,7 +213,9 @@ export const GUIDES: Guide[] = [
           images and media (warning) and form actions (critical). It does not run JavaScript, so resources that scripts add after load are not
           seen. Try the <Link href="/tools/mixed-content-checker">mixed content checker</Link>. Also confirm that plain http:// requests redirect to
           https with the <Link href="/tools/http-to-https-redirect-checker">HTTP to HTTPS redirect checker</Link>, and see{" "}
-          <Link href="/docs#https">the HTTPS check</Link>.
+          <Link href="/docs#https">the HTTPS check</Link>. If images are the cause, the guides on{" "}
+          <Link href="/guides/images-loaded-over-http">images loaded over http://</Link> and{" "}
+          <Link href="/guides/images-missing-alt-text">images missing alt text</Link> cover the image fixes.
         </p>
       </>
     ),
@@ -524,7 +526,8 @@ export const GUIDES: Guide[] = [
           <Link href="/tools/images-loaded-over-http-checker">images loaded over HTTP checker</Link> lists images still requested over{" "}
           <code>http://</code> on HTTPS pages, and the guide on <Link href="/guides/images-loaded-over-http">images loaded over HTTP</Link> explains
           how to fix them. If your images are lazy-loaded with <code>data-src</code>, the{" "}
-          <Link href="/tools/lazy-loaded-images-alt-text-checker">lazy-loaded images alt text checker</Link> covers that case.
+          <Link href="/tools/lazy-loaded-images-alt-text-checker">lazy-loaded images alt text checker</Link> covers that case. If the padlock
+          is missing after a move to HTTPS, read <Link href="/guides/not-secure-after-moving-to-https">&ldquo;not secure&rdquo; after moving to HTTPS</Link>.
         </p>
         <p>
           Alt text is one of several on-page basics that search engines read from your HTML. The same scan also reports pages with no title, see{" "}

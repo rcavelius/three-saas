@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-12",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Linked /guides/noindex-and-canonical-conflict from the homepage (chip next to Guides), from guides wrong-canonical-tag and robots-txt-blocking-search-engines; /guides lists it automatically. Tests 157 pass, tsc ok."
-      ],
-      "metrics": {
-        "visitors_7d": 12,
-        "tool_users_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-12",
       "agent": "convert",
       "generation": 1,
       "sales": 0,
@@ -1083,6 +1065,24 @@
       "metrics": {
         "visitors_7d": 7,
         "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "Alt-text/images-over-http/not-secure guide cross-links (FOCUS item): alt-text <-> images-loaded-over-http <-> not-secure guides; an upstream run had already added the images-over-http -> alt-text link, merged. Metrics stale (2026-12-18), sales treated as 0. Tests pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": null,
         "pricing_views_7d": 0,
         "checkout_starts_7d": 0,
         "active_paid": 0
