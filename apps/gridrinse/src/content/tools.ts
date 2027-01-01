@@ -29,7 +29,7 @@ export interface ToolPage {
 export const TOOLS: ToolPage[] = [
   {
     slug: "remove-duplicates-csv",
-    title: "Remove duplicate rows from a CSV or Excel file (free, no upload)",
+    title: "Remove duplicate rows from a CSV or Excel file (free, no sign-up)",
     h1: "Remove duplicate rows from a CSV or Excel file",
     description:
       "Delete repeated rows from a CSV or Excel file in your browser. Compare whole rows or only key columns like Email. Free, no account, your file is never uploaded.",
@@ -199,10 +199,10 @@ export const TOOLS: ToolPage[] = [
   },
   {
     slug: "clean-numbers-csv",
-    title: "Remove $ signs and commas from numbers in a CSV (free)",
+    title: "Remove $ signs and commas from CSV numbers (free, no sign-up)",
     h1: "Turn \"$1,234.50\" into a real number",
     description:
-      "Strip currency symbols and thousands separators, and turn accounting negatives like (45.00) into -45.00, so numbers import and add up. Free, in your browser.",
+      "Strip currency symbols and thousands separators, and turn accounting negatives like (45.00) into -45.00, so numbers add up. Runs in your browser, no sign-up.",
     intro:
       "Money columns from banks and accounting tools come out as text: \"$1,234.50\", \"(45.00)\". Spreadsheets and import tools can't add those up. GridRinse cleans the columns you choose into plain numbers.",
     stepName: "Clean numbers",
@@ -350,10 +350,10 @@ export const TOOLS: ToolPage[] = [
   },
   {
     slug: "combine-columns-csv",
-    title: "Combine two columns in a CSV, like first + last name",
+    title: "Combine two CSV columns, like first + last name (free, no sign-up)",
     h1: "Combine columns into one",
     description:
-      "Join two or more CSV or Excel columns into one, such as First + Last into Full name, with the separator you choose. Empty parts are skipped. Free, no upload.",
+      "Join two or more CSV or Excel columns into one, such as First + Last into Full name, with any separator. Empty parts are skipped. Runs in your browser, no sign-up.",
     intro:
       "Many imports want a single \"Full name\" or \"Address\" field. GridRinse joins the columns you pick, in order, with a space, comma or any separator.",
     stepName: "Merge columns",
@@ -424,10 +424,10 @@ export const TOOLS: ToolPage[] = [
   },
   {
     slug: "clean-csv-headers",
-    title: "Clean up CSV column headers: snake_case, Title Case (free)",
+    title: "Clean CSV column headers: snake_case, Title Case (free, no sign-up)",
     h1: "Clean up CSV and Excel column headers",
     description:
-      "Trim messy column names, convert them to snake_case, Title Case or lower case, and fix blank or duplicate headers before an import. Free, in your browser, no upload.",
+      "Trim messy column names, convert them to snake_case, Title Case or lower case, and fix blank or duplicate headers before an import. Runs in your browser, no sign-up.",
     intro:
       "Importers often reject headers with stray spaces, mixed capitalization, blank names or duplicates. GridRinse tidies the header row in one step and shows which columns were renamed before you download.",
     stepName: "Tidy column headers",
@@ -450,10 +450,10 @@ export const TOOLS: ToolPage[] = [
   },
   {
     slug: "rename-columns-csv",
-    title: "Rename and reorder columns in a CSV or Excel file (free)",
+    title: "Rename and reorder CSV or Excel columns (free, no sign-up)",
     h1: "Rename and reorder columns in a CSV or Excel file",
     description:
-      "Give CSV or Excel columns the exact names an import template expects and move them into the right order. Free, in your browser, your file is never uploaded.",
+      "Give CSV or Excel columns the exact names an import template expects and move them into the right order. Runs in your browser, no sign-up.",
     intro:
       "Import templates want specific column names in a specific order, and exports rarely match. GridRinse renames the columns you choose, moves the ones you list to the front, and shows the result before you download.",
     stepName: "Rename columns",
