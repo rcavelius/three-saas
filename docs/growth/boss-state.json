@@ -2,7 +2,7 @@
   "name": "Traffic boss",
   "born": "2026-11-23",
   "rulebook": "docs/growth/BOSS.md",
-  "last_run": "2026-12-31T14:05:00Z",
+  "last_run": "2027-01-01T14:10:00Z",
   "log": [
     {
       "date": "2026-11-23",
@@ -1254,6 +1254,36 @@
         "webhooktrail": "stale 2026-12-18: accepted"
       },
       "note": "metrics and site-check 13 days stale; live checkout smoke crashed"
+    },
+    {
+      "date": "2027-01-01",
+      "visitors_24h": {
+        "gridrinse": 2,
+        "changekite": 1,
+        "webhooktrail": 1
+      },
+      "visits_7d": {
+        "gridrinse": 36,
+        "changekite": 7,
+        "webhooktrail": 10
+      },
+      "paid": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "focus": {
+        "gridrinse": "titles/descriptions match exact fix + guide tool link first screen",
+        "changekite": "example scan result above the form + guide scan links",
+        "webhooktrail": "guides lead to a capture in one click"
+      },
+      "fixed": [],
+      "indexnow": {
+        "gridrinse": "stale 2026-12-18: accepted",
+        "changekite": "stale 2026-12-18: accepted",
+        "webhooktrail": "stale 2026-12-18: accepted"
+      },
+      "note": "metrics and site-check 14 days stale; Growth metrics workflow failing since at least 12-28; checkout-e2e runs cancelled 12-29..12-31"
     }
   ],
   "money_log": [
@@ -2168,6 +2198,30 @@
         "gridrinse": "related-fix links between tools (prev: sample above fold)",
         "changekite": "more narrow checkers + cross-links (prev: guide-to-scan)",
         "webhooktrail": "provider/error long-tail pages (prev: capture URL first)"
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "making_money": {
+        "gridrinse": false,
+        "changekite": false,
+        "webhooktrail": false
+      },
+      "sales_24h": {
+        "gridrinse": 0,
+        "changekite": 0,
+        "webhooktrail": 0
+      },
+      "revenue_7d": 0,
+      "leak": {
+        "gridrinse": "stale (2026-12-18): 0 tool users in 7d",
+        "changekite": "stale: 1 scan, 0 pricing views in 7d",
+        "webhooktrail": "stale: 0 tool users in 7d"
+      },
+      "tactic": {
+        "gridrinse": "titles/descriptions match exact fix (prev: related-fix links)",
+        "changekite": "example scan result before scanning (prev: narrow checkers + cross-links)",
+        "webhooktrail": "guides to capture in one click (prev: provider/error long-tail pages)"
       }
     }
   ]
