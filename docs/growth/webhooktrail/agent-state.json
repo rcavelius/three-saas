@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-12",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 0,
-      "focus_followed": true,
-      "did": [
-        "FOCUS item (link provider testers near create-endpoint on homepage) already in place: all 19 provider tester pages are linked under 'Testing a provider?' right below the Create endpoint action. No honest conversion change left with 3 visitors in 7 d; no code changed. Metrics 2026-12-11 (fresh)."
-      ],
-      "metrics": {
-        "visitors_7d": 3,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-12",
       "agent": "pages",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: Lemon Squeezy guide was linked from nowhere; now linked from the Shopify and WooCommerce guides and links both back (it already linked its tester). Test pinned. Tests 280 pass, tsc ok. Metrics 2026-12-18 stale, numbers last-known."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 0,
+      "focus_followed": true,
+      "did": [
+        "FOCUS item (create-endpoint action visible without scrolling at 375px) already satisfied: measured in a browser at 375x667, the Create endpoint button sits at y=285-421 on /tools/paypal-webhook-tester, /tools/webhook-500-internal-server-error (y=344-392) and /tools/webhook-400-bad-request. No honest conversion change left; no code changed. Metrics are stale (generated 2026-12-18), numbers unknown."
       ],
       "metrics": {
         "visitors_7d": 10,
