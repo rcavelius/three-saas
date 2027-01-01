@@ -1101,6 +1101,49 @@ export const GUIDES: Guide[] = [
     ),
   },
   {
+    slug: "line-breaks-inside-csv-cells",
+    category: "cleaning",
+    title: "Line breaks inside CSV cells: why one record splits into several rows",
+    summary: "Addresses and notes with a line break inside the cell can turn one record into broken rows on import. Here is how to replace them with a space and check the result.",
+    body: (
+      <>
+        <p>
+          <strong>Try it on your file, free, no account:</strong> <Link href="/tools/remove-line-breaks-csv">remove line breaks inside CSV and Excel cells</Link> or{" "}
+          <Link href="/tools/trim-spaces-csv">trim stray spaces</Link>. Both run in your browser, your file is never uploaded, and every change is shown before you download.
+        </p>
+        <p>
+          Free-text fields such as shipping addresses, notes and descriptions often contain a line break typed by the person who filled in the form. A CSV can legally hold
+          that break when the cell is in quotes, but some importers and older tools read it as the start of a new row, so one record arrives as two or three broken rows.
+        </p>
+        <h2>1. Spot the problem</h2>
+        <p>
+          Signs are rows that hold only a fragment such as an apartment number, a row count that does not match your records, or an import error about a missing required
+          field on a row you never created.
+        </p>
+        <h2>2. Replace the breaks with a space</h2>
+        <p>
+          In GridRinse, add a Find &amp; replace step, switch on regex, type <code>\r?\n+</code> in Find and a single space in Replace. Leave the columns empty to apply it to
+          every column, or pick just the address and note columns. Use a comma and a space instead if you prefer addresses on one line separated by commas.
+        </p>
+        <h2>3. Review the changed cells</h2>
+        <p>
+          The review highlights each changed cell, so you can confirm that only free-text fields were touched. Your original file is never changed; you download a new copy.
+        </p>
+        <h2>4. Then trim and check</h2>
+        <p>
+          Replacing a break can leave a doubled space, so run the <Link href="/tools/trim-spaces-csv">trim spaces tool</Link> afterwards. If placeholders such as N/A remain,{" "}
+          <Link href="/tools/replace-na-null-with-blank-csv">turn them into blank cells</Link>, and remove any leftover empty rows with the{" "}
+          <Link href="/guides/blank-rows-in-exports">blank rows guide</Link>. For a full order of steps see the{" "}
+          <Link href="/guides/csv-cleanup-checklist">CSV cleanup checklist</Link>, or the guide to{" "}
+          <Link href="/guides/clean-shopify-orders-export">cleaning a Shopify orders export</Link>, where addresses often carry breaks.
+        </p>
+        <p>
+          <strong><Link href="/tools/remove-line-breaks-csv">Try this fix on your file: remove the line breaks</Link></strong> &mdash; free, no account, your file is never uploaded.
+        </p>
+      </>
+    ),
+  },
+  {
     slug: "clean-contacts-export-for-import",
     category: "cleaning",
     title: "How to clean a contacts export before importing it (CRM or mailing list)",

@@ -18,24 +18,6 @@
   "log": [
     {
       "date": "2026-12-12",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "FOCUS guides item 1: new guide /guides/remove-time-from-date-column-csv (date-time values break grouping by day; keep only the date), links to /tools/remove-time-from-dates-csv, /tools/fix-dates-csv and two related date guides; the remove-time tool page now links back to it. Pinned by test."
-      ],
-      "metrics": {
-        "visitors_7d": 4,
-        "tool_users_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-12",
       "agent": "convert",
       "generation": 1,
       "sales": 0,
@@ -1097,6 +1079,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS pages: rewrote titles/descriptions of /tools/remove-duplicates-csv, clean-numbers-csv, combine-columns-csv, clean-csv-headers, rename-columns-csv to name the exact fix and say it runs in the browser with no sign-up (titles unique, within limits). Metrics are stale (2026-12-18)."
+      ],
+      "metrics": {
+        "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": false,
+      "did": [
+        "FOCUS guides item (move tool link to first screen) already satisfied: every guide opens with a 'Try it on your file' tool link. Shipped instead new guide /guides/line-breaks-inside-csv-cells linking to /tools/remove-line-breaks-csv, trim-spaces, replace-na-null and related guides. Metrics are stale (generated 2026-12-18)."
       ],
       "metrics": {
         "visitors_7d": 20,
