@@ -17,24 +17,6 @@
   ],
   "log": [
     {
-      "date": "2026-12-12",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "/templates: try-the-cleaner button now first under the heading; added link to /tools/fix-dates-csv. /tools/fix-dates-csv already had the free try-it box first under the heading."
-      ],
-      "metrics": {
-        "visitors_7d": 4,
-        "tool_users_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-13",
       "agent": "pages",
       "generation": 1,
@@ -1100,6 +1082,24 @@
       ],
       "metrics": {
         "visitors_7d": 20,
+        "tool_users_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS convert item (homepage first screen, one clear try-it action at 375px) checked in page.tsx: h1, one-line promise, 'Try it free: remove duplicates from a CSV' button (wraps, full width on mobile) and the HeroDrop file drop zone are the first screen, with sample-job links right under it. Already satisfied; no code change. Metrics are stale (generated 2026-12-18 per FOCUS; metrics.json shows zero visits in the last 7 days)."
+      ],
+      "metrics": {
+        "visitors_7d": 0,
         "tool_users_7d": 0,
         "pricing_views_7d": 0,
         "checkout_starts_7d": 0,
