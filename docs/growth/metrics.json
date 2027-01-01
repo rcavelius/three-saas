@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:13:27.346Z",
+  "generated_at": "2027-01-01T20:56:44.375Z",
   "product": "gridrinse",
   "sources_tracked_since": "2026-11-23T08:26:00.448Z",
   "accounts_total": 0,
@@ -39,79 +39,52 @@
   },
   "last_1d": {
     "days": 1,
-    "visitors": 2,
-    "pageviews": 2,
+    "visitors": 0,
+    "pageviews": 0,
     "tool_users": 0,
     "tool_runs": 0,
     "pricing_views": 0,
     "signup_starts": 0,
     "checkout_starts": 0,
     "new_accounts": 0,
-    "events": {
-      "pageview": {
-        "count": 2,
-        "visitors": 2
-      }
-    },
-    "top_pages": [
-      {
-        "path": "/guides/blank-rows-in-exports",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/help/cleaning-steps",
-        "views": 1,
-        "visitors": 1
-      }
-    ],
+    "events": {},
+    "top_pages": [],
     "sources_available": true,
-    "visits": 2,
+    "visits": 0,
     "bot_pageviews": 0,
-    "bot_share": 0,
-    "mobile_share": 0,
-    "top_referrers": [
-      {
-        "host": "(direct or hidden)",
-        "visits": 1,
-        "visitors": 1
-      },
-      {
-        "host": "aocr.org",
-        "visits": 1,
-        "visitors": 1
-      }
-    ],
-    "top_countries": [
-      {
-        "country": "SG",
-        "visitors": 1
-      },
-      {
-        "country": "US",
-        "visitors": 1
-      }
-    ],
-    "top_landing_pages": [
-      {
-        "path": "/guides/blank-rows-in-exports",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": "aocr.org"
-      },
-      {
-        "path": "/help/cleaning-steps",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      }
-    ],
+    "bot_share": null,
+    "mobile_share": null,
+    "top_referrers": [],
+    "top_countries": [],
+    "top_landing_pages": [],
     "utm_campaigns": []
   },
   "last_7d": {
     "days": 7,
-    "visitors": 20,
-    "pageviews": 36,
+    "visitors": 0,
+    "pageviews": 0,
+    "tool_users": 0,
+    "tool_runs": 0,
+    "pricing_views": 0,
+    "signup_starts": 0,
+    "checkout_starts": 0,
+    "new_accounts": 0,
+    "events": {},
+    "top_pages": [],
+    "sources_available": true,
+    "visits": 0,
+    "bot_pageviews": 0,
+    "bot_share": null,
+    "mobile_share": null,
+    "top_referrers": [],
+    "top_countries": [],
+    "top_landing_pages": [],
+    "utm_campaigns": []
+  },
+  "last_30d": {
+    "days": 30,
+    "visitors": 25,
+    "pageviews": 41,
     "tool_users": 0,
     "tool_runs": 0,
     "pricing_views": 0,
@@ -120,15 +93,20 @@
     "new_accounts": 0,
     "events": {
       "pageview": {
-        "count": 36,
-        "visitors": 20
+        "count": 41,
+        "visitors": 25
       }
     },
     "top_pages": [
       {
         "path": "/",
-        "views": 5,
-        "visitors": 5
+        "views": 8,
+        "visitors": 8
+      },
+      {
+        "path": "/guides/csv-encoding-excel",
+        "views": 3,
+        "visitors": 3
       },
       {
         "path": "/tools/clean-numbers-csv",
@@ -141,17 +119,7 @@
         "visitors": 2
       },
       {
-        "path": "/guides",
-        "views": 1,
-        "visitors": 1
-      },
-      {
         "path": "/guides/blank-rows-in-exports",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/guides/csv-encoding-excel",
         "views": 1,
         "visitors": 1
       },
@@ -274,18 +242,23 @@
         "path": "/for/crm-imports",
         "views": 1,
         "visitors": 1
+      },
+      {
+        "path": "/guides",
+        "views": 1,
+        "visitors": 1
       }
     ],
     "sources_available": true,
-    "visits": 36,
-    "bot_pageviews": 78,
-    "bot_share": 0.684,
-    "mobile_share": 0.05,
+    "visits": 41,
+    "bot_pageviews": 79,
+    "bot_share": 0.658,
+    "mobile_share": 0.08,
     "top_referrers": [
       {
         "host": "(direct or hidden)",
-        "visits": 35,
-        "visitors": 19
+        "visits": 40,
+        "visitors": 24
       },
       {
         "host": "aocr.org",
@@ -294,448 +267,48 @@
       }
     ],
     "top_countries": [
+      {
+        "country": "US",
+        "visitors": 7
+      },
       {
         "country": "CN",
         "visitors": 7
       },
       {
-        "country": "US",
-        "visitors": 5
-      },
-      {
         "country": "HK",
-        "visitors": 3
+        "visitors": 4
       },
       {
         "country": "SG",
+        "visitors": 2
+      },
+      {
+        "country": "FR",
         "visitors": 2
       },
       {
         "country": "GB",
         "visitors": 1
-      },
-      {
-        "country": "IN",
-        "visitors": 1
-      },
-      {
-        "country": "NL",
-        "visitors": 1
-      },
-      {
-        "country": "FR",
-        "visitors": 1
-      }
-    ],
-    "top_landing_pages": [
-      {
-        "path": "/",
-        "visits": 5,
-        "visitors": 5,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools/clean-numbers-csv",
-        "visits": 2,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools/rename-columns-csv",
-        "visits": 2,
-        "visitors": 2,
-        "top_referrer": null
-      },
-      {
-        "path": "/guides",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/guides/blank-rows-in-exports",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": "aocr.org"
-      },
-      {
-        "path": "/guides/csv-encoding-excel",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/guides/dedupe-strategies",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/guides/fix-excel-dates",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/guides/vlookup-not-matching-spaces",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/help",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/help/cleaning-steps",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/help/getting-help",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/how-it-works",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/privacy",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/templates/annual-budget-planner",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/templates/etsy-seller-profit-tracker",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/terms",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools/clean-csv-headers",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools/combine-columns-csv",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": null
-      }
-    ],
-    "utm_campaigns": []
-  },
-  "last_30d": {
-    "days": 30,
-    "visitors": 77,
-    "pageviews": 107,
-    "tool_users": 5,
-    "tool_runs": 6,
-    "pricing_views": 8,
-    "signup_starts": 0,
-    "checkout_starts": 0,
-    "new_accounts": 0,
-    "events": {
-      "pageview": {
-        "count": 107,
-        "visitors": 77
-      },
-      "tool_used": {
-        "count": 6,
-        "visitors": 5
-      }
-    },
-    "top_pages": [
-      {
-        "path": "/",
-        "views": 53,
-        "visitors": 47
-      },
-      {
-        "path": "/pricing",
-        "views": 8,
-        "visitors": 6
-      },
-      {
-        "path": "/tools/remove-duplicates-csv",
-        "views": 6,
-        "visitors": 4
-      },
-      {
-        "path": "/guides/csv-encoding-excel",
-        "views": 3,
-        "visitors": 3
-      },
-      {
-        "path": "/tools/merge-csv-files",
-        "views": 3,
-        "visitors": 2
-      },
-      {
-        "path": "/tools/split-column-csv",
-        "views": 2,
-        "visitors": 2
-      },
-      {
-        "path": "/guides/dedupe-strategies",
-        "views": 2,
-        "visitors": 2
-      },
-      {
-        "path": "/tools/clean-numbers-csv",
-        "views": 2,
-        "visitors": 1
-      },
-      {
-        "path": "/tools/fix-dates-csv",
-        "views": 2,
-        "visitors": 2
-      },
-      {
-        "path": "/tools/rename-columns-csv",
-        "views": 2,
-        "visitors": 2
-      },
-      {
-        "path": "/help",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/help/cleaning-steps",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/help/getting-help",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/how-it-works",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/guides",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/privacy",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/templates",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/templates/annual-budget-planner",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/templates/etsy-seller-profit-tracker",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/terms",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/tools",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/tools/clean-csv-headers",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/tools/remove-duplicates-ignore-case-csv",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/tools/combine-columns-csv",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/tools/csv-to-excel",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/tools/excel-to-csv",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/tools/find-replace-csv",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/for/bookkeeping-exports",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/for/ecommerce-exports",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/tools/remove-columns-csv",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/guides/blank-rows-in-exports",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/for/crm-imports",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/guides/fix-excel-dates",
-        "views": 1,
-        "visitors": 1
-      },
-      {
-        "path": "/guides/vlookup-not-matching-spaces",
-        "views": 1,
-        "visitors": 1
-      }
-    ],
-    "sources_available": true,
-    "visits": 88,
-    "bot_pageviews": 109,
-    "bot_share": 0.505,
-    "mobile_share": 0.4,
-    "top_referrers": [
-      {
-        "host": "(direct or hidden)",
-        "visits": 85,
-        "visitors": 57
-      },
-      {
-        "host": "google.com",
-        "visits": 2,
-        "visitors": 2
-      },
-      {
-        "host": "aocr.org",
-        "visits": 1,
-        "visitors": 1
-      }
-    ],
-    "top_countries": [
-      {
-        "country": "US",
-        "visitors": 36
-      },
-      {
-        "country": "(unknown)",
-        "visitors": 18
-      },
-      {
-        "country": "CN",
-        "visitors": 8
-      },
-      {
-        "country": "HK",
-        "visitors": 4
-      },
-      {
-        "country": "IE",
-        "visitors": 2
-      },
-      {
-        "country": "FR",
-        "visitors": 2
-      },
-      {
-        "country": "IN",
-        "visitors": 2
-      },
-      {
-        "country": "SG",
-        "visitors": 2
       },
       {
         "country": "BD",
         "visitors": 1
       },
       {
-        "country": "NA",
+        "country": "IN",
         "visitors": 1
       },
       {
         "country": "NL",
-        "visitors": 1
-      },
-      {
-        "country": "GB",
-        "visitors": 1
-      },
-      {
-        "country": "DE",
         "visitors": 1
       }
     ],
     "top_landing_pages": [
       {
         "path": "/",
-        "visits": 38,
-        "visitors": 33,
-        "top_referrer": null
-      },
-      {
-        "path": "/tools/remove-duplicates-csv",
-        "visits": 6,
-        "visitors": 4,
-        "top_referrer": null
-      },
-      {
-        "path": "/pricing",
-        "visits": 5,
-        "visitors": 3,
+        "visits": 8,
+        "visitors": 8,
         "top_referrer": null
       },
       {
@@ -745,22 +318,10 @@
         "top_referrer": null
       },
       {
-        "path": "/tools/merge-csv-files",
-        "visits": 3,
-        "visitors": 2,
-        "top_referrer": null
-      },
-      {
-        "path": "/guides/dedupe-strategies",
+        "path": "/tools/clean-numbers-csv",
         "visits": 2,
-        "visitors": 2,
+        "visitors": 1,
         "top_referrer": null
-      },
-      {
-        "path": "/tools/fix-dates-csv",
-        "visits": 2,
-        "visitors": 2,
-        "top_referrer": "google.com"
       },
       {
         "path": "/tools/rename-columns-csv",
@@ -769,8 +330,32 @@
         "top_referrer": null
       },
       {
-        "path": "/tools/clean-numbers-csv",
-        "visits": 2,
+        "path": "/guides/blank-rows-in-exports",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": "aocr.org"
+      },
+      {
+        "path": "/guides/dedupe-strategies",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/guides/fix-excel-dates",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/guides/vlookup-not-matching-spaces",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/help",
+        "visits": 1,
         "visitors": 1,
         "top_referrer": null
       },
@@ -797,12 +382,6 @@
         "visits": 1,
         "visitors": 1,
         "top_referrer": null
-      },
-      {
-        "path": "/templates",
-        "visits": 1,
-        "visitors": 1,
-        "top_referrer": "google.com"
       },
       {
         "path": "/templates/annual-budget-planner",
@@ -836,6 +415,12 @@
       },
       {
         "path": "/tools/combine-columns-csv",
+        "visits": 1,
+        "visitors": 1,
+        "top_referrer": null
+      },
+      {
+        "path": "/tools/csv-to-excel",
         "visits": 1,
         "visitors": 1,
         "top_referrer": null
