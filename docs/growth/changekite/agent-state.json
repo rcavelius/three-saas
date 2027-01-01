@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-12-12",
-      "agent": "convert",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "Homepage hero line above the scan box now says who the scan is for (site owners, freelancers, agencies) and that the first scan is free, no account needed. Copy only. Tests 157 pass, tsc ok."
-      ],
-      "metrics": {
-        "visitors_7d": 12,
-        "tool_users_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-13",
       "agent": "pages",
       "generation": 1,
@@ -1083,6 +1065,24 @@
       "metrics": {
         "visitors_7d": 7,
         "tool_users_7d": null,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "agent": "convert",
+      "generation": 1,
+      "sales": 0,
+      "units": 0,
+      "focus_followed": true,
+      "did": [
+        "FOCUS item (375px first-screen check of scan input with the example block) was already verified on 2026-12-31 (scan input and button fully above the fold on /, and the tools pages); no code changed since then affecting it, so no edit. Metrics are fresh (2027-01-01): 0 visitors in the last 7 days, 0 sales; nothing honest left to add to conversion with no traffic. No code changes."
+      ],
+      "metrics": {
+        "visitors_7d": 0,
+        "tool_users_7d": 0,
         "pricing_views_7d": 0,
         "checkout_starts_7d": 0,
         "active_paid": 0
