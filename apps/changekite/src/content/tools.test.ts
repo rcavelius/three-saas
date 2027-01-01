@@ -266,6 +266,17 @@ describe("tool landing pages", () => {
     expect(copy(t)).toContain("reported as a warning");
   });
 
+  it("multiple meta descriptions page matches the meta-description check", () => {
+    const c = readFileSync(join(src, "lib/scanner/checks/content.ts"), "utf8");
+    expect(c).toMatch(/id: "description-multiple",\s+check: "meta-description",\s+severity: "notice"/);
+    expect(c).toContain("Page has ${p.parsed!.metaDescriptionCount} meta descriptions");
+    expect(c).toContain("Keep a single meta description");
+    const t = TOOLS.find((x) => x.slug === "multiple-meta-descriptions-checker")!;
+    expect(t.checks).toEqual(["meta-description"]);
+    expect(t.rules).toEqual(["description-multiple"]);
+    expect(copy(t)).toContain("reported as a notice");
+  });
+
   it("missing meta description page matches the meta-description check", () => {
     const c = readFileSync(join(src, "lib/scanner/checks/content.ts"), "utf8");
     expect(c).toMatch(/id: "description-missing",\s+check: "meta-description",\s+severity: "warning"/);

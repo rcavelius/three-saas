@@ -1100,6 +1100,33 @@ export const TOOLS: ToolPage[] = [
     ],
   },
   {
+    slug: "multiple-meta-descriptions-checker",
+    title: "Two meta descriptions on a page? Free duplicate meta tag checker",
+    h1: "Find pages with more than one meta description tag",
+    description:
+      "Find pages that have two or more meta description tags in the HTML. Free scan, no account needed; each finding names the page and how many there are.",
+    intro:
+      "Two meta description tags on one page usually come from a theme and an SEO plugin each adding their own. Search engines pick one, so the summary you wrote may not be the one that shows. ChangeKite counts the meta description tags in the HTML of every page it crawls and lists each page that has more than one, with the count.",
+    checks: ["meta-description"],
+    rules: ["description-multiple"],
+    howTo: [
+      "Enter your homepage above and run the free scan.",
+      "Open Meta descriptions in the report and look for \u201cPage has 2 meta descriptions\u201d (or more): each finding names the page.",
+      "Find where the extra tag is added, often the theme header and an SEO plugin, and turn one of them off so a single meta description is left in <head>.",
+      "Scan again to confirm the notice is gone.",
+    ],
+    faq: [
+      { q: "Why does a page end up with two?", a: "A theme and an SEO plugin often both add a meta description; ChangeKite advises keeping a single one." },
+      { q: "How serious is it?", a: "More than one meta description is reported as a notice. A missing or empty one is reported separately as a warning." },
+      { q: "Does it see tags that JavaScript adds?", a: "No. ChangeKite reads the HTML your server sends and does not run JavaScript, so a tag added by a script afterwards is not counted." },
+    ],
+    guide: { href: "/guides/missing-meta-description", label: "Guide: page has no meta description, how to add one" },
+    also: [
+      { href: "/tools/missing-meta-description-checker", label: "Missing or empty meta descriptions" },
+      { href: "/tools/duplicate-meta-descriptions-checker", label: "Different pages sharing the same description" },
+    ],
+  },
+  {
     slug: "monitor-website-for-broken-links",
     title: "Monitor your website for broken links, with email alerts",
     h1: "Monitor your website for broken links",

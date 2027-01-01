@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-12",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "New /tools/form-submits-to-http-checker (mixed-content-form: form action posting to http://, critical), pinned in tools.test.ts; test page cap raised 32->34. Not done: FOCUS item 2 (homepage list) skipped to stay within one unit. Tests 157 pass, tsc ok."
-      ],
-      "metrics": {
-        "visitors_7d": 12,
-        "tool_users_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-12",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "Checked 375px (667px-tall viewport): free-scan input and button are fully on the first screen on / (button bottom 560px), /tools/multiple-title-tags-checker (413px) and /tools/missing-alt-text-seo-checker (451px); no change needed. Added a 'Two title tags on a page' chip to the homepage 'Pick your problem' list linking /tools/multiple-title-tags-checker. metrics.json is 13 days stale. Tests 175 pass, tsc ok."
+      ],
+      "metrics": {
+        "visitors_7d": 7,
+        "tool_users_7d": 1,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": false,
+      "did": [
+        "New /tools/multiple-meta-descriptions-checker (description-multiple notice; claims pinned in tools.test.ts), linked to the missing and duplicate meta description checkers. FOCUS item (example findings on homepage and alt-text checker) skipped: homepage and every tool page already show the example report. Metrics stale (2026-12-18), sales treated as 0. Tests 176 pass, tsc ok."
       ],
       "metrics": {
         "visitors_7d": 7,
