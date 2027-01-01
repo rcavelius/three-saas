@@ -1498,7 +1498,7 @@ export const TOOLS: ToolPage[] = [
       },
       {
         q: "Can I see which proxy headers came with the request?",
-        a: "Yes. All headers are stored and shown in the request detail, so you can read headers such as user-agent or any forwarding headers the sender includes. WebhookTrail's own cookies are removed.",
+        a: "Yes. All headers are stored and shown in the request detail, so you can read headers such as user-agent or any forwarding headers the sender includes. WebhookTrail's own cookies are removed. See /tools/webhook-headers-viewer.",
       },
       {
         q: "Does a request from my own machine show my IP?",
@@ -1507,6 +1507,46 @@ export const TOOLS: ToolPage[] = [
       { q: "What are the limits?", a: freePlanFacts },
     ],
     links: [HELP_START, DOCS_CAPTURE, GUIDE_RETRYING, HELP_MASKING],
+  },
+  {
+    slug: "webhook-headers-viewer",
+    title: "Webhook headers viewer: see every header a webhook sends",
+    h1: "See every header a webhook sends: capture one and read its headers",
+    description:
+      "Point a webhook at a WebhookTrail URL and read every header it sends, from content type to signature and auth headers (secrets masked). No account needed.",
+    intro:
+      "Custom headers decide whether your handler accepts a webhook: the content type, a signature, an event name, a delivery ID, an auth token. Point the sender at a capture URL, trigger an event, and open the request to see every header exactly as it arrived. Headers that look like secrets, such as Authorization, cookies and signature or token headers, are masked until you choose to reveal them.",
+    feature: "inspector",
+    featureName: "Request headers in the inspector, secrets masked until revealed",
+    howTo: [
+      "Click Create endpoint and copy the capture URL. No account is needed.",
+      "Paste it into the sender's webhook settings and trigger an event, or send one yourself with curl and the headers you want to check.",
+      "Open the captured request and read the Headers section. Check that the header your handler expects is present, spelled the way you read it, and carries the value shape you expect. Reveal a masked value only when you need to compare it.",
+    ],
+    faq: [
+      {
+        q: "Does it show all the headers the sender sent?",
+        a: "Yes. All headers are stored with the request and listed in the request detail, with WebhookTrail's own cookies removed. Header names are lower-cased, so compare them case-insensitively in your handler.",
+      },
+      {
+        q: "Are signature and token headers hidden?",
+        a: "They are masked by default in the inspector, and you can reveal a value when you need it. Authorization keeps its scheme readable (for example Bearer followed by dots).",
+      },
+      {
+        q: "Can I copy the request with its headers?",
+        a: "Yes. Copy as cURL gives a command with the captured method, headers and body, so you can send the same request to your own handler while you fix it.",
+      },
+      {
+        q: "Which header holds the sender's IP address?",
+        a: "The source IP WebhookTrail saw is shown next to the headers in the request detail. See /tools/webhook-source-ip. Forwarding headers, if the sender includes any, are listed like any other header.",
+      },
+      {
+        q: "What if the body looks wrong rather than the headers?",
+        a: "Use the body viewer (JSON tree, form fields, Raw). See /tools/webhook-payload-viewer.",
+      },
+      { q: "What are the limits?", a: freePlanFacts },
+    ],
+    links: [HELP_MASKING, HELP_START, DOCS_CAPTURE, GUIDE_SIG_MISMATCH, { href: "/tools/webhook-401-unauthorized", label: "Tool: webhook 401 Unauthorized" }, { href: "/tools/webhook-source-ip", label: "Tool: webhook source IP" }],
   },
 ];
 

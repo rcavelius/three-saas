@@ -621,6 +621,20 @@ describe("tool landing pages", () => {
     const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
     expect(urls).toContain("/tools/webhook-catcher");
   });
+  it("webhook-headers-viewer page claims match the code, is linked and listed", async () => {
+    const t = TOOLS.find((x) => x.slug === "webhook-headers-viewer")!;
+    expect(t).toBeTruthy();
+    expect(src("../lib/sensitive.ts")).toContain('"authorization"');
+    expect(src("../lib/sensitive.ts")).toContain("MASK");
+    expect(src("../components/inspector/RequestDetail.tsx")).toContain('title="Headers"');
+    expect(src("../components/inspector/RequestDetail.tsx")).toContain("Copy as cURL");
+    expect(TOOLS.find((x) => x.slug === "webhook-source-ip")!.faq.some((f) => f.a.includes("/tools/webhook-headers-viewer"))).toBe(true);
+    expect(src("../app/tools/page.tsx")).toContain('"webhook-headers-viewer"');
+    const { default: sitemap } = await import("@/app/sitemap");
+    const urls = (await sitemap()).map((e) => new URL(e.url).pathname);
+    expect(urls).toContain("/tools/webhook-headers-viewer");
+  });
+
   it("webhook-source-ip page claims match the code, is linked and listed", async () => {
     const t = TOOLS.find((x) => x.slug === "webhook-source-ip")!;
     expect(t).toBeTruthy();

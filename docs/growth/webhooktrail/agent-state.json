@@ -10,24 +10,6 @@
   "log": [
     {
       "date": "2026-12-12",
-      "agent": "pages",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "New /tools/webhook-405-method-not-allowed: narrow debugging page (see the method a sender uses; accepted methods and 405 pinned to CAPTURE_METHODS), listed on /tools, links guides and docs. Tests 198 pass, tsc ok. Metrics 2026-12-12 (fresh)."
-      ],
-      "metrics": {
-        "visitors_7d": 11,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
-      "date": "2026-12-12",
       "agent": "guides",
       "generation": 1,
       "sales": 0,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS item (create-endpoint action visible without scrolling at 375px) already satisfied: measured in a browser at 375x667, the Create endpoint button sits at y=285-421 on /tools/paypal-webhook-tester, /tools/webhook-500-internal-server-error (y=344-392) and /tools/webhook-400-bad-request. No honest conversion change left; no code changed. Metrics are stale (generated 2026-12-18), numbers unknown."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "agent": "pages",
+      "generation": 1,
+      "sales": 0,
+      "units": 1,
+      "focus_followed": true,
+      "did": [
+        "FOCUS: request-bin and send-test-webhook titles/descriptions already match their searches and the Create endpoint button already leads the page; no change needed there. New unit: /tools/webhook-headers-viewer (headers, masked secrets, Copy as cURL; claims pinned to sensitive.ts and RequestDetail), listed on /tools and linked from /tools/webhook-source-ip. Tests 281 pass, tsc ok. Metrics 2026-12-18 stale, numbers last-known."
       ],
       "metrics": {
         "visitors_7d": 10,
