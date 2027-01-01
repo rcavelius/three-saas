@@ -9,24 +9,6 @@
   "ignored_note": "Raise ignored_subscriptions by 1 if the owner makes his own refunded test purchase, so it does not count as a sale.",
   "log": [
     {
-      "date": "2026-12-12",
-      "agent": "guides",
-      "generation": 1,
-      "sales": 0,
-      "units": 1,
-      "focus_followed": true,
-      "did": [
-        "FOCUS: Typeform guide and Paddle tester were already listed/linked from /guides and /tools; added in-guide cross-links: Stripe signatures guide -> /tools/paddle-webhook-tester, Shopify signatures guide -> /guides/verify-typeform-webhook-signatures; test pinned. Tests 199 pass, tsc ok. Metrics 2026-12-12 (fresh)."
-      ],
-      "metrics": {
-        "visitors_7d": 11,
-        "signup_starts_7d": 0,
-        "pricing_views_7d": 0,
-        "checkout_starts_7d": 0,
-        "active_paid": 0
-      }
-    },
-    {
       "date": "2026-12-13",
       "agent": "convert",
       "generation": 1,
@@ -1079,6 +1061,24 @@
       "focus_followed": true,
       "did": [
         "FOCUS: request-bin and send-test-webhook titles/descriptions already match their searches and the Create endpoint button already leads the page; no change needed there. New unit: /tools/webhook-headers-viewer (headers, masked secrets, Copy as cURL; claims pinned to sensitive.ts and RequestDetail), listed on /tools and linked from /tools/webhook-source-ip. Tests 281 pass, tsc ok. Metrics 2026-12-18 stale, numbers last-known."
+      ],
+      "metrics": {
+        "visitors_7d": 10,
+        "signup_starts_7d": 0,
+        "pricing_views_7d": 0,
+        "checkout_starts_7d": 0,
+        "active_paid": 0
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "agent": "guides",
+      "generation": 1,
+      "sales": 0,
+      "units": 0,
+      "focus_followed": true,
+      "did": [
+        "FOCUS item (top 'try this' link to the matching tester) already satisfied: GuideShell has a Create endpoint call before every article (pinned by guideshell.test.ts) and all 20 provider guides link their provider tester and request-bin/send-test-webhook before the first h2. No honest guide change left today; no code changed. Metrics 2026-12-18 stale, numbers last-known."
       ],
       "metrics": {
         "visitors_7d": 10,
